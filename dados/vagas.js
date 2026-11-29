@@ -1,7 +1,59 @@
 // Arquivo reescrito pela automação a cada rodada. Não editar à mão.
 window.VAGAS_DADOS = {
- "atualizado_em": "2026-11-29T16:13:02-03:00",
+ "atualizado_em": "2026-11-29T20:10:48-03:00",
  "vagas": [
+  {
+   "id": "linkedin-4495602639",
+   "dia": "2026-11-29",
+   "titulo": "Data Visualization Analyst (Remote)",
+   "empresa": "Joblet-AI",
+   "contrato": "PJ",
+   "local": "Brasil",
+   "modalidade": "Remoto",
+   "plataformas": [
+    "LinkedIn"
+   ],
+   "link": "https://www.linkedin.com/jobs/view/4495602639/",
+   "links": {
+    "LinkedIn": "https://www.linkedin.com/jobs/view/4495602639/"
+   },
+   "descricao": "Role Title : Data Visualization Analyst (Remote)\nRole Type: Contractor\nLocation : Remote\nSubject Matter Experts – Data & Statistical Chart Analysis (AI Benchmark) to contribute expertise on a customer project advancing the capabilities of next-generation AI systems. No prior experience in AI is required — your domain knowledge is what matters.\nScope of Work\n1. Interpret complex data science and statistical visualizations (Sankey diagrams, heatmaps, calibration curves, residual plots, correlation matrices, distribution plots).\n2. Design clear, objective, multi-step analytical tasks and questions based on challenging visualizations.\n3. Deliver precise answers with step-by-step written explanations, including calculations and statistical inferences.\n4. Use exact data science and statistical language (units, scales, axes, legends, annotations).\n5. Create tasks that require graphical reasoning, trend analysis, comparison, interpolation and statistical inference.\n6. Remote collaboration via written and verbal channels.\nPreferred Qualifications\n1. Bachelor's degree or equivalent experience in Data Science, Statistics, Applied Mathematics, Computer Science, Operations Research or related field.\n2. Minimum of two years' professional, academic or research background with statistical models, data visualizations or analytical reporting.\n3. Advanced proficiency interpreting axes, legends, units, scales, confidence intervals and statistical annotations.\n4. High-quality written and verbal English; ideally a second language.\n5. Experience with technical documentation, assessment design or structured analytical task development.",
+   "tipo": "analista",
+   "internacional": true,
+   "salario": {
+    "valor": "Não divulgado (contrato por projeto)",
+    "origem": "pesquisado",
+    "fonte_nome": "Trabalho por projeto; a vaga não informa valor",
+    "fonte_url": ""
+   },
+   "curriculo": "curriculos/linkedin-4495602639.pdf"
+  },
+  {
+   "id": "linkedin-4406918379",
+   "dia": "2026-11-29",
+   "titulo": "Engenheiro (a) de Dados Júnior (Vaga Exclusiva PCD) - Banco de Talentos",
+   "empresa": "EY",
+   "contrato": "Não informado",
+   "local": "Brasília, DF",
+   "modalidade": "Presencial",
+   "plataformas": [
+    "LinkedIn"
+   ],
+   "link": "https://www.linkedin.com/jobs/view/4406918379/",
+   "links": {
+    "LinkedIn": "https://www.linkedin.com/jobs/view/4406918379/"
+   },
+   "descricao": "Local: Brasília/DF (presencial). Vaga exclusiva para pessoas com deficiência (PCD) – Banco de Talentos.\nEngenheiro (a) de Dados - Júnior\nEm Financial Services (FSO), a EY apoia clientes do segmento financeiro (Mercado de Capitais, Bancos, Seguros e Gestão de Ativos).\nResponsabilidades: colaborar em equipes multidisciplinares em projetos de dados; usar pensamento crítico para analisar informações, identificar padrões e propor melhorias; aprendizado contínuo e resolução criativa de problemas.\nRequisitos:\n- Nível superior completo ou em andamento em Informática, Matemática, Estatística, Economia, Administração, Engenharias e áreas correlatas.\n- Python para scripts, manipulação de dados e soluções de ETL.\n- SQL para manipulação e consulta de bancos de dados.\n- PySpark e Apache Spark para processamento de dados em larga escala.\n- Hadoop; consultas HiveQL e otimização.\n- GitHub para colaboração.\n- Power BI ou outras ferramentas de Data Visualization.\n- ElasticSearch; Databricks; familiaridade com DevOps e IA Generativa.\nBenefícios: VA/VR, VT, plano de saúde, odontológico, EY Vantagens, Universidade Corporativa, Gympass, PLR.",
+   "tipo": "engenheiro",
+   "internacional": false,
+   "salario": {
+    "valor": "R$ 4.000 – R$ 7.000/mês",
+    "origem": "pesquisado",
+    "fonte_nome": "Glassdoor: EY, cargo Data Engineer (114 salários informados; faixa típica)",
+    "fonte_url": "https://www.glassdoor.com.br/Sal%C3%A1rio/EY-Data-Engineer-Sal%C3%A1rios-E2784_D_KO3,16.htm"
+   },
+   "curriculo": "curriculos/linkedin-4406918379.pdf"
+  },
   {
    "id": "indeed-2986715f2f00c7a7",
    "dia": "2026-11-28",
