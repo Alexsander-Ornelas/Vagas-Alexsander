@@ -28,7 +28,11 @@ window.VAGAS_DADOS = {
     "fonte_nome": "Glassdoor – NoxTec – Analista de Dados (1 salário enviado)",
     "fonte_url": "https://www.glassdoor.com.br/Sal%C3%A1rio/NoxTec-Analista-De-Dados-Sal%C3%A1rios-E7472047_D_KO7,24.htm"
    },
-   "curriculo": "curriculos/indeed-2986715f2f00c7a7.pdf"
+   "curriculo": "curriculos/indeed-2986715f2f00c7a7.pdf",
+   "candidatura": {
+    "status": "solicitada",
+    "data": "2026-11-29"
+   }
   },
   {
    "id": "linkedin-4495878807",
@@ -56,7 +60,11 @@ window.VAGAS_DADOS = {
     "fonte_nome": "Estimativa de mercado por cargo e nível (JobRise 2026 / Jooble); a empresa não divulga faixa",
     "fonte_url": "https://jobrise.io/pt/blog/tabela-de-salarios-tech-brasil-2026/"
    },
-   "curriculo": "curriculos/linkedin-4495878807.pdf"
+   "curriculo": "curriculos/linkedin-4495878807.pdf",
+   "candidatura": {
+    "status": "solicitada",
+    "data": "2026-11-29"
+   }
   },
   {
    "id": "linkedin-4382227171",
@@ -82,7 +90,11 @@ window.VAGAS_DADOS = {
     "fonte_nome": "Glassdoor – EY – Analista de Dados (17 salários enviados)",
     "fonte_url": "https://www.glassdoor.com.br/Sal%C3%A1rio/EY-Analista-De-Dados-Sal%C3%A1rios-E2784_D_KO3,20.htm"
    },
-   "curriculo": "curriculos/linkedin-4382227171.pdf"
+   "curriculo": "curriculos/linkedin-4382227171.pdf",
+   "candidatura": {
+    "status": "solicitada",
+    "data": "2026-11-29"
+   }
   },
   {
    "id": "linkedin-4495854493",
@@ -134,7 +146,11 @@ window.VAGAS_DADOS = {
     "fonte_nome": "Glassdoor · UDS Tecnologia · Engenheiro de Dados (2 salários enviados)",
     "fonte_url": "https://www.glassdoor.com.br/Sal%C3%A1rio/UDS-Tecnologia-Engenheiro-De-Dados-Sal%C3%A1rios-E2484132_D_KO15,34.htm"
    },
-   "curriculo": "curriculos/linkedin-4493899452.pdf"
+   "curriculo": "curriculos/linkedin-4493899452.pdf",
+   "candidatura": {
+    "status": "solicitada",
+    "data": "2026-11-29"
+   }
   },
   {
    "id": "linkedin-4495870861",
@@ -186,7 +202,11 @@ window.VAGAS_DADOS = {
     "fonte_nome": "Estimativa de mercado por cargo e nível (JobRise 2026 / Jooble); a empresa não divulga faixa",
     "fonte_url": "https://jobrise.io/pt/blog/tabela-de-salarios-tech-brasil-2026/"
    },
-   "curriculo": "curriculos/linkedin-4493828932.pdf"
+   "curriculo": "curriculos/linkedin-4493828932.pdf",
+   "candidatura": {
+    "status": "solicitada",
+    "data": "2026-11-29"
+   }
   },
   {
    "id": "linkedin-4486286379",
@@ -292,7 +312,11 @@ window.VAGAS_DADOS = {
     "fonte_nome": "Glassdoor · VIACERTA Banking · Analista de Dados (1 salário enviado)",
     "fonte_url": "https://www.glassdoor.com.br/Sal%C3%A1rio/VIACERTA-Banking-Analista-De-Dados-Sal%C3%A1rios-E6361184_D_KO17,34.htm"
    },
-   "curriculo": "curriculos/gupy-12941708.pdf"
+   "curriculo": "curriculos/gupy-12941708.pdf",
+   "candidatura": {
+    "status": "solicitada",
+    "data": "2026-11-29"
+   }
   },
   {
    "id": "infojobs-12256439",
