@@ -1,6 +1,6 @@
 // Arquivo reescrito pela automação a cada rodada. Não editar à mão.
 window.VAGAS_DADOS = {
- "atualizado_em": "2026-11-29T08:09:33-03:00",
+ "atualizado_em": "2026-11-29T09:23:09-03:00",
  "vagas": [
   {
    "id": "indeed-2986715f2f00c7a7",
@@ -39,11 +39,13 @@ window.VAGAS_DADOS = {
    "local": "Brasília, DF",
    "modalidade": "Remoto",
    "plataformas": [
-    "LinkedIn"
+    "LinkedIn",
+    "Indeed"
    ],
    "link": "https://www.linkedin.com/jobs/view/4495878807/",
    "links": {
-    "LinkedIn": "https://www.linkedin.com/jobs/view/4495878807/"
+    "LinkedIn": "https://www.linkedin.com/jobs/view/4495878807/",
+    "Indeed": "https://br.indeed.com/viewjob?jk=cb1b37830fee231f"
    },
    "descricao": "Instituição sem Fins Lucrativos de Assistência Social busca profissional Analista de Dados em Brasília.\n Responsabilidades\n Gestão e automação de dados e processos. Manutenção de dashboards e ferramentas de BI. Governança e qualidade das informações.\nAtuações anteriores em Cientista de Dados, Engenheiro de Dados, Analista de Business Intelligence ou Analista de Métricas podem indicar afinidade com algumas das atividades desta posição.\n Requisitos Desejáveis\n Escolaridade: Ensino superior completo\n Experiência: Necessário experiência\n Remuneração e Benefícios\n Salário: Faixa salarial será informada na entrevista.\n Vale Alimentação\n Auxílio home office. Day off no aniversário.\n Informações Adicionais\n Contrato: Home Office. Modalidade 100% remota. Candidatos de Águas Claras, Taguatinga, Samambaia ou Sobradinho também são considerados para esta vaga.\n Período: Tempo Integral\n Jornada: A combinar",
    "tipo": "analista",
@@ -107,6 +109,376 @@ window.VAGAS_DADOS = {
     "fonte_url": "https://www.glassdoor.com.br/Sal%C3%A1rio/Applaudo-Studios-Data-Engineer-Sal%C3%A1rios-E1290758_D_KO17,30.htm"
    },
    "curriculo": "curriculos/linkedin-4495854493.pdf"
+  },
+  {
+   "id": "linkedin-4493899452",
+   "dia": "2026-11-27",
+   "titulo": "Engenheiro de Dados",
+   "empresa": "UDS Tecnologia",
+   "contrato": "PJ",
+   "local": "Brasil",
+   "modalidade": "Remoto",
+   "plataformas": [
+    "LinkedIn"
+   ],
+   "link": "https://www.linkedin.com/jobs/view/4493899452/",
+   "links": {
+    "LinkedIn": "https://www.linkedin.com/jobs/view/4493899452/"
+   },
+   "descricao": "Contratação: PJ ou Cooperado. Atuação remota.\nFoco na construção, manutenção e otimização de datalakes em ambiente AWS: projetar, desenvolver e manter datalakes com S3, Glue, Athena, Redshift e EMR; criar e otimizar pipelines ETL/ELT; garantir a qualidade dos dados com validações e monitoramento; governança, segurança e LGPD; documentação de processos e arquiteturas; otimizar a performance das soluções.\nRequisitos: graduação em Computação, Engenharia, Estatística, Matemática ou áreas correlatas; pelo menos 1 ano de experiência prática em AWS; serviços AWS para datalakes (S3, Glue, Athena, Redshift, Lambda, RDS, Lake Formation); modelagem de dados e pipelines ETL/ELT; Python ou Scala; SQL avançado.\nDesejáveis: Apache Airflow ou Step Functions; Tableau ou Power BI; certificações AWS.",
+   "tipo": "engenheiro",
+   "internacional": false,
+   "salario": {
+    "valor": "R$ 191 mil – R$ 205 mil/ano (cerca de R$ 16.000 – R$ 17.000/mês)",
+    "origem": "pesquisado",
+    "fonte_nome": "Glassdoor · UDS Tecnologia · Engenheiro de Dados (2 salários enviados)",
+    "fonte_url": "https://www.glassdoor.com.br/Sal%C3%A1rio/UDS-Tecnologia-Engenheiro-De-Dados-Sal%C3%A1rios-E2484132_D_KO15,34.htm"
+   },
+   "curriculo": "curriculos/linkedin-4493899452.pdf"
+  },
+  {
+   "id": "linkedin-4495870861",
+   "dia": "2026-11-27",
+   "titulo": "Engenheiro de dados (AWS + AIIF)",
+   "empresa": "Tata Consultancy Services",
+   "contrato": "Não informado",
+   "local": "Brasil",
+   "modalidade": "Remoto",
+   "plataformas": [
+    "LinkedIn"
+   ],
+   "link": "https://www.linkedin.com/jobs/view/4495870861/",
+   "links": {
+    "LinkedIn": "https://www.linkedin.com/jobs/view/4495870861/"
+   },
+   "descricao": "Remoto. Descrição em inglês.\nDesign, develop and maintain data ingestion and integration pipelines using AIIF (Automated Ingestion and Integration Framework), an internal ETL platform: connect source systems, SQL-based extraction scripts and stored procedures, load data into Amazon Redshift and implement transformations for enterprise reporting and analytics.\nAlso: Amazon S3 storage, metadata repositories in PostgreSQL, Python and SQL ingestion workflows, ETL jobs on AWS EC2 Linux, batch scheduling and monitoring with Control-M, Redshift data models and views.\nMandatory skills: AWS Redshift, S3, Athena, EC2 (Linux), PostgreSQL, Python, SQL & stored procedures, Control-M, AIIF, English.\nBenefits (Brazil): health and dental plan, life insurance, meal voucher, Totalpass, certification reimbursement.",
+   "tipo": "engenheiro",
+   "internacional": true,
+   "salario": {
+    "valor": "R$ 16.000 – R$ 17.000/mês",
+    "origem": "pesquisado",
+    "fonte_nome": "Glassdoor · Tata Consultancy Services · Engenheiro de Dados (40 salários enviados)",
+    "fonte_url": "https://www.glassdoor.com.br/Sal%C3%A1rio/Tata-Consultancy-Services-Engenheiro-De-Dados-Sal%C3%A1rios-E13461_D_KO26,45.htm"
+   },
+   "curriculo": "curriculos/linkedin-4495870861.pdf"
+  },
+  {
+   "id": "linkedin-4493828932",
+   "dia": "2026-11-27",
+   "titulo": "Analista de Business Intelligence",
+   "empresa": "Gera Sales Ecosystem",
+   "contrato": "Não informado",
+   "local": "Brasil",
+   "modalidade": "Remoto",
+   "plataformas": [
+    "LinkedIn"
+   ],
+   "link": "https://www.linkedin.com/jobs/view/4493828932/",
+   "links": {
+    "LinkedIn": "https://www.linkedin.com/jobs/view/4493828932/"
+   },
+   "descricao": "Home office com idas eventuais ao escritório, se necessário (auxílio home office de R$ 160/mês).\nConstrução e evolução de dashboards, indicadores e análises com Power BI, Python e Inteligência Artificial.\nResponsabilidades: relatórios e dashboards em Power BI e HTML com Python (Plotly, Dash ou Streamlit); dashboards com recursos de IA; análises com SQL e Python (pandas, NumPy); coletar dados de fontes internas e externas, incluindo APIs; garantir a qualidade dos dados; automatizar relatórios e coletas com scripts Python e pipelines; apoiar modelos preditivos; usar IA generativa (ChatGPT, Claude, Copilot); apresentações executivas; LGPD.\nRequisitos: experiência sólida em BI e análise de dados; Power BI avançado e Power Query; modelagem de dados e indicadores; SQL; Python.\nBenefícios: PLR, bolsa de estudos, day off de aniversário, auxílio-creche.",
+   "tipo": "analista",
+   "internacional": false,
+   "salario": {
+    "valor": "R$ 6.000 – R$ 9.000/mês",
+    "origem": "pesquisado",
+    "fonte_nome": "Estimativa de mercado por cargo e nível (JobRise 2026 / Jooble); a empresa não divulga faixa",
+    "fonte_url": "https://jobrise.io/pt/blog/tabela-de-salarios-tech-brasil-2026/"
+   },
+   "curriculo": "curriculos/linkedin-4493828932.pdf"
+  },
+  {
+   "id": "linkedin-4486286379",
+   "dia": "2026-11-27",
+   "titulo": "FBS Associate Data Engineer",
+   "empresa": "Capgemini",
+   "contrato": "Não informado",
+   "local": "Brasil",
+   "modalidade": "Remoto",
+   "plataformas": [
+    "LinkedIn"
+   ],
+   "link": "https://www.linkedin.com/jobs/view/4486286379/",
+   "links": {
+    "LinkedIn": "https://www.linkedin.com/jobs/view/4486286379/"
+   },
+   "descricao": "Remote (Brazil). Vaga em inglês.\nOur client is one of the largest insurers in the United States. The Life Data Platform (LDP) & Data Enablement team acquires, integrates, governs, models and publishes enterprise data across on-premises and cloud platforms (AWS, Dremio, Data Catalog).\nThe Associate Data Engineer will support the design, development and maintenance of data pipelines, data models and enterprise data products for reporting, analytics and operational use cases.\nKey responsibilities: develop and support scalable data pipelines and data integration solutions; build enterprise data products; develop data models, data warehouses and dimensional modeling solutions with guidance from senior team members; integrate data from internal systems, cloud platforms, APIs and vendors; support data quality and governance; optimize SQL queries and troubleshoot data processing issues; work within AWS-based data platforms; Agile ceremonies.\nRequired: 4-6 years of total professional experience, 2-4 years in data engineering; SQL; AWS; English.",
+   "tipo": "engenheiro",
+   "internacional": true,
+   "salario": {
+    "valor": "R$ 8.000 – R$ 18.000/mês",
+    "origem": "pesquisado",
+    "fonte_nome": "Glassdoor · Capgemini · Data Engineer (52 salários enviados)",
+    "fonte_url": "https://www.glassdoor.com.br/Sal%C3%A1rio/Capgemini-Data-Engineer-Sal%C3%A1rios-E3803_D_KO10,23.htm"
+   },
+   "curriculo": "curriculos/linkedin-4486286379.pdf"
+  },
+  {
+   "id": "linkedin-4486923639",
+   "dia": "2026-11-27",
+   "titulo": "Data Engineer – Python, PySpark & AWS",
+   "empresa": "Avenue Code",
+   "contrato": "Não informado",
+   "local": "Brasil",
+   "modalidade": "Remoto",
+   "plataformas": [
+    "LinkedIn"
+   ],
+   "link": "https://www.linkedin.com/jobs/view/4486923639/",
+   "links": {
+    "LinkedIn": "https://www.linkedin.com/jobs/view/4486923639/"
+   },
+   "descricao": "Remote (Brazil). Vaga em inglês.\nWe are looking for a Data Engineer to design, develop and optimize scalable data solutions in an AWS cloud environment: robust ETL/ELT pipelines, data integration from multiple sources and efficient data-processing solutions.\nStack: Python, SQL, PySpark, AWS Glue, S3, Athena, Lambda and Redshift; Data Lakes and Data Warehouses.\nResponsibilities: design, test and maintain ETL/ELT pipelines; build data-processing solutions with Python, SQL and PySpark; cloud-native solutions on AWS; data models and transformation workflows for analytics, reporting and BI; data-quality checks, validation and monitoring; optimize pipelines and SQL queries; collaborate with business stakeholders and analysts; documentation and technical handoff.",
+   "tipo": "engenheiro",
+   "internacional": true,
+   "salario": {
+    "valor": "US$ 2.500 – US$ 4.500/mês (vaga internacional, faixa não divulgada)",
+    "origem": "pesquisado",
+    "fonte_nome": "Referência: vaga remota de Data Engineer da Sezzle no Brasil divulga US$ 2.800–4.500/mês",
+    "fonte_url": "https://www.linkedin.com/jobs/view/4487945636/"
+   },
+   "curriculo": "curriculos/linkedin-4486923639.pdf"
+  },
+  {
+   "id": "linkedin-4495843484",
+   "dia": "2026-11-27",
+   "titulo": "Intermediate Data Engineer",
+   "empresa": "AB InBev",
+   "contrato": "Não informado",
+   "local": "Brasil",
+   "modalidade": "Remoto",
+   "plataformas": [
+    "LinkedIn"
+   ],
+   "link": "https://www.linkedin.com/jobs/view/4495843484/",
+   "links": {
+    "LinkedIn": "https://www.linkedin.com/jobs/view/4495843484/"
+   },
+   "descricao": "Remote (Brazil). Vaga em inglês.\nAB InBev is the leading global brewer.\nWhat you'll do: implement ETL/ELT solutions and data integration between multiple systems and data sources; design, implement and maintain data pipelines to ingest, store and process large volumes of data; ensure data security and compliance; optimize performance and scalability of data processing systems.\nWhat you'll need: Bachelor's degree in Computer Science, Information Systems or similar; intermediate English; Python, PySpark, Scala and SQL; cloud platforms (AWS, Azure, Google Cloud); orchestration (Apache Airflow, Databricks Workflows); data modeling; PySpark and SQL performance tuning; APIs; Azure DevOps, Terraform and GitHub Actions.\nWe offer: performance bonus, private pension plan, meal allowance, health plan.",
+   "tipo": "engenheiro",
+   "internacional": true,
+   "salario": {
+    "valor": "R$ 6.000 – R$ 10.000/mês",
+    "origem": "pesquisado",
+    "fonte_nome": "Glassdoor · Ambev (AB InBev) · Engenheiro de Dados (58 salários enviados)",
+    "fonte_url": "https://www.glassdoor.com.br/Sal%C3%A1rio/Ambev-Engenheiro-De-Dados-Sal%C3%A1rios-E5797_D_KO6,25.htm"
+   },
+   "curriculo": "curriculos/linkedin-4495843484.pdf"
+  },
+  {
+   "id": "gupy-12941708",
+   "dia": "2026-11-26",
+   "titulo": "Analista de Dados – Produtos e Estratégia Comercial",
+   "empresa": "Viacerta Financeira",
+   "contrato": "CLT",
+   "local": "Brasil",
+   "modalidade": "Remoto",
+   "plataformas": [
+    "Gupy",
+    "Indeed"
+   ],
+   "link": "https://viacerta.gupy.io/job/eyJqb2JJZCI6MTI5NDE3MDgsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=",
+   "links": {
+    "Gupy": "https://viacerta.gupy.io/job/eyJqb2JJZCI6MTI5NDE3MDgsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=",
+    "Indeed": "https://br.indeed.com/viewjob?jk=5ee71cfee6f4d656"
+   },
+   "descricao": "A Viacerta Financeira é uma instituição financeira regulada pelo Banco Central, que oferece financiamentos e empréstimos, com e sem garantia, por meio de redes de varejo, correspondentes bancários, lojas próprias e canais digitais.\nEstamos buscando uma pessoa Analista de Dados para integrar nossa área de Estratégia Comercial, apoiando a evolução dos nossos produtos financeiros e a tomada de decisões orientada por dados.\nNo dia a dia, você terá contato próximo com as áreas Comercial, Precificação, Crédito, Cobrança e Engenharia de Dados, transformando informações em análises que ajudem a entender resultados, identificar oportunidades e direcionar decisões.\nMais do que consultar dados, buscamos alguém com olhar crítico, capaz de questioná-los, compreender o negócio e fazer a ponte entre as necessidades das áreas e os times técnicos.\n\nResponsabilidades e atribuições\nNo seu dia a dia, você será responsável por:\n\nEscrever consultas em SQL para extrair, tratar e preparar os dados necessários para as análises da área;\nModelar e manter visões e tabelas analíticas de consumo (data marts) a partir das camadas tratadas pela Engenharia de Dados;\nDesenvolver estudos e análises sobre a performance de produtos, canais e ações comerciais;\nAnalisar indicadores de risco e recuperação sob a perspectiva de produtos, apoiando discussões e a evolução das ofertas;\nTraduzir necessidades do negócio e evoluções de produtos em demandas claras para a Engenharia de Dados, considerando como as informações serão utilizadas nas análises;\nAvaliar a estrutura dos dados existentes e propor melhorias, como revisão de campos, reorganização de tabelas e padronização de cálculos e regras;\nValidar se os dados entregues estão de acordo com as regras de negócio e adequados para utilização em análises e painéis;\nConstruir, acompanhar e manter painéis recorrentes de indicadores comerciais e de produtos;\nDefinir e manter o catálogo de métricas e regras de negócio da área, incluindo documentação para consumo por ferramentas de Inteligência Artificial, contemplando métricas, fontes, filtros, escopo, limites e interpretação das informações;\nUtilizar ferramentas de IA no dia a dia para ganhar agilidade em consultas, análises e documentação.\nRequisitos e qualificações\nObrigatórios: SQL em nível intermediário ou avançado; Excel avançado; Experiência com ferramentas de visualização de dados, preferencialmente Power BI; Conhecimento de Python aplicado à análise de dados; Conhecimentos de estatística básica.",
+   "tipo": "analista",
+   "internacional": false,
+   "salario": {
+    "valor": "R$ 6.000 – R$ 7.000/mês",
+    "origem": "pesquisado",
+    "fonte_nome": "Glassdoor · VIACERTA Banking · Analista de Dados (1 salário enviado)",
+    "fonte_url": "https://www.glassdoor.com.br/Sal%C3%A1rio/VIACERTA-Banking-Analista-De-Dados-Sal%C3%A1rios-E6361184_D_KO17,34.htm"
+   },
+   "curriculo": "curriculos/gupy-12941708.pdf"
+  },
+  {
+   "id": "infojobs-12256439",
+   "dia": "2026-11-26",
+   "titulo": "Analista de Dados e Planejamento Operacional",
+   "empresa": "VIKTECH S.A.",
+   "contrato": "CLT",
+   "local": "Brasil",
+   "modalidade": "Remoto",
+   "plataformas": [
+    "InfoJobs",
+    "LinkedIn"
+   ],
+   "link": "https://www.infojobs.com.br/vaga-de-analista-dados-planejamento-operacional-em-sao-paulo__12256439.aspx",
+   "links": {
+    "InfoJobs": "https://www.infojobs.com.br/vaga-de-analista-dados-planejamento-operacional-em-sao-paulo__12256439.aspx",
+    "LinkedIn": "https://www.linkedin.com/jobs/view/4495583403/"
+   },
+   "descricao": "Home office (empresa em São Paulo - SP). CLT, período integral.\nEstamos em busca de um profissional analítico, proativo e orientado a resultados, com experiência em análise de dados, Business Intelligence e planejamento de operações de Call Center. Essa pessoa será responsável por acompanhar indicadores operacionais, desenvolver dashboards, realizar projeções de demanda, dimensionar recursos e atuar no monitoramento em tempo real da operação.\nResponsabilidades:\nDesenvolver, atualizar e manter dashboards gerenciais e operacionais em Power BI.\nMonitorar e analisar indicadores operacionais (volume de chamadas, TMA, TME, nível de serviço, abandono, produtividade, absenteísmo e aderência à escala).\nRealizar análises históricas, identificar tendências, desvios e oportunidades de melhoria.\nElaborar relatórios gerenciais e automatizar rotinas de consolidação de dados.\nAnalisar o comportamento da demanda e realizar projeções de volume de atendimento.\nElaborar e dimensionar escalas de trabalho, folgas e pausas.\nMonitorar em tempo real os painéis operacionais e as filas de atendimento.\nApoiar a operação em plantões de finais de semana, conforme escala.\nRequisitos:\nEnsino superior completo ou cursando em Administração, TI, Estatística, Engenharia, Gestão de Processos ou áreas correlatas.\nExcel avançado.\nDomínio de Power BI, Power Query e DAX.\nExperiência com análise de dados e indicadores de Call Center.\nConhecimento em planejamento e dimensionamento de operações.\nDisponibilidade para plantões de finais de semana, conforme escala.",
+   "tipo": "analista",
+   "internacional": false,
+   "salario": {
+    "valor": "R$ 3.600,00 a R$ 3.680,00 (bruto mensal)",
+    "origem": "divulgado",
+    "fonte_nome": "Descrição da vaga",
+    "fonte_url": ""
+   },
+   "curriculo": "curriculos/infojobs-12256439.pdf"
+  },
+  {
+   "id": "linkedin-4493454573",
+   "dia": "2026-11-26",
+   "titulo": "Analista de Engenharia de Dados Pleno",
+   "empresa": "SulAmérica",
+   "contrato": "Não informado",
+   "local": "Brasil",
+   "modalidade": "Remoto",
+   "plataformas": [
+    "LinkedIn"
+   ],
+   "link": "https://www.linkedin.com/jobs/view/4493454573/",
+   "links": {
+    "LinkedIn": "https://www.linkedin.com/jobs/view/4493454573/"
+   },
+   "descricao": "Remoto. (Título no LinkedIn: Anl Engenharia Dados PL)\nResponsabilidades: garantir pipelines confiáveis, padronizados e escaláveis; qualidade, integridade e consistência dos dados; disponibilizar dados analíticos nas camadas Bronze, Silver e Gold para relatórios e dashboards; governança, rastreabilidade e documentação dos modelos de dados; observabilidade dos fluxos; otimizar a performance de processamento; padronizar dados e métricas; automação.\nRequisitos: ensino superior completo; experiência prática com Engenharia de Dados, BI ou Analytics Engineering; Databricks, SQL, ETL e Python; Data Lake / Lakehouse (Bronze, Silver, Gold); sustentação e criação de pipelines em produção; projeto de implementação ou migração de arquitetura analítica em nuvem (AWS, Azure ou GCP); levantamento de requisitos com stakeholders.",
+   "tipo": "engenheiro",
+   "internacional": false,
+   "salario": {
+    "valor": "R$ 6.000 – R$ 9.000/mês",
+    "origem": "pesquisado",
+    "fonte_nome": "Glassdoor · SulAmérica · Analista de Engenharia de Dados (43 salários enviados)",
+    "fonte_url": "https://www.glassdoor.com.br/Sal%C3%A1rio/SulAm%C3%A9rica-Analista-De-Engenharia-De-Dados-Sal%C3%A1rios-E300335_D_KO11,42.htm"
+   },
+   "curriculo": "curriculos/linkedin-4493454573.pdf"
+  },
+  {
+   "id": "gupy-12949320",
+   "dia": "2026-11-26",
+   "titulo": "ENGENHEIRO DE DADOS PL - RHA4725",
+   "empresa": "Spread Tecnologia",
+   "contrato": "PJ",
+   "local": "Brasil",
+   "modalidade": "Remoto",
+   "plataformas": [
+    "Gupy",
+    "Indeed"
+   ],
+   "link": "https://spread.gupy.io/job/eyJqb2JJZCI6MTI5NDkzMjAsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=",
+   "links": {
+    "Gupy": "https://spread.gupy.io/job/eyJqb2JJZCI6MTI5NDkzMjAsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=",
+    "Indeed": "https://br.indeed.com/viewjob?jk=e6919c882d6d23a3"
+   },
+   "descricao": "Venha fazer parte de uma empresa que ama transformar com tecnologia e abraça a diversidade em todas as suas formas!\nResponsabilidades e atribuições\nModelo: 100% Remoto | Contratação: PJ\nBuscamos uma pessoa Engenheira de Dados Plena com perfil analítico, autonomia e foco em qualidade para estruturar, manter e escalar nossos pipelines de dados em produção — desde o entendimento da demanda com as áreas de negócio até a entrega final.\nO que você vai precisar (Requisitos):\nExperiência: 3 a 5 anos atuando com engenharia de dados e pipelines em produção.\nLinguagens e Processamento: Python, PySpark (Spark SQL, Delta Lake) e SQL avançado (PostgreSQL e T-SQL).\nNuvem & Dados: Experiência com pipelines em ambiente cloud (Microsoft Fabric, Synapse ou Databricks).\nBI & Visualização: Power BI (modelagem de dados, DAX e RLS).\nIntegrações e Versionamento: Consumo de APIs REST/OData, tratamento de JSON, Git e fluxo entre ambientes (Dev, Homolog e Prod).\nDesenvolvimento assistido por IA (Vibecoding): Uso prático de ferramentas como Claude Code, GitHub Copilot ou similares para acelerar escrita, revisão e documentação de código — sempre com senso crítico para validar o que é gerado antes de subir para produção.",
+   "tipo": "engenheiro",
+   "internacional": false,
+   "salario": {
+    "valor": "cerca de R$ 5.000/mês",
+    "origem": "pesquisado",
+    "fonte_nome": "Glassdoor · Spread Tecnologia · Engenheiro de Dados (10 salários enviados)",
+    "fonte_url": "https://www.glassdoor.com.br/Sal%C3%A1rio/Spread-Engenheiro-De-Dados-Sal%C3%A1rios-E1040683_D_KO7,26.htm"
+   },
+   "curriculo": "curriculos/gupy-12949320.pdf"
+  },
+  {
+   "id": "indeed-89aa0217a93dd54e",
+   "dia": "2026-11-26",
+   "titulo": "Analista de Dados Pleno",
+   "empresa": "NTconsult",
+   "contrato": "Não informado",
+   "local": "Brasil",
+   "modalidade": "Remoto",
+   "plataformas": [
+    "Indeed"
+   ],
+   "link": "https://br.indeed.com/viewjob?jk=89aa0217a93dd54e",
+   "links": {
+    "Indeed": "https://br.indeed.com/viewjob?jk=89aa0217a93dd54e"
+   },
+   "descricao": "Home office (100% remoto).\nA NT é uma consultoria global de desenvolvimento de software e projetos de TI, com sede nos EUA (San Diego) e sede na América Latina em Porto Alegre.\nO projeto: Analista de Dados II para a área de Cooperatech (Operação Integrada Cooperatech - Célula), transformando dados em insights estratégicos para a tomada de decisões e a melhoria dos processos da cooperativa.\nAtribuições:\nAnalisar e interpretar grandes volumes de dados, identificando padrões e tendências.\nDesenvolver relatórios e dashboards para diferentes áreas da cooperativa.\nColaborar com equipes multifuncionais para entender necessidades de dados e oferecer soluções analíticas.\nImplementar e otimizar processos de coleta, armazenamento e análise de dados, garantindo integridade e qualidade.\nApresentar resultados e insights para stakeholders.\nRequisitos:\nConhecimentos em Power BI, Data Lake e Databricks.\nFormação superior em Estatística, Matemática, Ciência da Computação ou afins.\nExperiência prévia em análise de dados, preferencialmente em instituições financeiras ou cooperativas de crédito.\nPower BI, Tableau ou similares; Python ou R; SQL.\nDesejável: transformação digital, metodologias ágeis, machine learning e análise preditiva.",
+   "tipo": "analista",
+   "internacional": false,
+   "salario": {
+    "valor": "R$ 5.000 – R$ 9.000/mês",
+    "origem": "pesquisado",
+    "fonte_nome": "Glassdoor · NTCONSULT · Analista de Dados (2 salários enviados)",
+    "fonte_url": "https://www.glassdoor.com.br/Sal%C3%A1rio/NTCONSULT-Analista-De-Dados-Sal%C3%A1rios-E1774395_D_KO10,27.htm"
+   },
+   "curriculo": "curriculos/indeed-89aa0217a93dd54e.pdf"
+  },
+  {
+   "id": "indeed-c0c5e8316dde01b1",
+   "dia": "2026-11-26",
+   "titulo": "Data Engineer",
+   "empresa": "EPAM Systems",
+   "contrato": "Não informado",
+   "local": "Brasil",
+   "modalidade": "Remoto",
+   "plataformas": [
+    "Indeed"
+   ],
+   "link": "https://br.indeed.com/viewjob?jk=c0c5e8316dde01b1",
+   "links": {
+    "Indeed": "https://br.indeed.com/viewjob?jk=c0c5e8316dde01b1"
+   },
+   "descricao": "Remote (Brazil). Vaga em inglês.\nWe're looking for a Data Engineer with substantial hands-on Databricks expertise, capable of independently architecting and deploying production-grade data pipelines and automation solutions, with strength in Python, data processing, orchestration and CI/CD. Exposure to ML workflows matters, though building models is not necessary.\nResponsibilities: build and maintain data preprocessing routines and pipelines that power ML workflows; integrate existing ML models and training code into Databricks-based data infrastructure; automate data preparation for recurring model retraining; build inference pipelines; establish reliable data flows with Databricks; automated testing, monitoring and data-quality safeguards; troubleshoot Databricks jobs and integrations; partner with data, model operations and engineering teams.\nRequirements: at least 2 years of hands-on Data Engineering or Data Platform Engineering; substantial experience with Databricks and large-scale data processing; strong PySpark; production-grade ETL/ELT and automated workflows; Databricks Unity Catalog; CI/CD for pipelines; Apache Airflow; integrating existing ML models into production data workflows.\nNice to have: AI serving, AWS, Apache Spark and Delta Lake, Databricks Asset Bundles and MLflow.\nWe offer: international projects, global teams, healthcare benefits, paid time off, learning and certification courses.",
+   "tipo": "engenheiro",
+   "internacional": true,
+   "salario": {
+    "valor": "R$ 28.000 – R$ 30.000/mês",
+    "origem": "pesquisado",
+    "fonte_nome": "Glassdoor · EPAM Systems · Data Engineer (2 salários enviados)",
+    "fonte_url": "https://www.glassdoor.com.br/Sal%C3%A1rio/EPAM-Systems-Data-Engineer-Sal%C3%A1rios-E15544_D_KO13,26.htm"
+   },
+   "curriculo": "curriculos/indeed-c0c5e8316dde01b1.pdf"
+  },
+  {
+   "id": "jobgether-6b07a8441870ab7f4cca41b3",
+   "dia": "2026-11-26",
+   "titulo": "Data Analyst",
+   "empresa": "Darkroom",
+   "contrato": "Não informado",
+   "local": "Brasil",
+   "modalidade": "Remoto",
+   "plataformas": [
+    "Jobgether"
+   ],
+   "link": "https://jobgether.com/offer/6b07a8441870ab7f4cca41b3-data-analyst",
+   "links": {
+    "Jobgether": "https://jobgether.com/offer/6b07a8441870ab7f4cca41b3-data-analyst"
+   },
+   "descricao": "Remote from Brazil (also Portugal, Latin America and EMEA); full time; mid-level (2-5 years); EST time zone (9 AM–5 PM EST). Vaga em inglês.\nDarkroom is a growth marketing firm. You'll own the company metrics the CEO reviews every week: retention, cohorts, media mix and creator spend. Reports to the SVP of Finance, with a dotted line to the Shadow data team.\nWhat you'll do: audit utilization across departments; build and own the utilization model (recurring and non-recurring revenue); weekly utilization reporting by department; project utilization from the sales pipeline; hiring cases; cohort reporting (retention maps, curves, scorecards); net revenue retention, churn and lifetime value; media mix reporting; weekly metrics report for the CEO; define metrics with the data team; reports and automations for department leaders.\nQualifications: 2-4 years in data analytics, FP&A, consulting or operations analytics; utilization, capacity or resource planning; advanced Google Sheets or Excel; SQL or Python is a strong plus; uses Claude or similar AI tools; fluent English.",
+   "tipo": "analista",
+   "internacional": true,
+   "salario": {
+    "valor": "US$ 2.500 – US$ 4.500/mês (vaga internacional, faixa não divulgada)",
+    "origem": "pesquisado",
+    "fonte_nome": "Referência: vaga remota de Data Engineer da Sezzle no Brasil divulga US$ 2.800–4.500/mês",
+    "fonte_url": "https://www.linkedin.com/jobs/view/4487945636/"
+   },
+   "curriculo": "curriculos/jobgether-6b07a8441870ab7f4cca41b3.pdf"
+  },
+  {
+   "id": "linkedin-4493832151",
+   "dia": "2026-11-26",
+   "titulo": "Engenheiro de dados",
+   "empresa": "Code Group",
+   "contrato": "PJ",
+   "local": "Brasil",
+   "modalidade": "Remoto",
+   "plataformas": [
+    "LinkedIn"
+   ],
+   "link": "https://www.linkedin.com/jobs/view/4493832151/",
+   "links": {
+    "LinkedIn": "https://www.linkedin.com/jobs/view/4493832151/"
+   },
+   "descricao": "Engenheiro(a) de Dados Pleno. Modelo de trabalho: 100% remoto. Contratação: PJ ou Cooperado.\nSustentação de dados e ponto de contato com as áreas de negócio: entender demandas e traduzi-las em solução técnica; monitorar jobs e pipelines (Databricks Jobs, Airflow) e agir em falhas e reprocessamentos; atender chamados e incidentes de dados com análise de causa raiz; análises de dados para investigar divergências e validar cargas; corrigir e otimizar notebooks e jobs Spark (PySpark e Spark SQL); pequenas evoluções em pipelines; runbooks e documentação.\nRequisitos: Spark (PySpark e Spark SQL) em produção; Databricks (notebooks, jobs, clusters, Delta Lake); Python; SQL avançado; sustentação (monitoramento, incidentes, SLA); vivência com usuários de negócio.\nDiferenciais: AWS (S3, Athena), Airflow, Scala, Git, GitHub Copilot ou Claude Code, Unity Catalog, setor financeiro.",
+   "tipo": "engenheiro",
+   "internacional": false,
+   "salario": {
+    "valor": "R$ 9.000 – R$ 13.000/mês",
+    "origem": "pesquisado",
+    "fonte_nome": "Estimativa de mercado por cargo e nível (JobRise 2026 / Jooble); a empresa não divulga faixa",
+    "fonte_url": "https://jobrise.io/pt/blog/tabela-de-salarios-tech-brasil-2026/"
+   },
+   "curriculo": "curriculos/linkedin-4493832151.pdf"
   },
   {
    "id": "linkedin-4494626891",
