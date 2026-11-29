@@ -437,9 +437,9 @@ window.VAGAS_DADOS = {
    },
    "curriculo": "curriculos/indeed-89aa0217a93dd54e.pdf",
    "candidatura": {
-    "status": "erro",
+    "status": "solicitada",
     "data": "2026-11-29",
-    "obs": "Indeed exige CPF no formulário"
+    "obs": "formulário do Indeed aberto no Chrome; falta você preencher CEP e CPF e enviar"
    }
   },
   {
