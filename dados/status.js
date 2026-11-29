@@ -1,6 +1,6 @@
 // Arquivo reescrito pela automação. Não editar à mão.
 window.STATUS_DADOS = {
- "atualizado_em": "2026-11-29T17:37:40-03:00",
+ "atualizado_em": "2026-11-29T17:40:24-03:00",
  "candidaturas": [
   {
    "titulo": "Engenheiro de Dados SR (Integração SAP)",
@@ -3559,6 +3559,22 @@ window.STATUS_DADOS = {
    "link": "https://www.infojobs.com.br/vaga-de-analista-dados-planejamento-operacional-em-sao-paulo__12256439.aspx",
    "automatica": true,
    "aplicada_em": "2026-11-29T17:37:40-03:00"
+  },
+  {
+   "titulo": "Engenheiro de Gestão de Projetos e Desempenho BI",
+   "empresa": "Jobbol",
+   "local": "Brasília, DF · Presencial",
+   "plataforma": "LinkedIn",
+   "candidatura": "29/11/2026",
+   "data_aprox": "2026-11-29",
+   "status": "Aguardando retorno",
+   "etapa": "Candidatura enviada pela automação (pedido pelo site)",
+   "etapa_atual": null,
+   "etapas_total": null,
+   "observacao": "",
+   "link": "https://www.linkedin.com/jobs/view/4493663490/",
+   "automatica": true,
+   "aplicada_em": "2026-11-29T17:40:24-03:00"
   }
  ],
  "plataformas": [
