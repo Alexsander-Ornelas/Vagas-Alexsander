@@ -1,6 +1,6 @@
 // Arquivo reescrito pela automação. Não editar à mão.
 window.STATUS_DADOS = {
- "atualizado_em": "2026-11-29T12:26:41-03:00",
+ "atualizado_em": "2026-11-29T12:31:53-03:00",
  "candidaturas": [
   {
    "titulo": "Engenheiro de Dados SR (Integração SAP)",
@@ -3463,6 +3463,54 @@ window.STATUS_DADOS = {
    "link": "https://www.linkedin.com/jobs/view/4493899452/",
    "automatica": true,
    "aplicada_em": "2026-11-29T12:26:41-03:00"
+  },
+  {
+   "titulo": "Consultor de Sistemas | Dados | SIA",
+   "empresa": "NOXTEC SERVICOS LTDA",
+   "local": "Brasília, DF · Presencial",
+   "plataforma": "Sólides",
+   "candidatura": "29/11/2026",
+   "data_aprox": "2026-11-29",
+   "status": "Aguardando retorno",
+   "etapa": "Candidatura enviada pela automação (pedido pelo site)",
+   "etapa_atual": null,
+   "etapas_total": null,
+   "observacao": "Enviada na Sólides; pretensão R$ 5.500; SQL/PL-SQL avançado",
+   "link": "https://br.indeed.com/viewjob?jk=2986715f2f00c7a7",
+   "automatica": true,
+   "aplicada_em": "2026-11-29T12:31:53-03:00"
+  },
+  {
+   "titulo": "Analista de Business Intelligence",
+   "empresa": "Gera Sales Ecosystem",
+   "local": "Brasil · Remoto",
+   "plataforma": "Gupy",
+   "candidatura": "29/11/2026",
+   "data_aprox": "2026-11-29",
+   "status": "Aguardando retorno",
+   "etapa": "Candidatura enviada pela automação (pedido pelo site)",
+   "etapa_atual": null,
+   "etapas_total": null,
+   "observacao": "Enviada na Gupy (Gera); pretensão: até R$ 12.000 (faixa) — informada R$ 7.000",
+   "link": "https://www.linkedin.com/jobs/view/4493828932/",
+   "automatica": true,
+   "aplicada_em": "2026-11-29T12:31:53-03:00"
+  },
+  {
+   "titulo": "Analista de Dados – Produtos e Estratégia Comercial",
+   "empresa": "Viacerta Financeira",
+   "local": "Brasil · Remoto",
+   "plataforma": "Gupy",
+   "candidatura": "29/11/2026",
+   "data_aprox": "2026-11-29",
+   "status": "Aguardando retorno",
+   "etapa": "Candidatura enviada pela automação (pedido pelo site)",
+   "etapa_atual": null,
+   "etapas_total": null,
+   "observacao": "Enviada na Gupy com 2 cases em PDF; pretensão R$ 6.000 a R$ 7.000",
+   "link": "https://viacerta.gupy.io/job/eyJqb2JJZCI6MTI5NDE3MDgsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=",
+   "automatica": true,
+   "aplicada_em": "2026-11-29T12:31:53-03:00"
   }
  ],
  "plataformas": [

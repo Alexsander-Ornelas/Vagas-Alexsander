@@ -28,10 +28,10 @@ window.VAGAS_DADOS = {
     "fonte_nome": "Glassdoor – NoxTec – Analista de Dados (1 salário enviado)",
     "fonte_url": "https://www.glassdoor.com.br/Sal%C3%A1rio/NoxTec-Analista-De-Dados-Sal%C3%A1rios-E7472047_D_KO7,24.htm"
    },
-   "curriculo": "curriculos/indeed-2986715f2f00c7a7.pdf",
    "candidatura": {
-    "status": "solicitada",
-    "data": "2026-11-29"
+    "status": "enviada",
+    "data": "2026-11-29",
+    "aplicada_em": "2026-11-29T12:31:53-03:00"
    }
   },
   {
@@ -172,10 +172,10 @@ window.VAGAS_DADOS = {
     "fonte_nome": "Estimativa de mercado por cargo e nível (JobRise 2026 / Jooble); a empresa não divulga faixa",
     "fonte_url": "https://jobrise.io/pt/blog/tabela-de-salarios-tech-brasil-2026/"
    },
-   "curriculo": "curriculos/linkedin-4493828932.pdf",
    "candidatura": {
-    "status": "solicitada",
-    "data": "2026-11-29"
+    "status": "enviada",
+    "data": "2026-11-29",
+    "aplicada_em": "2026-11-29T12:31:53-03:00"
    }
   },
   {
@@ -282,10 +282,10 @@ window.VAGAS_DADOS = {
     "fonte_nome": "Glassdoor · VIACERTA Banking · Analista de Dados (1 salário enviado)",
     "fonte_url": "https://www.glassdoor.com.br/Sal%C3%A1rio/VIACERTA-Banking-Analista-De-Dados-Sal%C3%A1rios-E6361184_D_KO17,34.htm"
    },
-   "curriculo": "curriculos/gupy-12941708.pdf",
    "candidatura": {
-    "status": "solicitada",
-    "data": "2026-11-29"
+    "status": "enviada",
+    "data": "2026-11-29",
+    "aplicada_em": "2026-11-29T12:31:53-03:00"
    }
   },
   {
