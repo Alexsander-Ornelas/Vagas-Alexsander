@@ -1,6 +1,6 @@
 // Arquivo reescrito pela automação. Não editar à mão.
 window.STATUS_DADOS = {
- "atualizado_em": "2026-11-29T12:11:56-03:00",
+ "atualizado_em": "2026-11-29T12:26:41-03:00",
  "candidaturas": [
   {
    "titulo": "Engenheiro de Dados SR (Integração SAP)",
@@ -3431,6 +3431,38 @@ window.STATUS_DADOS = {
    "observacao": "A empresa diz que vai encerrar a candidatura se não houver novo agendamento",
    "link": "https://mail.google.com/mail/u/0/#search/Remote%20Leverage",
    "fonte_email": true
+  },
+  {
+   "titulo": "Analista de Dados",
+   "empresa": "Jobbol",
+   "local": "Brasília, DF · Remoto",
+   "plataforma": "Jobbol",
+   "candidatura": "29/11/2026",
+   "data_aprox": "2026-11-29",
+   "status": "Aguardando retorno",
+   "etapa": "Candidatura enviada pela automação (pedido pelo site)",
+   "etapa_atual": null,
+   "etapas_total": null,
+   "observacao": "Enviada no site da Jobbol (protocolo 1221850); vaga da Fraternidade Sem Fronteiras",
+   "link": "https://www.linkedin.com/jobs/view/4495878807/",
+   "automatica": true,
+   "aplicada_em": "2026-11-29T12:26:41-03:00"
+  },
+  {
+   "titulo": "Engenheiro de Dados",
+   "empresa": "UDS Tecnologia",
+   "local": "Brasil · Remoto",
+   "plataforma": "LinkedIn",
+   "candidatura": "29/11/2026",
+   "data_aprox": "2026-11-29",
+   "status": "Aguardando retorno",
+   "etapa": "Candidatura enviada pela automação (pedido pelo site)",
+   "etapa_atual": null,
+   "etapas_total": null,
+   "observacao": "Enviada pela Candidatura simplificada do LinkedIn",
+   "link": "https://www.linkedin.com/jobs/view/4493899452/",
+   "automatica": true,
+   "aplicada_em": "2026-11-29T12:26:41-03:00"
   }
  ],
  "plataformas": [

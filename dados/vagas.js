@@ -60,40 +60,10 @@ window.VAGAS_DADOS = {
     "fonte_nome": "Estimativa de mercado por cargo e nível (JobRise 2026 / Jooble); a empresa não divulga faixa",
     "fonte_url": "https://jobrise.io/pt/blog/tabela-de-salarios-tech-brasil-2026/"
    },
-   "curriculo": "curriculos/linkedin-4495878807.pdf",
    "candidatura": {
-    "status": "solicitada",
-    "data": "2026-11-29"
-   }
-  },
-  {
-   "id": "linkedin-4382227171",
-   "dia": "2026-11-28",
-   "titulo": "Data Visualization Pleno - Banco de Talentos",
-   "empresa": "EY",
-   "contrato": "CLT",
-   "local": "Brasília, DF",
-   "modalidade": "Presencial",
-   "plataformas": [
-    "LinkedIn"
-   ],
-   "link": "https://www.linkedin.com/jobs/view/4382227171/",
-   "links": {
-    "LinkedIn": "https://www.linkedin.com/jobs/view/4382227171/"
-   },
-   "descricao": "Data Visualization Pleno\n Sobre a oportunidade: Esta é a oportunidade de se juntar a um ambiente dinâmico e criativo, onde você poderá aplicar suas habilidades de design para criar experiências de usuário excepcionais. Trabalhando com tecnologias de ponta, você terá a chance de transformar pesquisas em soluções inovadoras que impactarão diretamente a jornada do usuário em uma das maiores instituições financeiras do país.\n Você assumirá as seguintes responsabilidades: \n O profissional será responsável por apoiar o time na obtenção, modelagem e visualização de informações essenciais para tomada de decisão. Atuará em um ambiente dinâmico e inovador, utilizando tecnologias de ponta para transformar pesquisas em soluções de impacto, com foco em segurança da informação e identidade digital. Espera-se perfil autodidata, colaborativo e orientado à criação de experiências aprimoradas para o usuário.\n Requisitos e habilidades que buscamos: \n Nível superior completo ou em andamento em Análise e Desenvolvimento de Sistemas, Ciência da Computação, Ciência de Dados ou áreas correlatas.\n Proficiência em Power BI.\n Conhecimento em bancos de dados estruturados e não estruturados.\n Habilidade com Spotfire, Grafana, ElasticSearch, OpenSearch, SQL, KQL e outras linguagens de consulta.\n Capacidade de realizar consultas em LDAP e obter dados via integração com APIs.\n Cursos e certificações em Power BI (desejáveis).\n Conhecimento em Prometheus (diferencial).\n Não é necessária disponibilidade para viagens.\n Benefícios: Vale Alimentação e/ou Vale Refeição, Vale Transporte, Plano de saúde, Assistência odontológica, Gympass, PLR, entre outros.\n Vaga para banco de talentos.",
-   "tipo": "analista",
-   "internacional": false,
-   "salario": {
-    "valor": "R$ 2.000 – R$ 5.000/mês (média R$ 3.000/mês)",
-    "origem": "pesquisado",
-    "fonte_nome": "Glassdoor – EY – Analista de Dados (17 salários enviados)",
-    "fonte_url": "https://www.glassdoor.com.br/Sal%C3%A1rio/EY-Analista-De-Dados-Sal%C3%A1rios-E2784_D_KO3,20.htm"
-   },
-   "curriculo": "curriculos/linkedin-4382227171.pdf",
-   "candidatura": {
-    "status": "solicitada",
-    "data": "2026-11-29"
+    "status": "enviada",
+    "data": "2026-11-29",
+    "aplicada_em": "2026-11-29T12:26:41-03:00"
    }
   },
   {
@@ -146,10 +116,10 @@ window.VAGAS_DADOS = {
     "fonte_nome": "Glassdoor · UDS Tecnologia · Engenheiro de Dados (2 salários enviados)",
     "fonte_url": "https://www.glassdoor.com.br/Sal%C3%A1rio/UDS-Tecnologia-Engenheiro-De-Dados-Sal%C3%A1rios-E2484132_D_KO15,34.htm"
    },
-   "curriculo": "curriculos/linkedin-4493899452.pdf",
    "candidatura": {
-    "status": "solicitada",
-    "data": "2026-11-29"
+    "status": "enviada",
+    "data": "2026-11-29",
+    "aplicada_em": "2026-11-29T12:26:41-03:00"
    }
   },
   {
