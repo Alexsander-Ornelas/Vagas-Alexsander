@@ -346,8 +346,9 @@ window.VAGAS_DADOS = {
    },
    "curriculo": "curriculos/linkedin-4493454573.pdf",
    "candidatura": {
-    "status": "solicitada",
-    "data": "2026-11-29"
+    "status": "erro",
+    "data": "2026-11-29",
+    "obs": "vaga não aceita mais candidaturas no LinkedIn"
    }
   },
   {
