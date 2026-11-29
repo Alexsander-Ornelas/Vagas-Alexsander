@@ -314,7 +314,11 @@ window.VAGAS_DADOS = {
     "fonte_nome": "Descrição da vaga",
     "fonte_url": ""
    },
-   "curriculo": "curriculos/infojobs-12256439.pdf"
+   "curriculo": "curriculos/infojobs-12256439.pdf",
+   "candidatura": {
+    "status": "solicitada",
+    "data": "2026-11-29"
+   }
   },
   {
    "id": "linkedin-4493454573",
@@ -340,7 +344,11 @@ window.VAGAS_DADOS = {
     "fonte_nome": "Glassdoor · SulAmérica · Analista de Engenharia de Dados (43 salários enviados)",
     "fonte_url": "https://www.glassdoor.com.br/Sal%C3%A1rio/SulAm%C3%A9rica-Analista-De-Engenharia-De-Dados-Sal%C3%A1rios-E300335_D_KO11,42.htm"
    },
-   "curriculo": "curriculos/linkedin-4493454573.pdf"
+   "curriculo": "curriculos/linkedin-4493454573.pdf",
+   "candidatura": {
+    "status": "solicitada",
+    "data": "2026-11-29"
+   }
   },
   {
    "id": "gupy-12949320",
@@ -368,7 +376,11 @@ window.VAGAS_DADOS = {
     "fonte_nome": "Glassdoor · Spread Tecnologia · Engenheiro de Dados (10 salários enviados)",
     "fonte_url": "https://www.glassdoor.com.br/Sal%C3%A1rio/Spread-Engenheiro-De-Dados-Sal%C3%A1rios-E1040683_D_KO7,26.htm"
    },
-   "curriculo": "curriculos/gupy-12949320.pdf"
+   "curriculo": "curriculos/gupy-12949320.pdf",
+   "candidatura": {
+    "status": "solicitada",
+    "data": "2026-11-29"
+   }
   },
   {
    "id": "indeed-89aa0217a93dd54e",
@@ -394,7 +406,11 @@ window.VAGAS_DADOS = {
     "fonte_nome": "Glassdoor · NTCONSULT · Analista de Dados (2 salários enviados)",
     "fonte_url": "https://www.glassdoor.com.br/Sal%C3%A1rio/NTCONSULT-Analista-De-Dados-Sal%C3%A1rios-E1774395_D_KO10,27.htm"
    },
-   "curriculo": "curriculos/indeed-89aa0217a93dd54e.pdf"
+   "curriculo": "curriculos/indeed-89aa0217a93dd54e.pdf",
+   "candidatura": {
+    "status": "solicitada",
+    "data": "2026-11-29"
+   }
   },
   {
    "id": "indeed-c0c5e8316dde01b1",
@@ -472,7 +488,11 @@ window.VAGAS_DADOS = {
     "fonte_nome": "Estimativa de mercado por cargo e nível (JobRise 2026 / Jooble); a empresa não divulga faixa",
     "fonte_url": "https://jobrise.io/pt/blog/tabela-de-salarios-tech-brasil-2026/"
    },
-   "curriculo": "curriculos/linkedin-4493832151.pdf"
+   "curriculo": "curriculos/linkedin-4493832151.pdf",
+   "candidatura": {
+    "status": "solicitada",
+    "data": "2026-11-29"
+   }
   },
   {
    "id": "linkedin-4494626891",
@@ -1093,7 +1113,11 @@ window.VAGAS_DADOS = {
     "fonte_nome": "Estimativa de mercado por cargo e nível (JobRise 2026 / Jooble); a empresa não divulga faixa",
     "fonte_url": "https://jobrise.io/pt/blog/tabela-de-salarios-tech-brasil-2026/"
    },
-   "curriculo": "curriculos/linkedin-4493663490.pdf"
+   "curriculo": "curriculos/linkedin-4493663490.pdf",
+   "candidatura": {
+    "status": "solicitada",
+    "data": "2026-11-29"
+   }
   },
   {
    "id": "gupy-12916489",
