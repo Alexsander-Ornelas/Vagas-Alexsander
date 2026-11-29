@@ -340,10 +340,11 @@ window.VAGAS_DADOS = {
     "fonte_nome": "Descrição da vaga",
     "fonte_url": ""
    },
-   "curriculo": "curriculos/infojobs-12256439.pdf",
    "candidatura": {
-    "status": "solicitada",
-    "data": "2026-11-29"
+    "status": "enviada",
+    "data": "2026-11-29",
+    "obs": "enviada pelo InfoJobs (o link do LinkedIn leva ao mesmo sistema)",
+    "aplicada_em": "2026-11-29T17:37:40-03:00"
    }
   },
   {

@@ -1,6 +1,6 @@
 // Arquivo reescrito pela automação. Não editar à mão.
 window.STATUS_DADOS = {
- "atualizado_em": "2026-11-29T17:36:25-03:00",
+ "atualizado_em": "2026-11-29T17:37:40-03:00",
  "candidaturas": [
   {
    "titulo": "Engenheiro de Dados SR (Integração SAP)",
@@ -3543,6 +3543,22 @@ window.STATUS_DADOS = {
    "link": "https://spread.gupy.io/job/eyJqb2JJZCI6MTI5NDkzMjAsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=",
    "automatica": true,
    "aplicada_em": "2026-11-29T17:36:25-03:00"
+  },
+  {
+   "titulo": "Analista de Dados e Planejamento Operacional",
+   "empresa": "VIKTECH S.A.",
+   "local": "Brasil · Remoto",
+   "plataforma": "InfoJobs",
+   "candidatura": "29/11/2026",
+   "data_aprox": "2026-11-29",
+   "status": "Aguardando retorno",
+   "etapa": "Candidatura enviada pela automação (pedido pelo site)",
+   "etapa_atual": null,
+   "etapas_total": null,
+   "observacao": "enviada pelo InfoJobs (o link do LinkedIn leva ao mesmo sistema)",
+   "link": "https://www.infojobs.com.br/vaga-de-analista-dados-planejamento-operacional-em-sao-paulo__12256439.aspx",
+   "automatica": true,
+   "aplicada_em": "2026-11-29T17:37:40-03:00"
   }
  ],
  "plataformas": [
