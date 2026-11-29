@@ -1,7 +1,113 @@
 // Arquivo reescrito pela automação a cada rodada. Não editar à mão.
 window.VAGAS_DADOS = {
- "atualizado_em": "2026-11-25T12:13:08-03:00",
+ "atualizado_em": "2026-11-29T04:13:13-03:00",
  "vagas": [
+  {
+   "id": "indeed-2986715f2f00c7a7",
+   "dia": "2026-11-28",
+   "titulo": "Consultor de Sistemas | Dados | SIA",
+   "empresa": "NOXTEC SERVICOS LTDA",
+   "contrato": "CLT",
+   "local": "Brasília, DF",
+   "modalidade": "Presencial",
+   "plataformas": [
+    "Indeed",
+    "Sólides"
+   ],
+   "link": "https://br.indeed.com/viewjob?jk=2986715f2f00c7a7",
+   "links": {
+    "Indeed": "https://br.indeed.com/viewjob?jk=2986715f2f00c7a7",
+    "Sólides": "https://noxtec.vagas.solides.com.br/vaga/959677"
+   },
+   "descricao": "Principais Atividades:\nExtrair e analisar dados para apoiar a tomada de decisão estratégica.\nRealizar levantamento de requisitos junto às áreas de negócio.\nMapear e documentar processos, propondo melhorias na organização dos dados.\nDesenvolver relatórios gerenciais e operacionais.\nElaborar e estruturar documentos eletrônicos.\nConstruir e manter painéis de indicadores (dashboards) para acompanhamento de resultados.\n\nRequisitos Obrigatórios:\nGraduação completa ou em andamento em Ciência da Computação, Sistemas de Informação, Análise de Sistemas, Administração ou áreas afins.\nDomínio de SQL, incluindo PL/SQL (procedures, funções e triggers).\nExperiência com bancos de dados Oracle e SQL Server; conhecimento em NoSQL será um diferencial.\nExperiência em tratamento de dados e criação de dashboards no Power BI.\nFamiliaridade com metodologias ágeis.\nPerfil analítico para interpretar dados e embasar decisões estratégicas.\n\nDiferenciais:\nExperiência com o sistema Soul MV / PEP (Prontuário Eletrônico do Paciente).\n\nLocal: SIA, Brasília/DF (presencial, segundo a Sólides).",
+   "tipo": "analista",
+   "internacional": false,
+   "salario": {
+    "valor": "R$ 2.000/mês (média Glassdoor; 1 salário informado)",
+    "origem": "pesquisado",
+    "fonte_nome": "Glassdoor – NoxTec – Analista de Dados (1 salário enviado)",
+    "fonte_url": "https://www.glassdoor.com.br/Sal%C3%A1rio/NoxTec-Analista-De-Dados-Sal%C3%A1rios-E7472047_D_KO7,24.htm"
+   },
+   "curriculo": "curriculos/indeed-2986715f2f00c7a7.pdf"
+  },
+  {
+   "id": "linkedin-4495878807",
+   "dia": "2026-11-28",
+   "titulo": "Analista de Dados",
+   "empresa": "Jobbol",
+   "contrato": "Não informado",
+   "local": "Brasília, DF",
+   "modalidade": "Remoto",
+   "plataformas": [
+    "LinkedIn"
+   ],
+   "link": "https://www.linkedin.com/jobs/view/4495878807/",
+   "links": {
+    "LinkedIn": "https://www.linkedin.com/jobs/view/4495878807/"
+   },
+   "descricao": "Instituição sem Fins Lucrativos de Assistência Social busca profissional Analista de Dados em Brasília.\n Responsabilidades\n Gestão e automação de dados e processos. Manutenção de dashboards e ferramentas de BI. Governança e qualidade das informações.\nAtuações anteriores em Cientista de Dados, Engenheiro de Dados, Analista de Business Intelligence ou Analista de Métricas podem indicar afinidade com algumas das atividades desta posição.\n Requisitos Desejáveis\n Escolaridade: Ensino superior completo\n Experiência: Necessário experiência\n Remuneração e Benefícios\n Salário: Faixa salarial será informada na entrevista.\n Vale Alimentação\n Auxílio home office. Day off no aniversário.\n Informações Adicionais\n Contrato: Home Office. Modalidade 100% remota. Candidatos de Águas Claras, Taguatinga, Samambaia ou Sobradinho também são considerados para esta vaga.\n Período: Tempo Integral\n Jornada: A combinar",
+   "tipo": "analista",
+   "internacional": false,
+   "salario": {
+    "valor": "R$ 6.000 – R$ 9.000/mês",
+    "origem": "pesquisado",
+    "fonte_nome": "Estimativa de mercado por cargo e nível (JobRise 2026 / Jooble); a empresa não divulga faixa",
+    "fonte_url": "https://jobrise.io/pt/blog/tabela-de-salarios-tech-brasil-2026/"
+   },
+   "curriculo": "curriculos/linkedin-4495878807.pdf"
+  },
+  {
+   "id": "linkedin-4382227171",
+   "dia": "2026-11-28",
+   "titulo": "Data Visualization Pleno - Banco de Talentos",
+   "empresa": "EY",
+   "contrato": "CLT",
+   "local": "Brasília, DF",
+   "modalidade": "Presencial",
+   "plataformas": [
+    "LinkedIn"
+   ],
+   "link": "https://www.linkedin.com/jobs/view/4382227171/",
+   "links": {
+    "LinkedIn": "https://www.linkedin.com/jobs/view/4382227171/"
+   },
+   "descricao": "Data Visualization Pleno\n Sobre a oportunidade: Esta é a oportunidade de se juntar a um ambiente dinâmico e criativo, onde você poderá aplicar suas habilidades de design para criar experiências de usuário excepcionais. Trabalhando com tecnologias de ponta, você terá a chance de transformar pesquisas em soluções inovadoras que impactarão diretamente a jornada do usuário em uma das maiores instituições financeiras do país.\n Você assumirá as seguintes responsabilidades: \n O profissional será responsável por apoiar o time na obtenção, modelagem e visualização de informações essenciais para tomada de decisão. Atuará em um ambiente dinâmico e inovador, utilizando tecnologias de ponta para transformar pesquisas em soluções de impacto, com foco em segurança da informação e identidade digital. Espera-se perfil autodidata, colaborativo e orientado à criação de experiências aprimoradas para o usuário.\n Requisitos e habilidades que buscamos: \n Nível superior completo ou em andamento em Análise e Desenvolvimento de Sistemas, Ciência da Computação, Ciência de Dados ou áreas correlatas.\n Proficiência em Power BI.\n Conhecimento em bancos de dados estruturados e não estruturados.\n Habilidade com Spotfire, Grafana, ElasticSearch, OpenSearch, SQL, KQL e outras linguagens de consulta.\n Capacidade de realizar consultas em LDAP e obter dados via integração com APIs.\n Cursos e certificações em Power BI (desejáveis).\n Conhecimento em Prometheus (diferencial).\n Não é necessária disponibilidade para viagens.\n Benefícios: Vale Alimentação e/ou Vale Refeição, Vale Transporte, Plano de saúde, Assistência odontológica, Gympass, PLR, entre outros.\n Vaga para banco de talentos.",
+   "tipo": "analista",
+   "internacional": false,
+   "salario": {
+    "valor": "R$ 2.000 – R$ 5.000/mês (média R$ 3.000/mês)",
+    "origem": "pesquisado",
+    "fonte_nome": "Glassdoor – EY – Analista de Dados (17 salários enviados)",
+    "fonte_url": "https://www.glassdoor.com.br/Sal%C3%A1rio/EY-Analista-De-Dados-Sal%C3%A1rios-E2784_D_KO3,20.htm"
+   },
+   "curriculo": "curriculos/linkedin-4382227171.pdf"
+  },
+  {
+   "id": "linkedin-4495854493",
+   "dia": "2026-11-28",
+   "titulo": "Data Integration Engineer (Microsoft Fabric)",
+   "empresa": "Applaudo",
+   "contrato": "Não informado",
+   "local": "Brasília, DF",
+   "modalidade": "Remoto",
+   "plataformas": [
+    "LinkedIn"
+   ],
+   "link": "https://www.linkedin.com/jobs/view/4495854493/",
+   "links": {
+    "LinkedIn": "https://www.linkedin.com/jobs/view/4495854493/"
+   },
+   "descricao": "About you \n You are an experienced Data Integration Engineer who enjoys building reliable, scalable data pipelines and solving complex data integration challenges. You have hands-on experience working with Microsoft Fabric in production environments and are comfortable managing data ingestion, transformation, and reconciliation across enterprise data platforms.\n You bring to Applaudo the following competencies: \n Bachelor’s Degree in Computer Science, Information Systems, Engineering, or a related field with 5+ years of Data Engineering experience, or 7+ years of relevant experience without a degree.\n 2+ years of hands-on experience building and maintaining production data pipelines using Microsoft Fabric Data Pipelines and Spark notebooks.\n Strong proficiency in PySpark, SQL, Spark SQL, and Delta Lake MERGE for incremental data processing.\n Experience with CDC, incremental ingestion, schema evolution, and source-to-target data reconciliation.\n Knowledge of Delta Lake, medallion architecture (Bronze, Silver, Gold), and data transformation patterns.\n Experience using Git, pull requests, code reviews, and CI/CD workflows, preferably with Azure DevOps.\n Ability to implement data quality checks, automated tests, monitoring, and technical documentation.\n Understanding of data security, classification, and least-privilege access controls.\n English proficiency at B2 level or higher. \n Nice to Have: Experience with Oracle GoldenGate, SQL Server CDC; migrating legacy data warehouses; Fabric Deployment Pipelines; Microsoft Fabric Data Engineer Associate (DP-700) certification.\n Responsibilities: Build and maintain production data ingestion pipelines using Microsoft Fabric (Data Pipelines and Spark notebooks, Bronze and Silver layers), incremental loading/CDC/upserts with PySpark, SQL and Delta Lake MERGE, automated data quality checks, monitoring and alerting, reconciliation against source systems, documentation and CI/CD delivery.",
+   "tipo": "engenheiro",
+   "internacional": true,
+   "salario": {
+    "valor": "R$ 11.000 – R$ 12.000/mês",
+    "origem": "pesquisado",
+    "fonte_nome": "Glassdoor – Applaudo Studios – Data Engineer (1 salário enviado)",
+    "fonte_url": "https://www.glassdoor.com.br/Sal%C3%A1rio/Applaudo-Studios-Data-Engineer-Sal%C3%A1rios-E1290758_D_KO17,30.htm"
+   },
+   "curriculo": "curriculos/linkedin-4495854493.pdf"
+  },
   {
    "id": "linkedin-4494626891",
    "dia": "2026-11-25",
@@ -130,6 +236,7 @@ window.VAGAS_DADOS = {
     "fonte_nome": "Glassdoor: Aggrandize, cargo Engenheiro de Dados (2 salários enviados)",
     "fonte_url": "https://www.glassdoor.com.br/Sal%C3%A1rio/Aggrandize-Engenheiro-De-Dados-Sal%C3%A1rios-E2771325_D_KO11,30.htm"
    },
+   "curriculo": "curriculos/linkedin-4494466246.pdf",
    "candidatura": {
     "status": "enviada",
     "data": "2026-11-25",
@@ -187,6 +294,7 @@ window.VAGAS_DADOS = {
     "fonte_nome": "Estimativa de mercado por cargo e nível (JobRise 2026 / Jooble); a empresa não divulga faixa",
     "fonte_url": "https://jobrise.io/pt/blog/tabela-de-salarios-tech-brasil-2026/"
    },
+   "curriculo": "curriculos/linkedin-4494726103.pdf",
    "candidatura": {
     "status": "enviada",
     "data": "2026-11-25",
@@ -220,6 +328,7 @@ window.VAGAS_DADOS = {
     "fonte_nome": "Glassdoor: Keyrus, cargo Data Engineer (103 salários informados; média R$ 10 mil)",
     "fonte_url": "https://www.glassdoor.com.br/Sal%C3%A1rio/Keyrus-Data-Engineer-Sal%C3%A1rios-E158808_D_KO7,20.htm"
    },
+   "curriculo": "curriculos/linkedin-4494730634.pdf",
    "candidatura": {
     "status": "enviada",
     "data": "2026-11-25",
@@ -303,6 +412,7 @@ window.VAGAS_DADOS = {
     "fonte_nome": "Referência: vaga remota de Data Engineer da Sezzle no Brasil divulga US$ 2.800–4.500/mês",
     "fonte_url": "https://www.linkedin.com/jobs/view/4487945636/"
    },
+   "curriculo": "curriculos/linkedin-4478511422.pdf",
    "candidatura": {
     "status": "enviada",
     "data": "2026-11-24",
@@ -360,6 +470,7 @@ window.VAGAS_DADOS = {
     "fonte_nome": "Estimativa de mercado por cargo e nível (JobRise 2026 / Jooble); a empresa não divulga faixa",
     "fonte_url": "https://jobrise.io/pt/blog/tabela-de-salarios-tech-brasil-2026/"
    },
+   "curriculo": "curriculos/indeed-231d5fed1aa67b66.pdf",
    "candidatura": {
     "status": "enviada",
     "data": "2026-11-25",
@@ -391,6 +502,7 @@ window.VAGAS_DADOS = {
     "fonte_nome": "Estimativa de mercado por cargo e nível (JobRise 2026 / Jooble); a empresa não divulga faixa",
     "fonte_url": "https://jobrise.io/pt/blog/tabela-de-salarios-tech-brasil-2026/"
    },
+   "curriculo": "curriculos/linkedin-4493049313.pdf",
    "candidatura": {
     "status": "enviada",
     "data": "2026-11-25",
@@ -421,6 +533,7 @@ window.VAGAS_DADOS = {
     "fonte_nome": "Estimativa de mercado por cargo e nível (JobRise 2026 / Jooble); a empresa não divulga faixa",
     "fonte_url": "https://jobrise.io/pt/blog/tabela-de-salarios-tech-brasil-2026/"
    },
+   "curriculo": "curriculos/linkedin-4494170286.pdf",
    "candidatura": {
     "status": "enviada",
     "data": "2026-11-25",
@@ -452,6 +565,7 @@ window.VAGAS_DADOS = {
     "fonte_nome": "Estimativa de mercado por cargo e nível (JobRise 2026 / Jooble); a empresa não divulga faixa",
     "fonte_url": "https://jobrise.io/pt/blog/tabela-de-salarios-tech-brasil-2026/"
    },
+   "curriculo": "curriculos/linkedin-4494085506.pdf",
    "candidatura": {
     "status": "enviada",
     "data": "2026-11-25",
@@ -662,6 +776,7 @@ window.VAGAS_DADOS = {
     "fonte_url": "https://br.indeed.com/cmp/Grupo-Seven"
    },
    "descricao": "Vaga temporária (PJ), com possibilidade de efetivação. Atuação presencial em Brasília. Benefícios: nenhum informado.\n\nResponsabilidades\n- Apoiar a gestão e o controle de ponto das operações\n- Consolidar, cruzar e conferir bases de dados operacionais, identificando inconsistências\n- Desenvolver e automatizar planilhas, relatórios e controles com Excel, Power Query e ferramentas de IA\n- Atualizar dashboards, indicadores e faróis de anomalias para as lideranças\n- Padronizar rotinas de extração, tratamento e atualização das informações\n\nRequisitos\n- Superior completo ou em andamento (Ciência de Dados, ADS, SI, Ciência da Computação, Estatística, Administração, Engenharia ou afins)\n- Experiência em análise, tratamento, consolidação e validação de dados\n- Excel avançado e Power Query na prática\n- Uso prático de ferramentas de IA para automação",
+   "curriculo": "curriculos/linkedin-4493901847.pdf",
    "tipo": "analista",
    "links": {
     "LinkedIn": "https://www.linkedin.com/jobs/view/4493901847/"

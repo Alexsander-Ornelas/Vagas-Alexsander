@@ -1,6 +1,6 @@
 // Arquivo reescrito pela automação. Não editar à mão.
 window.STATUS_DADOS = {
- "atualizado_em": "2026-11-25T15:31:33-03:00",
+ "atualizado_em": "2026-11-29T04:14:07-03:00",
  "candidaturas": [
   {
    "titulo": "Engenheiro de Dados SR (Integração SAP)",
@@ -65,12 +65,13 @@ window.STATUS_DADOS = {
    "plataforma": "Gupy",
    "candidatura": "",
    "data_aprox": "",
-   "status": "Em andamento",
-   "etapa": "Etapa 1 de 5 · inscrição concluída, aguardando a próxima etapa",
-   "etapa_atual": 1,
-   "etapas_total": 5,
-   "observacao": "",
-   "link": "https://portal.gupy.io/my/applications"
+   "status": "Não avançou",
+   "etapa": "Candidatura não avançou (análise de currículo)",
+   "etapa_atual": null,
+   "etapas_total": null,
+   "observacao": "E-mail da Gupy (Unicred do Brasil) em 27/11/2026",
+   "link": "https://portal.gupy.io/my/applications",
+   "fonte_email": true
   },
   {
    "titulo": "Analista de Engenharia de Dados Jr",
@@ -2617,11 +2618,11 @@ window.STATUS_DADOS = {
    "plataforma": "InHire",
    "candidatura": "",
    "data_aprox": "2026-10-29",
-   "status": "Aguardando retorno",
-   "etapa": "Candidatura recebida, em triagem",
+   "status": "Encerrada sem retorno",
+   "etapa": "Mais de 30 dias sem notícia",
    "etapa_atual": null,
    "etapas_total": null,
-   "observacao": "",
+   "observacao": "Sem retorno desde 29/10/2026",
    "link": "https://mail.google.com/mail/u/0/#search/Radix",
    "fonte_email": true
   },
@@ -2797,11 +2798,11 @@ window.STATUS_DADOS = {
    "plataforma": "Quickin",
    "candidatura": "",
    "data_aprox": "2026-10-29",
-   "status": "Aguardando retorno",
-   "etapa": "Inscrição realizada",
+   "status": "Encerrada sem retorno",
+   "etapa": "Mais de 30 dias sem notícia",
    "etapa_atual": null,
    "etapas_total": null,
-   "observacao": "",
+   "observacao": "Sem retorno desde 29/10/2026",
    "link": "https://mail.google.com/mail/u/0/#search/Reply",
    "fonte_email": true
   },
@@ -3415,6 +3416,21 @@ window.STATUS_DADOS = {
    "link": "https://br.indeed.com/viewjob?jk=231d5fed1aa67b66",
    "automatica": true,
    "aplicada_em": "2026-11-25T15:31:33-03:00"
+  },
+  {
+   "titulo": "Entrevista de recrutamento (Remote Leverage)",
+   "empresa": "Remote Leverage",
+   "local": "",
+   "plataforma": "E-mail",
+   "candidatura": "",
+   "data_aprox": "2026-11-28",
+   "status": "Em andamento",
+   "etapa": "Entrevista perdida — último lembrete para remarcar (e-mail de 28/11)",
+   "etapa_atual": null,
+   "etapas_total": null,
+   "observacao": "A empresa diz que vai encerrar a candidatura se não houver novo agendamento",
+   "link": "https://mail.google.com/mail/u/0/#search/Remote%20Leverage",
+   "fonte_email": true
   }
  ],
  "plataformas": [
@@ -3451,5 +3467,5 @@ window.STATUS_DADOS = {
    "conectada": true
   }
  ],
- "email_lido_em": "Gmail (ornelasalexsander@gmail.com), lido em 25/11/2026"
+ "email_lido_em": "Gmail (ornelasalexsander@gmail.com), lido em 29/11/2026"
 };
