@@ -1,6 +1,6 @@
 // Arquivo reescrito pela automação. Não editar à mão.
 window.STATUS_DADOS = {
- "atualizado_em": "2026-11-29T17:40:24-03:00",
+ "atualizado_em": "2026-11-29T17:50:17-03:00",
  "candidaturas": [
   {
    "titulo": "Engenheiro de Dados SR (Integração SAP)",
@@ -3575,6 +3575,22 @@ window.STATUS_DADOS = {
    "link": "https://www.linkedin.com/jobs/view/4493663490/",
    "automatica": true,
    "aplicada_em": "2026-11-29T17:40:24-03:00"
+  },
+  {
+   "titulo": "Analista de Dados Pleno",
+   "empresa": "NTconsult",
+   "local": "Brasil · Remoto",
+   "plataforma": "Indeed",
+   "candidatura": "29/11/2026",
+   "data_aprox": "2026-11-29",
+   "status": "Aguardando retorno",
+   "etapa": "Candidatura finalizada por você no Indeed (preparada pela automação)",
+   "etapa_atual": null,
+   "etapas_total": null,
+   "observacao": "preenchida pela automação e finalizada por você no Indeed",
+   "link": "https://br.indeed.com/viewjob?jk=89aa0217a93dd54e",
+   "automatica": true,
+   "aplicada_em": "2026-11-29T17:50:17-03:00"
   }
  ],
  "plataformas": [

@@ -435,11 +435,11 @@ window.VAGAS_DADOS = {
     "fonte_nome": "Glassdoor · NTCONSULT · Analista de Dados (2 salários enviados)",
     "fonte_url": "https://www.glassdoor.com.br/Sal%C3%A1rio/NTCONSULT-Analista-De-Dados-Sal%C3%A1rios-E1774395_D_KO10,27.htm"
    },
-   "curriculo": "curriculos/indeed-89aa0217a93dd54e.pdf",
    "candidatura": {
-    "status": "solicitada",
+    "status": "enviada",
     "data": "2026-11-29",
-    "obs": "formulário do Indeed aberto no Chrome; falta você preencher CEP e CPF e enviar"
+    "obs": "preenchida pela automação e finalizada por você no Indeed",
+    "aplicada_em": "2026-11-29T17:50:17-03:00"
    }
   },
   {
