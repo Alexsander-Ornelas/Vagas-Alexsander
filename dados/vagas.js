@@ -1,6 +1,6 @@
 // Arquivo reescrito pela automação a cada rodada. Não editar à mão.
 window.VAGAS_DADOS = {
- "atualizado_em": "2026-11-29T12:11:48-03:00",
+ "atualizado_em": "2026-11-29T16:13:02-03:00",
  "vagas": [
   {
    "id": "indeed-2986715f2f00c7a7",
@@ -177,6 +177,32 @@ window.VAGAS_DADOS = {
     "data": "2026-11-29",
     "aplicada_em": "2026-11-29T12:31:53-03:00"
    }
+  },
+  {
+   "id": "linkedin-4495822352",
+   "dia": "2026-11-27",
+   "titulo": "Administrador de Dados",
+   "empresa": "Engesoftware Tecnologia S.A",
+   "contrato": "Não informado",
+   "local": "Brasil",
+   "modalidade": "Remoto",
+   "plataformas": [
+    "LinkedIn"
+   ],
+   "link": "https://www.linkedin.com/jobs/view/4495822352/",
+   "links": {
+    "LinkedIn": "https://www.linkedin.com/jobs/view/4495822352/"
+   },
+   "descricao": "OPORTUNIDADE | ADMINISTRADOR DE DADOS\nA Engesoftware está em busca de um(a) profissional para atuar com modelagem, arquitetura e qualidade de dados, contribuindo para a organização e eficiência das informações estratégicas da empresa.\nFORMAÇÃO OBRIGATÓRIA\nGraduação em andamento em Tecnologia da Informação; ou\nGraduação completa em qualquer área, acompanhada de pós-graduação em TI (especialização, mestrado ou doutorado) com mínimo de 360 horas.\nPRINCIPAIS RESPONSABILIDADES\nElaborar e manter modelos conceituais, lógicos e físicos de dados;\nGarantir qualidade, integridade e normalização das informações;\nAtuar com modelagem relacional e multidimensional;\nDesenvolver e apoiar soluções de BI e Big Data;\nCriar scripts SQL, indicadores e dashboards;\nAtuar na integração de dados e análise de performance;\nApoiar iniciativas de governança e segurança de dados.\nCONHECIMENTOS TÉCNICOS\nModelagem de dados e SQL;\nBancos relacionais e NoSQL;\nOracle, DB2, SQL Server, PostgreSQL, Sybase e MongoDB;\nSAP PowerDesigner e ferramentas Informatica;\nPower BI, Tableau e SAS;\nPython, R, Java ou Scala;\nIntegração de dados, BI, Big Data e metodologias ágeis.\nCERTIFICAÇÕES DESEJÁVEIS\nPelo menos uma certificação em: Microsoft SQL Server; PostgreSQL; Oracle; DB2; SAP-ASE; SAP-IQ; MySQL.\n(Vaga recebida por alerta de vagas do LinkedIn por e-mail.)",
+   "tipo": "analista",
+   "internacional": false,
+   "salario": {
+    "valor": "R$ 6.000 – R$ 9.000/mês",
+    "origem": "pesquisado",
+    "fonte_nome": "Estimativa de mercado por cargo e nível (JobRise 2026 / Jooble); a empresa não divulga faixa",
+    "fonte_url": "https://jobrise.io/pt/blog/tabela-de-salarios-tech-brasil-2026/"
+   },
+   "curriculo": "curriculos/linkedin-4495822352.pdf"
   },
   {
    "id": "linkedin-4486286379",
