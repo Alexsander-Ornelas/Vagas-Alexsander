@@ -403,10 +403,11 @@ window.VAGAS_DADOS = {
     "fonte_nome": "Glassdoor · Spread Tecnologia · Engenheiro de Dados (10 salários enviados)",
     "fonte_url": "https://www.glassdoor.com.br/Sal%C3%A1rio/Spread-Engenheiro-De-Dados-Sal%C3%A1rios-E1040683_D_KO7,26.htm"
    },
-   "curriculo": "curriculos/gupy-12949320.pdf",
    "candidatura": {
-    "status": "solicitada",
-    "data": "2026-11-29"
+    "status": "enviada",
+    "data": "2026-11-29",
+    "obs": "enviada na Gupy; Indeed pediu login (não enviada lá)",
+    "aplicada_em": "2026-11-29T17:36:25-03:00"
    }
   },
   {
@@ -515,10 +516,10 @@ window.VAGAS_DADOS = {
     "fonte_nome": "Estimativa de mercado por cargo e nível (JobRise 2026 / Jooble); a empresa não divulga faixa",
     "fonte_url": "https://jobrise.io/pt/blog/tabela-de-salarios-tech-brasil-2026/"
    },
-   "curriculo": "curriculos/linkedin-4493832151.pdf",
    "candidatura": {
-    "status": "solicitada",
-    "data": "2026-11-29"
+    "status": "enviada",
+    "data": "2026-11-29",
+    "aplicada_em": "2026-11-29T17:36:25-03:00"
    }
   },
   {

@@ -1,6 +1,6 @@
 // Arquivo reescrito pela automação. Não editar à mão.
 window.STATUS_DADOS = {
- "atualizado_em": "2026-11-29T16:13:11-03:00",
+ "atualizado_em": "2026-11-29T17:36:25-03:00",
  "candidaturas": [
   {
    "titulo": "Engenheiro de Dados SR (Integração SAP)",
@@ -3511,6 +3511,38 @@ window.STATUS_DADOS = {
    "link": "https://viacerta.gupy.io/job/eyJqb2JJZCI6MTI5NDE3MDgsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=",
    "automatica": true,
    "aplicada_em": "2026-11-29T12:31:53-03:00"
+  },
+  {
+   "titulo": "Engenheiro de dados",
+   "empresa": "Code Group",
+   "local": "Brasil · Remoto",
+   "plataforma": "LinkedIn",
+   "candidatura": "29/11/2026",
+   "data_aprox": "2026-11-29",
+   "status": "Aguardando retorno",
+   "etapa": "Candidatura enviada pela automação (pedido pelo site)",
+   "etapa_atual": null,
+   "etapas_total": null,
+   "observacao": "",
+   "link": "https://www.linkedin.com/jobs/view/4493832151/",
+   "automatica": true,
+   "aplicada_em": "2026-11-29T17:36:25-03:00"
+  },
+  {
+   "titulo": "ENGENHEIRO DE DADOS PL - RHA4725",
+   "empresa": "Spread Tecnologia",
+   "local": "Brasil · Remoto",
+   "plataforma": "Gupy",
+   "candidatura": "29/11/2026",
+   "data_aprox": "2026-11-29",
+   "status": "Aguardando retorno",
+   "etapa": "Candidatura enviada pela automação (pedido pelo site)",
+   "etapa_atual": null,
+   "etapas_total": null,
+   "observacao": "enviada na Gupy; Indeed pediu login (não enviada lá)",
+   "link": "https://spread.gupy.io/job/eyJqb2JJZCI6MTI5NDkzMjAsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=",
+   "automatica": true,
+   "aplicada_em": "2026-11-29T17:36:25-03:00"
   }
  ],
  "plataformas": [
