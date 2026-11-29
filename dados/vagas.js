@@ -407,7 +407,7 @@ window.VAGAS_DADOS = {
    "candidatura": {
     "status": "enviada",
     "data": "2026-11-29",
-    "obs": "enviada na Gupy; Indeed pediu login (não enviada lá)",
+    "obs": "enviada na Gupy (o Indeed leva à mesma candidatura na Gupy)",
     "aplicada_em": "2026-11-29T17:36:25-03:00"
    }
   },
@@ -437,8 +437,9 @@ window.VAGAS_DADOS = {
    },
    "curriculo": "curriculos/indeed-89aa0217a93dd54e.pdf",
    "candidatura": {
-    "status": "solicitada",
-    "data": "2026-11-29"
+    "status": "erro",
+    "data": "2026-11-29",
+    "obs": "Indeed exige CPF no formulário"
    }
   },
   {

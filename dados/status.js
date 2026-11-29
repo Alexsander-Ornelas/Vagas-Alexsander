@@ -3539,7 +3539,7 @@ window.STATUS_DADOS = {
    "etapa": "Candidatura enviada pela automação (pedido pelo site)",
    "etapa_atual": null,
    "etapas_total": null,
-   "observacao": "enviada na Gupy; Indeed pediu login (não enviada lá)",
+   "observacao": "enviada na Gupy (o Indeed leva à mesma candidatura na Gupy)",
    "link": "https://spread.gupy.io/job/eyJqb2JJZCI6MTI5NDkzMjAsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=",
    "automatica": true,
    "aplicada_em": "2026-11-29T17:36:25-03:00"
