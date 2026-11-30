@@ -1,6 +1,6 @@
 // Arquivo reescrito pela automação a cada rodada. Não editar à mão.
 window.VAGAS_DADOS = {
- "atualizado_em": "2026-11-30T12:11:43-03:00",
+ "atualizado_em": "2026-11-30T16:11:24-03:00",
  "vagas": [
   {
    "id": "linkedin-4494546187",
@@ -31,6 +31,58 @@ window.VAGAS_DADOS = {
     "status": "solicitada",
     "data": "2026-11-30"
    }
+  },
+  {
+   "id": "gupy-12962992",
+   "dia": "2026-11-30",
+   "titulo": "Engenheiro(a) de Integração de Dados Pl. - Brasil",
+   "empresa": "Prophix Latam",
+   "contrato": "CLT",
+   "local": "Brasil",
+   "modalidade": "Remoto",
+   "plataformas": [
+    "Gupy"
+   ],
+   "link": "https://prophixlatam.gupy.io/job/eyJqb2JJZCI6MTI5NjI5OTIsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=",
+   "links": {
+    "Gupy": "https://prophixlatam.gupy.io/job/eyJqb2JJZCI6MTI5NjI5OTIsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0="
+   },
+   "descricao": "O(a) Data Integration Engineer da Prophix viabiliza conexões contínuas e automatizadas entre as fontes de dados dos clientes e a plataforma Prophix. Atuando na equipe de Professional Services, junto com os Consultores, a posição integra, explora e otimiza dados de clientes para sustentar soluções de negócio críticas. Tem papel central em ajudar os clientes a migrar de ambientes on-premise para sistemas em nuvem (AWS), garantindo fluxos de dados seguros, escaláveis e eficientes.\n\nResponsabilidades: desenhar, desenvolver, testar, implantar, manter e aprimorar conexões de dados seguindo as boas práticas de integração; construir interfaces em tempo real entre sistemas; desenhar e construir processos confiáveis; conectar o ambiente de nuvem da Prophix aos diversos ambientes dos clientes; gerenciar prioridades, prazos e entregas dos próprios projetos; prestar suporte técnico a outros engenheiros.\n\nRemoto (Brasil), CLT.",
+   "tipo": "engenheiro",
+   "internacional": false,
+   "salario": {
+    "valor": "R$ 9.000 – R$ 13.000/mês",
+    "origem": "pesquisado",
+    "fonte_nome": "Estimativa de mercado por cargo e nível (JobRise 2026 / Jooble); a empresa não divulga faixa",
+    "fonte_url": "https://jobrise.io/pt/blog/tabela-de-salarios-tech-brasil-2026/"
+   },
+   "curriculo": "curriculos/gupy-12962992.pdf"
+  },
+  {
+   "id": "linkedin-4496361254",
+   "dia": "2026-11-30",
+   "titulo": "[Full Remote] Data Engineer",
+   "empresa": "Joinrs",
+   "contrato": "Não informado",
+   "local": "Brasil",
+   "modalidade": "Remoto",
+   "plataformas": [
+    "LinkedIn"
+   ],
+   "link": "https://www.linkedin.com/jobs/view/4496361254/",
+   "links": {
+    "LinkedIn": "https://www.linkedin.com/jobs/view/4496361254/"
+   },
+   "descricao": "Vaga do time da Kraken (cripto), divulgada pela Joinrs; remoto no Brasil. O processo seletivo é conduzido pela Kraken. Description in English.\n\nThe role: Data Engineer on Kraken's Data Platform team. Build scalable and reliable data pipelines that collect, transform, load and curate data from internal systems; add pipelines from external systems; ensure high data quality and auditability; drive data systems towards near real-time; support design of a distributed data store as the central source of truth; build connections to internal IT systems; develop self-service tools for data consumers; evaluate new technologies and build prototypes.\n\nRequirements: 5+ years of work experience in a relevant field (Data Engineer, DWH Engineer, Software Engineer, etc.); data lake and data warehousing technologies and data modeling (Presto, Athena, Glue); Python or Scala; pipelines/ETL in Airflow; excellent SQL and Spark/PySpark; big data processing; business requirements gathering. Bonus: Kafka, Flink.\n\nCompensation range: US$ 110K – 176K per year. Fully remote company.",
+   "tipo": "engenheiro",
+   "internacional": true,
+   "salario": {
+    "valor": "US$ 110K – US$ 176K/ano",
+    "origem": "divulgado",
+    "fonte_nome": "Descrição da vaga",
+    "fonte_url": ""
+   },
+   "curriculo": "curriculos/linkedin-4496361254.pdf"
   },
   {
    "id": "linkedin-4495963400",
@@ -111,6 +163,60 @@ window.VAGAS_DADOS = {
    "curriculo": "curriculos/linkedin-4495973594.pdf"
   },
   {
+   "id": "linkedin-4496351812",
+   "dia": "2026-11-30",
+   "titulo": "Data Analyst",
+   "empresa": "Gini Talent",
+   "contrato": "Não informado",
+   "local": "Brasil",
+   "modalidade": "Remoto",
+   "plataformas": [
+    "LinkedIn"
+   ],
+   "link": "https://www.linkedin.com/jobs/view/4496351812/",
+   "links": {
+    "LinkedIn": "https://www.linkedin.com/jobs/view/4496351812/"
+   },
+   "descricao": "Data Analyst – Future Opportunities (talent pool). Location: Brazil (remote). Experience Level: Junior / Mid-Level.\nGini Talent is expanding its global talent network and looking to connect with Data Analysts for future opportunities with international clients. This is a talent pool announcement, not an immediate opening; candidates are contacted when relevant opportunities come up.\n\nResponsibilities: collect, analyze and interpret data from various sources; develop dashboards, reports and data visualizations; identify trends and opportunities; ensure data accuracy, consistency and quality; collaborate with cross-functional teams; present findings to stakeholders.\n\nRequirements: degree in Data Science, Statistics, Mathematics, Computer Science, Business or related; SQL and Microsoft Excel; Power BI, Tableau or similar; analytical and problem-solving skills; good communication; working proficiency in English. Nice to have: Python or R, data cleaning and transformation, statistics.",
+   "tipo": "analista",
+   "internacional": true,
+   "salario": {
+    "valor": "US$ 2.500 – US$ 4.500/mês (vaga internacional, faixa não divulgada)",
+    "origem": "pesquisado",
+    "fonte_nome": "Referência: vaga remota de Data Engineer da Sezzle no Brasil divulga US$ 2.800–4.500/mês",
+    "fonte_url": "https://www.linkedin.com/jobs/view/4487945636/"
+   },
+   "curriculo": "curriculos/linkedin-4496351812.pdf"
+  },
+  {
+   "id": "linkedin-4496223028",
+   "dia": "2026-11-30",
+   "titulo": "Engenheiro de Dados Pleno",
+   "empresa": "Frete.com",
+   "contrato": "Não informado",
+   "local": "Brasil",
+   "modalidade": "Remoto",
+   "plataformas": [
+    "LinkedIn",
+    "Indeed"
+   ],
+   "link": "https://www.linkedin.com/jobs/view/4496223028/",
+   "links": {
+    "LinkedIn": "https://www.linkedin.com/jobs/view/4496223028/",
+    "Indeed": "https://br.indeed.com/viewjob?jk=78a26077041bf70f"
+   },
+   "descricao": "Time de Analytics Engineering da Frete.com (Fretebras, Cargo X e Intersite). 100% Home Office para a área de Tecnologia (Engenharia de Dados).\n\nResponsabilidades: desenvolver e sustentar modelos de dados analíticos (ELT) com Airflow, dbt e Databricks sobre arquitetura Lakehouse e Data Mesh; construir e manter modelagens dimensionais e camadas semânticas (Gold e Analítica) para BI, Data Science e negócio; implementar testes de qualidade, validações e documentação de dados (data testing e data contracts); usar IA e fluxos agênticos no desenvolvimento; apoiar os times de ED, DS e BI no levantamento de requisitos; code review; apoiar profissionais juniores; entregar projetos de complexidade média a alta com autonomia.\n\nRequisitos: SQL avançado em Datalake/Lakehouse e otimização de queries; dbt; Databricks (Spark/PySpark, Delta Lake; Unity Catalog desejável); Python; modelagem de dados para Lakehouse; bancos relacionais e NoSQL; integração com ferramentas de DataViz (Power BI, Tableau, Looker, Metabase); IA/fluxos agênticos para codificação; Airflow e dbt; Cloud (preferencialmente AWS); Git e CI/CD. Desejáveis: Docker, tempo real, governança de dados e LGPD/GDPR.\n\nBenefícios: VR/VA (Flash), seguro saúde Bradesco, odontológico, seguro de vida, auxílio home office, TotalPass, entre outros. Vaga aberta também para PCD.",
+   "tipo": "engenheiro",
+   "internacional": false,
+   "salario": {
+    "valor": "R$ 7.000 – R$ 9.000/mês",
+    "origem": "pesquisado",
+    "fonte_nome": "Glassdoor — Frete.com, Engenheiro de Dados Pleno (24 salários enviados; média R$ 8 mil/mês)",
+    "fonte_url": "https://www.glassdoor.com.br/Sal%C3%A1rio/Frete-com-Engenheiro-De-Dados-Sal%C3%A1rios-E7684425_D_KO10,29.htm"
+   },
+   "curriculo": "curriculos/linkedin-4496223028.pdf"
+  },
+  {
    "id": "linkedin-4495979308",
    "dia": "2026-11-30",
    "titulo": "Business Analyst (Azure Data Platform & Power BI) - Remote Work",
@@ -135,6 +241,32 @@ window.VAGAS_DADOS = {
     "fonte_url": "https://www.linkedin.com/jobs/view/4487945636/"
    },
    "curriculo": "curriculos/linkedin-4495979308.pdf"
+  },
+  {
+   "id": "linkedin-4494565402",
+   "dia": "2026-11-30",
+   "titulo": "[Banco de Talentos] Analista de Governança de Dados (Remoto) PJ",
+   "empresa": "Almeida Consultoria em TI",
+   "contrato": "PJ",
+   "local": "Brasil",
+   "modalidade": "Remoto",
+   "plataformas": [
+    "LinkedIn"
+   ],
+   "link": "https://www.linkedin.com/jobs/view/4494565402/",
+   "links": {
+    "LinkedIn": "https://www.linkedin.com/jobs/view/4494565402/"
+   },
+   "descricao": "Banco de talentos para Analista de Governança de Dados em projetos de consultoria da Almeida Consultoria em TI (empresa de governança de dados fundada em 2026). Regime PJ, tempo integral, atuação remota com equipes de clientes de manufatura, varejo e serviços financeiros.\n\nAtividades: apoiar o desenho e a implantação de programas de governança de dados (modelos operacionais, políticas, papéis como data owners e data stewards); construir glossários de negócio, catálogos de dados e processos de gestão de metadados e linhagem; definir regras de qualidade de dados, configurar monitoramentos e acompanhar métricas; apoiar classificação de dados sensíveis e conformidade com a LGPD.\n\nQualificações: experiência em governança de dados; glossário de negócios, catálogo de dados, metadados e linhagem; processos de qualidade de dados (regras, indicadores, monitoramento, tratamento de inconsistências); LGPD. Plataformas citadas: Informatica CDGC, Databricks Unity Catalog, IBM Knowledge Catalog; boas práticas DAMA-DMBOK.",
+   "tipo": "analista",
+   "internacional": false,
+   "salario": {
+    "valor": "R$ 6.000 – R$ 9.000/mês",
+    "origem": "pesquisado",
+    "fonte_nome": "Estimativa de mercado por cargo e nível (JobRise 2026 / Jooble); a empresa não divulga faixa",
+    "fonte_url": "https://jobrise.io/pt/blog/tabela-de-salarios-tech-brasil-2026/"
+   },
+   "curriculo": "curriculos/linkedin-4494565402.pdf"
   },
   {
    "id": "linkedin-4495902380",
