@@ -1,7 +1,33 @@
 // Arquivo reescrito pela automação a cada rodada. Não editar à mão.
 window.VAGAS_DADOS = {
- "atualizado_em": "2026-11-30T00:10:14-03:00",
+ "atualizado_em": "2026-11-30T04:11:15-03:00",
  "vagas": [
+  {
+   "id": "linkedin-4495902380",
+   "dia": "2026-11-30",
+   "titulo": "Analista Pleno em Engenharia de Dados – exclusiva PCD",
+   "empresa": "Accenture Brasil",
+   "contrato": "Não informado",
+   "local": "Brasil",
+   "modalidade": "Remoto",
+   "plataformas": [
+    "LinkedIn"
+   ],
+   "link": "https://www.linkedin.com/jobs/view/4495902380/",
+   "links": {
+    "LinkedIn": "https://www.linkedin.com/jobs/view/4495902380/"
+   },
+   "descricao": "Vaga Afirmativa para Pessoas com Deficiência (PCD). Remota, localidade da vaga: Brasil.\nO que você vai fazer no seu dia a dia\n Desenvolver e manter pipelines de dados em ambiente Azure;\n Apoiar processos de ingestão, transformação e integração de dados;\n Executar validações para garantir a qualidade e a consistência dos dados;\n Desenvolver soluções utilizando Python e SQL;\n Atuar com processos de ETL e ELT;\n Trabalhar com bancos de dados;\n Aplicar boas práticas de desenvolvimento e qualidade nas entregas.\nO que estamos procurando na pessoa que vai fazer parte do time\n Experiência em Engenharia de Dados ou atividades relacionadas;\n Conhecimento em Python e SQL;\n Conhecimento em processos de ETL e ELT;\n Experiência com bancos de dados;\n Conhecimento em desenvolvimento e manutenção de pipelines de dados no ambiente Azure.\nAlém disso, é desejável conhecimento\n Databricks;\n PySpark.\nBenefícios: assistência médica 100% subsidiada (titular e dependentes), odontológica, VR/VA, seguro de vida, previdência privada, Wellhub, TotalPass, compra de ações com desconto, desconto farmácia, auxílio creche, parceria com escola de idiomas, licença maternidade/paternidade estendida, PPR.",
+   "tipo": "engenheiro",
+   "internacional": false,
+   "salario": {
+    "valor": "R$ 4.000 – R$ 6.000/mês",
+    "origem": "pesquisado",
+    "fonte_nome": "Glassdoor — Accenture, Engenheiro De Dados (432 salários enviados; média R$ 5 mil/mês)",
+    "fonte_url": "https://www.glassdoor.com.br/Sal%C3%A1rio/Accenture-Engenheiro-De-Dados-Sal%C3%A1rios-E4138_D_KO10,29.htm"
+   },
+   "curriculo": "curriculos/linkedin-4495902380.pdf"
+  },
   {
    "id": "linkedin-4406918379",
    "dia": "2026-11-29",
