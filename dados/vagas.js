@@ -192,8 +192,9 @@ window.VAGAS_DADOS = {
    },
    "curriculo": "curriculos/linkedin-4406918379.pdf",
    "candidatura": {
-    "status": "solicitada",
-    "data": "2026-11-30"
+    "status": "erro",
+    "data": "2026-11-30",
+    "obs": "Site da EY (SuccessFactors) exige criar conta com senha"
    }
   },
   {
@@ -1326,8 +1327,9 @@ window.VAGAS_DADOS = {
    },
    "internacional": false,
    "candidatura": {
-    "status": "solicitada",
-    "data": "2026-11-30"
+    "status": "erro",
+    "data": "2026-11-30",
+    "obs": "Vaga não aceita mais candidaturas (LinkedIn)"
    }
   },
   {
