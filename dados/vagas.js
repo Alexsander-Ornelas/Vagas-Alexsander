@@ -1,6 +1,6 @@
 // Arquivo reescrito pela automação a cada rodada. Não editar à mão.
 window.VAGAS_DADOS = {
- "atualizado_em": "2026-11-30T16:11:24-03:00",
+ "atualizado_em": "2026-11-30T20:11:32-03:00",
  "vagas": [
   {
    "id": "linkedin-4494546187",
@@ -31,6 +31,32 @@ window.VAGAS_DADOS = {
     "data": "2026-11-30",
     "aplicada_em": "2026-11-30T17:11:18-03:00"
    }
+  },
+  {
+   "id": "solides-960306",
+   "dia": "2026-11-30",
+   "titulo": "Engenheiro(a) de Dados Pleno",
+   "empresa": "Solo Network Brasil S.A.",
+   "contrato": "Cooperado",
+   "local": "Brasil",
+   "modalidade": "Remoto",
+   "plataformas": [
+    "Sólides"
+   ],
+   "link": "https://solonetwork.vagas.solides.com.br/vaga/960306",
+   "links": {
+    "Sólides": "https://solonetwork.vagas.solides.com.br/vaga/960306"
+   },
+   "descricao": "Vaga | Engenheiro(a) de Dados – Pleno\nLocal: Remoto ou Híbrido (Escritórios Solo Network – SP ou PR). Modelo de contratação: Cooperado. Área: Dados, IA e Modernização.\nSobre a Solo Network\nA Solo Network é uma das principais integradoras Microsoft da América Latina, reconhecida por entregar projetos de alto impacto, com excelência técnica e forte proximidade com seus clientes.\nEstamos em plena expansão da nossa prática de Dados e IA e buscamos profissionais que queiram ir além da execução.\nSobre a Vaga\nBuscamos Engenheiros(as) de Dados Pleno e Sênior para atuar em projetos de consultoria estratégica, apoiando clientes na construção de plataformas modernas de dados, pipelines escaláveis e ambientes robustos, seguros e governáveis.\nPrincipais Responsabilidades\nDesenvolver pipelines de dados para ingestão, transformação e entrega em escala;\nAtuar com arquiteturas modernas como Lakehouse, Data Mesh e Medallion;\nGarantir qualidade, rastreabilidade, versionamento e reprocessamento seguro de dados;\nApoiar a implementação de práticas de DataOps, monitoramento e observabilidade;\nConstruir soluções com foco em performance, governança e segurança;\nColaborar com arquitetos, cientistas e analistas de dados;\nParticipar de discussões técnicas com clientes, recomendando boas práticas e soluções eficientes.\nRequisitos Obrigatórios\nExperiência com ETL/ELT para coleta, transformação e carga de dados;\nAtuação com arquiteturas de dados em nuvem e on-premise (Azure e/ou Google Cloud);\nMonitoramento e otimização de pipelines de dados;\nEstratégias de qualidade, validação e integridade de dados;\nImplementação de Data Lakes e Data Warehouses;\nAutomação de processos com Python e SQL;\nConhecimento em: Python e SQL avançado; Bancos relacionais e não relacionais (SQL Server, PostgreSQL, MongoDB, etc.); Azure Data Factory, Synapse, Databricks, Fabric ou similares; Versionamento com Git; Conceitos de DataOps e Governança de Dados; Documentação técnica clara e estruturada.\nDiferenciais (Desejáveis)\nExperiência com dbt, Airflow, Dagster; Vivência com plataformas como Databricks, Snowflake, BigQuery; Certificações Microsoft (DP-203, DP-700, entre outras); Atuação em projetos de IA, MLOps ou Analytics avançado.",
+   "tipo": "engenheiro",
+   "internacional": false,
+   "salario": {
+    "valor": "R$ 12.000/mês",
+    "origem": "pesquisado",
+    "fonte_nome": "Glassdoor — Solo Network, Engenheiro de Dados (2 salários enviados; todos os níveis)",
+    "fonte_url": "https://www.glassdoor.com.br/Sal%C3%A1rio/Solo-Network-Engenheiro-De-Dados-Sal%C3%A1rios-E2635666_D_KO13,32.htm"
+   },
+   "curriculo": "curriculos/solides-960306.pdf"
   },
   {
    "id": "gupy-12962992",
@@ -217,6 +243,32 @@ window.VAGAS_DADOS = {
    "curriculo": "curriculos/linkedin-4496223028.pdf"
   },
   {
+   "id": "linkedin-4496525137",
+   "dia": "2026-11-30",
+   "titulo": "Data Developer Jr, Brazil",
+   "empresa": "CI&T",
+   "contrato": "Não informado",
+   "local": "Brasil",
+   "modalidade": "Remoto",
+   "plataformas": [
+    "LinkedIn"
+   ],
+   "link": "https://www.linkedin.com/jobs/view/4496525137/",
+   "links": {
+    "LinkedIn": "https://www.linkedin.com/jobs/view/4496525137/"
+   },
+   "descricao": "Na CI&T, ajudamos grandes empresas a transformar o potencial da AI em impacto real nos negócios com AI Deployment, execução AI-native e tech-integrated business solutions.\nSomos 8.000 CI&Ters em mais de 25 países.\nImportante: se você reside na Região Metropolitana de Campinas, sua presença nos escritórios da cidade será obrigatória, conforme a política de frequência vigente.\nEstamos em busca de uma pessoa Data Developer Júnior com vontade de aprender e desenvolver suas habilidades em administração e sustentação de bancos de dados. Essa pessoa atuará em parceria com os times técnicos e de SRE, apoiando o monitoramento, a manutenção e a evolução dos ambientes SQL Server, contribuindo para a disponibilidade, segurança e performance das bases de dados.\nPrincipais Responsabilidades e Conhecimentos\nApoiar a sustentação e o monitoramento de bancos de dados relacionais, com foco em SQL Server.\nCriar, manter e executar consultas SQL (DML e DDL), além de apoiar atividades básicas de modelagem de dados.\nRealizar leituras, ajustes e manutenções simples em Stored Procedures e Functions utilizando T-SQL.\nApoiar a identificação e resolução de problemas relacionados a acessos, bloqueios e lentidão em consultas.\nAuxiliar na gestão de segurança dos bancos de dados, incluindo permissões e concessão de acessos aos usuários.\nColaborar com os times técnicos e de SRE na análise de performance e na sustentação dos ambientes.\nTecnologias e Conhecimentos\nSQL Server e T-SQL (nível básico a intermediário).\nFerramentas como SQL Server Management Studio (SSMS) ou DBeaver.\nNoções de linguagens de script para automações, como PowerShell, Shell Script ou Python.\nConhecimentos básicos de arquitetura e administração de bancos de dados relacionais.\nDiferenciais\nNoções de visualização e monitoramento de dados com Grafana.\nConhecimentos básicos de ambientes em nuvem, como Azure, AWS ou GCP.\nCursos, certificações de nível inicial (como Microsoft Azure Data Fundamentals) ou projetos envolvendo SQL Server.\nBenefícios: plano de saúde e odontológico.",
+   "tipo": "engenheiro",
+   "internacional": false,
+   "salario": {
+    "valor": "R$ 6.000 – R$ 10.000/mês",
+    "origem": "pesquisado",
+    "fonte_nome": "Glassdoor — CI&T, Data Developer (272 salários enviados; todos os níveis)",
+    "fonte_url": "https://www.glassdoor.com.br/Sal%C3%A1rio/CI-and-T-Data-Developer-Sal%C3%A1rios-E140265_D_KO9,23.htm"
+   },
+   "curriculo": "curriculos/linkedin-4496525137.pdf"
+  },
+  {
    "id": "linkedin-4495979308",
    "dia": "2026-11-30",
    "titulo": "Business Analyst (Azure Data Platform & Power BI) - Remote Work",
@@ -243,6 +295,58 @@ window.VAGAS_DADOS = {
    "curriculo": "curriculos/linkedin-4495979308.pdf"
   },
   {
+   "id": "linkedin-4496208827",
+   "dia": "2026-11-30",
+   "titulo": "Analytics Engineer (Athena) - Remote Work",
+   "empresa": "BairesDev",
+   "contrato": "Não informado",
+   "local": "Brasil",
+   "modalidade": "Remoto",
+   "plataformas": [
+    "LinkedIn"
+   ],
+   "link": "https://www.linkedin.com/jobs/view/4496208827/",
+   "links": {
+    "LinkedIn": "https://www.linkedin.com/jobs/view/4496208827/"
+   },
+   "descricao": "At BairesDev, we've been leading the way in technology projects for over 15 years. We deliver cutting-edge solutions to giants like Google and the most innovative startups in Silicon Valley.\nOur diverse 4,000+ team, composed of the world's Top 1% of tech talent, works remotely on roles that drive significant impact worldwide.\nAnalytics Engineer (Athena) at BairesDev\nJoin BairesDev as an Analytics Engineer and make large volumes of data fast and affordable to query. You will shape the warehouse layer that supports analysis and reporting.\nWhat You'll Do:\n - Build curated datasets and views that serve analysts and dashboards.\n - Model data for a warehouse using consistent, well-documented conventions.\n - Tune queries, partitioning, and storage formats to reduce time and cost.\n - Validate data accuracy and monitor the health of analytical pipelines.\n - Collaborate with data engineers on ingestion and transformation flows.\n - Communicate definitions and usage guidance to business users.\nWhat we are looking for:\n - 4+ years of experience in analytics or data engineering.\n - Proven expertise querying and optimizing data with Amazon Athena.\n - Hands-on experience designing and maintaining a Data Warehouse.\n - Solid knowledge of SQL, data lake concepts, and cloud data services.\n - Advanced proficiency in English.\nHow we do make your work (and your life) easier:\n - 100% remote work (from anywhere).\n - Excellent compensation in USD or your local currency if preferred\n - Hardware and software setup for you to work from home.\n - Flexible hours: create your own schedule.\n - Paid parental leaves, vacations, and holidays.",
+   "tipo": "engenheiro",
+   "internacional": true,
+   "salario": {
+    "valor": "US$ 2.500 – US$ 4.500/mês (vaga internacional, faixa não divulgada)",
+    "origem": "pesquisado",
+    "fonte_nome": "Referência: vaga remota de Data Engineer da Sezzle no Brasil divulga US$ 2.800–4.500/mês",
+    "fonte_url": "https://www.linkedin.com/jobs/view/4487945636/"
+   },
+   "curriculo": "curriculos/linkedin-4496208827.pdf"
+  },
+  {
+   "id": "linkedin-4496227046",
+   "dia": "2026-11-30",
+   "titulo": "Analytics Engineer (Power BI & Microsoft Fabric) - Remote Work",
+   "empresa": "BairesDev",
+   "contrato": "Não informado",
+   "local": "Brasil",
+   "modalidade": "Remoto",
+   "plataformas": [
+    "LinkedIn"
+   ],
+   "link": "https://www.linkedin.com/jobs/view/4496227046/",
+   "links": {
+    "LinkedIn": "https://www.linkedin.com/jobs/view/4496227046/"
+   },
+   "descricao": "At BairesDev, we've been leading the way in technology projects for over 15 years. We deliver cutting-edge solutions to giants like Google and the most innovative startups in Silicon Valley.\nOur diverse 4,000+ team, composed of the world's Top 1% of tech talent, works remotely on roles that drive significant impact worldwide.\nAnalytics Engineer (Power BI & Microsoft Fabric) at BairesDev\nTake on the role of Analytics Engineer and power business reporting with well-structured data and clear visuals. You will manage the path from data platform to dashboard.\nWhat You'll Do:\n - Model and prepare data in a unified platform for reporting needs.\n - Create semantic models that define measures and relationships consistently.\n - Design interactive dashboards that highlight key business insights.\n - Optimize refresh schedules and report performance for a smooth experience.\n - Apply governance and access controls to protect sensitive information.\n - Gather requirements from stakeholders and iterate on reports with them.\nWhat we are looking for:\n - 4+ years of experience in analytics engineering or business intelligence.\n - Proven expertise building reports and semantic models with Power BI.\n - Hands-on experience with Microsoft Fabric, including data pipelines and lakehouse features.\n - Strong SQL and DAX skills, with a solid understanding of data modeling.\n - Advanced proficiency in English.\nHow we do make your work (and your life) easier:\n - 100% remote work (from anywhere).\n - Excellent compensation in USD or your local currency if preferred\n - Hardware and software setup for you to work from home.\n - Flexible hours: create your own schedule.\n - Paid parental leaves, vacations, and holidays.",
+   "tipo": "engenheiro",
+   "internacional": true,
+   "salario": {
+    "valor": "US$ 2.500 – US$ 4.500/mês (vaga internacional, faixa não divulgada)",
+    "origem": "pesquisado",
+    "fonte_nome": "Referência: vaga remota de Data Engineer da Sezzle no Brasil divulga US$ 2.800–4.500/mês",
+    "fonte_url": "https://www.linkedin.com/jobs/view/4487945636/"
+   },
+   "curriculo": "curriculos/linkedin-4496227046.pdf"
+  },
+  {
    "id": "linkedin-4494565402",
    "dia": "2026-11-30",
    "titulo": "[Banco de Talentos] Analista de Governança de Dados (Remoto) PJ",
@@ -267,6 +371,32 @@ window.VAGAS_DADOS = {
     "fonte_url": "https://jobrise.io/pt/blog/tabela-de-salarios-tech-brasil-2026/"
    },
    "curriculo": "curriculos/linkedin-4494565402.pdf"
+  },
+  {
+   "id": "linkedin-4496502771",
+   "dia": "2026-11-30",
+   "titulo": "Automation Engineer, Data",
+   "empresa": "Adoreal",
+   "contrato": "Não informado",
+   "local": "Brasil",
+   "modalidade": "Remoto",
+   "plataformas": [
+    "LinkedIn"
+   ],
+   "link": "https://www.linkedin.com/jobs/view/4496502771/",
+   "links": {
+    "LinkedIn": "https://www.linkedin.com/jobs/view/4496502771/"
+   },
+   "descricao": "Who We Are\nWe are a fast-growing vertical SaaS company that leverages innovation and disruptive technologies to improve consumer experiences, outcomes, and predictability in elective medicine.\nThis is a remote based position but candidates should be living and working in LATAM.\nWho We're Looking For\nWe're looking for a self-motivated Data & Automation Engineer who builds the pipelines, models, and integrations that turn scattered clinic, marketing, and partner data into something the whole business can trust and act on. You treat AI tools like Claude as a core part of how you engineer.\nResponsibilities\nUse Claude (Projects, Agents, API/MCP) and other AI tools to accelerate data work: generating and reviewing SQL, documenting models, classifying and enriching unstructured data, and building data-quality agents\nBuild data-driven automations on top of the warehouse, such as clinic onboarding data setup, automated performance reports for partners, and triggered workflows when key metrics change\nUse automation platforms (n8n, Zapier, Make, or custom scripts) where they are the fastest path, and know when a proper pipeline is the better choice\nHandle patient and clinic data responsibly, following HIPAA-aware practices for access control, de-identification, and data retention\nMaintain clear documentation of data sources, lineage, and definitions\nDeliver the datasets and dashboards leadership, clinic success, and marketing teams rely on to make decisions\nReplace manual exports and spreadsheet reporting with automated, self-serve reporting\nRequirements\n3+ years of hands-on experience in data engineering, analytics engineering, or a closely related role\nStrong SQL skills and production experience with Python for data work\nExperience building and maintaining data pipelines and integrating third-party APIs\nExperience with a cloud data warehouse (Redshift, Snowflake, BigQuery, or similar) and data modeling. dbt experience is a strong plus\nHands-on expert with AI tools like Claude (Projects, Agents, API/MCP) or comparable LLM platforms.\nOutstanding written and verbal communication skills; fluent in English (C1).",
+   "tipo": "engenheiro",
+   "internacional": true,
+   "salario": {
+    "valor": "US$ 2.500 – US$ 4.500/mês (vaga internacional, faixa não divulgada)",
+    "origem": "pesquisado",
+    "fonte_nome": "Referência: vaga remota de Data Engineer da Sezzle no Brasil divulga US$ 2.800–4.500/mês",
+    "fonte_url": "https://www.linkedin.com/jobs/view/4487945636/"
+   },
+   "curriculo": "curriculos/linkedin-4496502771.pdf"
   },
   {
    "id": "linkedin-4495902380",
@@ -298,6 +428,32 @@ window.VAGAS_DADOS = {
     "data": "2026-11-30",
     "obs": "Cancelada pelo Alexsander (vaga exclusiva PCD)"
    }
+  },
+  {
+   "id": "linkedin-4415699380",
+   "dia": "2026-11-29",
+   "titulo": "Data Engineer",
+   "empresa": "Perform",
+   "contrato": "Não informado",
+   "local": "Brasil",
+   "modalidade": "Remoto",
+   "plataformas": [
+    "LinkedIn"
+   ],
+   "link": "https://www.linkedin.com/jobs/view/4415699380/",
+   "links": {
+    "LinkedIn": "https://www.linkedin.com/jobs/view/4415699380/"
+   },
+   "descricao": "Own end-to-end data pipelines and migrations on Azure; ship reliable, production-ready data solutions, collaborate across teams, and ensure data accuracy.\nWe are seeking a Data Engineer to join our product development team. In this role, you will design, build, and support data migrations, pipelines, and APIs that power web and mobile software applications.\nThis role focuses on building data solutions that support core business operations and application workflows, not analytics or data science use cases.\nWhat You'll Do\nCollaborate with engineers to design and execute data migrations between systems\nPerform data mapping, transformation, validation, and reconciliation\nEnsure data accuracy and completeness across environments\nBuild and maintain production data pipelines and APIs\nDevelop scripts and services for data movement and validation\nModel data and analyze source and target schemas\nWrite complex SQL queries and work with relational and NoSQL databases\nIdentify and resolve data quality issues during migration\nSupport the full lifecycle of delivery: design, development, deployment, testing, monitoring, and ongoing support\nWho You Are\n3+ years of experience in a Data Engineering role.\nExperience working with transactional or financial data is a plus\nAt least 5 years of experience delivering production software solutions\nProficient in Python with experience shipping production pipelines\nStrong hands-on experience with SQL and NoSQL databases (SQL Server and MongoDB preferred)\nExperience building scripts or services for data movement and validation\nFamiliar with Azure data tools.",
+   "tipo": "engenheiro",
+   "internacional": true,
+   "salario": {
+    "valor": "US$ 2.500 – US$ 4.500/mês (vaga internacional, faixa não divulgada)",
+    "origem": "pesquisado",
+    "fonte_nome": "Referência: vaga remota de Data Engineer da Sezzle no Brasil divulga US$ 2.800–4.500/mês",
+    "fonte_url": "https://www.linkedin.com/jobs/view/4487945636/"
+   },
+   "curriculo": "curriculos/linkedin-4415699380.pdf"
   },
   {
    "id": "linkedin-4406918379",
