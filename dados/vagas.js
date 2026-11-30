@@ -26,10 +26,10 @@ window.VAGAS_DADOS = {
     "fonte_nome": "Glassdoor — SysMap Solutions, Analista de Dados Júnior (4 salários enviados)",
     "fonte_url": "https://www.glassdoor.com.br/Sal%C3%A1rio/SysMap-Solutions-Analista-De-Dados-J%C3%BAnior-Sal%C3%A1rios-E1326218_D_KO17,41.htm"
    },
-   "curriculo": "curriculos/linkedin-4494546187.pdf",
    "candidatura": {
-    "status": "solicitada",
-    "data": "2026-11-30"
+    "status": "enviada",
+    "data": "2026-11-30",
+    "aplicada_em": "2026-11-30T17:11:18-03:00"
    }
   },
   {
@@ -294,8 +294,9 @@ window.VAGAS_DADOS = {
    },
    "curriculo": "curriculos/linkedin-4495902380.pdf",
    "candidatura": {
-    "status": "solicitada",
-    "data": "2026-11-30"
+    "status": "erro",
+    "data": "2026-11-30",
+    "obs": "Cancelada pelo Alexsander (vaga exclusiva PCD)"
    }
   },
   {
@@ -326,7 +327,7 @@ window.VAGAS_DADOS = {
    "candidatura": {
     "status": "erro",
     "data": "2026-11-30",
-    "obs": "Site da EY (SuccessFactors) exige criar conta com senha"
+    "obs": "Site da EY exige conta com senha; site aberto no Chrome para o Alexsander se candidatar"
    }
   },
   {
@@ -529,10 +530,10 @@ window.VAGAS_DADOS = {
     "fonte_nome": "Estimativa de mercado por cargo e nível (JobRise 2026 / Jooble); a empresa não divulga faixa",
     "fonte_url": "https://jobrise.io/pt/blog/tabela-de-salarios-tech-brasil-2026/"
    },
-   "curriculo": "curriculos/linkedin-4495822352.pdf",
    "candidatura": {
-    "status": "solicitada",
-    "data": "2026-11-30"
+    "status": "enviada",
+    "data": "2026-11-30",
+    "aplicada_em": "2026-11-30T17:11:18-03:00"
    }
   },
   {

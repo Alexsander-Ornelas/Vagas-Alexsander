@@ -1,6 +1,6 @@
 // Arquivo reescrito pela automação. Não editar à mão.
 window.STATUS_DADOS = {
- "atualizado_em": "2026-11-30T16:11:32-03:00",
+ "atualizado_em": "2026-11-30T17:11:18-03:00",
  "candidaturas": [
   {
    "titulo": "Engenheiro de Dados SR (Integração SAP)",
@@ -3591,6 +3591,38 @@ window.STATUS_DADOS = {
    "link": "https://br.indeed.com/viewjob?jk=89aa0217a93dd54e",
    "automatica": true,
    "aplicada_em": "2026-11-29T17:50:17-03:00"
+  },
+  {
+   "titulo": "Analista de Governança de Dados JR",
+   "empresa": "SysMap Solutions",
+   "local": "Brasil · Remoto",
+   "plataforma": "LinkedIn",
+   "candidatura": "30/11/2026",
+   "data_aprox": "2026-11-30",
+   "status": "Aguardando retorno",
+   "etapa": "Candidatura enviada pela automação (pedido pelo site)",
+   "etapa_atual": null,
+   "etapas_total": null,
+   "observacao": "",
+   "link": "https://www.linkedin.com/jobs/view/4494546187/",
+   "automatica": true,
+   "aplicada_em": "2026-11-30T17:11:18-03:00"
+  },
+  {
+   "titulo": "Administrador de Dados",
+   "empresa": "Engesoftware Tecnologia S.A",
+   "local": "Brasil · Remoto",
+   "plataforma": "LinkedIn",
+   "candidatura": "30/11/2026",
+   "data_aprox": "2026-11-30",
+   "status": "Aguardando retorno",
+   "etapa": "Candidatura enviada pela automação (pedido pelo site)",
+   "etapa_atual": null,
+   "etapas_total": null,
+   "observacao": "",
+   "link": "https://www.linkedin.com/jobs/view/4495822352/",
+   "automatica": true,
+   "aplicada_em": "2026-11-30T17:11:18-03:00"
   }
  ],
  "plataformas": [
