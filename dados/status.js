@@ -1,6 +1,6 @@
 // Arquivo reescrito pela automação. Não editar à mão.
 window.STATUS_DADOS = {
- "atualizado_em": "2026-11-29T20:11:26-03:00",
+ "atualizado_em": "2026-11-30T00:10:25-03:00",
  "candidaturas": [
   {
    "titulo": "Engenheiro de Dados SR (Integração SAP)",
@@ -2693,11 +2693,11 @@ window.STATUS_DADOS = {
    "plataforma": "InHire",
    "candidatura": "",
    "data_aprox": "2026-10-30",
-   "status": "Aguardando retorno",
-   "etapa": "Perfil em análise",
+   "status": "Encerrada sem retorno",
+   "etapa": "Mais de 30 dias sem notícia",
    "etapa_atual": null,
    "etapas_total": null,
-   "observacao": "",
+   "observacao": "Sem retorno desde 30/10/2026",
    "link": "https://mail.google.com/mail/u/0/#search/BMP",
    "fonte_email": true
   },
@@ -2708,11 +2708,11 @@ window.STATUS_DADOS = {
    "plataforma": "Empregare",
    "candidatura": "",
    "data_aprox": "2026-10-30",
-   "status": "Aguardando retorno",
-   "etapa": "Candidatura confirmada",
+   "status": "Encerrada sem retorno",
+   "etapa": "Mais de 30 dias sem notícia",
    "etapa_atual": null,
    "etapas_total": null,
-   "observacao": "",
+   "observacao": "Sem retorno desde 30/10/2026",
    "link": "https://mail.google.com/mail/u/0/#search/Sicoob",
    "fonte_email": true
   },
@@ -2723,11 +2723,11 @@ window.STATUS_DADOS = {
    "plataforma": "Site da empresa",
    "candidatura": "",
    "data_aprox": "2026-10-30",
-   "status": "Aguardando retorno",
-   "etapa": "Candidatura em análise",
+   "status": "Encerrada sem retorno",
+   "etapa": "Mais de 30 dias sem notícia",
    "etapa_atual": null,
    "etapas_total": null,
-   "observacao": "",
+   "observacao": "Sem retorno desde 30/10/2026",
    "link": "https://mail.google.com/mail/u/0/#search/EY",
    "fonte_email": true
   },
@@ -2783,11 +2783,11 @@ window.STATUS_DADOS = {
    "plataforma": "Site da empresa",
    "candidatura": "",
    "data_aprox": "2026-10-30",
-   "status": "Aguardando retorno",
-   "etapa": "Candidatura recebida",
+   "status": "Encerrada sem retorno",
+   "etapa": "Mais de 30 dias sem notícia",
    "etapa_atual": null,
    "etapas_total": null,
-   "observacao": "",
+   "observacao": "Sem retorno desde 30/10/2026",
    "link": "https://mail.google.com/mail/u/0/#search/DBC%20Company",
    "fonte_email": true
   },
@@ -3627,5 +3627,5 @@ window.STATUS_DADOS = {
    "conectada": true
   }
  ],
- "email_lido_em": "Gmail (ornelasalexsander@gmail.com), lido em 29/11/2026 às 20:11"
+ "email_lido_em": "Gmail (ornelasalexsander@gmail.com), lido em 30/11/2026 às 00:10"
 };
