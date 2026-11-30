@@ -1,7 +1,137 @@
 // Arquivo reescrito pela automação a cada rodada. Não editar à mão.
 window.VAGAS_DADOS = {
- "atualizado_em": "2026-11-30T08:09:04-03:00",
+ "atualizado_em": "2026-11-30T12:11:43-03:00",
  "vagas": [
+  {
+   "id": "linkedin-4494546187",
+   "dia": "2026-11-30",
+   "titulo": "Analista de Governança de Dados JR",
+   "empresa": "SysMap Solutions",
+   "contrato": "Não informado",
+   "local": "Brasil",
+   "modalidade": "Remoto",
+   "plataformas": [
+    "LinkedIn"
+   ],
+   "link": "https://www.linkedin.com/jobs/view/4494546187/",
+   "links": {
+    "LinkedIn": "https://www.linkedin.com/jobs/view/4494546187/"
+   },
+   "descricao": "Remoto (Brasil). Estamos em busca de um(a) Analista de Governança de Dados Júnior para apoiar iniciativas de Governança de Dados, Business Intelligence e Gestão da Informação. Procuramos um profissional com interesse em dados, qualidade da informação e análise de indicadores, que queira desenvolver sua carreira atuando junto às áreas de negócio e tecnologia.\n Responsabilidades: \n • Apoiar a implementação e manutenção das práticas de Governança de Dados;\n • Atuar na documentação, catalogação e gestão de metadados;\n • Apoiar a criação, atualização e manutenção de dashboards e relatórios em Power BI;\n • Desenvolver e ajustar consultas SQL para extração, validação e análise de dados;\n • Apoiar a construção e manutenção de landing pages voltadas à organização e disponibilização de informações;\n • Auxiliar na identificação de inconsistências, duplicidades e oportunidades de melhoria na qualidade dos dados;\n • Trabalhar em parceria com áreas de negócio e tecnologia para apoiar demandas relacionadas a dados e BI;\n • Contribuir para a documentação de processos, indicadores e regras de negócio.\n Requisitos: \n • Ensino superior cursando ou completo em Tecnologia da Informação, Ciência da Computação, Sistemas de Informação, Engenharia ou áreas correlatas;\n • Conhecimentos básicos ou intermediários em SQL;\n • Conhecimento em Power BI para criação e manutenção de dashboards e relatórios;\n • Noções de Business Intelligence (BI) e análise de dados;\n • Conhecimento ou familiaridade com Governança de Dados e gestão de metadados;\n • Familiaridade com criação ou manutenção de landing pages;\n • Conhecimento em Excel para análise e organização de informações.\n Diferenciais: \n • Conhecimento em ferramentas de catálogo de dados e gestão de metadados;\n • Noções de qualidade de dados, linhagem (Data Lineage) e ciclo de vida dos dados;\n • Experiência com ferramentas de ETL e integração de dados;\n • Conhecimento em modelagem de dados e bancos relacionais;\n • Familiaridade com HTML, CSS ou ferramentas de construção de landing pages.",
+   "tipo": "analista",
+   "internacional": false,
+   "salario": {
+    "valor": "R$ 6.000 – R$ 8.000/mês",
+    "origem": "pesquisado",
+    "fonte_nome": "Glassdoor — SysMap Solutions, Analista de Dados Júnior (4 salários enviados)",
+    "fonte_url": "https://www.glassdoor.com.br/Sal%C3%A1rio/SysMap-Solutions-Analista-De-Dados-J%C3%BAnior-Sal%C3%A1rios-E1326218_D_KO17,41.htm"
+   },
+   "curriculo": "curriculos/linkedin-4494546187.pdf"
+  },
+  {
+   "id": "linkedin-4495963400",
+   "dia": "2026-11-30",
+   "titulo": "BI Developer (Remote)",
+   "empresa": "Joblet-AI",
+   "contrato": "PJ",
+   "local": "Brasil",
+   "modalidade": "Remoto",
+   "plataformas": [
+    "LinkedIn"
+   ],
+   "link": "https://www.linkedin.com/jobs/view/4495963400/",
+   "links": {
+    "LinkedIn": "https://www.linkedin.com/jobs/view/4495963400/"
+   },
+   "descricao": "Remote (Brazil). Vaga em inglês. Contrato como prestador (contractor), por projeto.\nRole Title : BI Developer (Remote)\n Role Type : Contractor\n Location : Remote\n BI and data visualization experts are invited to build dashboard and reporting scenarios for AI evaluation. You will use your analytical expertise to author realistic problems, write reference answers, and assess whether model responses are accurate and communicate data responsibly.\n The work covers the path from data models through dashboard development and rollout. It draws on hands-on BI tool experience, SQL, and the judgment needed to distinguish visually polished reporting from analytically sound reporting.\n Scope of Work \n 1. Author BI scenarios covering data models, dashboard builds, and rollout.\n 2. Write reference answers explaining visualization choices and metric reasoning.\n 3. Use strong SQL knowledge to validate the data behind dashboards.\n 4. Grade model outputs for analytical accuracy and chart integrity.\n 5. Flag dashboards that look polished but could mislead their readers.\n Required Qualifications \n 1. At least 2 years of professional BI or analytics experience.\n 2. Hands-on depth in at least one BI tool, such as Tableau, Power BI, or Looker.\n 3. Strong SQL skills for validating dashboard data.\n 4. Clear writing that explains the reasoning behind analytical decisions.\n Compensation and Schedule \n $50–$90 per hour, paid weekly via Stripe. Your rate is based on your experience and is not reduced after you start. Work is fully remote and asynchronous, with no fixed hours. The minimum commitment is 10 hours per week, with no maximum; you can adjust your hours from week to week. This is ongoing independent-contractor project work. The work does not involve screen recording, keystroke monitoring, or idle timers.",
+   "tipo": "analista",
+   "internacional": true,
+   "salario": {
+    "valor": "US$ 50 – US$ 90/hora (contractor)",
+    "origem": "divulgado",
+    "fonte_nome": "Descrição da vaga",
+    "fonte_url": ""
+   },
+   "curriculo": "curriculos/linkedin-4495963400.pdf"
+  },
+  {
+   "id": "linkedin-4495956746",
+   "dia": "2026-11-30",
+   "titulo": "Data Engineer (Remote)",
+   "empresa": "Joblet-AI",
+   "contrato": "PJ",
+   "local": "Brasil",
+   "modalidade": "Remoto",
+   "plataformas": [
+    "LinkedIn"
+   ],
+   "link": "https://www.linkedin.com/jobs/view/4495956746/",
+   "links": {
+    "LinkedIn": "https://www.linkedin.com/jobs/view/4495956746/"
+   },
+   "descricao": "Remote (Brazil). Vaga em inglês. Projetos curtos como prestador (contractor).\nRole Title : Data Engineer (Remote)\n Role Type : Project-based\n Location : Remote\n Data engineering professionals with 1–3 years of work experience are invited to contribute to short-term remote projects. Assignments involve real-world data pipeline and infrastructure challenges, drawing on the work performed in data engineering and related roles.\n The project scope may include data engineering, data infrastructure, ETL development, or analytics engineering tasks. Work is allocated on a project-by-project basis and completed asynchronously.\n Scope of Work \n 1. Complete data engineering assignments within the scope of accepted projects.\n 2. Apply experience relevant to data infrastructure, ETL development, or analytics engineering tasks.\n 3. Work on the data pipeline and infrastructure challenges presented by each assignment.\n Required Qualifications \n 1. 1–3 years of work experience as a data engineering professional.\n Compensation and Schedule \n The stated project period is 2–3 weeks. The expected commitment is 10–20 hours per week for projects you accept. Work is asynchronous and assigned on a project-by-project basis.",
+   "tipo": "engenheiro",
+   "internacional": true,
+   "salario": {
+    "valor": "US$ 2.500 – US$ 4.500/mês (vaga internacional, faixa não divulgada)",
+    "origem": "pesquisado",
+    "fonte_nome": "Referência: vaga remota de Data Engineer da Sezzle no Brasil divulga US$ 2.800–4.500/mês",
+    "fonte_url": "https://www.linkedin.com/jobs/view/4487945636/"
+   },
+   "curriculo": "curriculos/linkedin-4495956746.pdf"
+  },
+  {
+   "id": "linkedin-4495973594",
+   "dia": "2026-11-30",
+   "titulo": "Data Engineer AWS e Databricks",
+   "empresa": "Jobgether",
+   "contrato": "Não informado",
+   "local": "Brasil",
+   "modalidade": "Remoto",
+   "plataformas": [
+    "LinkedIn"
+   ],
+   "link": "https://www.linkedin.com/jobs/view/4495973594/",
+   "links": {
+    "LinkedIn": "https://www.linkedin.com/jobs/view/4495973594/"
+   },
+   "descricao": "Remote (Brazil). Vaga em inglês, anunciada pela Jobgether em nome de uma empresa parceira.\nThis position is listed on behalf of a partner company, which manages all applications and next steps. Our partner is looking for a Data Engineer AWS e Databricks based in Brazil.\n As a Data Engineer, you will play a key role in designing, building, and maintaining scalable data architectures within cloud-based environments. You will work extensively with AWS and Databricks to develop reliable data pipelines, optimize data processing, and ensure secure access to enterprise data. Your responsibilities will span data ingestion, transformation, platform administration, API development, and data governance. Using Python and Java, you will contribute to robust backend services and automation solutions that support critical data workflows. You will also work with event-driven architectures and distributed query engines to improve data accessibility and performance.\nAccountabilities\n Design, build, and maintain scalable data pipelines for data ingestion, transformation, processing, and delivery. \n Administer and integrate Databricks within the AWS ecosystem, including Unity Catalog configuration, data governance, and secure access to data stored in Amazon S3. \n Develop Python-based automations, scripts, and APIs to support data engineering workflows. \n Maintain existing Java-based backend services and APIs. \n Develop, deploy, and maintain production-ready REST APIs. \n Design and implement event-driven architectures using AWS services such as SNS and SQS. \n Apply data governance, security, and access management best practices across AWS environments.\nRequirements\n Strong hands-on experience with AWS services (S3, Glue, Lake Formation, IAM). Solid experience with Databricks platform administration, particularly Unity Catalog. Knowledge of Delta Lake. Advanced proficiency in Python. Strong knowledge of Java. Proven experience with REST APIs in production. Event-driven architectures with SNS and SQS. Advanced SQL and distributed query engines (Athena, Presto, Trino or Apache Spark).",
+   "tipo": "engenheiro",
+   "internacional": true,
+   "salario": {
+    "valor": "US$ 2.500 – US$ 4.500/mês (vaga internacional, faixa não divulgada)",
+    "origem": "pesquisado",
+    "fonte_nome": "Referência: vaga remota de Data Engineer da Sezzle no Brasil divulga US$ 2.800–4.500/mês",
+    "fonte_url": "https://www.linkedin.com/jobs/view/4487945636/"
+   },
+   "curriculo": "curriculos/linkedin-4495973594.pdf"
+  },
+  {
+   "id": "linkedin-4495979308",
+   "dia": "2026-11-30",
+   "titulo": "Business Analyst (Azure Data Platform & Power BI) - Remote Work",
+   "empresa": "BairesDev",
+   "contrato": "Não informado",
+   "local": "Brasil",
+   "modalidade": "Remoto",
+   "plataformas": [
+    "LinkedIn"
+   ],
+   "link": "https://www.linkedin.com/jobs/view/4495979308/",
+   "links": {
+    "LinkedIn": "https://www.linkedin.com/jobs/view/4495979308/"
+   },
+   "descricao": "Remote (Brazil). Vaga em inglês.\nAt BairesDev®, we've been leading the way in technology projects for over 15 years. We deliver cutting-edge solutions to giants like Google and the most innovative startups in Silicon Valley.\n Business Analyst (Azure Data Platform & Power BI) at BairesDev\n Join BairesDev as a Business Analyst and turn raw data into decisions that move the business. You will define what the data must answer and make sure reports deliver it.\n What You'll Do:\n - Gather reporting and analytics requirements from business stakeholders.\n - Define KPIs, data definitions, and metrics that reflect business goals.\n - Map data sources and flows to support reliable, well-governed reporting.\n - Partner with data engineers and report developers to deliver dashboards that drive action.\n - Validate data quality and accuracy before insights reach decision makers.\n - Present findings and recommendations to technical and non-technical audiences.\n What we are looking for:\n - 4+ years of experience as a Business Analyst in data and analytics initiatives.\n - Hands-on experience working with the Azure Data Platform, including its storage and integration services.\n - Proven expertise designing reports and dashboards with Power BI.\n - Solid understanding of data modeling and analytical thinking.\n - Advanced proficiency in English.\n How we do make your work (and your life) easier:\n - 100% remote work (from anywhere).\n - Excellent compensation in USD or your local currency if preferred.\n - Flexible hours, paid parental leaves, vacations, and holidays.",
+   "tipo": "analista",
+   "internacional": true,
+   "salario": {
+    "valor": "US$ 2.500 – US$ 4.500/mês (vaga internacional, faixa não divulgada)",
+    "origem": "pesquisado",
+    "fonte_nome": "Referência: vaga remota de Data Engineer da Sezzle no Brasil divulga US$ 2.800–4.500/mês",
+    "fonte_url": "https://www.linkedin.com/jobs/view/4487945636/"
+   },
+   "curriculo": "curriculos/linkedin-4495979308.pdf"
+  },
   {
    "id": "linkedin-4495902380",
    "dia": "2026-11-30",
