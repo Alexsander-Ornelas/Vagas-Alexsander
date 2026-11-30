@@ -26,7 +26,11 @@ window.VAGAS_DADOS = {
     "fonte_nome": "Glassdoor — SysMap Solutions, Analista de Dados Júnior (4 salários enviados)",
     "fonte_url": "https://www.glassdoor.com.br/Sal%C3%A1rio/SysMap-Solutions-Analista-De-Dados-J%C3%BAnior-Sal%C3%A1rios-E1326218_D_KO17,41.htm"
    },
-   "curriculo": "curriculos/linkedin-4494546187.pdf"
+   "curriculo": "curriculos/linkedin-4494546187.pdf",
+   "candidatura": {
+    "status": "solicitada",
+    "data": "2026-11-30"
+   }
   },
   {
    "id": "linkedin-4495963400",
@@ -156,7 +160,11 @@ window.VAGAS_DADOS = {
     "fonte_nome": "Glassdoor — Accenture, Engenheiro De Dados (432 salários enviados; média R$ 5 mil/mês)",
     "fonte_url": "https://www.glassdoor.com.br/Sal%C3%A1rio/Accenture-Engenheiro-De-Dados-Sal%C3%A1rios-E4138_D_KO10,29.htm"
    },
-   "curriculo": "curriculos/linkedin-4495902380.pdf"
+   "curriculo": "curriculos/linkedin-4495902380.pdf",
+   "candidatura": {
+    "status": "solicitada",
+    "data": "2026-11-30"
+   }
   },
   {
    "id": "linkedin-4406918379",
@@ -182,7 +190,11 @@ window.VAGAS_DADOS = {
     "fonte_nome": "Glassdoor: EY, cargo Data Engineer (114 salários informados; faixa típica)",
     "fonte_url": "https://www.glassdoor.com.br/Sal%C3%A1rio/EY-Data-Engineer-Sal%C3%A1rios-E2784_D_KO3,16.htm"
    },
-   "curriculo": "curriculos/linkedin-4406918379.pdf"
+   "curriculo": "curriculos/linkedin-4406918379.pdf",
+   "candidatura": {
+    "status": "solicitada",
+    "data": "2026-11-30"
+   }
   },
   {
    "id": "indeed-2986715f2f00c7a7",
@@ -384,7 +396,11 @@ window.VAGAS_DADOS = {
     "fonte_nome": "Estimativa de mercado por cargo e nível (JobRise 2026 / Jooble); a empresa não divulga faixa",
     "fonte_url": "https://jobrise.io/pt/blog/tabela-de-salarios-tech-brasil-2026/"
    },
-   "curriculo": "curriculos/linkedin-4495822352.pdf"
+   "curriculo": "curriculos/linkedin-4495822352.pdf",
+   "candidatura": {
+    "status": "solicitada",
+    "data": "2026-11-30"
+   }
   },
   {
    "id": "linkedin-4486286379",
@@ -1246,7 +1262,11 @@ window.VAGAS_DADOS = {
    "links": {
     "Gupy": "https://gruposysmap.gupy.io/job/eyJqb2JJZCI6MTI5MTY0ODksInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal"
    },
-   "internacional": false
+   "internacional": false,
+   "candidatura": {
+    "status": "solicitada",
+    "data": "2026-11-30"
+   }
   },
   {
    "id": "linkedin-4493901847",
@@ -1304,7 +1324,11 @@ window.VAGAS_DADOS = {
    "links": {
     "LinkedIn": "https://www.linkedin.com/jobs/view/4493938219/"
    },
-   "internacional": false
+   "internacional": false,
+   "candidatura": {
+    "status": "solicitada",
+    "data": "2026-11-30"
+   }
   },
   {
    "id": "linkedin-4492638742",
