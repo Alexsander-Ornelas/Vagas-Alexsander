@@ -1,6 +1,6 @@
 // Arquivo reescrito pela automação a cada rodada. Não editar à mão.
 window.VAGAS_DADOS = {
- "atualizado_em": "2026-12-01T00:12:14-03:00",
+ "atualizado_em": "2026-12-01T00:41:19-03:00",
  "vagas": [
   {
    "id": "infojobs-11892422",
@@ -165,58 +165,6 @@ window.VAGAS_DADOS = {
     "fonte_url": ""
    },
    "curriculo": "curriculos/linkedin-4496361254.pdf"
-  },
-  {
-   "id": "linkedin-4495963400",
-   "dia": "2026-11-30",
-   "titulo": "BI Developer (Remote)",
-   "empresa": "Joblet-AI",
-   "contrato": "PJ",
-   "local": "Brasil",
-   "modalidade": "Remoto",
-   "plataformas": [
-    "LinkedIn"
-   ],
-   "link": "https://www.linkedin.com/jobs/view/4495963400/",
-   "links": {
-    "LinkedIn": "https://www.linkedin.com/jobs/view/4495963400/"
-   },
-   "descricao": "Remote (Brazil). Vaga em inglês. Contrato como prestador (contractor), por projeto.\nRole Title : BI Developer (Remote)\n Role Type : Contractor\n Location : Remote\n BI and data visualization experts are invited to build dashboard and reporting scenarios for AI evaluation. You will use your analytical expertise to author realistic problems, write reference answers, and assess whether model responses are accurate and communicate data responsibly.\n The work covers the path from data models through dashboard development and rollout. It draws on hands-on BI tool experience, SQL, and the judgment needed to distinguish visually polished reporting from analytically sound reporting.\n Scope of Work \n 1. Author BI scenarios covering data models, dashboard builds, and rollout.\n 2. Write reference answers explaining visualization choices and metric reasoning.\n 3. Use strong SQL knowledge to validate the data behind dashboards.\n 4. Grade model outputs for analytical accuracy and chart integrity.\n 5. Flag dashboards that look polished but could mislead their readers.\n Required Qualifications \n 1. At least 2 years of professional BI or analytics experience.\n 2. Hands-on depth in at least one BI tool, such as Tableau, Power BI, or Looker.\n 3. Strong SQL skills for validating dashboard data.\n 4. Clear writing that explains the reasoning behind analytical decisions.\n Compensation and Schedule \n $50–$90 per hour, paid weekly via Stripe. Your rate is based on your experience and is not reduced after you start. Work is fully remote and asynchronous, with no fixed hours. The minimum commitment is 10 hours per week, with no maximum; you can adjust your hours from week to week. This is ongoing independent-contractor project work. The work does not involve screen recording, keystroke monitoring, or idle timers.",
-   "tipo": "analista",
-   "internacional": true,
-   "salario": {
-    "valor": "US$ 50 – US$ 90/hora (contractor)",
-    "origem": "divulgado",
-    "fonte_nome": "Descrição da vaga",
-    "fonte_url": ""
-   },
-   "curriculo": "curriculos/linkedin-4495963400.pdf"
-  },
-  {
-   "id": "linkedin-4495956746",
-   "dia": "2026-11-30",
-   "titulo": "Data Engineer (Remote)",
-   "empresa": "Joblet-AI",
-   "contrato": "PJ",
-   "local": "Brasil",
-   "modalidade": "Remoto",
-   "plataformas": [
-    "LinkedIn"
-   ],
-   "link": "https://www.linkedin.com/jobs/view/4495956746/",
-   "links": {
-    "LinkedIn": "https://www.linkedin.com/jobs/view/4495956746/"
-   },
-   "descricao": "Remote (Brazil). Vaga em inglês. Projetos curtos como prestador (contractor).\nRole Title : Data Engineer (Remote)\n Role Type : Project-based\n Location : Remote\n Data engineering professionals with 1–3 years of work experience are invited to contribute to short-term remote projects. Assignments involve real-world data pipeline and infrastructure challenges, drawing on the work performed in data engineering and related roles.\n The project scope may include data engineering, data infrastructure, ETL development, or analytics engineering tasks. Work is allocated on a project-by-project basis and completed asynchronously.\n Scope of Work \n 1. Complete data engineering assignments within the scope of accepted projects.\n 2. Apply experience relevant to data infrastructure, ETL development, or analytics engineering tasks.\n 3. Work on the data pipeline and infrastructure challenges presented by each assignment.\n Required Qualifications \n 1. 1–3 years of work experience as a data engineering professional.\n Compensation and Schedule \n The stated project period is 2–3 weeks. The expected commitment is 10–20 hours per week for projects you accept. Work is asynchronous and assigned on a project-by-project basis.",
-   "tipo": "engenheiro",
-   "internacional": true,
-   "salario": {
-    "valor": "US$ 2.500 – US$ 4.500/mês (vaga internacional, faixa não divulgada)",
-    "origem": "pesquisado",
-    "fonte_nome": "Referência: vaga remota de Data Engineer da Sezzle no Brasil divulga US$ 2.800–4.500/mês",
-    "fonte_url": "https://www.linkedin.com/jobs/view/4487945636/"
-   },
-   "curriculo": "curriculos/linkedin-4495956746.pdf"
   },
   {
    "id": "linkedin-4495973594",
@@ -431,6 +379,32 @@ window.VAGAS_DADOS = {
    "curriculo": "curriculos/linkedin-4496227046.pdf"
   },
   {
+   "id": "linkedin-4496206946",
+   "dia": "2026-11-30",
+   "titulo": "Data Analyst (Spark & SQL) - Remote Work",
+   "empresa": "BairesDev",
+   "contrato": "Não informado",
+   "local": "Brasil",
+   "modalidade": "Remoto",
+   "plataformas": [
+    "LinkedIn"
+   ],
+   "link": "https://www.linkedin.com/jobs/view/4496206946/",
+   "links": {
+    "LinkedIn": "https://www.linkedin.com/jobs/view/4496206946/"
+   },
+   "descricao": "As a Data Analyst (Spark & SQL) at BairesDev, you will transform raw data into actionable intelligence to drive business decisions, connecting complex distributed data sets to clear strategic insights.\n\nWhat You'll Do: mine and analyze complex datasets to uncover patterns and trends; develop and optimize scalable data processing and analytics workflows; create clear reporting for stakeholders; maintain a high standard of data quality, testing and documentation.\n\nWhat we are looking for: 5+ years of experience in Data Analysis or related fields; strong proficiency writing and optimizing complex SQL queries; proven expertise with Apache Spark; advanced English.\n\nBenefits: 100% remote work (from anywhere); compensation in USD or local currency; hardware and software setup; flexible hours; paid parental leave, vacations and holidays.",
+   "tipo": "analista",
+   "internacional": true,
+   "salario": {
+    "valor": "R$ 9.000/mês",
+    "origem": "pesquisado",
+    "fonte_nome": "Glassdoor: BairesDev, cargo Data Analyst (21 salários enviados; média R$ 9 mil, faixa R$ 8–10 mil)",
+    "fonte_url": "https://www.glassdoor.com.br/Sal%C3%A1rio/BairesDev-Data-Analyst-Sal%C3%A1rios-E864485_D_KO10,22.htm"
+   },
+   "curriculo": "curriculos/linkedin-4496206946.pdf"
+  },
+  {
    "id": "linkedin-4494565402",
    "dia": "2026-11-30",
    "titulo": "[Banco de Talentos] Analista de Governança de Dados (Remoto) PJ",
@@ -483,37 +457,6 @@ window.VAGAS_DADOS = {
    "curriculo": "curriculos/linkedin-4496502771.pdf"
   },
   {
-   "id": "linkedin-4495902380",
-   "dia": "2026-11-30",
-   "titulo": "Analista Pleno em Engenharia de Dados – exclusiva PCD",
-   "empresa": "Accenture Brasil",
-   "contrato": "Não informado",
-   "local": "Brasil",
-   "modalidade": "Remoto",
-   "plataformas": [
-    "LinkedIn"
-   ],
-   "link": "https://www.linkedin.com/jobs/view/4495902380/",
-   "links": {
-    "LinkedIn": "https://www.linkedin.com/jobs/view/4495902380/"
-   },
-   "descricao": "Vaga Afirmativa para Pessoas com Deficiência (PCD). Remota, localidade da vaga: Brasil.\nO que você vai fazer no seu dia a dia\n Desenvolver e manter pipelines de dados em ambiente Azure;\n Apoiar processos de ingestão, transformação e integração de dados;\n Executar validações para garantir a qualidade e a consistência dos dados;\n Desenvolver soluções utilizando Python e SQL;\n Atuar com processos de ETL e ELT;\n Trabalhar com bancos de dados;\n Aplicar boas práticas de desenvolvimento e qualidade nas entregas.\nO que estamos procurando na pessoa que vai fazer parte do time\n Experiência em Engenharia de Dados ou atividades relacionadas;\n Conhecimento em Python e SQL;\n Conhecimento em processos de ETL e ELT;\n Experiência com bancos de dados;\n Conhecimento em desenvolvimento e manutenção de pipelines de dados no ambiente Azure.\nAlém disso, é desejável conhecimento\n Databricks;\n PySpark.\nBenefícios: assistência médica 100% subsidiada (titular e dependentes), odontológica, VR/VA, seguro de vida, previdência privada, Wellhub, TotalPass, compra de ações com desconto, desconto farmácia, auxílio creche, parceria com escola de idiomas, licença maternidade/paternidade estendida, PPR.",
-   "tipo": "engenheiro",
-   "internacional": false,
-   "salario": {
-    "valor": "R$ 4.000 – R$ 6.000/mês",
-    "origem": "pesquisado",
-    "fonte_nome": "Glassdoor — Accenture, Engenheiro De Dados (432 salários enviados; média R$ 5 mil/mês)",
-    "fonte_url": "https://www.glassdoor.com.br/Sal%C3%A1rio/Accenture-Engenheiro-De-Dados-Sal%C3%A1rios-E4138_D_KO10,29.htm"
-   },
-   "curriculo": "curriculos/linkedin-4495902380.pdf",
-   "candidatura": {
-    "status": "erro",
-    "data": "2026-11-30",
-    "obs": "Cancelada pelo Alexsander (vaga exclusiva PCD)"
-   }
-  },
-  {
    "id": "linkedin-4415699380",
    "dia": "2026-11-29",
    "titulo": "Data Engineer",
@@ -538,37 +481,6 @@ window.VAGAS_DADOS = {
     "fonte_url": "https://www.linkedin.com/jobs/view/4487945636/"
    },
    "curriculo": "curriculos/linkedin-4415699380.pdf"
-  },
-  {
-   "id": "linkedin-4406918379",
-   "dia": "2026-11-29",
-   "titulo": "Engenheiro (a) de Dados Júnior (Vaga Exclusiva PCD) - Banco de Talentos",
-   "empresa": "EY",
-   "contrato": "Não informado",
-   "local": "Brasília, DF",
-   "modalidade": "Presencial",
-   "plataformas": [
-    "LinkedIn"
-   ],
-   "link": "https://www.linkedin.com/jobs/view/4406918379/",
-   "links": {
-    "LinkedIn": "https://www.linkedin.com/jobs/view/4406918379/"
-   },
-   "descricao": "Local: Brasília/DF (presencial). Vaga exclusiva para pessoas com deficiência (PCD) – Banco de Talentos.\nEngenheiro (a) de Dados - Júnior\nEm Financial Services (FSO), a EY apoia clientes do segmento financeiro (Mercado de Capitais, Bancos, Seguros e Gestão de Ativos).\nResponsabilidades: colaborar em equipes multidisciplinares em projetos de dados; usar pensamento crítico para analisar informações, identificar padrões e propor melhorias; aprendizado contínuo e resolução criativa de problemas.\nRequisitos:\n- Nível superior completo ou em andamento em Informática, Matemática, Estatística, Economia, Administração, Engenharias e áreas correlatas.\n- Python para scripts, manipulação de dados e soluções de ETL.\n- SQL para manipulação e consulta de bancos de dados.\n- PySpark e Apache Spark para processamento de dados em larga escala.\n- Hadoop; consultas HiveQL e otimização.\n- GitHub para colaboração.\n- Power BI ou outras ferramentas de Data Visualization.\n- ElasticSearch; Databricks; familiaridade com DevOps e IA Generativa.\nBenefícios: VA/VR, VT, plano de saúde, odontológico, EY Vantagens, Universidade Corporativa, Gympass, PLR.",
-   "tipo": "engenheiro",
-   "internacional": false,
-   "salario": {
-    "valor": "R$ 4.000 – R$ 7.000/mês",
-    "origem": "pesquisado",
-    "fonte_nome": "Glassdoor: EY, cargo Data Engineer (114 salários informados; faixa típica)",
-    "fonte_url": "https://www.glassdoor.com.br/Sal%C3%A1rio/EY-Data-Engineer-Sal%C3%A1rios-E2784_D_KO3,16.htm"
-   },
-   "curriculo": "curriculos/linkedin-4406918379.pdf",
-   "candidatura": {
-    "status": "erro",
-    "data": "2026-11-30",
-    "obs": "Site da EY exige conta com senha; site aberto no Chrome para o Alexsander se candidatar"
-   }
   },
   {
    "id": "indeed-2986715f2f00c7a7",
@@ -1326,32 +1238,6 @@ window.VAGAS_DADOS = {
    }
   },
   {
-   "id": "linkedin-4494382462",
-   "dia": "2026-11-24",
-   "titulo": "Data Analyst (Spark & SQL) - Remote Work",
-   "empresa": "BairesDev",
-   "contrato": "Não informado",
-   "local": "Brasil",
-   "modalidade": "Remoto",
-   "plataformas": [
-    "LinkedIn"
-   ],
-   "link": "https://www.linkedin.com/jobs/view/4494382462/",
-   "links": {
-    "LinkedIn": "https://www.linkedin.com/jobs/view/4494382462/"
-   },
-   "descricao": "Data Analyst (Spark & SQL) at BairesDev\nAs a Data Analyst (Spark & SQL), you will transform raw data into actionable intelligence to drive business decisions. You will connect the dots between complex distributed data sets and clear strategic insights, ensuring high data transparency and accuracy across the organization.\nWhat You'll Do:\n- Mine and analyze complex datasets to uncover hidden patterns and trends.\n- Develop and optimize scalable data processing and analytics workflows.\n- Create clear and compelling reporting to make data insights accessible to stakeholders.\n- Maintain a high standard of data quality, testing, and documentation.\nWhat we are looking for:\n- 5+ years of experience in Data Analysis or related data fields.\n- Strong proficiency in writing and optimizing complex SQL queries.\n- Proven expertise in data processing and analytics using Apache Spark.\n- Advanced proficiency in English.\nHow we do make your work (and your life) easier:\n- 100% remote work (from anywhere).\n- Excellent compensation in USD or your local currency if preferred\n- Flexible hours: create your own schedule.",
-   "tipo": "analista",
-   "internacional": true,
-   "salario": {
-    "valor": "R$ 8.000 – R$ 10.000/mês",
-    "origem": "pesquisado",
-    "fonte_nome": "Glassdoor: BairesDev, cargo Data Analyst (20 salários informados; faixa típica)",
-    "fonte_url": "https://www.glassdoor.com.br/Sal%C3%A1rio/BairesDev-Data-Analyst-Sal%C3%A1rios-E864485_D_KO10,22.htm"
-   },
-   "curriculo": "curriculos/linkedin-4494382462.pdf"
-  },
-  {
    "id": "indeed-231d5fed1aa67b66",
    "dia": "2026-11-24",
    "titulo": "Engenheiro(a) de Analytics",
@@ -1505,84 +1391,6 @@ window.VAGAS_DADOS = {
    "curriculo": "curriculos/linkedin-4483573521.pdf"
   },
   {
-   "id": "linkedin-4493793027",
-   "dia": "2026-11-23",
-   "titulo": "Data Analyst, Identification Accuracy",
-   "empresa": "Jobgether (empresa parceira)",
-   "contrato": "Não informado",
-   "local": "Brasil",
-   "modalidade": "Remoto",
-   "plataformas": [
-    "LinkedIn"
-   ],
-   "link": "https://www.linkedin.com/jobs/view/4493793027/",
-   "salario": {
-    "valor": "Não divulgada para o Brasil (referência da vaga nos EUA: US$ 115–155 mil/ano)",
-    "origem": "divulgado",
-    "fonte_nome": "Descrição da vaga",
-    "fonte_url": ""
-   },
-   "descricao": "Vaga anunciada pela Jobgether em nome de uma empresa parceira (tecnologia de prevenção a fraude). Time internacional, 100% remoto, em inglês.\n\nResponsabilidades\n- Ser o ponto de contato analítico sobre precisão de identificação para Customer Success, Sales Engineering e Produto\n- Investigar falsos positivos e falsos negativos em dados de uma API com cerca de 1 bilhão de requisições/mês\n- Identificar tendências e anomalias e transformar achados em recomendações\n- Construir dashboards, relatórios e ferramentas de autoatendimento com apoio de IA\n\nRequisitos\n- Pelo menos 3 anos em Data Analytics, Analytics Engineering, Data Science ou área próxima\n- Graduação em Ciência da Computação ou afim (ou experiência equivalente)\n- Inglês forte\n- SQL avançado (CTEs, window functions) em grandes volumes de eventos\n- Conhecimento estatístico (desenho de métricas, medição de impacto)\n- Plataformas analíticas como ClickHouse, Snowflake, BigQuery, Redshift ou Databricks\n- Ferramentas de visualização como Superset, Tableau, Metabase ou similares",
-   "curriculo": "curriculos/linkedin-4493793027.pdf",
-   "tipo": "analista",
-   "links": {
-    "LinkedIn": "https://www.linkedin.com/jobs/view/4493793027/"
-   },
-   "internacional": true
-  },
-  {
-   "id": "linkedin-4493574618",
-   "dia": "2026-11-23",
-   "titulo": "Data Engineer",
-   "empresa": "Jobgether",
-   "contrato": "Não informado",
-   "local": "Brasil",
-   "modalidade": "Remoto",
-   "plataformas": [
-    "LinkedIn"
-   ],
-   "link": "https://www.linkedin.com/jobs/view/4493574618/",
-   "descricao": "Data Engineer para empresa parceira; processamento em tempo real, automação de infraestrutura e performance. Em inglês.\n\nDescrição completa no link da vaga (LinkedIn).",
-   "tipo": "engenheiro",
-   "links": {
-    "LinkedIn": "https://www.linkedin.com/jobs/view/4493574618/"
-   },
-   "internacional": true,
-   "salario": {
-    "valor": "US$ 2.500 – US$ 4.500/mês (vaga internacional, faixa não divulgada)",
-    "origem": "pesquisado",
-    "fonte_nome": "Referência: vaga remota de Data Engineer da Sezzle no Brasil divulga US$ 2.800–4.500/mês",
-    "fonte_url": "https://www.linkedin.com/jobs/view/4487945636/"
-   },
-   "curriculo": "curriculos/linkedin-4493574618.pdf"
-  },
-  {
-   "id": "linkedin-4493570862",
-   "dia": "2026-11-23",
-   "titulo": "FBS Analytics Engineer",
-   "empresa": "Jobgether",
-   "contrato": "Não informado",
-   "local": "Brasil",
-   "modalidade": "Remoto",
-   "plataformas": [
-    "LinkedIn"
-   ],
-   "link": "https://www.linkedin.com/jobs/view/4493570862/",
-   "descricao": "Analytics Engineer para empresa parceira (FBS). Em inglês.\n\nDescrição completa no link da vaga (LinkedIn).",
-   "tipo": "engenheiro",
-   "links": {
-    "LinkedIn": "https://www.linkedin.com/jobs/view/4493570862/"
-   },
-   "internacional": true,
-   "salario": {
-    "valor": "US$ 2.500 – US$ 4.500/mês (vaga internacional, faixa não divulgada)",
-    "origem": "pesquisado",
-    "fonte_nome": "Referência: vaga remota de Data Engineer da Sezzle no Brasil divulga US$ 2.800–4.500/mês",
-    "fonte_url": "https://www.linkedin.com/jobs/view/4487945636/"
-   },
-   "curriculo": "curriculos/linkedin-4493570862.pdf"
-  },
-  {
    "id": "linkedin-4493663490",
    "dia": "2026-11-23",
    "titulo": "Engenheiro de Gestão de Projetos e Desempenho BI",
@@ -1672,37 +1480,6 @@ window.VAGAS_DADOS = {
     "data": "2026-11-25",
     "obs": "Enviada na Empregare (link do LinkedIn), com o currículo do perfil da Empregare",
     "aplicada_em": "2026-11-25T13:22:08-03:00"
-   }
-  },
-  {
-   "id": "deloitte-4493938219",
-   "dia": "2026-11-23",
-   "titulo": "Analista de dados em Finanças/Contabilidade | Brasil",
-   "empresa": "Deloitte",
-   "contrato": "Não informado",
-   "local": "Brasil",
-   "modalidade": "Remoto",
-   "plataformas": [
-    "LinkedIn"
-   ],
-   "link": "https://www.linkedin.com/jobs/view/4493938219/",
-   "salario": {
-    "valor": "R$ 2.000 – R$ 3.000/mês",
-    "origem": "pesquisado",
-    "fonte_nome": "Glassdoor: Deloitte, cargo Analista de Dados (15 salários informados; faixa típica)",
-    "fonte_url": "https://www.glassdoor.com.br/Sal%C3%A1rio/Deloitte-Analista-De-Dados-Sal%C3%A1rios-E2763_D_KO9,26.htm"
-   },
-   "descricao": "Analista de dados em Finanças/Contabilidade no time de M&A (Delivery Center em Transactions).\n\nResponsabilidades\n- Executar análises financeiras para projetos de Transactions, sob supervisão\n- Preparar análises de fluxo de caixa, EBITDA, capital de giro, dívida líquida, variações contábeis, composição de saldos e reconciliações\n- Tratar, organizar, validar e documentar bases de dados financeiras, garantindo consistência, rastreabilidade e integridade\n- Usar Excel avançado, Power Query, Power BI, SQL, Python ou similares para aumentar eficiência e reduzir esforço manual\n- Contribuir para a melhoria contínua dos processos (eficiência, automação, redução de custos)\n\nRequisitos\n- Superior cursando ou completo em Contábeis, Administração, Economia, Engenharia, SI, ADS ou correlatos\n- Experiência ou conhecimento em análises financeiras, contábeis, auditoria, Deal Advisory, Transaction Services ou análise de dados\n- Python, Excel avançado e inglês intermediário\n- Disponibilidade para viagens",
-   "curriculo": "curriculos/deloitte-4493938219.pdf",
-   "tipo": "analista",
-   "links": {
-    "LinkedIn": "https://www.linkedin.com/jobs/view/4493938219/"
-   },
-   "internacional": false,
-   "candidatura": {
-    "status": "erro",
-    "data": "2026-11-30",
-    "obs": "Vaga não aceita mais candidaturas (LinkedIn)"
    }
   },
   {
@@ -3086,32 +2863,6 @@ window.VAGAS_DADOS = {
    "curriculo": "curriculos/indeed-147a0545f6a63f85.pdf"
   },
   {
-   "id": "linkedin-4489945143",
-   "dia": "2026-11-17",
-   "titulo": "Data Engineer",
-   "empresa": "Flatiron Software",
-   "contrato": "Não informado",
-   "local": "Brasil",
-   "modalidade": "Remoto",
-   "plataformas": [
-    "LinkedIn"
-   ],
-   "link": "https://www.linkedin.com/jobs/view/4489945143/",
-   "descricao": "Empresa global de software 100% remota. Em inglês; veja requisitos no link.\n\nDescrição completa no link da vaga (LinkedIn).",
-   "tipo": "engenheiro",
-   "links": {
-    "LinkedIn": "https://www.linkedin.com/jobs/view/4489945143/"
-   },
-   "internacional": true,
-   "salario": {
-    "valor": "US$ 2.500 – US$ 4.500/mês (vaga internacional, faixa não divulgada)",
-    "origem": "pesquisado",
-    "fonte_nome": "Referência: vaga remota de Data Engineer da Sezzle no Brasil divulga US$ 2.800–4.500/mês",
-    "fonte_url": "https://www.linkedin.com/jobs/view/4487945636/"
-   },
-   "curriculo": "curriculos/linkedin-4489945143.pdf"
-  },
-  {
    "id": "linkedin-4481638287",
    "dia": "2026-11-17",
    "titulo": "Analista BI Pleno",
@@ -3812,32 +3563,6 @@ window.VAGAS_DADOS = {
     "fonte_url": "https://riseme.ai/jobs/crossing-hurdles/de766354-784f-4f67-937d-c3b2dc0e02a7/data-engineer-remote"
    },
    "curriculo": "curriculos/linkedin-4487947895.pdf"
-  },
-  {
-   "id": "gupy-12837197",
-   "dia": "2026-11-09",
-   "titulo": "Data Engineer I",
-   "empresa": "Bemol Digital",
-   "contrato": "CLT",
-   "local": "Brasil",
-   "modalidade": "Remoto",
-   "plataformas": [
-    "Gupy"
-   ],
-   "link": "https://bemoldigital.gupy.io/job/eyJqb2JJZCI6MTI4MzcxOTcsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=",
-   "descricao": "Vaga de Data Engineer nível I na Bemol Digital.\n\nRequisitos (trecho): habilidades comportamentais como compromisso com a entrega (identificar e reportar problemas, buscar feedback de stakeholders, argumentar de forma clara com outras áreas) e atitude de dono (identificar oportunidades de melhoria, otimizar processos, desenvolver ferramentas para a área, identificar riscos). Veja a descrição completa no link.",
-   "tipo": "engenheiro",
-   "links": {
-    "Gupy": "https://bemoldigital.gupy.io/job/eyJqb2JJZCI6MTI4MzcxOTcsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0="
-   },
-   "internacional": false,
-   "salario": {
-    "valor": "R$ 4.000/mês",
-    "origem": "pesquisado",
-    "fonte_nome": "Glassdoor: Bemol, cargo Engenheiro de Dados (2 salários informados; faixa típica)",
-    "fonte_url": "https://www.glassdoor.com.br/Sal%C3%A1rio/BEMOL-Engenheiro-De-Dados-Sal%C3%A1rios-E1502192_D_KO6,25.htm"
-   },
-   "curriculo": "curriculos/gupy-12837197.pdf"
   }
  ]
 };
