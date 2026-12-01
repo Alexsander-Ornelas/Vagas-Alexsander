@@ -1,7 +1,33 @@
 // Arquivo reescrito pela automação a cada rodada. Não editar à mão.
 window.VAGAS_DADOS = {
- "atualizado_em": "2026-11-30T20:11:32-03:00",
+ "atualizado_em": "2026-12-01T00:12:14-03:00",
  "vagas": [
+  {
+   "id": "infojobs-11892422",
+   "dia": "2026-11-30",
+   "titulo": "Desenvolvedor de BI",
+   "empresa": "Work On",
+   "contrato": "PJ",
+   "local": "Brasil",
+   "modalidade": "Remoto",
+   "plataformas": [
+    "InfoJobs"
+   ],
+   "link": "https://www.infojobs.com.br/vaga-de-desenvolvedor-bi-em-sao-paulo__11892422.aspx",
+   "links": {
+    "InfoJobs": "https://www.infojobs.com.br/vaga-de-desenvolvedor-bi-em-sao-paulo__11892422.aspx"
+   },
+   "descricao": "Desenvolvedor de BI na Work On, em home office (3 vagas; PJ, período integral; experiência desejada de 1 a 3 anos; ensino superior).\n\nAtividades: levantamento de requisitos de negócio; desenvolvimento de processos ETL/ELT; modelagem e integração de dados; consultas SQL; dashboards e relatórios; monitoramento e otimização de processos; qualidade e integridade dos dados; criação de KPIs; manutenção de soluções de BI.\n\nRequisitos: experiência com ferramentas de BI como Tableau, Power BI ou similar; SQL e bancos relacionais; interpretar dados complexos e traduzi-los em insights; trabalho em equipe e boa comunicação.",
+   "tipo": "analista",
+   "internacional": false,
+   "salario": {
+    "valor": "R$ 6.000 – R$ 9.000/mês",
+    "origem": "pesquisado",
+    "fonte_nome": "Estimativa de mercado por cargo e nível (JobRise 2026 / Jooble); a empresa não divulga faixa",
+    "fonte_url": "https://jobrise.io/pt/blog/tabela-de-salarios-tech-brasil-2026/"
+   },
+   "curriculo": "curriculos/infojobs-11892422.pdf"
+  },
   {
    "id": "linkedin-4494546187",
    "dia": "2026-11-30",
@@ -67,11 +93,15 @@ window.VAGAS_DADOS = {
    "local": "Brasil",
    "modalidade": "Remoto",
    "plataformas": [
-    "Gupy"
+    "Gupy",
+    "LinkedIn",
+    "Indeed"
    ],
    "link": "https://prophixlatam.gupy.io/job/eyJqb2JJZCI6MTI5NjI5OTIsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=",
    "links": {
-    "Gupy": "https://prophixlatam.gupy.io/job/eyJqb2JJZCI6MTI5NjI5OTIsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0="
+    "Gupy": "https://prophixlatam.gupy.io/job/eyJqb2JJZCI6MTI5NjI5OTIsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=",
+    "LinkedIn": "https://www.linkedin.com/jobs/view/4494570936/",
+    "Indeed": "https://br.indeed.com/viewjob?jk=7672e3ed31c66f82"
    },
    "descricao": "O(a) Data Integration Engineer da Prophix viabiliza conexões contínuas e automatizadas entre as fontes de dados dos clientes e a plataforma Prophix. Atuando na equipe de Professional Services, junto com os Consultores, a posição integra, explora e otimiza dados de clientes para sustentar soluções de negócio críticas. Tem papel central em ajudar os clientes a migrar de ambientes on-premise para sistemas em nuvem (AWS), garantindo fluxos de dados seguros, escaláveis e eficientes.\n\nResponsabilidades: desenhar, desenvolver, testar, implantar, manter e aprimorar conexões de dados seguindo as boas práticas de integração; construir interfaces em tempo real entre sistemas; desenhar e construir processos confiáveis; conectar o ambiente de nuvem da Prophix aos diversos ambientes dos clientes; gerenciar prioridades, prazos e entregas dos próprios projetos; prestar suporte técnico a outros engenheiros.\n\nRemoto (Brasil), CLT.",
    "tipo": "engenheiro",
@@ -83,6 +113,32 @@ window.VAGAS_DADOS = {
     "fonte_url": "https://jobrise.io/pt/blog/tabela-de-salarios-tech-brasil-2026/"
    },
    "curriculo": "curriculos/gupy-12962992.pdf"
+  },
+  {
+   "id": "indeed-c8984afebeca665d",
+   "dia": "2026-11-30",
+   "titulo": "Engenharia de Dados Pleno — Data Platform (Databricks)",
+   "empresa": "NTconsult",
+   "contrato": "Não informado",
+   "local": "Brasil",
+   "modalidade": "Remoto",
+   "plataformas": [
+    "Indeed"
+   ],
+   "link": "https://br.indeed.com/viewjob?jk=c8984afebeca665d",
+   "links": {
+    "Indeed": "https://br.indeed.com/viewjob?jk=c8984afebeca665d"
+   },
+   "descricao": "A NTconsult procura engenheiro de dados pleno, oportunidade totalmente remota, atuando com um cliente da indústria financeira (instituição financeira cooperativa).\n\nResponsabilidades: desenvolver processos ETL; atuar em modelos de dados, mineração de dados e técnicas de segmentação; obter dados dos sistemas de origem; construir o pipeline de dados para análise; zelar pela qualidade, performance e sustentabilidade dos pipelines; monitorar a performance de workloads com menor custo; interagir com analistas, engenheiros e cientistas de dados; manter a documentação das entregas.\n\nRequisitos: ensino superior em Engenharia, Sistemas de Informação, Ciência da Computação ou afins; conhecimento em processos ETL; SQL e Python; bancos de dados relacionais e não relacionais; prática em análise de dados e monitoramento de indicadores; inglês técnico.\n\nDiferenciais: Data Lake, Spark, Databricks, Teradata, modelagem de Data Warehouse.",
+   "tipo": "engenheiro",
+   "internacional": false,
+   "salario": {
+    "valor": "R$ 7.000/mês",
+    "origem": "pesquisado",
+    "fonte_nome": "Glassdoor: NTCONSULT, cargo Engenheiro de Dados (4 salários enviados; média R$ 7 mil, faixa R$ 5–9 mil)",
+    "fonte_url": "https://www.glassdoor.com.br/Sal%C3%A1rio/NTCONSULT-Engenheiro-De-Dados-Sal%C3%A1rios-E1774395_D_KO10,29.htm"
+   },
+   "curriculo": "curriculos/indeed-c8984afebeca665d.pdf"
   },
   {
    "id": "linkedin-4496361254",
@@ -251,11 +307,13 @@ window.VAGAS_DADOS = {
    "local": "Brasil",
    "modalidade": "Remoto",
    "plataformas": [
-    "LinkedIn"
+    "LinkedIn",
+    "Indeed"
    ],
    "link": "https://www.linkedin.com/jobs/view/4496525137/",
    "links": {
-    "LinkedIn": "https://www.linkedin.com/jobs/view/4496525137/"
+    "LinkedIn": "https://www.linkedin.com/jobs/view/4496525137/",
+    "Indeed": "https://br.indeed.com/viewjob?jk=d02fa8e26e0c7924"
    },
    "descricao": "Na CI&T, ajudamos grandes empresas a transformar o potencial da AI em impacto real nos negócios com AI Deployment, execução AI-native e tech-integrated business solutions.\nSomos 8.000 CI&Ters em mais de 25 países.\nImportante: se você reside na Região Metropolitana de Campinas, sua presença nos escritórios da cidade será obrigatória, conforme a política de frequência vigente.\nEstamos em busca de uma pessoa Data Developer Júnior com vontade de aprender e desenvolver suas habilidades em administração e sustentação de bancos de dados. Essa pessoa atuará em parceria com os times técnicos e de SRE, apoiando o monitoramento, a manutenção e a evolução dos ambientes SQL Server, contribuindo para a disponibilidade, segurança e performance das bases de dados.\nPrincipais Responsabilidades e Conhecimentos\nApoiar a sustentação e o monitoramento de bancos de dados relacionais, com foco em SQL Server.\nCriar, manter e executar consultas SQL (DML e DDL), além de apoiar atividades básicas de modelagem de dados.\nRealizar leituras, ajustes e manutenções simples em Stored Procedures e Functions utilizando T-SQL.\nApoiar a identificação e resolução de problemas relacionados a acessos, bloqueios e lentidão em consultas.\nAuxiliar na gestão de segurança dos bancos de dados, incluindo permissões e concessão de acessos aos usuários.\nColaborar com os times técnicos e de SRE na análise de performance e na sustentação dos ambientes.\nTecnologias e Conhecimentos\nSQL Server e T-SQL (nível básico a intermediário).\nFerramentas como SQL Server Management Studio (SSMS) ou DBeaver.\nNoções de linguagens de script para automações, como PowerShell, Shell Script ou Python.\nConhecimentos básicos de arquitetura e administração de bancos de dados relacionais.\nDiferenciais\nNoções de visualização e monitoramento de dados com Grafana.\nConhecimentos básicos de ambientes em nuvem, como Azure, AWS ou GCP.\nCursos, certificações de nível inicial (como Microsoft Azure Data Fundamentals) ou projetos envolvendo SQL Server.\nBenefícios: plano de saúde e odontológico.",
    "tipo": "engenheiro",
@@ -267,6 +325,32 @@ window.VAGAS_DADOS = {
     "fonte_url": "https://www.glassdoor.com.br/Sal%C3%A1rio/CI-and-T-Data-Developer-Sal%C3%A1rios-E140265_D_KO9,23.htm"
    },
    "curriculo": "curriculos/linkedin-4496525137.pdf"
+  },
+  {
+   "id": "indeed-f6f525710b368ca8",
+   "dia": "2026-11-30",
+   "titulo": "Data & Analytics Engineer",
+   "empresa": "Braintrust",
+   "contrato": "Freelance (projeto)",
+   "local": "Brasil",
+   "modalidade": "Remoto",
+   "plataformas": [
+    "Indeed"
+   ],
+   "link": "https://br.indeed.com/viewjob?jk=f6f525710b368ca8",
+   "links": {
+    "Indeed": "https://br.indeed.com/viewjob?jk=f6f525710b368ca8"
+   },
+   "descricao": "Electiv (via Braintrust) is looking for an experienced Data Engineer to help rebuild the data warehouse and supporting data platform for a pharmaceutical company's Marketing team. You'll work alongside a Senior Data Architect to build secure, reliable pipelines, analytics-ready data models, and a secure, governed foundation for reporting and marketing activation.\n\nEngagement: 3 – 3.5 months, averaging approximately 15 hours per week (higher during the first two months).\nStart date: December 7 or December 14, 2026.\nLocation: U.S.-based preferred; open to LATAM. Must be available to collaborate with a team working Pacific Time.",
+   "tipo": "engenheiro",
+   "internacional": true,
+   "salario": {
+    "valor": "US$ 2.500 – US$ 4.500/mês (vaga internacional, faixa não divulgada)",
+    "origem": "pesquisado",
+    "fonte_nome": "Referência: vaga remota de Data Engineer da Sezzle no Brasil divulga US$ 2.800–4.500/mês",
+    "fonte_url": "https://www.linkedin.com/jobs/view/4487945636/"
+   },
+   "curriculo": "curriculos/indeed-f6f525710b368ca8.pdf"
   },
   {
    "id": "linkedin-4495979308",
