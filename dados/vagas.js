@@ -313,11 +313,10 @@ window.VAGAS_DADOS = {
     "fonte_nome": "Glassdoor — Frete.com, Engenheiro de Dados Pleno (24 salários enviados; média R$ 8 mil/mês)",
     "fonte_url": "https://www.glassdoor.com.br/Sal%C3%A1rio/Frete-com-Engenheiro-De-Dados-Sal%C3%A1rios-E7684425_D_KO10,29.htm"
    },
-   "curriculo": "curriculos/linkedin-4496223028.pdf",
    "candidatura": {
-    "status": "erro",
+    "status": "enviada",
     "data": "2026-12-01",
-    "obs": "Formulário exige CPF: deixado aberto para você completar e enviar"
+    "aplicada_em": "2026-12-01T12:31:19-03:00"
    }
   },
   {

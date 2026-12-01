@@ -1,6 +1,6 @@
 // Arquivo reescrito pela automação. Não editar à mão.
 window.STATUS_DADOS = {
- "atualizado_em": "2026-12-01T12:27:02-03:00",
+ "atualizado_em": "2026-12-01T12:31:19-03:00",
  "candidaturas": [
   {
    "titulo": "Engenheiro de Dados SR (Integração SAP)",
@@ -3753,6 +3753,22 @@ window.STATUS_DADOS = {
    "link": "https://br.indeed.com/viewjob?jk=c8984afebeca665d",
    "automatica": true,
    "aplicada_em": "2026-12-01T12:27:02-03:00"
+  },
+  {
+   "titulo": "Engenheiro de Dados Pleno",
+   "empresa": "Frete.com",
+   "local": "Brasil · Remoto",
+   "plataforma": "LinkedIn",
+   "candidatura": "01/12/2026",
+   "data_aprox": "2026-12-01",
+   "status": "Aguardando retorno",
+   "etapa": "Candidatura preparada pela automação e finalizada por você no InHire (CPF)",
+   "etapa_atual": null,
+   "etapas_total": null,
+   "observacao": "",
+   "link": "https://www.linkedin.com/jobs/view/4496223028/",
+   "automatica": true,
+   "aplicada_em": "2026-12-01T12:31:19-03:00"
   }
  ],
  "plataformas": [
