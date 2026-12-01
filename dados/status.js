@@ -1,6 +1,6 @@
 // Arquivo reescrito pela automação. Não editar à mão.
 window.STATUS_DADOS = {
- "atualizado_em": "2026-11-30T20:11:48-03:00",
+ "atualizado_em": "2026-11-30T23:49:47-03:00",
  "candidaturas": [
   {
    "titulo": "Engenheiro de Dados SR (Integração SAP)",
@@ -3623,6 +3623,22 @@ window.STATUS_DADOS = {
    "link": "https://www.linkedin.com/jobs/view/4495822352/",
    "automatica": true,
    "aplicada_em": "2026-11-30T17:11:18-03:00"
+  },
+  {
+   "titulo": "Engenheiro de Dados JR",
+   "empresa": "Grupo SysMap",
+   "local": "Brasil · Remoto",
+   "plataforma": "Gupy",
+   "candidatura": "30/11/2026",
+   "data_aprox": "2026-11-30",
+   "status": "Aguardando retorno",
+   "etapa": "Candidatura enviada pela automação (pedido pelo site)",
+   "etapa_atual": null,
+   "etapas_total": null,
+   "observacao": "",
+   "link": "https://gruposysmap.gupy.io/job/eyJqb2JJZCI6MTI5MTY0ODksInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+   "automatica": true,
+   "aplicada_em": "2026-11-30T23:49:47-03:00"
   }
  ],
  "plataformas": [

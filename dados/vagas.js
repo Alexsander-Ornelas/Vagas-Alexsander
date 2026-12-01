@@ -1547,15 +1547,15 @@ window.VAGAS_DADOS = {
     "fonte_url": "https://www.glassdoor.com.br/Sal%C3%A1rio/Sysmap-Engenheiro-De-Dados-Sal%C3%A1rios-E2751670_D_KO7,26.htm"
    },
    "descricao": "Você é apaixonado(a) por tecnologia e inovação? No Grupo SysMap – que reúne SysMapSolutions, TriggoLabs e triggo.ai – acreditamos que grandes resultados nascem de pessoas incríveis. Somos uma empresa brasileira de tecnologia que, desde 1999, ajuda organizações a superar desafios complexos e acelerar sua transformação digital. Nossa atuação abrange diversos segmentos, como Telecom, Varejo, Educação, Financeiro, Indústria/Cosméticos e Energia.\n\nResponsabilidades e atribuições\n- Projetar, desenvolver e manter pipelines de ingestão e processamento de dados;\n- Estruturar processos de ETL/ELT;\n- Integrar dados provenientes de múltiplas fontes internas e externas;\n- Garantir a qualidade, a integridade, a segurança e a governança dos dados;\n- Otimizar a performance de bases e fluxos de dados;\n- Documentar arquiteturas e processos;\n- Apoiar as áreas de BI, Analytics e Ciência de Dados;\n- Atuar na resolução de incidentes relacionados a dados;\n- Propor melhorias na arquitetura de dados.\n\nRequisitos e qualificações\n- Formação em TI ou Engenharia;\n- Experiência com bancos de dados relacionais e não relacionais;\n- Conhecimento em arquitetura de dados;\n- Programação para processamento de dados;\n- Visão analítica e sistêmica;\n- Organização e documentação técnica.",
-   "curriculo": "curriculos/gupy-12916489.pdf",
    "tipo": "engenheiro",
    "links": {
     "Gupy": "https://gruposysmap.gupy.io/job/eyJqb2JJZCI6MTI5MTY0ODksInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal"
    },
    "internacional": false,
    "candidatura": {
-    "status": "solicitada",
-    "data": "2026-11-30"
+    "status": "enviada",
+    "data": "2026-11-30",
+    "aplicada_em": "2026-11-30T23:49:47-03:00"
    }
   },
   {
