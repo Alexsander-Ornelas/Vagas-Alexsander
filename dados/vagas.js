@@ -26,7 +26,11 @@ window.VAGAS_DADOS = {
     "fonte_nome": "Estimativa de mercado por cargo e nível (JobRise 2026 / Jooble); a empresa não divulga faixa",
     "fonte_url": "https://jobrise.io/pt/blog/tabela-de-salarios-tech-brasil-2026/"
    },
-   "curriculo": "curriculos/infojobs-11892422.pdf"
+   "curriculo": "curriculos/infojobs-11892422.pdf",
+   "candidatura": {
+    "status": "solicitada",
+    "data": "2026-12-01"
+   }
   },
   {
    "id": "linkedin-4494546187",
@@ -82,7 +86,11 @@ window.VAGAS_DADOS = {
     "fonte_nome": "Glassdoor — Solo Network, Engenheiro de Dados (2 salários enviados; todos os níveis)",
     "fonte_url": "https://www.glassdoor.com.br/Sal%C3%A1rio/Solo-Network-Engenheiro-De-Dados-Sal%C3%A1rios-E2635666_D_KO13,32.htm"
    },
-   "curriculo": "curriculos/solides-960306.pdf"
+   "curriculo": "curriculos/solides-960306.pdf",
+   "candidatura": {
+    "status": "solicitada",
+    "data": "2026-12-01"
+   }
   },
   {
    "id": "gupy-12962992",
@@ -112,7 +120,11 @@ window.VAGAS_DADOS = {
     "fonte_nome": "Estimativa de mercado por cargo e nível (JobRise 2026 / Jooble); a empresa não divulga faixa",
     "fonte_url": "https://jobrise.io/pt/blog/tabela-de-salarios-tech-brasil-2026/"
    },
-   "curriculo": "curriculos/gupy-12962992.pdf"
+   "curriculo": "curriculos/gupy-12962992.pdf",
+   "candidatura": {
+    "status": "solicitada",
+    "data": "2026-12-01"
+   }
   },
   {
    "id": "indeed-c8984afebeca665d",
@@ -138,7 +150,11 @@ window.VAGAS_DADOS = {
     "fonte_nome": "Glassdoor: NTCONSULT, cargo Engenheiro de Dados (4 salários enviados; média R$ 7 mil, faixa R$ 5–9 mil)",
     "fonte_url": "https://www.glassdoor.com.br/Sal%C3%A1rio/NTCONSULT-Engenheiro-De-Dados-Sal%C3%A1rios-E1774395_D_KO10,29.htm"
    },
-   "curriculo": "curriculos/indeed-c8984afebeca665d.pdf"
+   "curriculo": "curriculos/indeed-c8984afebeca665d.pdf",
+   "candidatura": {
+    "status": "solicitada",
+    "data": "2026-12-01"
+   }
   },
   {
    "id": "linkedin-4496361254",
@@ -244,7 +260,11 @@ window.VAGAS_DADOS = {
     "fonte_nome": "Glassdoor — Frete.com, Engenheiro de Dados Pleno (24 salários enviados; média R$ 8 mil/mês)",
     "fonte_url": "https://www.glassdoor.com.br/Sal%C3%A1rio/Frete-com-Engenheiro-De-Dados-Sal%C3%A1rios-E7684425_D_KO10,29.htm"
    },
-   "curriculo": "curriculos/linkedin-4496223028.pdf"
+   "curriculo": "curriculos/linkedin-4496223028.pdf",
+   "candidatura": {
+    "status": "solicitada",
+    "data": "2026-12-01"
+   }
   },
   {
    "id": "linkedin-4496525137",
@@ -272,7 +292,11 @@ window.VAGAS_DADOS = {
     "fonte_nome": "Glassdoor — CI&T, Data Developer (272 salários enviados; todos os níveis)",
     "fonte_url": "https://www.glassdoor.com.br/Sal%C3%A1rio/CI-and-T-Data-Developer-Sal%C3%A1rios-E140265_D_KO9,23.htm"
    },
-   "curriculo": "curriculos/linkedin-4496525137.pdf"
+   "curriculo": "curriculos/linkedin-4496525137.pdf",
+   "candidatura": {
+    "status": "solicitada",
+    "data": "2026-12-01"
+   }
   },
   {
    "id": "indeed-f6f525710b368ca8",
@@ -430,7 +454,11 @@ window.VAGAS_DADOS = {
     "fonte_nome": "Estimativa de mercado por cargo e nível (JobRise 2026 / Jooble); a empresa não divulga faixa",
     "fonte_url": "https://jobrise.io/pt/blog/tabela-de-salarios-tech-brasil-2026/"
    },
-   "curriculo": "curriculos/linkedin-4494565402.pdf"
+   "curriculo": "curriculos/linkedin-4494565402.pdf",
+   "candidatura": {
+    "status": "solicitada",
+    "data": "2026-12-01"
+   }
   },
   {
    "id": "linkedin-4496502771",
@@ -1612,7 +1640,11 @@ window.VAGAS_DADOS = {
     "fonte_nome": "Glassdoor: Looqbox, cargo Analista de Dados (13 salários informados; faixa típica)",
     "fonte_url": "https://www.glassdoor.com.br/Sal%C3%A1rio/Looqbox-Analista-De-Dados-Sal%C3%A1rios-E2727872_D_KO8,25.htm"
    },
-   "curriculo": "curriculos/linkedin-4492824149.pdf"
+   "curriculo": "curriculos/linkedin-4492824149.pdf",
+   "candidatura": {
+    "status": "solicitada",
+    "data": "2026-12-01"
+   }
   },
   {
    "id": "linkedin-4491960167",
@@ -1638,7 +1670,11 @@ window.VAGAS_DADOS = {
     "fonte_nome": "Glassdoor: Cargill, cargo Data Engineer (20 salários informados; faixa típica)",
     "fonte_url": "https://www.glassdoor.com.br/Sal%C3%A1rio/Cargill-Data-Engineer-Sal%C3%A1rios-E2739_D_KO8,21.htm"
    },
-   "curriculo": "curriculos/linkedin-4491960167.pdf"
+   "curriculo": "curriculos/linkedin-4491960167.pdf",
+   "candidatura": {
+    "status": "solicitada",
+    "data": "2026-12-01"
+   }
   },
   {
    "id": "linkedin-4422836523",
@@ -2160,7 +2196,11 @@ window.VAGAS_DADOS = {
     "fonte_nome": "Glassdoor: Yandeh, cargo Analytics Engineer (1 salários informados; faixa típica)",
     "fonte_url": "https://www.glassdoor.com.br/Sal%C3%A1rio/Yandeh-Analytics-Engineer-Sal%C3%A1rios-E1845676_D_KO7,25.htm"
    },
-   "curriculo": "curriculos/indeed-e701fb10777eb76a.pdf"
+   "curriculo": "curriculos/indeed-e701fb10777eb76a.pdf",
+   "candidatura": {
+    "status": "solicitada",
+    "data": "2026-12-01"
+   }
   },
   {
    "id": "linkedin-4483695806",
