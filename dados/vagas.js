@@ -152,8 +152,9 @@ window.VAGAS_DADOS = {
    },
    "curriculo": "curriculos/indeed-c8984afebeca665d.pdf",
    "candidatura": {
-    "status": "solicitada",
-    "data": "2026-12-01"
+    "status": "erro",
+    "data": "2026-12-01",
+    "obs": "Indeed exige CPF e CEP"
    }
   },
   {
@@ -262,8 +263,9 @@ window.VAGAS_DADOS = {
    },
    "curriculo": "curriculos/linkedin-4496223028.pdf",
    "candidatura": {
-    "status": "solicitada",
-    "data": "2026-12-01"
+    "status": "erro",
+    "data": "2026-12-01",
+    "obs": "Formulário exige CPF (InHire e Indeed)"
    }
   },
   {
