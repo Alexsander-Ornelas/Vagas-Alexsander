@@ -203,11 +203,10 @@ window.VAGAS_DADOS = {
     "fonte_nome": "Glassdoor: NTCONSULT, cargo Engenheiro de Dados (4 salários enviados; média R$ 7 mil, faixa R$ 5–9 mil)",
     "fonte_url": "https://www.glassdoor.com.br/Sal%C3%A1rio/NTCONSULT-Engenheiro-De-Dados-Sal%C3%A1rios-E1774395_D_KO10,29.htm"
    },
-   "curriculo": "curriculos/indeed-c8984afebeca665d.pdf",
    "candidatura": {
-    "status": "erro",
+    "status": "enviada",
     "data": "2026-12-01",
-    "obs": "Formulário exige CPF: deixado aberto para você completar e enviar"
+    "aplicada_em": "2026-12-01T12:27:02-03:00"
    }
   },
   {

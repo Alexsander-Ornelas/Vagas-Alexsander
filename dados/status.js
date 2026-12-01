@@ -1,6 +1,6 @@
 // Arquivo reescrito pela automação. Não editar à mão.
 window.STATUS_DADOS = {
- "atualizado_em": "2026-12-01T12:20:39-03:00",
+ "atualizado_em": "2026-12-01T12:27:02-03:00",
  "candidaturas": [
   {
    "titulo": "Engenheiro de Dados SR (Integração SAP)",
@@ -3737,6 +3737,22 @@ window.STATUS_DADOS = {
    "link": "https://prophixlatam.gupy.io/job/eyJqb2JJZCI6MTI5NjI5OTIsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=",
    "automatica": true,
    "aplicada_em": "2026-12-01T12:20:39-03:00"
+  },
+  {
+   "titulo": "Engenharia de Dados Pleno — Data Platform (Databricks)",
+   "empresa": "NTconsult",
+   "local": "Brasil · Remoto",
+   "plataforma": "Indeed",
+   "candidatura": "01/12/2026",
+   "data_aprox": "2026-12-01",
+   "status": "Aguardando retorno",
+   "etapa": "Candidatura preparada pela automação e finalizada por você no Indeed (CPF e CEP)",
+   "etapa_atual": null,
+   "etapas_total": null,
+   "observacao": "",
+   "link": "https://br.indeed.com/viewjob?jk=c8984afebeca665d",
+   "automatica": true,
+   "aplicada_em": "2026-12-01T12:27:02-03:00"
   }
  ],
  "plataformas": [
