@@ -1,6 +1,6 @@
 // Arquivo reescrito pela automação. Não editar à mão.
 window.STATUS_DADOS = {
- "atualizado_em": "2026-12-01T16:14:25-03:00",
+ "atualizado_em": "2026-12-01T20:15:41-03:00",
  "candidaturas": [
   {
    "titulo": "Engenheiro de Dados SR (Integração SAP)",
@@ -3551,14 +3551,15 @@ window.STATUS_DADOS = {
    "plataforma": "InfoJobs",
    "candidatura": "29/11/2026",
    "data_aprox": "2026-11-29",
-   "status": "Aguardando retorno",
-   "etapa": "Candidatura enviada pela automação (pedido pelo site)",
+   "status": "Não avançou",
+   "etapa": "Candidatura recusada",
    "etapa_atual": null,
    "etapas_total": null,
-   "observacao": "enviada pelo InfoJobs (o link do LinkedIn leva ao mesmo sistema)",
+   "observacao": "E-mails do InfoJobs e da Pandapé (Vik Tech) em 01/12/2026",
    "link": "https://www.infojobs.com.br/vaga-de-analista-dados-planejamento-operacional-em-sao-paulo__12256439.aspx",
    "automatica": true,
-   "aplicada_em": "2026-11-29T17:37:40-03:00"
+   "aplicada_em": "2026-11-29T17:37:40-03:00",
+   "fonte_email": true
   },
   {
    "titulo": "Engenheiro de Gestão de Projetos e Desempenho BI",
@@ -3771,6 +3772,21 @@ window.STATUS_DADOS = {
    "link": "https://www.linkedin.com/jobs/view/4496223028/",
    "automatica": true,
    "aplicada_em": "2026-12-01T12:31:19-03:00"
+  },
+  {
+   "titulo": "Analista de Dados e BI",
+   "empresa": "Nerdin (empresa não informada)",
+   "local": "",
+   "plataforma": "Nerdin",
+   "candidatura": "",
+   "data_aprox": "2026-12-01",
+   "status": "Aguardando retorno",
+   "etapa": "Inscrição confirmada pela Nerdin em 01/12/2026",
+   "etapa_atual": null,
+   "etapas_total": null,
+   "observacao": "O e-mail pede para acessar o link e prosseguir com a candidatura no processo seletivo",
+   "link": "https://mail.google.com/mail/u/0/#search/Nerdin",
+   "fonte_email": true
   }
  ],
  "plataformas": [
@@ -3807,5 +3823,5 @@ window.STATUS_DADOS = {
    "conectada": true
   }
  ],
- "email_lido_em": "Gmail (ornelasalexsander@gmail.com), lido em 01/12/2026 às 16:14"
+ "email_lido_em": "Gmail (ornelasalexsander@gmail.com), lido em 01/12/2026 às 20:15"
 };

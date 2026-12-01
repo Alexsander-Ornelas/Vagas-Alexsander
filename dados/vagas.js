@@ -1,7 +1,33 @@
 // Arquivo reescrito pela automação a cada rodada. Não editar à mão.
 window.VAGAS_DADOS = {
- "atualizado_em": "2026-12-01T16:13:34-03:00",
+ "atualizado_em": "2026-12-01T20:15:27-03:00",
  "vagas": [
+  {
+   "id": "linkedin-4496674455",
+   "dia": "2026-12-01",
+   "titulo": "Pessoa Engenheira de Dados PL",
+   "empresa": "Zallpy Digital",
+   "contrato": "PJ",
+   "local": "Brasil",
+   "modalidade": "Remoto",
+   "plataformas": [
+    "LinkedIn"
+   ],
+   "link": "https://www.linkedin.com/jobs/view/4496674455/",
+   "links": {
+    "LinkedIn": "https://www.linkedin.com/jobs/view/4496674455/"
+   },
+   "descricao": "Aqui na Zallpy, tecnologia nasce de pessoas curiosas, colaborativas e com vontade de fazer bem feito.\nEstamos buscando uma pessoa para atuar em um time que pensa grande, trabalha com atenção aos detalhes, parceria no dia a dia e responsabilidade compartilhada.\nO Que Você Vai Fazer\nDesenvolver e evoluir capacidades analíticas nas plataformas digitais;\nConstruir e manter pipelines de dados e integração com sistemas corporativos;\nImplementar soluções que garantam a qualidade, a consistência e a rastreabilidade dos dados;\nAtuar na integração e disponibilização de dados entre diferentes sistemas e plataformas;\nContribuir para a evolução da arquitetura e dos processos de integração, buscando escalabilidade e reutilização das soluções.\nO Que Estamos Buscando\nExperiência com desenvolvimento de pipelines de dados;\nConhecimento em SQL e Python;\nExperiência com integração de sistemas corporativos;\nConhecimento em Event-Driven Architecture (EDA);\nVivência com containers, CI/CD e ferramentas de versionamento de código.\nSerá Um Diferencial Se Você\nPossui experiência com arquitetura de dados;\nTem vivência em projetos de Data Analytics;\nConhece boas práticas de modelagem, integração e governança de dados.\nOnde Você Vai Trabalhar\nEsta é uma posição para atuação 100% remota.\nModalidades de contratação: Cooperado; PJ.\nBenefícios: vale alimentação/refeição (Caju), plano de saúde Unimed e plano odontológico (exclusivos CLT).",
+   "tipo": "engenheiro",
+   "internacional": false,
+   "salario": {
+    "valor": "R$ 7.000 – R$ 18.000/mês",
+    "origem": "pesquisado",
+    "fonte_nome": "Glassdoor — Zallpy Digital, Engenheiro de Dados (27 salários enviados; média R$ 13 mil/mês)",
+    "fonte_url": "https://www.glassdoor.com.br/Sal%C3%A1rio/Zallpy-Digital-Engenheiro-De-Dados-Sal%C3%A1rios-E2417142_D_KO15,34.htm"
+   },
+   "curriculo": "curriculos/linkedin-4496674455.pdf"
+  },
   {
    "id": "linkedin-4496787612",
    "dia": "2026-12-01",
