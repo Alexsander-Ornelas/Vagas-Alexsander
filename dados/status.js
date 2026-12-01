@@ -1,6 +1,6 @@
 // Arquivo reescrito pela automação. Não editar à mão.
 window.STATUS_DADOS = {
- "atualizado_em": "2026-12-01T12:31:19-03:00",
+ "atualizado_em": "2026-12-01T16:14:25-03:00",
  "candidaturas": [
   {
    "titulo": "Engenheiro de Dados SR (Integração SAP)",
@@ -3681,14 +3681,15 @@ window.STATUS_DADOS = {
    "plataforma": "LinkedIn",
    "candidatura": "01/12/2026",
    "data_aprox": "2026-12-01",
-   "status": "Aguardando retorno",
-   "etapa": "Candidatura enviada pela automação (pedido pelo site)",
+   "status": "Em andamento",
+   "etapa": "Gravar resposta de até 60 s (desafio de programação de que se orgulha) no link do e-mail da Looqbox — prazo 03/12/2026",
    "etapa_atual": null,
    "etapas_total": null,
-   "observacao": "",
+   "observacao": "E-mail da Looqbox (Breezy) em 01/12/2026: avançou para a próxima etapa",
    "link": "https://www.linkedin.com/jobs/view/4492824149/",
    "automatica": true,
-   "aplicada_em": "2026-12-01T12:20:39-03:00"
+   "aplicada_em": "2026-12-01T12:20:39-03:00",
+   "fonte_email": true
   },
   {
    "titulo": "Analytics Engineer Pleno",
@@ -3713,14 +3714,15 @@ window.STATUS_DADOS = {
    "plataforma": "LinkedIn",
    "candidatura": "01/12/2026",
    "data_aprox": "2026-12-01",
-   "status": "Aguardando retorno",
-   "etapa": "Candidatura enviada pela automação (pedido pelo site)",
+   "status": "Em andamento",
+   "etapa": "Entrevista com IA na plataforma DigAÍ — acesso enviado por e-mail em 01/12/2026",
    "etapa_atual": null,
    "etapas_total": null,
-   "observacao": "Enviada no LinkedIn; Indeed não enviado (mesmo processo da CI&T e pedia salário atual)",
+   "observacao": "E-mails da CI&T e da DigAÍ em 01/12/2026",
    "link": "https://www.linkedin.com/jobs/view/4496525137/",
    "automatica": true,
-   "aplicada_em": "2026-12-01T12:20:39-03:00"
+   "aplicada_em": "2026-12-01T12:20:39-03:00",
+   "fonte_email": true
   },
   {
    "titulo": "Engenheiro(a) de Integração de Dados Pl. - Brasil",
@@ -3805,5 +3807,5 @@ window.STATUS_DADOS = {
    "conectada": true
   }
  ],
- "email_lido_em": "Gmail (ornelasalexsander@gmail.com), lido em 01/12/2026 às 12:13"
+ "email_lido_em": "Gmail (ornelasalexsander@gmail.com), lido em 01/12/2026 às 16:14"
 };

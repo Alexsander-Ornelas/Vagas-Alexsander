@@ -1,7 +1,85 @@
 // Arquivo reescrito pela automação a cada rodada. Não editar à mão.
 window.VAGAS_DADOS = {
- "atualizado_em": "2026-12-01T12:14:08-03:00",
+ "atualizado_em": "2026-12-01T16:13:34-03:00",
  "vagas": [
+  {
+   "id": "linkedin-4496787612",
+   "dia": "2026-12-01",
+   "titulo": "Azure Data Engineer",
+   "empresa": "Tata Consultancy Services",
+   "contrato": "Não informado",
+   "local": "Brasil",
+   "modalidade": "Remoto",
+   "plataformas": [
+    "LinkedIn"
+   ],
+   "link": "https://www.linkedin.com/jobs/view/4496787612/",
+   "links": {
+    "LinkedIn": "https://www.linkedin.com/jobs/view/4496787612/"
+   },
+   "descricao": "We are looking for Azure Data Engineer, Remote in Brazil.\nRequirements: Azure Databricks, Azure Data Factory, Azure Synapse, Azure Data Lake Storage; Spark, PySpark, SQL; data warehousing, data lakes, data pipelines; data quality frameworks (SODA, Great Expectations); Agile (Scrum, SAFe), Jira, Confluence; Python, SQL; Advanced English (MUST).\nResponsibilities: ensure data security, governance and compliance (IAM, encryption, VPC, logging); design and implement monitoring, alerting and observability for data platforms and pipelines; integrate monitoring tools such as Datadog, Prometheus, Grafana, CloudWatch; create dashboards, alerts and SLIs/SLOs; collaborate with data engineers, analysts and platform teams; automate deployments via CI/CD.\nTCS Benefits – Brazil: health and dental insurance, life insurance, transportation and meal vouchers, childcare assistance, Gympass, certification reimbursement.",
+   "tipo": "engenheiro",
+   "internacional": true,
+   "salario": {
+    "valor": "R$ 10.000 – R$ 13.300/mês",
+    "origem": "pesquisado",
+    "fonte_nome": "Vaga de Azure Data Engineer da TCS no Brasil com faixa de R$ 120–160 mil/ano (JobLeads); mesma faixa das outras vagas de dados da TCS no site",
+    "fonte_url": "https://www.jobleads.com/br/job/azure-data-engineer--olinda--e40522c384852353a030e0539266a5a4a"
+   },
+   "curriculo": "curriculos/linkedin-4496787612.pdf"
+  },
+  {
+   "id": "linkedin-4494881107",
+   "dia": "2026-12-01",
+   "titulo": "Junior Data Engineer",
+   "empresa": "Sigma Software",
+   "contrato": "Não informado",
+   "local": "Brasil",
+   "modalidade": "Remoto",
+   "plataformas": [
+    "LinkedIn"
+   ],
+   "link": "https://www.linkedin.com/jobs/view/4494881107/",
+   "links": {
+    "LinkedIn": "https://www.linkedin.com/jobs/view/4494881107/"
+   },
+   "descricao": "Junior Data Engineer to join a collaborative full-time remote team focused on analytics, reporting, and scalable data solutions, with Python, SQL, Databricks, Snowflake and Apache Spark. The customer is an enterprise organization investing in modern cloud-based data platforms (AWS) for analytics and business intelligence; the project modernizes legacy systems.\nKey Technologies: Python, SQL, Databricks, Apache Spark, Snowflake, AWS, ETL/ELT, Git.\nJob Description: develop and maintain data pipelines and data transformation processes under the guidance of senior team members; build and optimize SQL queries for reporting and analytics; assist in developing ETL/ELT workflows with Databricks, Snowflake and Python; monitor data pipelines and investigate data quality issues; perform data validation, testing and troubleshooting; contribute to data models and datasets; collaborate with Data Engineers and Analysts. Vaga em inglês.",
+   "tipo": "engenheiro",
+   "internacional": true,
+   "salario": {
+    "valor": "US$ 2.500 – US$ 4.500/mês (vaga internacional, faixa não divulgada)",
+    "origem": "pesquisado",
+    "fonte_nome": "Referência: vaga remota de Data Engineer da Sezzle no Brasil divulga US$ 2.800–4.500/mês",
+    "fonte_url": "https://www.linkedin.com/jobs/view/4487945636/"
+   },
+   "curriculo": "curriculos/linkedin-4494881107.pdf"
+  },
+  {
+   "id": "linkedin-4494870478",
+   "dia": "2026-12-01",
+   "titulo": "Clinical Data Engineer (Open to Mexico, Colombia, Brazil, Costa Rica)",
+   "empresa": "Praxis",
+   "contrato": "PJ",
+   "local": "Brasil",
+   "modalidade": "Remoto",
+   "plataformas": [
+    "LinkedIn"
+   ],
+   "link": "https://www.linkedin.com/jobs/view/4494870478/",
+   "links": {
+    "LinkedIn": "https://www.linkedin.com/jobs/view/4494870478/"
+   },
+   "descricao": "This position is open to Mexico, Colombia, Brazil, Costa Rica - 100% remote.\nHands-on Clinical Data Engineer to design, build, maintain, and improve data pipelines that support clinical data operations, with AWS, Python and SQL.\nWhat We're Looking For: 5+ years of experience in Data Engineering, ETL development, or Data Pipeline Engineering; strong hands-on experience with AWS and cloud-based data solutions; advanced Python; strong SQL (querying, transformation, optimization); end-to-end ETL/ELT pipelines; data integration, data modeling and data quality processes; strong communication; advanced English is a must; availability to work as a contractor.\nNice to Have: clinical, pharmaceutical or healthcare data; CDISC, CDASH, SDTM; GxP and data integrity (ALCOA+); Snowflake, Databricks or Spark; Azure, Power BI, Tableau, GitHub or CI/CD.",
+   "tipo": "engenheiro",
+   "internacional": true,
+   "salario": {
+    "valor": "US$ 2.500 – US$ 4.500/mês (vaga internacional, faixa não divulgada)",
+    "origem": "pesquisado",
+    "fonte_nome": "Referência: vaga remota de Data Engineer da Sezzle no Brasil divulga US$ 2.800–4.500/mês",
+    "fonte_url": "https://www.linkedin.com/jobs/view/4487945636/"
+   },
+   "curriculo": "curriculos/linkedin-4494870478.pdf"
+  },
   {
    "id": "linkedin-4491833833",
    "dia": "2026-12-01",
@@ -27,6 +105,136 @@ window.VAGAS_DADOS = {
     "fonte_url": "https://www.glassdoor.com.br/Sal%C3%A1rio/Blip-Analista-De-Dados-Sal%C3%A1rios-E754538_D_KO5,22.htm"
    },
    "curriculo": "curriculos/linkedin-4491833833.pdf"
+  },
+  {
+   "id": "linkedin-4497013529",
+   "dia": "2026-12-01",
+   "titulo": "Data Analyst (Python) - Remote Work | REF#311473",
+   "empresa": "BairesDev",
+   "contrato": "Não informado",
+   "local": "Brasil",
+   "modalidade": "Remoto",
+   "plataformas": [
+    "LinkedIn"
+   ],
+   "link": "https://www.linkedin.com/jobs/view/4497013529/",
+   "links": {
+    "LinkedIn": "https://www.linkedin.com/jobs/view/4497013529/"
+   },
+   "descricao": "At BairesDev, we've been leading the way in technology projects for over 15 years. 100% remote work (from anywhere). Excellent compensation in USD or your local currency if preferred.\nData Analyst (Python) at BairesDev: analyze datasets and build reports to support business decisions, working with queries and dashboards.\nWhat You'll Do: collect, clean, and transform raw data from various sources; perform statistical analysis to identify trends; develop and maintain interactive dashboards and reports using BI tools; write and optimize SQL queries; collaborate with cross-functional teams; communicate findings as actionable insights.\nWhat We Are Looking For: 4+ years of experience in Data Analysis, Business Intelligence, or a related field; proven expertise using Python for data manipulation, cleaning and statistical analysis; strong SQL; hands-on experience building dashboards with BI tools; advanced proficiency in English.",
+   "tipo": "analista",
+   "internacional": true,
+   "salario": {
+    "valor": "R$ 8.000 – R$ 10.000/mês",
+    "origem": "pesquisado",
+    "fonte_nome": "Glassdoor: BairesDev, cargo Data Analyst (21 salários enviados; média R$ 9 mil, faixa R$ 8–10 mil)",
+    "fonte_url": "https://www.glassdoor.com.br/Sal%C3%A1rio/BairesDev-Data-Analyst-Sal%C3%A1rios-E864485_D_KO10,22.htm"
+   },
+   "curriculo": "curriculos/linkedin-4497013529.pdf"
+  },
+  {
+   "id": "linkedin-4496627394",
+   "dia": "2026-12-01",
+   "titulo": "Data Analyst - Remote Work",
+   "empresa": "BairesDev",
+   "contrato": "Não informado",
+   "local": "Brasil",
+   "modalidade": "Remoto",
+   "plataformas": [
+    "LinkedIn"
+   ],
+   "link": "https://www.linkedin.com/jobs/view/4496627394/",
+   "links": {
+    "LinkedIn": "https://www.linkedin.com/jobs/view/4496627394/"
+   },
+   "descricao": "At BairesDev, we've been leading the way in technology projects for over 15 years. 100% remote work (from anywhere). Excellent compensation in USD or your local currency if preferred.\nData Analyst at BairesDev: use data to help the business meet its objectives, developing BI dashboards, generating hypotheses and validating them with data, within the Analytics team that manages Data Warehouse pipelines.\nWhat You'll Do: interpret data and analyze results using statistical techniques, providing reports and dashboards; identify trends in complex datasets; build data products with managers; propose process improvements.\nWhat we are looking for: 5+ years of experience in analytics, BI, statistics, or a related field; strong SQL; extensive experience with data visualization and storytelling; advanced English. Nice to have: sales and HR analytics; Python or R; Databricks.",
+   "tipo": "analista",
+   "internacional": true,
+   "salario": {
+    "valor": "R$ 8.000 – R$ 10.000/mês",
+    "origem": "pesquisado",
+    "fonte_nome": "Glassdoor: BairesDev, cargo Data Analyst (21 salários enviados; média R$ 9 mil, faixa R$ 8–10 mil)",
+    "fonte_url": "https://www.glassdoor.com.br/Sal%C3%A1rio/BairesDev-Data-Analyst-Sal%C3%A1rios-E864485_D_KO10,22.htm"
+   },
+   "curriculo": "curriculos/linkedin-4496627394.pdf"
+  },
+  {
+   "id": "linkedin-4496613922",
+   "dia": "2026-12-01",
+   "titulo": "Data Analyst (Azure Data Platform & Power BI) - Remote Work",
+   "empresa": "BairesDev",
+   "contrato": "Não informado",
+   "local": "Brasil",
+   "modalidade": "Remoto",
+   "plataformas": [
+    "LinkedIn"
+   ],
+   "link": "https://www.linkedin.com/jobs/view/4496613922/",
+   "links": {
+    "LinkedIn": "https://www.linkedin.com/jobs/view/4496613922/"
+   },
+   "descricao": "At BairesDev, we've been leading the way in technology projects for over 15 years. 100% remote work (from anywhere). Excellent compensation in USD or your local currency if preferred.\nData Analyst (Azure Data Platform & Power BI) at BairesDev: bridge cloud data services and business reporting, delivering dashboards and analyses that decision makers use every day.\nWhat You'll Do: query and prepare data from cloud-based analytics services; design interactive reports with KPIs; develop reusable data models for self-service analytics; gather reporting requirements; test report accuracy and monitor data refresh reliability; guide business users.\nWhat we are looking for: 4+ years of experience in data analysis; proven expertise with the Azure Data Platform; hands-on experience building reports and semantic models with Power BI; solid knowledge of SQL, DAX and data visualization best practices; advanced English.",
+   "tipo": "analista",
+   "internacional": true,
+   "salario": {
+    "valor": "R$ 8.000 – R$ 10.000/mês",
+    "origem": "pesquisado",
+    "fonte_nome": "Glassdoor: BairesDev, cargo Data Analyst (21 salários enviados; média R$ 9 mil, faixa R$ 8–10 mil)",
+    "fonte_url": "https://www.glassdoor.com.br/Sal%C3%A1rio/BairesDev-Data-Analyst-Sal%C3%A1rios-E864485_D_KO10,22.htm"
+   },
+   "curriculo": "curriculos/linkedin-4496613922.pdf"
+  },
+  {
+   "id": "linkedin-4497027750",
+   "dia": "2026-12-01",
+   "titulo": "Data Engineer (Azure Data Factory & SSIS) - Remote Work | REF#311817",
+   "empresa": "BairesDev",
+   "contrato": "Não informado",
+   "local": "Brasil",
+   "modalidade": "Remoto",
+   "plataformas": [
+    "LinkedIn"
+   ],
+   "link": "https://www.linkedin.com/jobs/view/4497027750/",
+   "links": {
+    "LinkedIn": "https://www.linkedin.com/jobs/view/4497027750/"
+   },
+   "descricao": "At BairesDev, we've been leading the way in technology projects for over 15 years. 100% remote work (from anywhere). Excellent compensation in USD or your local currency if preferred.\nData Engineer (Azure Data Factory & SSIS) at BairesDev: lead the shift of legacy integration workflows to the cloud, preserving business logic while improving scalability.\nWhat You'll Do: modernize existing integration packages into cloud-native data pipelines; analyze legacy workflows; rebuild transformations for performance; test migrated processes against source outputs; schedule and monitor production loads; guide teammates.\nWhat We Are Looking For: 4+ years of experience in data engineering; proven expertise designing cloud pipelines with Azure Data Factory; hands-on experience with ETL packages in SSIS; solid knowledge of SQL Server, T-SQL and data warehousing; advanced English.",
+   "tipo": "engenheiro",
+   "internacional": true,
+   "salario": {
+    "valor": "R$ 15.000 – R$ 21.000/mês",
+    "origem": "pesquisado",
+    "fonte_nome": "Glassdoor: BairesDev, cargo Data Engineer (34 salários informados; faixa típica)",
+    "fonte_url": "https://www.glassdoor.com.br/Sal%C3%A1rio/BairesDev-Data-Engineer-Sal%C3%A1rios-E864485_D_KO10,23.htm"
+   },
+   "curriculo": "curriculos/linkedin-4497027750.pdf"
+  },
+  {
+   "id": "linkedin-4489669496",
+   "dia": "2026-12-01",
+   "titulo": "Analytics Engineer (Python & Superset) - Remote Work | REF#309442",
+   "empresa": "BairesDev",
+   "contrato": "Não informado",
+   "local": "Brasil",
+   "modalidade": "Remoto",
+   "plataformas": [
+    "LinkedIn"
+   ],
+   "link": "https://www.linkedin.com/jobs/view/4489669496/",
+   "links": {
+    "LinkedIn": "https://www.linkedin.com/jobs/view/4489669496/"
+   },
+   "descricao": "At BairesDev, we've been leading the way in technology projects for over 15 years. 100% remote work (from anywhere). Excellent compensation in USD or your local currency if preferred.\nAnalytics Engineer (Python & Superset) at BairesDev: build open, flexible analytics workflows that turn data into shareable insights.\nWhat You'll Do: develop data preparation workflows; automate recurring transformations and quality checks through tested code; design and publish dashboards; define shared metrics; troubleshoot data issues; document datasets and dashboards.\nWhat We Are Looking For: 4+ years of experience in analytics engineering or data analytics; proven expertise building data workflows and automation in Python; hands-on experience with Apache Superset; strong SQL and data modeling; advanced English.",
+   "tipo": "engenheiro",
+   "internacional": true,
+   "salario": {
+    "valor": "R$ 15.000 – R$ 21.000/mês",
+    "origem": "pesquisado",
+    "fonte_nome": "Glassdoor: BairesDev, cargo equivalente Data Engineer (34 salários; não há dado de Analytics Engineer)",
+    "fonte_url": "https://www.glassdoor.com.br/Sal%C3%A1rio/BairesDev-Data-Engineer-Sal%C3%A1rios-E864485_D_KO10,23.htm"
+   },
+   "curriculo": "curriculos/linkedin-4489669496.pdf"
   },
   {
    "id": "catho-39501677",
@@ -2309,58 +2517,6 @@ window.VAGAS_DADOS = {
     "fonte_url": "https://www.linkedin.com/jobs/view/4487945636/"
    },
    "curriculo": "curriculos/linkedin-4491865299.pdf"
-  },
-  {
-   "id": "linkedin-4492088984",
-   "dia": "2026-11-19",
-   "titulo": "Intermediate Data Engineer",
-   "empresa": "BEES Brasil",
-   "contrato": "Não informado",
-   "local": "Brasil",
-   "modalidade": "Remoto",
-   "plataformas": [
-    "LinkedIn"
-   ],
-   "link": "https://www.linkedin.com/jobs/view/4492088984/",
-   "descricao": "Engenharia de dados na BEES (plataforma B2B da AB InBev). Veja os requisitos no link.\n\nDescrição completa no link da vaga (LinkedIn).",
-   "tipo": "engenheiro",
-   "links": {
-    "LinkedIn": "https://www.linkedin.com/jobs/view/4492088984/"
-   },
-   "internacional": true,
-   "salario": {
-    "valor": "US$ 2.500 – US$ 4.500/mês (vaga internacional, faixa não divulgada)",
-    "origem": "pesquisado",
-    "fonte_nome": "Referência: vaga remota de Data Engineer da Sezzle no Brasil divulga US$ 2.800–4.500/mês",
-    "fonte_url": "https://www.linkedin.com/jobs/view/4487945636/"
-   },
-   "curriculo": "curriculos/linkedin-4492088984.pdf"
-  },
-  {
-   "id": "linkedin-4492209150",
-   "dia": "2026-11-19",
-   "titulo": "Intermediate Data Ops Analyst",
-   "empresa": "BEES Brasil",
-   "contrato": "Não informado",
-   "local": "Brasil",
-   "modalidade": "Remoto",
-   "plataformas": [
-    "LinkedIn"
-   ],
-   "link": "https://www.linkedin.com/jobs/view/4492209150/",
-   "descricao": "Operação de dados: análise de causa raiz, monitoramento de alertas de jobs e consistência de dados, gestão de riscos operacionais e comunicação com stakeholders.\n\nDescrição completa no link da vaga (LinkedIn).",
-   "tipo": "analista",
-   "links": {
-    "LinkedIn": "https://www.linkedin.com/jobs/view/4492209150/"
-   },
-   "internacional": true,
-   "salario": {
-    "valor": "US$ 2.500 – US$ 4.500/mês (vaga internacional, faixa não divulgada)",
-    "origem": "pesquisado",
-    "fonte_nome": "Referência: vaga remota de Data Engineer da Sezzle no Brasil divulga US$ 2.800–4.500/mês",
-    "fonte_url": "https://www.linkedin.com/jobs/view/4487945636/"
-   },
-   "curriculo": "curriculos/linkedin-4492209150.pdf"
   },
   {
    "id": "linkedin-4491846208",
