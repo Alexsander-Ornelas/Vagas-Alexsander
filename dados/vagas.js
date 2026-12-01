@@ -456,8 +456,9 @@ window.VAGAS_DADOS = {
    },
    "curriculo": "curriculos/linkedin-4494565402.pdf",
    "candidatura": {
-    "status": "solicitada",
-    "data": "2026-12-01"
+    "status": "erro",
+    "data": "2026-12-01",
+    "obs": "Vaga encerrada no LinkedIn (não aceita candidaturas)"
    }
   },
   {
@@ -1672,8 +1673,9 @@ window.VAGAS_DADOS = {
    },
    "curriculo": "curriculos/linkedin-4491960167.pdf",
    "candidatura": {
-    "status": "solicitada",
-    "data": "2026-12-01"
+    "status": "erro",
+    "data": "2026-12-01",
+    "obs": "Vaga encerrada no LinkedIn (não aceita candidaturas)"
    }
   },
   {
