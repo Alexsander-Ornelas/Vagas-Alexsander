@@ -78,10 +78,10 @@ window.VAGAS_DADOS = {
     "fonte_nome": "Estimativa de mercado por cargo e nível (JobRise 2026 / Jooble); a empresa não divulga faixa",
     "fonte_url": "https://jobrise.io/pt/blog/tabela-de-salarios-tech-brasil-2026/"
    },
-   "curriculo": "curriculos/infojobs-11892422.pdf",
    "candidatura": {
-    "status": "solicitada",
-    "data": "2026-12-01"
+    "status": "enviada",
+    "data": "2026-12-01",
+    "aplicada_em": "2026-12-01T12:20:39-03:00"
    }
   },
   {
@@ -138,10 +138,10 @@ window.VAGAS_DADOS = {
     "fonte_nome": "Glassdoor — Solo Network, Engenheiro de Dados (2 salários enviados; todos os níveis)",
     "fonte_url": "https://www.glassdoor.com.br/Sal%C3%A1rio/Solo-Network-Engenheiro-De-Dados-Sal%C3%A1rios-E2635666_D_KO13,32.htm"
    },
-   "curriculo": "curriculos/solides-960306.pdf",
    "candidatura": {
-    "status": "solicitada",
-    "data": "2026-12-01"
+    "status": "enviada",
+    "data": "2026-12-01",
+    "aplicada_em": "2026-12-01T12:20:39-03:00"
    }
   },
   {
@@ -172,10 +172,11 @@ window.VAGAS_DADOS = {
     "fonte_nome": "Estimativa de mercado por cargo e nível (JobRise 2026 / Jooble); a empresa não divulga faixa",
     "fonte_url": "https://jobrise.io/pt/blog/tabela-de-salarios-tech-brasil-2026/"
    },
-   "curriculo": "curriculos/gupy-12962992.pdf",
    "candidatura": {
-    "status": "solicitada",
-    "data": "2026-12-01"
+    "status": "enviada",
+    "data": "2026-12-01",
+    "obs": "Gupy reprovou na hora: pergunta eliminatória de inglês avançado",
+    "aplicada_em": "2026-12-01T12:20:39-03:00"
    }
   },
   {
@@ -206,7 +207,7 @@ window.VAGAS_DADOS = {
    "candidatura": {
     "status": "erro",
     "data": "2026-12-01",
-    "obs": "Indeed exige CPF e CEP"
+    "obs": "Formulário exige CPF: deixado aberto para você completar e enviar"
    }
   },
   {
@@ -317,7 +318,7 @@ window.VAGAS_DADOS = {
    "candidatura": {
     "status": "erro",
     "data": "2026-12-01",
-    "obs": "Formulário exige CPF (InHire e Indeed)"
+    "obs": "Formulário exige CPF: deixado aberto para você completar e enviar"
    }
   },
   {
@@ -346,10 +347,11 @@ window.VAGAS_DADOS = {
     "fonte_nome": "Glassdoor — CI&T, Data Developer (272 salários enviados; todos os níveis)",
     "fonte_url": "https://www.glassdoor.com.br/Sal%C3%A1rio/CI-and-T-Data-Developer-Sal%C3%A1rios-E140265_D_KO9,23.htm"
    },
-   "curriculo": "curriculos/linkedin-4496525137.pdf",
    "candidatura": {
-    "status": "solicitada",
-    "data": "2026-12-01"
+    "status": "enviada",
+    "data": "2026-12-01",
+    "obs": "Enviada no LinkedIn; Indeed não enviado (mesmo processo da CI&T e pedia salário atual)",
+    "aplicada_em": "2026-12-01T12:20:39-03:00"
    }
   },
   {
@@ -1695,10 +1697,10 @@ window.VAGAS_DADOS = {
     "fonte_nome": "Glassdoor: Looqbox, cargo Analista de Dados (13 salários informados; faixa típica)",
     "fonte_url": "https://www.glassdoor.com.br/Sal%C3%A1rio/Looqbox-Analista-De-Dados-Sal%C3%A1rios-E2727872_D_KO8,25.htm"
    },
-   "curriculo": "curriculos/linkedin-4492824149.pdf",
    "candidatura": {
-    "status": "solicitada",
-    "data": "2026-12-01"
+    "status": "enviada",
+    "data": "2026-12-01",
+    "aplicada_em": "2026-12-01T12:20:39-03:00"
    }
   },
   {
@@ -2252,10 +2254,10 @@ window.VAGAS_DADOS = {
     "fonte_nome": "Glassdoor: Yandeh, cargo Analytics Engineer (1 salários informados; faixa típica)",
     "fonte_url": "https://www.glassdoor.com.br/Sal%C3%A1rio/Yandeh-Analytics-Engineer-Sal%C3%A1rios-E1845676_D_KO7,25.htm"
    },
-   "curriculo": "curriculos/indeed-e701fb10777eb76a.pdf",
    "candidatura": {
-    "status": "solicitada",
-    "data": "2026-12-01"
+    "status": "enviada",
+    "data": "2026-12-01",
+    "aplicada_em": "2026-12-01T12:20:39-03:00"
    }
   },
   {
