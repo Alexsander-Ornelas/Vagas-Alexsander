@@ -1,7 +1,59 @@
 // Arquivo reescrito pela automação a cada rodada. Não editar à mão.
 window.VAGAS_DADOS = {
- "atualizado_em": "2026-12-01T08:13:19-03:00",
+ "atualizado_em": "2026-12-01T12:14:08-03:00",
  "vagas": [
+  {
+   "id": "linkedin-4491833833",
+   "dia": "2026-12-01",
+   "titulo": "Mid Level Data Analyst",
+   "empresa": "Blip",
+   "contrato": "Não informado",
+   "local": "Brasil",
+   "modalidade": "Remoto",
+   "plataformas": [
+    "LinkedIn"
+   ],
+   "link": "https://www.linkedin.com/jobs/view/4491833833/",
+   "links": {
+    "LinkedIn": "https://www.linkedin.com/jobs/view/4491833833/"
+   },
+   "descricao": "Sobre a Blip\nA Blip é a maior empresa de inteligência conversacional e mensageria do Brasil, com hubs de inovação e operação no Brasil, México e Espanha, impulsionando a operação de mais de 4.000 clientes em escala global. Com foco em soluções escaláveis, nós integramos dados, IA e contexto de ponta a ponta para orquestrar jornadas conversacionais completas.\nSobre o time\nO Data Analyst Pleno integra o time de Professional Services, atuando diretamente na ponte entre as necessidades complexas dos nossos clientes e as soluções de dados que impulsionam conversas inteligentes.\nResponsabilidades\nAnalisar grandes volumes de dados conversacionais para identificar padrões que otimizem a jornada do usuário final.\nConstruir dashboards e relatórios dinâmicos que traduzam métricas complexas em direcionamentos claros de negócio.\nEstruturar consultas avançadas em bancos de dados relacionais e não relacionais para garantir a extração ágil.\nDesenvolver modelos diagnósticos para antecipar cenários e melhorar o desempenho das soluções entregues aos clientes.\nColaborar com stakeholders técnicos e de negócio para alinhar requisitos analíticos aos objetivos dos projetos.\nQualificações\nExperiência prática operando em análise de dados aplicados a negócios digitais e produtos de tecnologia.\nDomínio na construção de queries avançadas em SQL e manipulação de bancos de dados relacionais e não relacionais.\nFluência na criação de visualizações de dados e dashboards interativos utilizando ferramentas de BI modernas.\nCapacidade de traduzir necessidades de stakeholders em requisitos analíticos claros e métricas de acompanhamento precisas.\nExperiência com linguagens de programação orientadas a dados para automação e manipulação de bases complexas.\nFluência no uso de inteligência artificial generativa e assistentes de código para otimização de rotinas e produtividade.",
+   "tipo": "analista",
+   "internacional": false,
+   "salario": {
+    "valor": "R$ 6.000 – R$ 7.000/mês",
+    "origem": "pesquisado",
+    "fonte_nome": "Glassdoor: Blip, Analista de Dados (45 salários enviados), média R$ 6 mil – R$ 7 mil/mês",
+    "fonte_url": "https://www.glassdoor.com.br/Sal%C3%A1rio/Blip-Analista-De-Dados-Sal%C3%A1rios-E754538_D_KO5,22.htm"
+   },
+   "curriculo": "curriculos/linkedin-4491833833.pdf"
+  },
+  {
+   "id": "catho-39501677",
+   "dia": "2026-12-01",
+   "titulo": "Analista de Dados - CRM e Power BI",
+   "empresa": "ASSET Consultoria de Recursos Humanos",
+   "contrato": "PJ",
+   "local": "Brasília, DF",
+   "modalidade": "Presencial",
+   "plataformas": [
+    "Catho"
+   ],
+   "link": "https://www.catho.com.br/vagas/analista-de-dados-crm-e-power-bi/39501677/",
+   "links": {
+    "Catho": "https://www.catho.com.br/vagas/analista-de-dados-crm-e-power-bi/39501677/"
+   },
+   "descricao": "Empresa da área de Engenharia Civil, consolidada no mercado, contrata ANALISTA DE DADOS, com foco em CRM e Power BI e capacidade já desenvolvida de análise crítica e interpretação de dados.\nSalário e benefícios: R$ 5.000,00\nModalidade: PJ\nHorário de trabalho: 8h às 18h, com 1h30 de almoço\nLocal que irá trabalhar: SIA - Brasília/DF (presencial)\nAtividades a serem desenvolvidas:\nAcompanhamento, treinamento, supervisão e apoio aos funcionários e prestadores de serviço da empresa relacionados com o Setor;\nDesenvolver dashboards e acompanhar KPIs;\nConfigurar e parametrizar funcionalidades dos módulos de CRM e Vendas do sistema informatizado da empresa, garantindo que todas as suas funções estejam operantes para a utilização da equipe;\nDesenvolver e implementar estratégias para análise e interpretação de dados para fornecer insights acionáveis que auxiliem no desenvolvimento de ações institucionais e comerciais;\nAnalisar dados de leads e clientes para identificar padrões, tendências e oportunidades de melhoria, fornecendo relatórios personalizados para cada necessidade;\nColaborar com equipes de Marketing e Comercial, visando o alcance de metas e identificação de melhorias de processo;\nSer o principal incentivador do uso do CRM, por meio de rotinas, treinamento e acompanhamento;\nConduzir programas de treinamento para diretores, gerentes e corretores, visando aprimorar a experiência do cliente e aumentar a taxa de conversão nas vendas de imóveis de alto padrão, tanto novos quanto na planta.\nOutros Requisitos:\nAtuação direta com times de SDR, domínio de funil de vendas, CRM e Power BI.\nQue tenha senso de educação corporativa, entendimento de nível hierárquico e cumpra regras.\nBoa comunicação interpessoal, senso colaborativo\nDiferenciais: Experiência no ramo da construção civil será um diferencial.",
+   "tipo": "analista",
+   "internacional": false,
+   "salario": {
+    "valor": "R$ 5.000,00/mês (PJ)",
+    "origem": "divulgado",
+    "fonte_nome": "Descrição da vaga",
+    "fonte_url": ""
+   },
+   "curriculo": "curriculos/catho-39501677.pdf"
+  },
   {
    "id": "infojobs-11892422",
    "dia": "2026-11-30",
