@@ -1,6 +1,6 @@
 // Arquivo reescrito pela automação. Não editar à mão.
 window.STATUS_DADOS = {
- "atualizado_em": "2026-12-01T04:13:31-03:00",
+ "atualizado_em": "2026-12-01T08:13:19-03:00",
  "candidaturas": [
   {
    "titulo": "Engenheiro de Dados SR (Integração SAP)",
@@ -3675,5 +3675,5 @@ window.STATUS_DADOS = {
    "conectada": true
   }
  ],
- "email_lido_em": "Gmail (ornelasalexsander@gmail.com), lido em 01/12/2026 às 04:13"
+ "email_lido_em": "Gmail (ornelasalexsander@gmail.com), lido em 01/12/2026 às 08:13"
 };
