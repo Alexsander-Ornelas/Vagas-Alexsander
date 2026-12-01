@@ -1,6 +1,6 @@
 // Arquivo reescrito pela automação a cada rodada. Não editar à mão.
 window.VAGAS_DADOS = {
- "atualizado_em": "2026-12-01T00:41:19-03:00",
+ "atualizado_em": "2026-12-01T04:13:18-03:00",
  "vagas": [
   {
    "id": "infojobs-11892422",
@@ -283,11 +283,13 @@ window.VAGAS_DADOS = {
    "local": "Brasil",
    "modalidade": "Remoto",
    "plataformas": [
-    "Indeed"
+    "Indeed",
+    "LinkedIn"
    ],
    "link": "https://br.indeed.com/viewjob?jk=f6f525710b368ca8",
    "links": {
-    "Indeed": "https://br.indeed.com/viewjob?jk=f6f525710b368ca8"
+    "Indeed": "https://br.indeed.com/viewjob?jk=f6f525710b368ca8",
+    "LinkedIn": "https://www.linkedin.com/jobs/view/4496583372/"
    },
    "descricao": "Electiv (via Braintrust) is looking for an experienced Data Engineer to help rebuild the data warehouse and supporting data platform for a pharmaceutical company's Marketing team. You'll work alongside a Senior Data Architect to build secure, reliable pipelines, analytics-ready data models, and a secure, governed foundation for reporting and marketing activation.\n\nEngagement: 3 – 3.5 months, averaging approximately 15 hours per week (higher during the first two months).\nStart date: December 7 or December 14, 2026.\nLocation: U.S.-based preferred; open to LATAM. Must be available to collaborate with a team working Pacific Time.",
    "tipo": "engenheiro",
