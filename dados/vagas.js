@@ -1,7 +1,85 @@
 // Arquivo reescrito pela automação a cada rodada. Não editar à mão.
 window.VAGAS_DADOS = {
- "atualizado_em": "2026-12-01T20:15:27-03:00",
+ "atualizado_em": "2026-12-02T10:47:24-03:00",
  "vagas": [
+  {
+   "id": "linkedin-4488399599",
+   "dia": "2026-12-02",
+   "titulo": "Analytics Data Engineer - Campinas/SP",
+   "empresa": "John Deere",
+   "contrato": "Não informado",
+   "local": "Brasil",
+   "modalidade": "Remoto",
+   "plataformas": [
+    "LinkedIn"
+   ],
+   "link": "https://www.linkedin.com/jobs/view/4488399599/",
+   "links": {
+    "LinkedIn": "https://www.linkedin.com/jobs/view/4488399599/"
+   },
+   "descricao": "Location: Brasil (BR) - São Paulo - Campinas\n Function: Data and Analytics (CA)\n Title: Analytics Data Engineer - Campinas/SP - 125826\nAs an Analytics Data Engineer within the Enterprise Aftermarket Data & Analytics (EADA) organization at John Deere, you will lead the development and architecture of scalable data engineering solutions and drive best practices across the Descriptive Analytics team. You will develop, deploy, maintain, and continuously improve aftermarket analytics data products that power insights and applications used to drive aftermarket growth and enhance customer experience. This role provides opportunities to contribute to high-impact analytics initiatives, take on technical leadership responsibilities, and collaborate with other highly talented analytics practitioners within a large analytics-focused organization.\nThis is a remote position. Preference will be given to candidates located near Campinas or Indaiatuba, to facilitate occasional in-person collaboration at Deere facilities when needed.\n Main Responsibilities\n Partner with analytics practitioners, data catalysts, and business stakeholders to align technical solutions with business needs;\n Own the full lifecycle of data products, from deployment and support to maintenance and continuous improvement;\n Design and implement scalable, fault-tolerant data pipelines and validated data products that support both customer-facing applications and downstream analytics;\n Develop clean, comprehensible, and modular code adhering to best practices and incorporating feedback from peer reviews;\n Ensure high-quality outputs through rigorous validation, testing, code reviews, and design reviews;\n Communicate methodologies, results, and impact both verbally and in written documentation tailored to both technical and business audiences;\n Optimize performance and scalability across production solutions and monitor production workflows for reliability and efficiency;\n Mentor peers and share technical knowledge.\n(Descrição completa no link da vaga.)",
+   "tipo": "engenheiro",
+   "internacional": true,
+   "salario": {
+    "valor": "R$ 9.000 – R$ 11.000/mês",
+    "origem": "pesquisado",
+    "fonte_nome": "Glassdoor: John Deere, cargo Engenheiro de Dados (26 salários enviados; média R$ 10 mil, faixa R$ 9–11 mil)",
+    "fonte_url": "https://www.glassdoor.com.br/Sal%C3%A1rio/John-Deere-Engenheiro-De-Dados-Sal%C3%A1rios-E195_D_KO11,30.htm"
+   },
+   "curriculo": "curriculos/linkedin-4488399599.pdf"
+  },
+  {
+   "id": "linkedin-4497651713",
+   "dia": "2026-12-02",
+   "titulo": "Analytics Engineer (Databricks & Looker) - Remote Work",
+   "empresa": "INDI Staffing Services",
+   "contrato": "Não informado",
+   "local": "Brasil",
+   "modalidade": "Remoto",
+   "plataformas": [
+    "LinkedIn"
+   ],
+   "link": "https://www.linkedin.com/jobs/view/4497651713/",
+   "links": {
+    "LinkedIn": "https://www.linkedin.com/jobs/view/4497651713/"
+   },
+   "descricao": "At INDI, we're passionate about empowering individuals and businesses worldwide. Our cutting-edge recruiters connect leading companies with top talent, fostering a dynamic environment where innovation thrives.\n Overview of the role\n The Analytics Engineer will connect a powerful processing platform with a governed business intelligence layer, making complex data easy for everyone to explore. This role defines a shared semantic layer and builds dashboards that communicate insights clearly.\n Key responsibilities\n - Preparing and modeling large datasets so they are ready for interactive analysis.\n - Defining a shared semantic layer with consistent business metrics.\n - Building dashboards and reports that communicate insights clearly.\n - Optimizing queries and data structures to keep visualizations responsive.\n - Establishing quality checks and documentation that build trust in the data.\n - Collaborating with business teams to translate needs into analytics products.\n Requirements\n - Experience: 4+ years in analytics engineering or business intelligence.\n - Databricks: Proven expertise transforming and modeling data.\n - Looker: Hands-on experience building governed models and dashboards.\n - SQL: Strong skills.\n - Data Modeling: Solid understanding of its principles.\n - Language Proficiency: Advanced level of English.\n Benefits: flexibility (choose where and how you work), tailored compensation, autonomous workflow, generous leave policies, mentorship and growth opportunities.",
+   "tipo": "engenheiro",
+   "internacional": true,
+   "salario": {
+    "valor": "US$ 2.500 – US$ 4.500/mês (vaga internacional, faixa não divulgada)",
+    "origem": "pesquisado",
+    "fonte_nome": "Referência: vaga remota de Data Engineer da Sezzle no Brasil divulga US$ 2.800–4.500/mês",
+    "fonte_url": "https://www.linkedin.com/jobs/view/4487945636/"
+   },
+   "curriculo": "curriculos/linkedin-4497651713.pdf"
+  },
+  {
+   "id": "linkedin-4497660424",
+   "dia": "2026-12-02",
+   "titulo": "Analytics Engineer (Snowflake & Data Governance) - Remote Work",
+   "empresa": "INDI Staffing Services",
+   "contrato": "Não informado",
+   "local": "Brasil",
+   "modalidade": "Remoto",
+   "plataformas": [
+    "LinkedIn"
+   ],
+   "link": "https://www.linkedin.com/jobs/view/4497660424/",
+   "links": {
+    "LinkedIn": "https://www.linkedin.com/jobs/view/4497660424/"
+   },
+   "descricao": "At INDI, we're passionate about empowering individuals and businesses worldwide. Our cutting-edge recruiters connect leading companies with top talent, fostering a dynamic environment where innovation thrives.\n Overview of the role\n The Analytics Engineer will make governed, trustworthy data the foundation of every decision, balancing accessibility with strong stewardship. This role covers warehouse modeling, consistent metrics, and alignment with business needs.\n Key responsibilities\n - Modeling warehouse data into clean, documented layers designed for analytics.\n - Implementing data governance practices such as ownership, classification, and access policies.\n - Creating and maintaining metrics that are consistent, discoverable, and well defined.\n - Monitoring data quality and resolving inconsistencies at the source.\n - Optimizing compute usage and query performance to keep costs predictable.\n - Working with stakeholders to align data definitions with business needs.\n Requirements\n - Experience: 4+ years in analytics engineering or data warehousing.\n - Snowflake: Proven expertise building and optimizing analytics workloads.\n - Data Governance: Hands-on experience applying cataloging and access-control practices.\n - SQL: Strong skills.\n - Dimensional Modeling: Solid knowledge.\n - Language Proficiency: Advanced level of English.\n Benefits: flexibility (choose where and how you work), tailored compensation, autonomous workflow, generous leave policies, mentorship and growth opportunities.",
+   "tipo": "engenheiro",
+   "internacional": true,
+   "salario": {
+    "valor": "US$ 2.500 – US$ 4.500/mês (vaga internacional, faixa não divulgada)",
+    "origem": "pesquisado",
+    "fonte_nome": "Referência: vaga remota de Data Engineer da Sezzle no Brasil divulga US$ 2.800–4.500/mês",
+    "fonte_url": "https://www.linkedin.com/jobs/view/4487945636/"
+   },
+   "curriculo": "curriculos/linkedin-4497660424.pdf"
+  },
   {
    "id": "linkedin-4496674455",
    "dia": "2026-12-01",
@@ -105,6 +183,32 @@ window.VAGAS_DADOS = {
     "fonte_url": "https://www.linkedin.com/jobs/view/4487945636/"
    },
    "curriculo": "curriculos/linkedin-4494870478.pdf"
+  },
+  {
+   "id": "linkedin-4495101733",
+   "dia": "2026-12-01",
+   "titulo": "Pessoa Engenheira de Dados Pleno",
+   "empresa": "OrangeDoor",
+   "contrato": "Não informado",
+   "local": "Brasil",
+   "modalidade": "Remoto",
+   "plataformas": [
+    "LinkedIn"
+   ],
+   "link": "https://www.linkedin.com/jobs/view/4495101733/",
+   "links": {
+    "LinkedIn": "https://www.linkedin.com/jobs/view/4495101733/"
+   },
+   "descricao": "A OrangeDoor busca uma pessoa Engenheira de Dados Pleno para atuar em um projeto de transformação digital para o maior banco público do Brasil. Você vai construir e evoluir pipelines, integrar fontes de dados corporativas e preparar dados para a visão unificada do cliente, análises, segmentação e jornadas de relacionamento. Experiência prática em integrações com MuleSoft é obrigatória para esta vaga.\n Responsabilidades e atribuições\n Desenvolver e manter pipelines de ingestão e transformação de dados, com processamento batch e/ou streaming.\n Implementar e sustentar integrações de dados com MuleSoft, conectando APIs, sistemas corporativos e plataformas de dados.\n Modelar e harmonizar dados para consumo em soluções Salesforce, ferramentas analíticas e sistemas integrados.\n Implementar controles de qualidade, deduplicação e reconciliação para garantir a consistência e a rastreabilidade dos dados.\n Monitorar pipelines e integrações, investigar falhas e implementar rotinas de recuperação e reprocessamento.\n Documentar fluxos, contratos de dados e regras de transformação, em colaboração com os times de Arquitetura, Integrações e QA.\n Requisitos e qualificações\n Experiência prática na implementação ou sustentação de integrações com MuleSoft Anypoint Platform, incluindo integração via APIs e tratamento de erros.\n Experiência em engenharia de dados, com domínio de SQL e conhecimento de modelagem relacional ou dimensional.\n Experiência com pipelines ETL/ELT e processamento batch e/ou streaming.\n(Descrição completa no link da vaga.)",
+   "tipo": "engenheiro",
+   "internacional": false,
+   "salario": {
+    "valor": "R$ 9.000 – R$ 13.000/mês",
+    "origem": "pesquisado",
+    "fonte_nome": "Estimativa de mercado por cargo e nível (JobRise 2026 / Jooble); a empresa não divulga faixa",
+    "fonte_url": "https://jobrise.io/pt/blog/tabela-de-salarios-tech-brasil-2026/"
+   },
+   "curriculo": "curriculos/linkedin-4495101733.pdf"
   },
   {
    "id": "linkedin-4491833833",
@@ -261,6 +365,32 @@ window.VAGAS_DADOS = {
     "fonte_url": "https://www.glassdoor.com.br/Sal%C3%A1rio/BairesDev-Data-Engineer-Sal%C3%A1rios-E864485_D_KO10,23.htm"
    },
    "curriculo": "curriculos/linkedin-4489669496.pdf"
+  },
+  {
+   "id": "linkedin-4496621705",
+   "dia": "2026-12-01",
+   "titulo": "Analista de Dados - Trabalho Remoto",
+   "empresa": "BairesDev",
+   "contrato": "Não informado",
+   "local": "Brasil",
+   "modalidade": "Remoto",
+   "plataformas": [
+    "LinkedIn"
+   ],
+   "link": "https://www.linkedin.com/jobs/view/4496621705/",
+   "links": {
+    "LinkedIn": "https://www.linkedin.com/jobs/view/4496621705/"
+   },
+   "descricao": "Há mais de 15 anos, a BairesDev® é líder em projetos tecnológicos. Entregamos soluções inovadoras para gigantes como Google e Rolls-Royce e as startups mais inovadoras do Vale do Silício. Temos uma equipe diversa de mais de 4.000 profissionais trabalhando remotamente em cargos de impacto global.\n Analista de Dados na BairesDev\n Como Analista de Dados na BairesDev, você transformará dados complexos em insights acionáveis que impulsionam decisões de negócios. Você coletará, processará e analisará dados de várias fontes, criará relatórios e visualizações abrangentes, e colaborará com equipes multifuncionais para identificar tendências e oportunidades que apoiam iniciativas estratégicas e melhorias operacionais.\n O que você fará:\n - Coletar, limpar e processar dados de múltiplas fontes para garantir precisão e confiabilidade.\n - Desenvolver e manter dashboards, relatórios e visualizações que comuniquem efetivamente insights de dados.\n - Analisar dados para identificar padrões, tendências e correlações que respondam a questões de negócios.\n - Colaborar com stakeholders para entender suas necessidades de dados e fornecer suporte analítico.\n Requisitos: 3+ anos de experiência em análise de dados ou campo relacionado.\n(Descrição completa no link da vaga.)",
+   "tipo": "analista",
+   "internacional": false,
+   "salario": {
+    "valor": "R$ 8.000 – R$ 10.000/mês",
+    "origem": "pesquisado",
+    "fonte_nome": "Glassdoor: BairesDev, cargo Data Analyst (21 salários enviados; média R$ 9 mil, faixa R$ 8–10 mil)",
+    "fonte_url": "https://www.glassdoor.com.br/Sal%C3%A1rio/BairesDev-Data-Analyst-Sal%C3%A1rios-E864485_D_KO10,22.htm"
+   },
+   "curriculo": "curriculos/linkedin-4496621705.pdf"
   },
   {
    "id": "catho-39501677",
@@ -468,32 +598,6 @@ window.VAGAS_DADOS = {
     "fonte_url": ""
    },
    "curriculo": "curriculos/linkedin-4496361254.pdf"
-  },
-  {
-   "id": "linkedin-4495973594",
-   "dia": "2026-11-30",
-   "titulo": "Data Engineer AWS e Databricks",
-   "empresa": "Jobgether",
-   "contrato": "Não informado",
-   "local": "Brasil",
-   "modalidade": "Remoto",
-   "plataformas": [
-    "LinkedIn"
-   ],
-   "link": "https://www.linkedin.com/jobs/view/4495973594/",
-   "links": {
-    "LinkedIn": "https://www.linkedin.com/jobs/view/4495973594/"
-   },
-   "descricao": "Remote (Brazil). Vaga em inglês, anunciada pela Jobgether em nome de uma empresa parceira.\nThis position is listed on behalf of a partner company, which manages all applications and next steps. Our partner is looking for a Data Engineer AWS e Databricks based in Brazil.\n As a Data Engineer, you will play a key role in designing, building, and maintaining scalable data architectures within cloud-based environments. You will work extensively with AWS and Databricks to develop reliable data pipelines, optimize data processing, and ensure secure access to enterprise data. Your responsibilities will span data ingestion, transformation, platform administration, API development, and data governance. Using Python and Java, you will contribute to robust backend services and automation solutions that support critical data workflows. You will also work with event-driven architectures and distributed query engines to improve data accessibility and performance.\nAccountabilities\n Design, build, and maintain scalable data pipelines for data ingestion, transformation, processing, and delivery. \n Administer and integrate Databricks within the AWS ecosystem, including Unity Catalog configuration, data governance, and secure access to data stored in Amazon S3. \n Develop Python-based automations, scripts, and APIs to support data engineering workflows. \n Maintain existing Java-based backend services and APIs. \n Develop, deploy, and maintain production-ready REST APIs. \n Design and implement event-driven architectures using AWS services such as SNS and SQS. \n Apply data governance, security, and access management best practices across AWS environments.\nRequirements\n Strong hands-on experience with AWS services (S3, Glue, Lake Formation, IAM). Solid experience with Databricks platform administration, particularly Unity Catalog. Knowledge of Delta Lake. Advanced proficiency in Python. Strong knowledge of Java. Proven experience with REST APIs in production. Event-driven architectures with SNS and SQS. Advanced SQL and distributed query engines (Athena, Presto, Trino or Apache Spark).",
-   "tipo": "engenheiro",
-   "internacional": true,
-   "salario": {
-    "valor": "US$ 2.500 – US$ 4.500/mês (vaga internacional, faixa não divulgada)",
-    "origem": "pesquisado",
-    "fonte_nome": "Referência: vaga remota de Data Engineer da Sezzle no Brasil divulga US$ 2.800–4.500/mês",
-    "fonte_url": "https://www.linkedin.com/jobs/view/4487945636/"
-   },
-   "curriculo": "curriculos/linkedin-4495973594.pdf"
   },
   {
    "id": "linkedin-4496351812",
@@ -1295,32 +1399,6 @@ window.VAGAS_DADOS = {
     "data": "2026-11-29",
     "aplicada_em": "2026-11-29T17:36:25-03:00"
    }
-  },
-  {
-   "id": "linkedin-4494626891",
-   "dia": "2026-11-25",
-   "titulo": "Data Engineer - Remote Work",
-   "empresa": "INDI Staffing Services",
-   "contrato": "Não informado",
-   "local": "Brasil",
-   "modalidade": "Remoto",
-   "plataformas": [
-    "LinkedIn"
-   ],
-   "link": "https://www.linkedin.com/jobs/view/4494626891/",
-   "links": {
-    "LinkedIn": "https://www.linkedin.com/jobs/view/4494626891/"
-   },
-   "descricao": "At INDI, we're passionate about empowering individuals and businesses worldwide. Our cutting-edge recruiters connect leading companies with top talent, fostering a dynamic environment where innovation thrives. Join us in shaping the future of work.\n Overview of the role:\n We are looking for a Data Engineer to join our Analyst team and participate in different projects made up of multicultural teams distributed throughout the world. We are looking for proactive people, team players passionate about programming in this language and oriented to provide the best experience to the end user. This is an excellent opportunity for those professionals looking to develop in one of the fastest-growing companies in the industry!\n Key responsibilities:\n - Collaborate with stakeholders to understand reporting requirements, finding and querying data sources to obtain the necessary data.\n - Cleanse and massage data into the desired shape, creating Tableau datasets, reports, and dashboards as needed.\n - Present the finished product and solicit comments from stakeholders.\n - Deploy data, reports, and dashboards to Tableau; create reports based on analyst parameters.\n - Upkeep and processing of SQL Server SPs and queries.\n Requirements:\n - +3 years of experience as a Data Engineer.\n - Knowledge of Tableau administration, licensing, security, and deployment, as well as at least one year of prior work experience with Tableau.\n - A thorough comprehension of the ideas involved in relational data modeling.\n - Strong analytic skills, hands-on approach, and the ability to execute on promises.\n - Strong organizational abilities, as well as a methodical approach to implementation, support, and documentation.\n - Advanced English proficiency.\n Benefits:\n - Flexibility: Choose where and how you work for enhanced creativity and innovation.\n - Tailored Compensation: Personalize your earnings to suit your financial goals.\n - Tech-Driven Tools: Access cutting-edge resources for seamless collaboration and productivity.\n - Autonomous Workflow: Take control of your schedule to achieve work-life balance.\n - Well-being: Enjoy generous leave policies for rest and rejuvenation.\n - Diversity & Inclusion: Thrive in a diverse and inclusive environment.\n - Collaboration: Engage with industry leaders for collective growth.\n - Development: Access mentorship and growth opportunities for continuous advancement.",
-   "tipo": "engenheiro",
-   "internacional": true,
-   "salario": {
-    "valor": "US$ 2.500 – US$ 4.500/mês (vaga internacional, faixa não divulgada)",
-    "origem": "pesquisado",
-    "fonte_nome": "Referência: vaga remota de Data Engineer da Sezzle no Brasil divulga US$ 2.800–4.500/mês",
-    "fonte_url": "https://www.linkedin.com/jobs/view/4487945636/"
-   },
-   "curriculo": "curriculos/linkedin-4494626891.pdf"
   },
   {
    "id": "linkedin-4487021414",
