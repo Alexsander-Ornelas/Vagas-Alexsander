@@ -1,6 +1,6 @@
 // Arquivo reescrito pela automação a cada rodada. Não editar à mão.
 window.VAGAS_DADOS = {
- "atualizado_em": "2026-12-02T10:47:24-03:00",
+ "atualizado_em": "2026-12-02T12:14:29-03:00",
  "vagas": [
   {
    "id": "linkedin-4488399599",
@@ -209,6 +209,32 @@ window.VAGAS_DADOS = {
     "fonte_url": "https://jobrise.io/pt/blog/tabela-de-salarios-tech-brasil-2026/"
    },
    "curriculo": "curriculos/linkedin-4495101733.pdf"
+  },
+  {
+   "id": "linkedin-4495181174",
+   "dia": "2026-12-01",
+   "titulo": "Data Engineer (Remote)",
+   "empresa": "Libertex Group",
+   "contrato": "Não informado",
+   "local": "Brasil",
+   "modalidade": "Remoto",
+   "plataformas": [
+    "LinkedIn"
+   ],
+   "link": "https://www.linkedin.com/jobs/view/4495181174/",
+   "links": {
+    "LinkedIn": "https://www.linkedin.com/jobs/view/4495181174/"
+   },
+   "descricao": "Libertex Group Overview\n Established in 1997, the Libertex Group has helped shape the online trading industry by merging innovative technology, market movements and digital trends.\nThe multi-awarded online trading platform, Libertex, enables traders to access the market and invest in stocks or trade CFDs with underlying assets being commodities, Forex, ETFs, cryptocurrencies, and others.\nA firm believer in the power of sports to inspire, empower and push for success, Libertex is the Official Online Trading Partner of Audi Revolut F1® Team.\nWe build innovative fintech so people can #TradeForMore with Libertex.\n Job Overview\n We are looking for a Data Engineer to join our BI & Data Platform team. You will build and run the pipelines that bring data from our operational systems into Data Platform and turn it into reliable models for analytics and reporting. The focus is on data that is reliable, fresh and well documented. You will do well here if you take ownership of pipelines from start to finish, care about data quality, and like making a platform simpler and more robust over time.\n Responsibilities\n Design, build and maintain batch and near-real-time data pipelines on Google Cloud\n Build CDC (Change Data Capture) ingestion from operational databases into the data warehouse\n Develop and maintain dbt models (staging, intermediate and marts), with tests, documentation and clear naming conventions\n Orchestrate and monitor workflows in Airflow\n Make sure data is high quality and fresh, and fix failures in the pipelines and models\n Improve performance and cost in BigQuery through partitioning, clustering and incremental models\n Work with analysts and business stakeholders to turn requirements into data models\n Contribute to engineering practices: code review, CI/CD, version control and documentation\n Requirements\n 3+ years of experience as a Data Engineer or in a similar role\n Strong SQL and solid Python\n Hands-on experience with dbt (models, tests, macros, incremental strategies)\n Experience with Apache Airflow: writing DAGs, operators and handling dependencies\n Practical experience with Google Cloud Platform\n Understanding of CDC concepts and tools (e.g. Debezium, Datastream, Fivetran) and of append-only and history data patterns\n Knowledge of data modelling (dimensional modelling, SCD) and data warehouse best practices\n Experience with Git and CI/CD workflows\n Good English communication skills\n Additional Skills preferred:\n Experience in fintech, trading or \nBenefits: 24 working days of annual leave; work remotely whilst being part of a global team; Udemy Business unlimited membership.\nLocal informado pelo LinkedIn: Montenegro, RS (vaga remota).",
+   "tipo": "engenheiro",
+   "internacional": true,
+   "salario": {
+    "valor": "US$ 2.500 – US$ 4.500/mês (vaga internacional, faixa não divulgada)",
+    "origem": "pesquisado",
+    "fonte_nome": "Referência: vaga remota de Data Engineer da Sezzle no Brasil divulga US$ 2.800–4.500/mês",
+    "fonte_url": "https://www.linkedin.com/jobs/view/4487945636/"
+   },
+   "curriculo": "curriculos/linkedin-4495181174.pdf"
   },
   {
    "id": "linkedin-4491833833",
