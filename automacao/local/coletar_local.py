@@ -306,7 +306,9 @@ def main():
             p2 = ctx.new_page(); p2.goto("https://br.indeed.com/jobs?q=analista+de+dados&l=Brasil")
             input("Entre no WhatsApp (QR code) e resolva a checagem do Indeed, se aparecer. Depois aperte Enter aqui...")
             ctx.close(); return
-        git("pull", "-q", "--rebase", ok=True)
+        # a pasta do repositório é só da automação: começa sempre igual ao GitHub (desfaz rebase/merge pela metade)
+        git("rebase", "--abort", ok=True); git("merge", "--abort", ok=True)
+        git("fetch", "-q", "origin"); git("reset", "-q", "--hard", "origin/main")
         t = open(os.path.join(REPO, "dados", "vagas.js"), encoding="utf-8").read()
         ja = {v["id"] for v in json.loads(t[t.index("{"):t.rindex("}") + 1])["vagas"]}
         todas = []
