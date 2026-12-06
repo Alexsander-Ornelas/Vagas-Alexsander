@@ -134,10 +134,68 @@
     document.addEventListener("keydown", e => { if (e.key === "Escape") fechar(); }, { once: true });
     document.body.appendChild(m);
   }
+  // ---------- Pop-up: o que mudou nas candidaturas desde a última visita ----------
+  // Pedido do Alexsander: ao entrar em Vagas ou Status, mostrar quais candidaturas mudaram de status (e as novas),
+  // dizendo o que mudou. Clicar numa delas abre a candidatura na aba Status. Na primeira visita só guarda a foto atual.
+  const CHAVE = "statusVisto";
+  const esc2 = s => String(s ?? "").replace(/[&<>"']/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+  const foto = C => Object.fromEntries(C.map(c => [c.empresa + "|" + c.titulo, [c.status || "", c.etapa || "", c.observacao || ""]]));
+  function avisoMudancas() {
+    if (!/(vagas|status)(\.html)?$/.test(location.pathname)) return;
+    const C = (window.STATUS_DADOS || {}).candidaturas || [];
+    if (!C.length) return;
+    let antes = null;
+    try { antes = JSON.parse(localStorage.getItem(CHAVE) || "null"); } catch (e) { return; }
+    const agora = foto(C);
+    const salvar = () => { try { localStorage.setItem(CHAVE, JSON.stringify(agora)); } catch (e) {} };
+    if (!antes) return salvar();
+    const mud = [];
+    C.forEach(c => {
+      const k = c.empresa + "|" + c.titulo, a = antes[k], n = agora[k];
+      if (!a) return mud.push({ c, txt: "Nova candidatura: " + esc2(c.status) + (c.etapa ? " · " + esc2(c.etapa) : "") });
+      const t = [];
+      if (a[0] !== n[0]) t.push("Status: <b>" + esc2(a[0]) + "</b> → <b>" + esc2(n[0]) + "</b>");
+      if (a[1] !== n[1]) t.push("Etapa: " + esc2(n[1] || "—"));
+      if (a[2] !== n[2] && n[2]) t.push("Observação: " + esc2(n[2]));
+      if (t.length) mud.push({ c, txt: t.join("<br>") });
+    });
+    if (!mud.length) return salvar();
+    const m = document.createElement("div");
+    m.className = "modal"; m.setAttribute("role", "dialog"); m.setAttribute("aria-modal", "true");
+    m.innerHTML = `<div class="caixa" style="width:min(560px,100%);max-height:85vh;overflow:auto">
+      <button type="button" class="fechar" aria-label="Fechar">×</button>
+      <span class="rotulo">Atualização das candidaturas</span>
+      <h3>${mud.length === 1 ? "1 candidatura mudou" : mud.length + " candidaturas mudaram"}</h3>
+      <p>Clique numa candidatura para ver na aba Status.</p>
+      <div style="display:grid;gap:10px">${mud.map((x, i) => `<a class="plat" style="--c:#d7f510;display:block;font-weight:500" href="status.html?busca=${encodeURIComponent(x.c.titulo + " " + x.c.empresa)}" data-i="${i}">
+        <b style="display:block;font-size:14px">${esc2(x.c.titulo)}</b><span style="color:var(--dim);font-size:12px">${esc2(x.c.empresa)}</span>
+        <span style="display:block;margin-top:6px;font-size:12px;font-weight:400">${x.txt}</span></a>`).join("")}</div>
+      <button type="button" class="btn primary" style="margin-top:18px" data-ok>Entendi</button></div>`;
+    const fechar = () => { m.remove(); salvar(); };
+    m.addEventListener("click", e => {
+      const a = e.target.closest("a[data-i]");
+      if (a) {
+        salvar();
+        if (/status(\.html)?$/.test(location.pathname) && document.getElementById("busca")) {
+          e.preventDefault(); m.remove();
+          const b = document.getElementById("busca"), st = document.getElementById("status"), pl = document.getElementById("plat");
+          if (st) st.value = ""; if (pl) pl.value = "";
+          b.value = mud[a.dataset.i].c.titulo + " " + mud[a.dataset.i].c.empresa;
+          b.dispatchEvent(new Event("input"));
+          document.getElementById("lista")?.scrollIntoView({ behavior: "smooth", block: "start" });
+        }
+        return;
+      }
+      if (e.target === m || e.target.closest(".fechar") || e.target.closest("[data-ok]")) fechar();
+    });
+    document.addEventListener("keydown", e => { if (e.key === "Escape") fechar(); }, { once: true });
+    document.body.appendChild(m);
+  }
+  const quandoPronto = () => { alertaNegativos(); avisoMudancas(); };
   document.addEventListener("DOMContentLoaded", () => {
-    if (window.STATUS_DADOS) return alertaNegativos();
+    if (window.STATUS_DADOS) return quandoPronto();
     const s = document.createElement("script");
-    s.src = "dados/status.js?v=" + Date.now(); s.onload = alertaNegativos;
+    s.src = "dados/status.js?v=" + Date.now(); s.onload = quandoPronto;
     document.head.appendChild(s);
   });
 })();
