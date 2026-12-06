@@ -9,12 +9,13 @@ window.STATUS_DADOS = {
    "plataforma": "Gupy",
    "candidatura": "",
    "data_aprox": "",
-   "status": "Em andamento",
-   "etapa": "Etapa 1 de 7 · inscrição concluída, aguardando a próxima etapa",
-   "etapa_atual": 1,
-   "etapas_total": 7,
-   "observacao": "",
-   "link": "https://portal.gupy.io/my/applications"
+   "status": "Vaga cancelada",
+   "etapa": "Vaga cancelada pela empresa",
+   "etapa_atual": null,
+   "etapas_total": null,
+   "observacao": "E-mail de SysMap Solutions Software e Consultoria LTDA em 04/12/2026",
+   "link": "https://portal.gupy.io/my/applications",
+   "fonte_email": true
   },
   {
    "titulo": "Analista de BI Pleno",
@@ -193,8 +194,8 @@ window.STATUS_DADOS = {
    "plataforma": "LinkedIn",
    "candidatura": "há 3 sem",
    "data_aprox": "2026-11-03",
-   "status": "Aguardando retorno",
-   "etapa": "Candidatura enviada · vaga ainda aberta",
+   "status": "Encerrada sem retorno",
+   "etapa": "Sem retorno há mais de 30 dias",
    "etapa_atual": null,
    "etapas_total": null,
    "observacao": "Anunciada há 3 sem",
@@ -3823,5 +3824,5 @@ window.STATUS_DADOS = {
    "conectada": true
   }
  ],
- "email_lido_em": "Gmail (ornelasalexsander@gmail.com), lido em 02/12/2026 às 12:14"
+ "email_lido_em": "Gmail, lido em 06/12/2026 às 17:33"
 };
