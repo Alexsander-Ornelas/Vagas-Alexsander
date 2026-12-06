@@ -1,49 +1,6 @@
 {
- "quando": "2026-12-06T17:09:39-03:00",
- "novas": [
-  {
-   "id": "linkedin-4437192687",
-   "titulo": "Analista de Dados Pleno - CRM PME",
-   "empresa": "Serasa Experian",
-   "plataforma": "LinkedIn"
-  },
-  {
-   "id": "linkedin-4490735956",
-   "titulo": "Analista de Dados Pleno",
-   "empresa": "Serasa Experian",
-   "plataforma": "LinkedIn"
-  },
-  {
-   "id": "linkedin-4497587704",
-   "titulo": "Analista de Dados",
-   "empresa": "Gradus",
-   "plataforma": "LinkedIn"
-  },
-  {
-   "id": "linkedin-4481624786",
-   "titulo": "Analista de Dados Comerciais Pleno",
-   "empresa": "Grupo EMS",
-   "plataforma": "LinkedIn"
-  },
-  {
-   "id": "linkedin-4483301812",
-   "titulo": "Engenheiro de Dados",
-   "empresa": "Avanade",
-   "plataforma": "LinkedIn"
-  },
-  {
-   "id": "linkedin-4480602262",
-   "titulo": "Data Engineer",
-   "empresa": "UL Solutions",
-   "plataforma": "LinkedIn"
-  },
-  {
-   "id": "linkedin-4482723001",
-   "titulo": "Data Engineer",
-   "empresa": "YouGov",
-   "plataforma": "LinkedIn"
-  }
- ],
+ "quando": "2026-12-06T17:17:07-03:00",
+ "novas": [],
  "buscas": [
   "busca_publicas.json"
  ]
