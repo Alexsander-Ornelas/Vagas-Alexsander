@@ -262,7 +262,8 @@ def whatsapp(page, ja):
 
 
 COLETORES = [("catho", catho, "Catho"), ("infojobs", infojobs, "InfoJobs"), ("vagascom", vagascom, "Vagas.com.br"),
-             ("indeed", indeed, "Indeed"), ("whatsapp", whatsapp, "WhatsApp")]
+             ("whatsapp", whatsapp, "WhatsApp")]
+# O Indeed bloqueia navegador automatizado; as vagas dele chegam pelos alertas de e-mail (Apps Script -> busca_email.json).
 
 
 def git(*a, ok=False):

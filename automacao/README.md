@@ -6,8 +6,9 @@ Quase tudo roda sem o Claude:
 | Parte | Onde roda | Quando |
 |---|---|---|
 | Gupy, Sólides, Trampos, LinkedIn (busca pública) | GitHub Actions — `.github/workflows/busca.yml` → `coletar_publicas.py` | 00, 04, 08, 12, 16, 20h |
-| Catho, InfoJobs, Vagas.com.br, Indeed, WhatsApp Dados BSB | Computador do Alexsander — `local/coletar_local.py` (Agendador do Windows, Chrome com perfil próprio) | 00:20, 04:20, … |
+| Catho, InfoJobs, Vagas.com.br, WhatsApp Dados BSB | Computador do Alexsander — `local/coletar_local.py` (Agendador do Windows, Chrome com perfil próprio) | 00:20, 04:20, … |
 | Filtros, currículo por vaga, `vagas.js`, publicação | `filtros.py`, `rodar.py` → `rodada.py` → `gerar_curriculo.py` | em cada coleta |
+| Indeed (pelos alertas de vaga no e-mail: analista de dados e engenheiro de dados remoto, dados em Brasília) | Apps Script grava `busca_email.json` → GitHub Actions filtra (`filtrar_email.py`) e publica | de 2 em 2 h |
 | Status pelo Gmail + e-mail das 23h | Google Apps Script — `google_apps_script/Codigo.gs` | de 2 em 2 h / 23h |
 | Candidaturas pedidas pelo botão Candidatar | Claude (tarefa agendada), só quando há issue `[Candidatar]` aberta | 09:47, 13:47, 18:47 |
 
