@@ -225,12 +225,19 @@ def whatsapp(page, ja):
         raise RuntimeError("WhatsApp Web não carregou")
     if page.query_selector("canvas[aria-label]") and not page.query_selector("#pane-side"):
         raise RuntimeError("WhatsApp pediu QR code (rode --primeira-vez)")
+    page.wait_for_timeout(3000)
     grupo = page.locator("#pane-side span[title*='Dados BSB']").first
     if not grupo.count():
-        caixa = page.locator("div[contenteditable='true'][data-tab='3'], div[role='textbox'][aria-label*='esquis']").first
-        caixa.click(); caixa.type("Dados BSB", delay=60); page.wait_for_timeout(2000)
+        # campo de pesquisa das conversas (o WhatsApp muda o layout de vez em quando: tenta vários jeitos)
+        caixa = page.locator("#side div[contenteditable='true'], #side input[type='text'], input[aria-label*='esquis'], "
+                             "div[contenteditable='true'][aria-label*='esquis'], div[contenteditable='true'][data-tab='3']").first
+        try:
+            caixa.click(timeout=8000)
+        except Exception:
+            page.keyboard.press("Control+Alt+/")
+        page.wait_for_timeout(500); page.keyboard.type("Dados BSB", delay=60); page.wait_for_timeout(2500)
         grupo = page.locator("span[title*='Dados BSB']").first
-    grupo.click(); page.wait_for_timeout(4000)
+    grupo.click(timeout=15000); page.wait_for_timeout(4000)
     msgs = page.evaluate(SCAN_JS, DESDE)
     # sai da conversa sem digitar nada
     page.keyboard.press("Escape")
