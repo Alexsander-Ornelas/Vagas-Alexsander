@@ -175,7 +175,8 @@ def txt(s):
 def linkedin(ja_no_site):
     kws = ["analista de dados", "engenheiro de dados", "analista de bi", "business intelligence", "data engineer",
            "data analyst", "analytics engineer", "power bi", "engenharia de dados"]
-    locs = [("Brasil", {"f_WT": "2"}, False), ("Brasília, Distrito Federal, Brasil", {}, True)]
+    # geoId fixa o país/cidade (o texto de "location" é ignorado quando a busca vem de servidor fora do Brasil)
+    locs = [("Brasil", {"f_WT": "2", "geoId": "106057199"}, False), ("Brasília, Distrito Federal, Brasil", {"geoId": "104413988"}, True)]
     mapa, req, erros = {}, 0, []
     for k in kws:
         for loc, extra, bsb in locs:
@@ -183,7 +184,7 @@ def linkedin(ja_no_site):
                 p = {"keywords": k, "location": loc, "f_TPR": "r172800", "start": start, **extra}
                 r = S.get("https://www.linkedin.com/jobs-guest/jobs/api/seeMoreJobPostings/search", params=p, timeout=30); req += 1
                 if r.status_code != 200:
-                    erros.append(r.status_code); time.sleep(5); break
+                    erros.append(r.status_code); time.sleep(30 if r.status_code == 429 else 5); break
                 partes = r.text.split("<li>")[1:]
                 n = 0
                 for pt in partes:
@@ -200,10 +201,12 @@ def linkedin(ja_no_site):
                                  "c": txt(g(r"base-search-card__subtitle[^>]*>(.*?)</h4>")),
                                  "l": txt(g(r"job-search-card__location[^>]*>(.*?)</span>")),
                                  "dt": g(r'datetime="([^"]+)"'), "bsb": bsb}
-                time.sleep(0.8)
+                time.sleep(2.0)
                 if n < 10:
                     break
-    cand = [j for j in mapa.values() if (j["dt"] or "") >= DESDE and "linkedin-" + j["id"] not in ja_no_site and cargo_ok(j["t"])]
+    # só vagas cuja localização é no Brasil (proteção extra contra resultados de outros países)
+    no_br = lambda l: bool(re.search(r"Brasil|Brazil|\bDF\b|Distrito Federal|Bras[ií]lia|\b(SP|RJ|MG|PR|SC|RS|BA|PE|CE|GO|ES|PA|AM)\b", l or ""))
+    cand = [j for j in mapa.values() if (j["dt"] or "") >= DESDE and "linkedin-" + j["id"] not in ja_no_site and cargo_ok(j["t"]) and no_br(j["l"])]
     out = []
     for j in cand:
         try:
