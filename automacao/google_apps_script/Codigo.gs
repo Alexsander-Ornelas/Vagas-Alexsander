@@ -57,6 +57,7 @@ function gravarArquivo(caminho, arq, mensagem) {
 
 // ---------------------------------------------------------------- classificação
 const REGRAS = [
+  ['Em andamento', /(temporariamente )?(congelad|pausad|em pausa|suspens)[^.]{0,80}(n[aã]o foi cancelad|retomad|retomar)|n[aã]o foi cancelad[oa]|on hold|paused/i],
   ['Vaga cancelada', /(vaga|processo|posi[cç][aã]o)[^.]{0,40}(cancelad|encerrad|suspens|descontinuad|congelad)|n[aã]o (est[aá]|estamos) mais recrutando|position (has been|was) (filled|closed|cancel)|no longer (hiring|recruiting|accepting)|job (has been|was) (closed|filled)/i],
   ['Não avançou', /infelizmente|n[aã]o (seguir[aá]|seguiremos|vamos seguir|foi selecionad|avan[cç]ou|avan[cç]ar[aá])|optamos por (seguir|dar continuidade) com|decidimos (seguir|n[aã]o)|outros? candidat[oa]s?[^.]{0,40}(perfil|alinhad)|unfortunately|not (be )?moving forward|decided (not )?to (move|proceed|pursue)|other candidates|not selected|n[aã]o (ser[aá]|ir[aá]) poss[ií]vel (seguir|dar)/i],
   ['Banco de talentos', /banco de talentos|talent (pool|community)|vagas futuras|futuras oportunidades/i],
@@ -75,6 +76,7 @@ function classificar(texto) {
     const m = texto.match(rx);
     if (m) {
       let etapa = ETAPA[status];
+      if (status === 'Em andamento' && /congelad|pausad|em pausa|suspens|on hold|paused|n[aã]o foi cancelad/i.test(m[0])) return { status, etapa: 'Processo pausado temporariamente pela empresa' };
       if (status === 'Em andamento') etapa = (/entrevista|interview|bate[- ]papo/i.test(m[0]) ? 'Entrevista' : /disc/i.test(m[0]) ? 'Teste DISC' : /teste|desafio|case|assessment|avalia/i.test(m[0]) ? 'Teste/avaliação' : 'Próxima etapa') + ' solicitado(a)';
       return { status, etapa };
     }
@@ -168,7 +170,7 @@ function atualizarStatusPeloEmail() {
       // não "rebaixa": confirmação não desfaz recusa/andamento
       if (cls.status === 'Aguardando retorno' && c.status !== 'Aguardando retorno') return;
       if (fim.indexOf(c.status) >= 0 && cls.status !== c.status && cls.status !== 'Em andamento') return;
-      c.status = cls.status; c.etapa = cls.etapa + (cls.status === 'Em andamento' ? ' (' + quando + ')' : '');
+      c.status = cls.status; c.etapa = (c.etapas_total && cls.status === 'Em andamento' ? 'Etapa ' + c.etapa_atual + ' de ' + c.etapas_total + ' · ' : '') + cls.etapa + (cls.status === 'Em andamento' ? ' (' + quando + ')' : '');
       if (cls.status !== 'Em andamento') { c.etapa_atual = null; c.etapas_total = null; }
       c.observacao = obs; c.fonte_email = true; mudouSt = true;
       log.push(c.empresa + ' — ' + c.titulo + ': ' + cls.status);

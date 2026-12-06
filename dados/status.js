@@ -10,11 +10,12 @@ window.STATUS_DADOS = {
    "candidatura": "",
    "data_aprox": "",
    "status": "Em andamento",
-   "etapa": "Etapa 1 de 7 · inscrição concluída, aguardando a próxima etapa",
+   "etapa": "Etapa 1 de 7 · processo congelado temporariamente pela empresa (e-mail de 04/12/2026)",
    "etapa_atual": 1,
    "etapas_total": 7,
-   "observacao": "",
-   "link": "https://portal.gupy.io/my/applications"
+   "observacao": "A SysMap avisou que o processo está pausado, não cancelado; avisam quando retomar",
+   "link": "https://portal.gupy.io/my/applications",
+   "fonte_email": true
   },
   {
    "titulo": "Analista de BI Pleno",
