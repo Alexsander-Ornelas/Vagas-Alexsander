@@ -10,6 +10,7 @@ Quase tudo roda sem o Claude:
 | Filtros, currículo por vaga, `vagas.js`, publicação | `filtros.py`, `rodar.py` → `rodada.py` → `gerar_curriculo.py` | em cada coleta |
 | Indeed (pelos alertas de vaga no e-mail: analista de dados e engenheiro de dados remoto, dados em Brasília) | Apps Script grava `busca_email.json` → GitHub Actions filtra (`filtrar_email.py`) e publica | de 2 em 2 h |
 | Status pelo Gmail + e-mail das 23h | Google Apps Script — `google_apps_script/Codigo.gs` | de 2 em 2 h / 23h |
+| Revisão diária (regras, salário pesquisado, alertas de outros sites, status duvidoso, resumo) | Claude (tarefa agendada) seguindo `REVISAO.md` com `revisao.py` | 22:10 |
 | Candidaturas pedidas pelo botão Candidatar | Claude (tarefa agendada), só quando há issue `[Candidatar]` aberta | 09:47, 13:47, 18:47 |
 
 Regras da busca: ver o topo de `filtros.py` (as mesmas de antes). Logs: `automacao/log_publicas.json`, `automacao/ultima_rodada.json`
