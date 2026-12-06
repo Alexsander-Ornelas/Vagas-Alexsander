@@ -1,0 +1,590 @@
+[
+ {
+  "id": "indeed-4a6ec19445540a81",
+  "src": [
+   "Indeed"
+  ],
+  "tit": "Analista de Sistemas Sr",
+  "emp": "MIRANTE TECNOLOGIA",
+  "dia": "2026-12-06",
+  "loc_txt": "Brasília, DF",
+  "remoto": false,
+  "sal": "",
+  "link": "https://br.indeed.com/viewjob?jk=4a6ec19445540a81",
+  "desc": "Conhecimento em SQL e bancos de dados relacionais. Especificação funcional e regras de negócio. Integração entre sistemas e APIs REST."
+ },
+ {
+  "id": "indeed-20af357b054793a1",
+  "src": [
+   "Indeed"
+  ],
+  "tit": "Analista I - Automação de Processos e Inteligência Artificial",
+  "emp": "Sistema Indústria - CNI SESI SENAI IEL - Departamento Nacional",
+  "dia": "2026-12-04",
+  "loc_txt": "Brasília, DF",
+  "remoto": false,
+  "sal": "",
+  "link": "https://br.indeed.com/viewjob?jk=20af357b054793a1",
+  "desc": "Todas as nossas vagas são abertas para públicos minorizados (pessoas pretas, trans, com deficiência, LGBTQIAPN+ e outros)."
+ },
+ {
+  "id": "indeed-ef7363432ae09340",
+  "src": [
+   "Indeed"
+  ],
+  "tit": "Analista de TI- .Net Júnior",
+  "emp": "Montreal Viagens",
+  "dia": "2026-12-03",
+  "loc_txt": "Brasília, DF",
+  "remoto": false,
+  "sal": "",
+  "link": "https://br.indeed.com/viewjob?jk=ef7363432ae09340",
+  "desc": "NET, atuando em tarefas de menor complexidade sob supervisão, com foco em aprendizado técnico. Vivência em estágio ou projetos acadêmicos."
+ },
+ {
+  "id": "indeed-46c467fd4fbab15b",
+  "src": [
+   "Indeed"
+  ],
+  "tit": "Analista de Teste Sr",
+  "emp": "MIRANTE TECNOLOGIA",
+  "dia": "2026-12-04",
+  "loc_txt": "Brasília, DF",
+  "remoto": false,
+  "sal": "",
+  "link": "https://br.indeed.com/viewjob?jk=46c467fd4fbab15b",
+  "desc": "Linguagem de programação, preferencialmente Java. Acreditamos que tecnologia só gera valor quando resolve problemas reais."
+ },
+ {
+  "id": "indeed-7f4c6b8b60ac7a75",
+  "src": [
+   "Indeed"
+  ],
+  "tit": "Analista de Teste",
+  "emp": "MIRANTE TECNOLOGIA",
+  "dia": "2026-12-04",
+  "loc_txt": "Brasília, DF",
+  "remoto": false,
+  "sal": "",
+  "link": "https://br.indeed.com/viewjob?jk=7f4c6b8b60ac7a75",
+  "desc": "Conhecimento em banco de dados e comandos SQL (SELECT, JOIN e UPDATE). Executar consultas SQL utilizando SELECT, JOIN e UPDATE."
+ },
+ {
+  "id": "indeed-6aa81d04c04e21b3",
+  "src": [
+   "Indeed"
+  ],
+  "tit": "Analista de Sistemas Operacionais Windows",
+  "emp": "CTC Tech",
+  "dia": "2026-12-05",
+  "loc_txt": "Brasília, DF",
+  "remoto": false,
+  "sal": "",
+  "link": "https://br.indeed.com/viewjob?jk=6aa81d04c04e21b3",
+  "desc": "Administrar ambientes Microsoft Windows Server, monitorando a saúde, o desempenho, a integridade e a disponibilidade dos servidores."
+ },
+ {
+  "id": "indeed-fa759a010471d965",
+  "src": [
+   "Indeed"
+  ],
+  "tit": "Analista de SAP Pleno",
+  "emp": "Montreal Viagens",
+  "dia": "2026-12-03",
+  "loc_txt": "Brasília, DF",
+  "remoto": false,
+  "sal": "",
+  "link": "https://br.indeed.com/viewjob?jk=fa759a010471d965",
+  "desc": "Levantar, documentar e priorizar requisitos de negócio junto às áreas de Vendas, Relacionamento e Experiência de Clientes, Financeiro, Marketing, Hotelaria e…"
+ },
+ {
+  "id": "indeed-a754330248ac3859",
+  "src": [
+   "Indeed"
+  ],
+  "tit": "Analista CS III",
+  "emp": "Alldax - Grupo 3/SA",
+  "dia": "2026-12-06",
+  "loc_txt": "Brasília, DF",
+  "remoto": false,
+  "sal": "R$ 4.700,90/mês",
+  "link": "https://br.indeed.com/viewjob?jk=a754330248ac3859",
+  "desc": "Conhecimento em análise de dados utilizando Excel avançado ou ferramentas similares. Documentar processos e atualizar bases de conhecimento para a equipe de…"
+ },
+ {
+  "id": "indeed-8f31e96d82c69b06",
+  "src": [
+   "Indeed"
+  ],
+  "tit": "Analista de Abastecimento",
+  "emp": "FCB - TRANSPORTES E LOGISTICA",
+  "dia": "2026-12-03",
+  "loc_txt": "Guará, DF",
+  "remoto": false,
+  "sal": "R$ 3.000 – R$ 4.000/mês",
+  "link": "https://br.indeed.com/viewjob?jk=8f31e96d82c69b06",
+  "desc": "Experiência em rotinas operacionais ou administrativas, preferencialmente relacionadas a abastecimento, controle de consumo ou gestão de frota;"
+ },
+ {
+  "id": "indeed-16eb3b3addc87aa6",
+  "src": [
+   "Indeed"
+  ],
+  "tit": "C70 - Analista de Redes e de Comunicação de Dados Pleno",
+  "emp": "PLACE TECNOLOGIA E INOVACAO S. A.",
+  "dia": "2026-12-03",
+  "loc_txt": "Brasília, DF",
+  "remoto": false,
+  "sal": "",
+  "link": "https://br.indeed.com/viewjob?jk=16eb3b3addc87aa6",
+  "desc": "Certificações como AWS Certified Solutions Architect, Microsoft Azure Administrator, Red Hat Certified Engineer (RHCE), Cisco CCNA/CCNP ou equivalentes são…"
+ },
+ {
+  "id": "indeed-2aed4c015ad3d46a",
+  "src": [
+   "Indeed"
+  ],
+  "tit": "Analista de SOC N1 Jr",
+  "emp": "EMPREGARE.com",
+  "dia": "2026-12-06",
+  "loc_txt": "Brasília, DF",
+  "remoto": false,
+  "sal": "",
+  "link": "https://br.indeed.com/viewjob?jk=2aed4c015ad3d46a",
+  "desc": "É uma empresa brasileira de tecnologia, pesquisa e inovação especializada no desenvolvimento de soluções avançadas de Cibersegurança, Ciência de Dados e…"
+ },
+ {
+  "id": "indeed-b05e70c1f6f9cfe4",
+  "src": [
+   "Indeed"
+  ],
+  "tit": "Técnico de Suporte - Nível 2 Presencial - Brasília",
+  "emp": "Montreal | Tecnologia e Inovação",
+  "dia": "2026-12-05",
+  "loc_txt": "Brasília, DF",
+  "remoto": false,
+  "sal": "",
+  "link": "https://br.indeed.com/viewjob?jk=b05e70c1f6f9cfe4",
+  "desc": "Como Técnico de Suporte - N2 da Montreal, você fará parte de uma das melhores empresas de tecnologia do Brasil. Nossa trajetória iniciou há mais de trinta…"
+ },
+ {
+  "id": "indeed-0b52656dc134ffe2",
+  "src": [
+   "Indeed"
+  ],
+  "tit": "ANALISTA DE DISTRIBUIÇÃO DE TRADE MARKETING",
+  "emp": "EMPREGARE.com",
+  "dia": "2026-12-03",
+  "loc_txt": "Brasília, DF",
+  "remoto": false,
+  "sal": "",
+  "link": "https://br.indeed.com/viewjob?jk=0b52656dc134ffe2",
+  "desc": "Desenvolver e implementar estratégias de trade marketing para otimizar a distribuição de produtos. Monitorar e avaliar o desempenho das ações de trade marketing…"
+ },
+ {
+  "id": "indeed-00a278fe828e2358",
+  "src": [
+   "Indeed"
+  ],
+  "tit": "Assistente Administrativo I",
+  "emp": "Perfecta Diagnostico por Imagem",
+  "dia": "2026-12-03",
+  "loc_txt": "Brasília, DF",
+  "remoto": false,
+  "sal": "R$ 201.571 por ano",
+  "link": "https://br.indeed.com/viewjob?jk=00a278fe828e2358",
+  "desc": "Elaborar e atualizar planilhas e dados no sistema relacionada ao setor de atuação. Fazer ou atualizar o cadastro dos pacientes;"
+ },
+ {
+  "id": "indeed-dfc8e8a06563891d",
+  "src": [
+   "Indeed"
+  ],
+  "tit": "ASSISTENTE DE ENGENHARIA (PROJETO EXECUTIVO)",
+  "emp": "BELA MARES CONSTRUTORA",
+  "dia": "2026-12-04",
+  "loc_txt": "Brasília, DF",
+  "remoto": false,
+  "sal": "",
+  "link": "https://br.indeed.com/viewjob?jk=dfc8e8a06563891d",
+  "desc": "Utilizar Microsoft Excel para análise de dados. Habilidade em Microsoft Excel e uso de banco de dados. Formação necessariamente em ENGENHARIA CIVIL."
+ },
+ {
+  "id": "indeed-331482222d72b14c",
+  "src": [
+   "Indeed"
+  ],
+  "tit": "PROFESSOR ADJUNTO I - PROJETO EM CIÊNCIA DE DADOS VI - IBMEC BRASILIA",
+  "emp": "Ibmec",
+  "dia": "2026-12-04",
+  "loc_txt": "Brasília, DF",
+  "remoto": false,
+  "sal": "",
+  "link": "https://br.indeed.com/viewjob?jk=331482222d72b14c",
+  "desc": "VENHA SER UMA PROFESSOR ADJUNTO I NO IBMEC. Orientar os alunos nos trabalhos de conclusão de curso; É indispensável que o candidato tenha currículo Lattes…"
+ },
+ {
+  "id": "indeed-256edd69bcb6ec97",
+  "src": [
+   "Indeed"
+  ],
+  "tit": "COLETOR - Asa Sul (Valor Ambiental)",
+  "emp": "Jobbol",
+  "dia": "2026-12-04",
+  "loc_txt": "Brasília, DF",
+  "remoto": false,
+  "sal": "",
+  "link": "https://br.indeed.com/viewjob?jk=256edd69bcb6ec97",
+  "desc": "Empresa de Engenharia Sanitária e Gestão de Resíduos Urbanos busca profissional Coletor em Brasília (Asa Sul). A Valor Ambiental é uma empresa de grande…"
+ },
+ {
+  "id": "indeed-47972ed487a3aecd",
+  "src": [
+   "Indeed"
+  ],
+  "tit": "Associado(a) Técnico(a) - Sistema Penal (1 vaga) (Home Based) - [Open to internal and external applicants]",
+  "emp": "United Nations Development Programme (UNDP)",
+  "dia": "2026-12-05",
+  "loc_txt": "Brasília, DF",
+  "remoto": false,
+  "sal": "",
+  "link": "https://br.indeed.com/viewjob?jk=47972ed487a3aecd",
+  "desc": "In line with the commitment to safeguard capacity and support personnel already in the Organization, a majority of UNDP UNCDF/UNV vacancies are advertised using…"
+ },
+ {
+  "id": "indeed-00e7cd923f7ac104",
+  "src": [
+   "Indeed"
+  ],
+  "tit": "Assistente de Processo e Qualidade (Documentista)",
+  "emp": "BR 22",
+  "dia": "2026-12-04",
+  "loc_txt": "Brasília, DF",
+  "remoto": false,
+  "sal": "R$ 2.100 – R$ 2.300/mês",
+  "link": "https://br.indeed.com/viewjob?jk=00e7cd923f7ac104",
+  "desc": "O que você vai fazer (Responsabilidades). Colaborar com equipes multidisciplinares para alinhar processos e garantir a aderência às normas internas e externas."
+ },
+ {
+  "id": "indeed-1095536497defcfe",
+  "src": [
+   "Indeed"
+  ],
+  "tit": "Analista Financeiro Júnior",
+  "emp": "Brasília Segurança",
+  "dia": "2026-12-04",
+  "loc_txt": "Brasília, DF",
+  "remoto": false,
+  "sal": "R$ 3.500/mês",
+  "link": "https://br.indeed.com/viewjob?jk=1095536497defcfe",
+  "desc": "Ensino superior completo ou em andamento em Administração, Ciências Contábeis, Economia ou áreas correlatas;"
+ },
+ {
+  "id": "indeed-6432b2e000d55245",
+  "src": [
+   "Indeed"
+  ],
+  "tit": "Assistente Atendimento - Brasília/DF",
+  "emp": "Hospital Sírio-Libanês",
+  "dia": "2026-12-05",
+  "loc_txt": "Brasília, DF",
+  "remoto": false,
+  "sal": "",
+  "link": "https://br.indeed.com/viewjob?jk=6432b2e000d55245",
+  "desc": "Olá, somos o Sírio-Libanês! Realizar atendimento presencial e telefônico aos pacientes, familiares e demais clientes, prestando informações e garantindo um…"
+ },
+ {
+  "id": "indeed-20af357b054793a1",
+  "src": [
+   "Indeed"
+  ],
+  "tit": "Analista I - Automação de Processos e Inteligência Artificial",
+  "emp": "Sistema Indústria - CNI SESI SENAI IEL - Departamento Nacional",
+  "dia": "2026-12-04",
+  "loc_txt": "Brasília, DF",
+  "remoto": false,
+  "sal": "",
+  "link": "https://br.indeed.com/viewjob?jk=20af357b054793a1",
+  "desc": "Todas as nossas vagas são abertas para públicos minorizados (pessoas pretas, trans, com deficiência, LGBTQIAPN+ e outros)."
+ },
+ {
+  "id": "indeed-ef7363432ae09340",
+  "src": [
+   "Indeed"
+  ],
+  "tit": "Analista de TI- .Net Júnior",
+  "emp": "Montreal Viagens",
+  "dia": "2026-12-03",
+  "loc_txt": "Brasília, DF",
+  "remoto": false,
+  "sal": "",
+  "link": "https://br.indeed.com/viewjob?jk=ef7363432ae09340",
+  "desc": "Escrever testes unitários básicos com apoio de pares mais experientes. Meta de curto prazo: obtenção da certificação Microsoft Certified."
+ },
+ {
+  "id": "indeed-e174e637bc2eb999",
+  "src": [
+   "Indeed"
+  ],
+  "tit": "Analista III – Patrocínios e Apoios Financeiros",
+  "emp": "Sistema Indústria - CNI SESI SENAI IEL - Departamento Nacional",
+  "dia": "2026-12-05",
+  "loc_txt": "Brasília, DF",
+  "remoto": false,
+  "sal": "",
+  "link": "https://br.indeed.com/viewjob?jk=e174e637bc2eb999",
+  "desc": "Todas as nossas vagas são abertas para públicos minorizados (pessoas pretas, trans, com deficiência, LGBTQIAPN+ e outros)."
+ },
+ {
+  "id": "indeed-7f4c6b8b60ac7a75",
+  "src": [
+   "Indeed"
+  ],
+  "tit": "Analista de Teste",
+  "emp": "MIRANTE TECNOLOGIA",
+  "dia": "2026-12-03",
+  "loc_txt": "Brasília, DF",
+  "remoto": false,
+  "sal": "",
+  "link": "https://br.indeed.com/viewjob?jk=7f4c6b8b60ac7a75",
+  "desc": "Conhecimento em banco de dados e comandos SQL (SELECT, JOIN e UPDATE). Executar consultas SQL utilizando SELECT, JOIN e UPDATE."
+ },
+ {
+  "id": "indeed-46c467fd4fbab15b",
+  "src": [
+   "Indeed"
+  ],
+  "tit": "Analista de Teste Sr",
+  "emp": "MIRANTE TECNOLOGIA",
+  "dia": "2026-12-03",
+  "loc_txt": "Brasília, DF",
+  "remoto": false,
+  "sal": "",
+  "link": "https://br.indeed.com/viewjob?jk=46c467fd4fbab15b",
+  "desc": "Linguagem de programação, preferencialmente Java. Acreditamos que tecnologia só gera valor quando resolve problemas reais."
+ },
+ {
+  "id": "indeed-fa759a010471d965",
+  "src": [
+   "Indeed"
+  ],
+  "tit": "Analista de SAP Pleno",
+  "emp": "Montreal Viagens",
+  "dia": "2026-12-03",
+  "loc_txt": "Brasília, DF",
+  "remoto": false,
+  "sal": "",
+  "link": "https://br.indeed.com/viewjob?jk=fa759a010471d965",
+  "desc": "Levantar, documentar e priorizar requisitos de negócio junto às áreas de Vendas, Relacionamento e Experiência de Clientes, Financeiro, Marketing, Hotelaria e…"
+ },
+ {
+  "id": "indeed-6aa81d04c04e21b3",
+  "src": [
+   "Indeed"
+  ],
+  "tit": "Analista de Sistemas Operacionais Windows",
+  "emp": "CTC Tech",
+  "dia": "2026-12-05",
+  "loc_txt": "Brasília, DF",
+  "remoto": false,
+  "sal": "",
+  "link": "https://br.indeed.com/viewjob?jk=6aa81d04c04e21b3",
+  "desc": "Administrar ambientes Microsoft Windows Server, monitorando a saúde, o desempenho, a integridade e a disponibilidade dos servidores."
+ },
+ {
+  "id": "indeed-8f31e96d82c69b06",
+  "src": [
+   "Indeed"
+  ],
+  "tit": "Analista de Abastecimento",
+  "emp": "FCB - TRANSPORTES E LOGISTICA",
+  "dia": "2026-12-03",
+  "loc_txt": "Guará, DF",
+  "remoto": false,
+  "sal": "R$ 3.000 – R$ 4.000/mês",
+  "link": "https://br.indeed.com/viewjob?jk=8f31e96d82c69b06",
+  "desc": "Experiência em rotinas operacionais ou administrativas, preferencialmente relacionadas a abastecimento, controle de consumo ou gestão de frota;"
+ },
+ {
+  "id": "indeed-b05e70c1f6f9cfe4",
+  "src": [
+   "Indeed"
+  ],
+  "tit": "Técnico de Suporte - Nível 2 Presencial - Brasília",
+  "emp": "Montreal | Tecnologia e Inovação",
+  "dia": "2026-12-05",
+  "loc_txt": "Brasília, DF",
+  "remoto": false,
+  "sal": "",
+  "link": "https://br.indeed.com/viewjob?jk=b05e70c1f6f9cfe4",
+  "desc": "Como Técnico de Suporte - N2 da Montreal, você fará parte de uma das melhores empresas de tecnologia do Brasil. Nossa trajetória iniciou há mais de trinta…"
+ },
+ {
+  "id": "indeed-16eb3b3addc87aa6",
+  "src": [
+   "Indeed"
+  ],
+  "tit": "C70 - Analista de Redes e de Comunicação de Dados Pleno",
+  "emp": "PLACE TECNOLOGIA E INOVACAO S. A.",
+  "dia": "2026-12-03",
+  "loc_txt": "Brasília, DF",
+  "remoto": false,
+  "sal": "",
+  "link": "https://br.indeed.com/viewjob?jk=16eb3b3addc87aa6",
+  "desc": "Certificações como AWS Certified Solutions Architect, Microsoft Azure Administrator, Red Hat Certified Engineer (RHCE), Cisco CCNA/CCNP ou equivalentes são…"
+ },
+ {
+  "id": "indeed-e4423d6486f2404c",
+  "src": [
+   "Indeed"
+  ],
+  "tit": "Gerente de Logística",
+  "emp": "PRIMARH",
+  "dia": "2026-12-05",
+  "loc_txt": "Brasília, DF",
+  "remoto": false,
+  "sal": "",
+  "link": "https://br.indeed.com/viewjob?jk=e4423d6486f2404c",
+  "desc": "Procuramos um profissional com perfil de gestor generalista de operações logísticas, com capacidade de transitar entre a visão estratégica e a execução…"
+ },
+ {
+  "id": "indeed-dfc8e8a06563891d",
+  "src": [
+   "Indeed"
+  ],
+  "tit": "ASSISTENTE DE ENGENHARIA (PROJETO EXECUTIVO)",
+  "emp": "BELA MARES CONSTRUTORA",
+  "dia": "2026-12-04",
+  "loc_txt": "Brasília, DF",
+  "remoto": false,
+  "sal": "",
+  "link": "https://br.indeed.com/viewjob?jk=dfc8e8a06563891d",
+  "desc": "Utilizar Microsoft Excel para análise de dados. Habilidade em Microsoft Excel e uso de banco de dados. Formação necessariamente em ENGENHARIA CIVIL."
+ },
+ {
+  "id": "indeed-1095536497defcfe",
+  "src": [
+   "Indeed"
+  ],
+  "tit": "Analista Financeiro Júnior",
+  "emp": "Brasília Segurança",
+  "dia": "2026-12-04",
+  "loc_txt": "Brasília, DF",
+  "remoto": false,
+  "sal": "R$ 3.500/mês",
+  "link": "https://br.indeed.com/viewjob?jk=1095536497defcfe",
+  "desc": "Ensino superior completo ou em andamento em Administração, Ciências Contábeis, Economia ou áreas correlatas;"
+ },
+ {
+  "id": "indeed-0ec08dc3f061710e",
+  "src": [
+   "Indeed"
+  ],
+  "tit": "Assistente de Treinamento | Brasília- DF",
+  "emp": "Mais Pet Planos Veterinários",
+  "dia": "2026-12-04",
+  "loc_txt": "Brasília, DF",
+  "remoto": false,
+  "sal": "",
+  "link": "https://br.indeed.com/viewjob?jk=0ec08dc3f061710e",
+  "desc": "Treinar equipes de recepção, agendamento, caixa e estoque no fluxo de atendimento hospitalar e no sistema. Experiência em recepção, atendimento, agendamento ou…"
+ },
+ {
+  "id": "indeed-3ff636be14e534ac",
+  "src": [
+   "Indeed"
+  ],
+  "tit": "Instrutor Operacional | Brasília- DF",
+  "emp": "Mais Pet Planos Veterinários",
+  "dia": "2026-12-04",
+  "loc_txt": "Brasília, DF",
+  "remoto": false,
+  "sal": "",
+  "link": "https://br.indeed.com/viewjob?jk=3ff636be14e534ac",
+  "desc": "Treinar equipes de recepção, agendamento, caixa e estoque no fluxo de atendimento hospitalar e no sistema. Conduzir turmas online e atender dúvidas remotamente…"
+ },
+ {
+  "id": "indeed-00e7cd923f7ac104",
+  "src": [
+   "Indeed"
+  ],
+  "tit": "Assistente de Processo e Qualidade (Documentista)",
+  "emp": "BR 22",
+  "dia": "2026-12-04",
+  "loc_txt": "Brasília, DF",
+  "remoto": false,
+  "sal": "R$ 2.100 – R$ 2.300/mês",
+  "link": "https://br.indeed.com/viewjob?jk=00e7cd923f7ac104",
+  "desc": "O que você vai fazer (Responsabilidades). Colaborar com equipes multidisciplinares para alinhar processos e garantir a aderência às normas internas e externas."
+ },
+ {
+  "id": "indeed-47972ed487a3aecd",
+  "src": [
+   "Indeed"
+  ],
+  "tit": "Associado(a) Técnico(a) - Sistema Penal (1 vaga) (Home Based) - [Open to internal and external applicants]",
+  "emp": "United Nations Development Programme (UNDP)",
+  "dia": "2026-12-05",
+  "loc_txt": "Brasília, DF",
+  "remoto": false,
+  "sal": "",
+  "link": "https://br.indeed.com/viewjob?jk=47972ed487a3aecd",
+  "desc": "In line with the commitment to safeguard capacity and support personnel already in the Organization, a majority of UNDP UNCDF/UNV vacancies are advertised using…"
+ },
+ {
+  "id": "indeed-819038b14715df63",
+  "src": [
+   "Indeed"
+  ],
+  "tit": "Enfermeiro(a)",
+  "emp": "Aggrega Benefícios",
+  "dia": "2026-12-03",
+  "loc_txt": "Brasília, DF",
+  "remoto": false,
+  "sal": "",
+  "link": "https://br.indeed.com/viewjob?jk=819038b14715df63",
+  "desc": "Estamos em busca de um(a) Enfermeiro(a) para integrar o time de Gestão Médica da Aggrega Benefícios, atuando nos programas de Qualidade de Vida e Medicina…"
+ },
+ {
+  "id": "indeed-40937bfe302d0dd9",
+  "src": [
+   "Indeed"
+  ],
+  "tit": "Assistente de F&I",
+  "emp": "Grupo Jorlan",
+  "dia": "2026-12-05",
+  "loc_txt": "Brasília, DF",
+  "remoto": false,
+  "sal": "R$ 1.750 – R$ 2.700/mês",
+  "link": "https://br.indeed.com/viewjob?jk=40937bfe302d0dd9",
+  "desc": "Envio de relatórios de simulações de todas as lojas, enviar pagamentos de contratos para os bancos, alterar dados de clientes pós vendas e nos DVN, preparar…"
+ },
+ {
+  "id": "indeed-844ba7db07aaa81a",
+  "src": [
+   "Indeed"
+  ],
+  "tit": "Técnico de Informática",
+  "emp": "Fujioka Eletro Imagem S/A",
+  "dia": "2026-12-05",
+  "loc_txt": "Taguatinga, DF",
+  "remoto": false,
+  "sal": "R$ 2.600 – R$ 2.605/mês",
+  "link": "https://br.indeed.com/viewjob?jk=844ba7db07aaa81a",
+  "desc": "Realizar a manutenção preventiva e corretiva dos servidores (Infraestrutura de TI), através de análises feitas no sistema, com o objetivo de manter os…"
+ },
+ {
+  "id": "indeed-c9457ef1830579c2",
+  "src": [
+   "Indeed"
+  ],
+  "tit": "Atendente de Relacionamento",
+  "emp": "UNINASSAU",
+  "dia": "2026-12-03",
+  "loc_txt": "Brasília, DF",
+  "remoto": false,
+  "sal": "R$ 1.650/mês",
+  "link": "https://br.indeed.com/viewjob?jk=c9457ef1830579c2",
+  "desc": "Lançar requerimentos diversos no sistema RM; Alteração da data de vencimento; Day Off (folga no mês de aniversário)."
+ }
+]
