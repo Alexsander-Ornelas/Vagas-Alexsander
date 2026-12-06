@@ -1,0 +1,16 @@
+{
+ "linkedin-4492638742": {"titulo": "Data Analyst | Power BI, SQL and Data Quality", "ordem": "analista", "idioma": "en", "resumo": [
+  "I handle recurring and ad hoc report and analysis requests, delivering data with Power BI, DAX and SQL Server for finance, sales, marketing and HR teams.",
+  "I analyze data quality with reconciliation, monitoring, logs and alerts, and document solutions so business teams can trust the KPIs."]},
+ "linkedin-4491708333": {"titulo": "Data Engineer | SQL, Python, PySpark and ETL/ELT Pipelines", "ordem": "engenheiro", "idioma": "en", "resumo": [
+  "I build and maintain ingestion and transformation pipelines with SQL, Python and PySpark notebooks in Microsoft Fabric, with relational and dimensional modeling in a Lakehouse.",
+  "I apply data quality controls with reconciliation, monitoring, logs and alerts, use Git for version control and tune SQL queries to reduce load times."],
+  "bullets": {"ctj": [
+   "Built pipelines and PySpark notebooks in Microsoft Fabric to automate report generation and refresh, eliminating manual data gathering during executive meetings.",
+   "Tuned SQL queries to reduce data load time in Microsoft Fabric and speed up data availability for analysis.",
+   "Developed Power BI dashboards for leadership with P&L, student flow, sales, revenue, delinquency and cancellation NPS indicators.",
+   "Built indicators of each salesperson's share of sales and profit, supporting sales performance analysis."]}},
+ "linkedin-4493793027": {"titulo": "Data Analyst | SQL, Dashboards and Data Quality", "ordem": "analista", "idioma": "en", "resumo": [
+  "I investigate data with SQL Server and Python to identify discrepancies and trends, and turn findings into KPIs and Power BI dashboards for business teams.",
+  "I automate reports with pipelines and PySpark notebooks and use reconciliation, monitoring, logs and alerts to ensure data reliability."]}
+}

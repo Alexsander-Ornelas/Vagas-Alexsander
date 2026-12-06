@@ -1,0 +1,258 @@
+"""Coleta das plataformas que não precisam de login (roda no GitHub Actions, sem o Claude).
+
+Gupy, Sólides, Trampos e a busca pública do LinkedIn (jobs-guest). Janela: ontem + hoje (Brasília).
+Saída: busca.json no formato que o rodada.py espera, mais um log curto em saida/log_publicas.json.
+Uso: python automacao/coletar_publicas.py --vagas dados/vagas.js --saida busca.json
+"""
+import argparse, json, os, re, sys, time
+from datetime import datetime, timedelta, timezone
+import requests
+
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+from filtros import cargo_ok, exige_outra_cidade, eh_pcd, tipo, limpa_html, BSB
+
+BRT = timezone(timedelta(hours=-3))
+HOJE = datetime.now(BRT).date()
+DESDE = (HOJE - timedelta(days=1)).isoformat()
+UA = {"User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0 Safari/537.36",
+      "Accept-Language": "pt-BR,pt;q=0.9,en;q=0.8"}
+S = requests.Session(); S.headers.update(UA)
+LOG = {"desde": DESDE, "plataformas": {}}
+
+
+def dia_brt(iso):
+    try:
+        d = datetime.fromisoformat(iso.replace("Z", "+00:00"))
+        if d.tzinfo is None:
+            d = d.replace(tzinfo=timezone.utc)
+        return d.astimezone(BRT).date().isoformat()
+    except Exception:
+        return (iso or "")[:10]
+
+
+def registra(nome, **k):
+    LOG["plataformas"].setdefault(nome, {}).update(k)
+
+
+def aceita(titulo, desc, remoto, bsb):
+    """Aplica as regras; devolve (ok, motivo)."""
+    if eh_pcd(titulo + " " + desc):
+        return False, "pcd"
+    if not cargo_ok(titulo, desc):
+        return False, "cargo/nível"
+    if not (remoto or bsb):
+        return False, "local"
+    if remoto and not bsb:
+        lugar = exige_outra_cidade(desc)
+        if lugar:
+            return False, "exige morar em " + lugar
+    return True, ""
+
+
+def vaga(id_, src, tit, emp, dia, mod, loc, ct, link, desc, sal=""):
+    v = {"id": id_, "src": [src], "tit": tit.strip(), "emp": (emp or "").strip(), "dia": dia, "mod": mod, "loc": loc,
+         "ct": ct or "Não informado", "tipo": tipo(tit), "link": link, "desc": desc[:2500]}
+    if sal:
+        v["sal"] = sal
+    return v
+
+
+# ---------------- Gupy ----------------
+def gupy():
+    termos = ["analista de dados", "engenheiro de dados", "business intelligence", "analista de bi", "data engineer",
+              "data analyst", "analytics engineer", "power bi", "engenharia de dados"]
+    out, vistos, req = [], set(), 0
+    for termo in termos:
+        for off in range(0, 400, 100):
+            r = S.get("https://portal.api.gupy.io/api/v1/jobs", params={"jobName": termo, "limit": 100, "offset": off}, timeout=30); req += 1
+            if r.status_code != 200:
+                r = S.get("https://portal.gupy.io/api/job-search/jobs", params={"jobName": termo, "limit": 100, "offset": off}, timeout=30); req += 1
+            r.raise_for_status(); d = r.json()
+            for j in d.get("data", []):
+                if j["id"] in vistos:
+                    continue
+                vistos.add(j["id"])
+                dia = dia_brt(j.get("publishedDate", ""))
+                if dia < DESDE:
+                    continue
+                bsb = bool(re.search(r"distrito federal", j.get("state") or "", re.I) or re.search(r"bras[ií]lia", j.get("city") or "", re.I))
+                remoto = j.get("workplaceType") == "remote"
+                desc = limpa_html(j.get("description", ""))
+                ok, _ = aceita(j["name"], desc, remoto, bsb)
+                if not ok:
+                    continue
+                tp = j.get("type") or ""
+                out.append(vaga("gupy-%s" % j["id"], "Gupy", j["name"], j.get("careerPageName"), dia,
+                                "Remoto" if remoto else "Híbrido" if j.get("workplaceType") == "hybrid" else "Presencial",
+                                "Brasília, DF" if bsb else "Brasil",
+                                "CLT" if "effective" in tp else "PJ" if re.search(r"legal_entity|pj", tp, re.I) else "",
+                                j["jobUrl"].split("?")[0], desc))
+            if off + 100 >= d.get("pagination", {}).get("total", 0):
+                break
+    registra("Gupy", ok=True, requisicoes=req, aprovadas=len(out))
+    return out
+
+
+# ---------------- Sólides ----------------
+def solides():
+    termos = ["analista de dados", "engenheiro de dados", "analista de bi", "business intelligence", "data engineer", "power bi"]
+    out, vistos, req = [], set(), 0
+    for termo in termos:
+        for page in range(1, 8):
+            r = S.get("https://vagas.solides.com.br/api/vacancies", params={"page": page, "take": 14, "title": termo, "locations": ""}, timeout=30); req += 1
+            r.raise_for_status(); d = r.json()
+            itens = d.get("data", d) if isinstance(d, dict) else d
+            if isinstance(itens, dict):
+                itens = itens.get("data") or itens.get("items") or []
+            if not itens:
+                break
+            antigas = 0
+            for j in itens:
+                dia = dia_brt(j.get("createdAt", ""))
+                if dia < DESDE:
+                    antigas += 1; continue
+                if j.get("id") in vistos:
+                    continue
+                vistos.add(j.get("id"))
+                jt = (j.get("jobType") or "").lower()
+                remoto = bool(j.get("homeOffice")) or "remot" in jt or "home" in jt
+                cidade = " ".join(str((j.get(k) or {}).get("name", j.get(k)) if isinstance(j.get(k), dict) else j.get(k) or "") for k in ("city", "state"))
+                bsb = bool(BSB.search(cidade))
+                desc = limpa_html(j.get("description", ""))
+                ok, _ = aceita(j.get("title", ""), desc, remoto, bsb)
+                if not ok:
+                    continue
+                sal = j.get("salary") or ""
+                if isinstance(sal, dict):
+                    sal = " – ".join(str(sal[k]) for k in ("initialRange", "finalRange") if sal.get(k)) if any(sal.values()) else ""
+                ct = j.get("recruitmentContractType") or ""
+                ct = ", ".join(x.get("name", "") for x in ct) if isinstance(ct, list) else str(ct)
+                out.append(vaga("solides-%s" % j["id"], "Sólides", j.get("title", ""), j.get("companyName"), dia,
+                                "Remoto" if remoto else "Híbrido" if "h" in jt[:2] else "Presencial",
+                                "Brasília, DF" if bsb else "Brasil",
+                                "CLT" if "clt" in ct.lower() else "PJ" if "pj" in ct.lower() else "",
+                                j.get("redirectLink") or "https://vagas.solides.com.br/vaga/%s" % j["id"], desc,
+                                ("R$ " + str(sal)) if sal and str(sal)[:1].isdigit() else ""))
+            if antigas == len(itens):
+                break
+    registra("Sólides", ok=True, requisicoes=req, aprovadas=len(out))
+    return out
+
+
+# ---------------- Trampos ----------------
+def trampos():
+    termos = ["analista de dados", "engenheiro de dados", "analista de bi", "business intelligence", "data engineer", "power bi"]
+    out, vistos, req = [], set(), 0
+    for termo in termos:
+        r = S.get("https://trampos.co/api/v2/opportunities", params={"tr": termo}, timeout=30); req += 1
+        r.raise_for_status()
+        for j in r.json().get("opportunities", []):
+            if j.get("id") in vistos:
+                continue
+            vistos.add(j.get("id"))
+            dia = dia_brt(j.get("published_at", ""))
+            if dia < DESDE:
+                continue
+            remoto = bool(j.get("home_office"))
+            cidade = str(j.get("city") or "") + " " + str(j.get("state") or "")
+            bsb = bool(BSB.search(cidade))
+            desc = limpa_html(j.get("description", "") or "")
+            ok, _ = aceita(j.get("name", ""), desc, remoto, bsb)
+            if not ok:
+                continue
+            out.append(vaga("trampos-%s" % j["id"], "Trampos", j.get("name", ""), (j.get("company") or {}).get("name", ""), dia,
+                            "Remoto" if remoto else "Presencial", "Brasília, DF" if bsb else "Brasil", "",
+                            "https://trampos.co/oportunidades/%s" % j["id"], desc))
+    registra("Trampos", ok=True, requisicoes=req, aprovadas=len(out))
+    return out
+
+
+# ---------------- LinkedIn (busca pública) ----------------
+def txt(s):
+    return re.sub(r"\s+", " ", limpa_html(s or "")).strip()
+
+
+def linkedin(ja_no_site):
+    kws = ["analista de dados", "engenheiro de dados", "analista de bi", "business intelligence", "data engineer",
+           "data analyst", "analytics engineer", "power bi", "engenharia de dados"]
+    locs = [("Brasil", {"f_WT": "2"}, False), ("Brasília, Distrito Federal, Brasil", {}, True)]
+    mapa, req, erros = {}, 0, []
+    for k in kws:
+        for loc, extra, bsb in locs:
+            for start in range(0, 120, 10):
+                p = {"keywords": k, "location": loc, "f_TPR": "r172800", "start": start, **extra}
+                r = S.get("https://www.linkedin.com/jobs-guest/jobs/api/seeMoreJobPostings/search", params=p, timeout=30); req += 1
+                if r.status_code != 200:
+                    erros.append(r.status_code); time.sleep(5); break
+                partes = r.text.split("<li>")[1:]
+                n = 0
+                for pt in partes:
+                    m = re.search(r"jobPosting:(\d+)", pt)
+                    if not m:
+                        continue
+                    n += 1
+                    jid = m.group(1)
+                    if jid in mapa:
+                        mapa[jid]["bsb"] = mapa[jid]["bsb"] or bsb
+                        continue
+                    g = lambda rx: (re.search(rx, pt, re.S) or [None, ""])[1]
+                    mapa[jid] = {"id": jid, "t": txt(g(r"base-search-card__title[^>]*>(.*?)</h3>")),
+                                 "c": txt(g(r"base-search-card__subtitle[^>]*>(.*?)</h4>")),
+                                 "l": txt(g(r"job-search-card__location[^>]*>(.*?)</span>")),
+                                 "dt": g(r'datetime="([^"]+)"'), "bsb": bsb}
+                time.sleep(0.8)
+                if n < 10:
+                    break
+    cand = [j for j in mapa.values() if (j["dt"] or "") >= DESDE and "linkedin-" + j["id"] not in ja_no_site and cargo_ok(j["t"])]
+    out = []
+    for j in cand:
+        try:
+            h = S.get("https://www.linkedin.com/jobs-guest/jobs/api/jobPosting/" + j["id"], timeout=30).text; req += 1
+        except Exception:
+            erros.append("det"); continue
+        desc = limpa_html((re.search(r"show-more-less-html__markup[^>]*>(.*?)</div>", h, re.S) or [None, ""])[1])
+        bloco = re.sub(r"<[^>]+>", " ", h)
+        wp = (re.search(r"\b(Remoto|Híbrido|Presencial|Remote|Hybrid|On-site)\b", bloco) or [None, ""])[1]
+        bsb = j["bsb"] or bool(BSB.search(j["l"]))
+        remoto = (not j["bsb"]) if not wp else wp in ("Remoto", "Remote")
+        if bsb and not wp:
+            mod = "Não informado"
+        else:
+            mod = {"Remote": "Remoto", "Hybrid": "Híbrido", "On-site": "Presencial"}.get(wp, wp or "Remoto")
+        ok, _ = aceita(j["t"], desc, remoto, bsb)
+        time.sleep(1.2)
+        if not ok:
+            continue
+        out.append(vaga("linkedin-" + j["id"], "LinkedIn", j["t"], j["c"], j["dt"][:10], mod,
+                        "Brasília, DF" if bsb else "Brasil", "", "https://www.linkedin.com/jobs/view/%s/" % j["id"], desc))
+    registra("LinkedIn", ok=not erros or len(erros) < req / 2, requisicoes=req, encontradas=len(mapa),
+             candidatas=len(cand), aprovadas=len(out), erros=erros[:10])
+    return out
+
+
+def main():
+    ap = argparse.ArgumentParser()
+    ap.add_argument("--vagas", required=True); ap.add_argument("--saida", required=True); ap.add_argument("--log", default="")
+    ap.add_argument("--so", default="", help="lista de plataformas (gupy,solides,trampos,linkedin)")
+    a = ap.parse_args()
+    t = open(a.vagas, encoding="utf-8").read()
+    ja = {v["id"] for v in json.loads(t[t.index("{"):t.rindex("}") + 1])["vagas"]}
+    todas = []
+    for nome, f in (("gupy", gupy), ("solides", solides), ("trampos", trampos), ("linkedin", lambda: linkedin(ja))):
+        if a.so and nome not in a.so.split(","):
+            continue
+        try:
+            todas += f()
+        except Exception as e:
+            registra(nome, ok=False, erro=repr(e)[:300])
+            print("FALHA", nome, repr(e)[:300])
+    novas = [v for v in todas if v["id"] not in ja]
+    json.dump(novas, open(a.saida, "w", encoding="utf-8"), ensure_ascii=False, indent=1)
+    LOG["total_aprovadas"] = len(novas)
+    if a.log:
+        json.dump(LOG, open(a.log, "w", encoding="utf-8"), ensure_ascii=False, indent=1)
+    print(json.dumps(LOG, ensure_ascii=False))
+
+
+if __name__ == "__main__":
+    main()
