@@ -3361,14 +3361,15 @@ window.STATUS_DADOS = {
    "plataforma": "LinkedIn",
    "candidatura": "25/11/2026",
    "data_aprox": "2026-11-25",
-   "status": "Aguardando retorno",
-   "etapa": "Candidatura enviada pela automação (pedido pelo site)",
+   "status": "Em andamento",
+   "etapa": "Entrevista agendada (convite da Gupy em 03/12): confira data, horário e local no e-mail e confirme presença",
    "etapa_atual": null,
    "etapas_total": null,
-   "observacao": "Enviada na Gupy (link do LinkedIn), com o currículo do perfil da Gupy",
+   "observacao": "E-mail da Gupy em 03/12/2026: perfil avançou e entrevista foi agendada",
    "link": "https://www.linkedin.com/jobs/view/4494085506/",
    "automatica": true,
-   "aplicada_em": "2026-11-25T13:24:13-03:00"
+   "aplicada_em": "2026-11-25T13:24:13-03:00",
+   "fonte_email": true
   },
   {
    "titulo": "Engenheiro(a) de Dados - Remoto",
