@@ -9,7 +9,7 @@ from filtros import cargo_ok, exige_outra_cidade, eh_pcd, tipo, BSB
 
 ap = argparse.ArgumentParser(); ap.add_argument("--vagas", required=True); ap.add_argument("--entrada", required=True); ap.add_argument("--saida", required=True)
 a = ap.parse_args()
-desde = (datetime.now(timezone(timedelta(hours=-3))).date() - timedelta(days=1)).isoformat()
+desde = os.environ.get("DESDE") or (datetime.now(timezone(timedelta(hours=-3))).date() - timedelta(days=1)).isoformat()
 t = open(a.vagas, encoding="utf-8").read()
 ja = {v["id"] for v in json.loads(t[t.index("{"):t.rindex("}") + 1])["vagas"]}
 entrada = json.load(open(a.entrada, encoding="utf-8")) if os.path.exists(a.entrada) else []

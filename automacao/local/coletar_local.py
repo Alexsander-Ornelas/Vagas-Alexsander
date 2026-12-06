@@ -21,7 +21,7 @@ PERFIL = os.path.join(PASTA, "perfil_automacao")
 LOGF = os.path.join(PASTA, "logs", "coleta_local.log")
 BRT = timezone(timedelta(hours=-3))
 HOJE = datetime.now(BRT).date()
-DESDE = (HOJE - timedelta(days=1)).isoformat()
+DESDE = os.environ.get("DESDE") or (HOJE - timedelta(days=1)).isoformat()   # DESDE=AAAA-MM-DD para recuperar dias parados
 MESES = {m: i for i, m in enumerate("jan fev mar abr mai jun jul ago set out nov dez".split(), 1)}
 TERMOS = ["analista de dados", "engenheiro de dados", "analista de bi", "business intelligence", "data engineer", "power bi"]
 RES = {}
@@ -116,7 +116,7 @@ def catho(page, ja):
 def infojobs(page, ja):
     out, vistos = [], set()
     for termo in TERMOS:
-        page.goto("https://www.infojobs.com.br/empregos.aspx?palabra=%s&antiguedad=2" % termo.replace(" ", "+"), wait_until="domcontentloaded")
+        page.goto("https://www.infojobs.com.br/empregos.aspx?palabra=%s&antiguedad=%d" % (termo.replace(" ", "+"), 2 if (HOJE - datetime.fromisoformat(DESDE).date()).days <= 2 else 3), wait_until="domcontentloaded")
         page.wait_for_timeout(2500)
         cards = page.evaluate("""() => [...document.querySelectorAll('.js_vacancyLoad')].map(x => ({ id: x.dataset.id,
             link: location.origin + (x.dataset.href || ''), t: (x.querySelector('h2') || {}).textContent || '',

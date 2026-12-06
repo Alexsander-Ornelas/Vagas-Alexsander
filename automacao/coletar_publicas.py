@@ -13,7 +13,7 @@ from filtros import cargo_ok, exige_outra_cidade, eh_pcd, tipo, limpa_html, BSB
 
 BRT = timezone(timedelta(hours=-3))
 HOJE = datetime.now(BRT).date()
-DESDE = (HOJE - timedelta(days=1)).isoformat()
+DESDE = os.environ.get("DESDE") or (HOJE - timedelta(days=1)).isoformat()   # DESDE=AAAA-MM-DD para recuperar dias parados
 UA = {"User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0 Safari/537.36",
       "Accept-Language": "pt-BR,pt;q=0.9,en;q=0.8"}
 S = requests.Session(); S.headers.update(UA)
@@ -190,7 +190,7 @@ def linkedin(ja_no_site):
     for k in kws:
         for loc, extra, bsb in locs:
             for start in range(0, 120, 10):
-                p = {"keywords": k, "location": loc, "f_TPR": "r172800", "start": start, **extra}
+                p = {"keywords": k, "location": loc, "f_TPR": "r%d" % (max(2, (HOJE - datetime.fromisoformat(DESDE).date()).days + 1) * 86400), "start": start, **extra}
                 r = S.get("https://www.linkedin.com/jobs-guest/jobs/api/seeMoreJobPostings/search", params=p, timeout=30); req += 1
                 if r.status_code != 200:
                     erros.append(r.status_code); time.sleep(30 if r.status_code == 429 else 5); break

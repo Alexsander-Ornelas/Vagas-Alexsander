@@ -13,6 +13,10 @@ on:
         description: "Só estas plataformas (gupy,solides,trampos,linkedin); vazio = todas"
         required: false
         default: ""
+      desde:
+        description: "Buscar desde AAAA-MM-DD (vazio = ontem e hoje)"
+        required: false
+        default: ""
       publicar:
         description: "Publicar no site (não = só teste, mostra o resultado no log)"
         required: false
@@ -25,7 +29,9 @@ concurrency:
 jobs:
   busca:
     runs-on: ubuntu-latest
-    timeout-minutes: 40
+    env:
+      DESDE: ${{ github.event.inputs.desde }}
+    timeout-minutes: 90
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
