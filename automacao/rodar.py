@@ -16,11 +16,20 @@ NOME = "Currículo Alexsander Ornelas.pdf"
 
 
 def main(buscas):
+    # vagas que a revisão do Claude descartou não voltam (mesmo id ou mesma empresa + cargo)
+    desc = os.path.join(AUTO, "descartadas.json")
+    bloq = json.load(open(desc, encoding="utf-8")) if os.path.exists(desc) else []
+    ids_bloq = {x["id"] for x in bloq}
+    import re, unicodedata
+    nn = lambda s: re.sub(r"[^a-z0-9]+", " ", unicodedata.normalize("NFKD", s or "").encode("ascii", "ignore").decode().lower()).strip()
+    chaves_bloq = {x.get("chave") for x in bloq}
     juntas, vistos = [], set()
     for b in buscas:
         if not os.path.exists(b):
             continue
         for v in json.load(open(b, encoding="utf-8")):
+            if v["id"] in ids_bloq or nn(v.get("emp")) + "|" + nn(v.get("tit")) in chaves_bloq:
+                continue
             if v["id"] not in vistos:
                 vistos.add(v["id"]); juntas.append(v)
     shutil.rmtree(SAIDA, ignore_errors=True); os.makedirs(SAIDA)
