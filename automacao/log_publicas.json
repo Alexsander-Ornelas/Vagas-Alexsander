@@ -1,0 +1,40 @@
+{
+ "desde": "2026-12-05",
+ "plataformas": {
+  "Gupy": {
+   "ok": true,
+   "requisicoes": 18,
+   "aprovadas": 0
+  },
+  "Sólides": {
+   "ok": true,
+   "requisicoes": 7,
+   "aprovadas": 0
+  },
+  "Trampos": {
+   "ok": true,
+   "requisicoes": 6,
+   "aprovadas": 0
+  },
+  "LinkedIn": {
+   "ok": true,
+   "requisicoes": 69,
+   "encontradas": 119,
+   "candidatas": 36,
+   "aprovadas": 31,
+   "erros": [
+    429,
+    429,
+    429,
+    429,
+    429,
+    429,
+    429,
+    429,
+    429,
+    429
+   ]
+  }
+ },
+ "total_aprovadas": 31
+}

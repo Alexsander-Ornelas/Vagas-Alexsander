@@ -1,7 +1,787 @@
 // Arquivo reescrito pela automação a cada rodada. Não editar à mão.
 window.VAGAS_DADOS = {
- "atualizado_em": "2026-12-02T12:14:29-03:00",
+ "atualizado_em": "2026-12-06T16:50:40-03:00",
  "vagas": [
+  {
+   "id": "linkedin-4483164240",
+   "dia": "2026-12-06",
+   "titulo": "Data Analyst",
+   "empresa": "iHeartMedia",
+   "contrato": "Não informado",
+   "local": "Brasil",
+   "modalidade": "Remoto",
+   "plataformas": [
+    "LinkedIn"
+   ],
+   "link": "https://www.linkedin.com/jobs/view/4483164240/",
+   "links": {
+    "LinkedIn": "https://www.linkedin.com/jobs/view/4483164240/"
+   },
+   "descricao": "iHeartMedia Markets\nCurrent employees and contingent workers click here to apply and search by the Job Posting Title.\n The audio revolution is here – and iHeart is leading it! iHeartMedia, the number one audio company in America , reaches 90% of Americans every month -- a monthly audience that’s twice the size of any other audio company – almost three times the size of the largest TV network – and almost 4 times the size of the largest ad-supported music streaming service.\nBecause we reach almost every community in America, we’re committed to providing a range of programming that reflects the diversity of the many communities we serve – and our company reflects that same kind of diversity. Our company values stress collaboration, curiosity, welcoming dissent, accepting mistakes in the pursuit of new ideas, and respect for everyone.\nOnly one company in America has the #1 position in everything audio: iHeartMedia!\nIf you’re excited about this role but don’t feel your experience aligns perfectly with the job description, we encourage you to apply anyway. At iHeartMedia we are dedicated to building a diverse, inclusive, and authentic workplace and are looking for teammates passionate about what we do!\n What We Need:\n In this position, you will provide data analytics while working on campaign delivery, reporting on complex, multi-platform, multi-market campaigns. Working closely with your data team members, you will set up notebooks in our server that connect ad delivery metrics with campaign KPIs. You will be responsible for extracting, transforming, and loading campaign data into report visuals. As an Analyst, you will be an expert in matching media assets with tracking mechanisms, analyzing data, providing observations and insight. Skilled work in this area will directly contribute to winning and retaining significant revenue.\n What You'll Do:\n - Notebook development and troubleshooting\n- Data validation\n- Running queries on AWS and BiqQuery\n- Collect and analyze the relationship between campaigns, sales, and consumer data\n- Work on a wide range of client accounts at the same time, often juggling various projects and deadlines\n- Produce standardized and customized data sets\n- Create data visualizations\n- Work collaboratively with sales on media analytics\n What You'll Need:\n - Skilled in Python including Pandas, importing/exporting, filtering, and merging data\n- Skilled in SQL\n- Skilled in Excel\n- Strong analytical and problem-solving skills\n- Knowledge of da",
+   "tipo": "analista",
+   "internacional": true,
+   "salario": {
+    "valor": "US$ 2.500 – US$ 4.500/mês (vaga internacional, faixa não divulgada)",
+    "origem": "pesquisado",
+    "fonte_nome": "Referência: vaga remota de Data Engineer da Sezzle no Brasil divulga US$ 2.800–4.500/mês",
+    "fonte_url": "https://www.linkedin.com/jobs/view/4487945636/"
+   },
+   "curriculo": "curriculos/linkedin-4483164240.pdf"
+  },
+  {
+   "id": "linkedin-4497776465",
+   "dia": "2026-12-06",
+   "titulo": "Junior Data Analyst",
+   "empresa": "TwinSpires",
+   "contrato": "Não informado",
+   "local": "Brasil",
+   "modalidade": "Remoto",
+   "plataformas": [
+    "LinkedIn"
+   ],
+   "link": "https://www.linkedin.com/jobs/view/4497776465/",
+   "links": {
+    "LinkedIn": "https://www.linkedin.com/jobs/view/4497776465/"
+   },
+   "descricao": "",
+   "tipo": "analista",
+   "internacional": false,
+   "salario": {
+    "valor": "R$ 4.000 – R$ 6.000/mês",
+    "origem": "pesquisado",
+    "fonte_nome": "Estimativa de mercado por cargo e nível (JobRise 2026 / Jooble); a empresa não divulga faixa",
+    "fonte_url": "https://jobrise.io/pt/blog/tabela-de-salarios-tech-brasil-2026/"
+   },
+   "curriculo": "curriculos/linkedin-4497776465.pdf"
+  },
+  {
+   "id": "linkedin-4474775632",
+   "dia": "2026-12-06",
+   "titulo": "Data Analyst II, Customer Reporting",
+   "empresa": "Spring Health",
+   "contrato": "Não informado",
+   "local": "Brasil",
+   "modalidade": "Remoto",
+   "plataformas": [
+    "LinkedIn"
+   ],
+   "link": "https://www.linkedin.com/jobs/view/4474775632/",
+   "links": {
+    "LinkedIn": "https://www.linkedin.com/jobs/view/4474775632/"
+   },
+   "descricao": "",
+   "tipo": "analista",
+   "internacional": true,
+   "salario": {
+    "valor": "US$ 2.500 – US$ 4.500/mês (vaga internacional, faixa não divulgada)",
+    "origem": "pesquisado",
+    "fonte_nome": "Referência: vaga remota de Data Engineer da Sezzle no Brasil divulga US$ 2.800–4.500/mês",
+    "fonte_url": "https://www.linkedin.com/jobs/view/4487945636/"
+   },
+   "curriculo": "curriculos/linkedin-4474775632.pdf"
+  },
+  {
+   "id": "linkedin-4335983507",
+   "dia": "2026-12-06",
+   "titulo": "Business Intelligence Analyst - In Office, Lincoln, NE only",
+   "empresa": "Sandhills Global",
+   "contrato": "Não informado",
+   "local": "Brasil",
+   "modalidade": "Remoto",
+   "plataformas": [
+    "LinkedIn"
+   ],
+   "link": "https://www.linkedin.com/jobs/view/4335983507/",
+   "links": {
+    "LinkedIn": "https://www.linkedin.com/jobs/view/4335983507/"
+   },
+   "descricao": "The Business Intelligence Analyst is responsible for analyzing and reviewing data that is collected in our current and future products and services. Working with our Data Scientist team, the Business Intelligence Analyst would need to be able to take this data and apply to the markets our products are in for us to better serve our customers. This position will require a high degree of attention to detail along with ability to review calculations for quality assurance. The Business Intelligence Analyst must have good communication and organization skills, along with a working knowledge of day to day operations and priorities within their department and the company.\nNow offering a 4.5-day workweek!\nTroubleshooting and problem solving issues, as well as working closely with managers and developers, to solve these problems, will be needed. Another responsibility could include creating internal reporting features to streamline information processing and sharing throughout the company. This position requires a high level of expertise with Microsoft Excel, and skills in SQL, Tableau, Microsoft Power BI, and/or R/Python are preferred. Assume other duties as assigned.\n - In Office Position. 4.5 day regular work week. Ability to commute daily to local office is required. \n- Excellent oral and written communication skills\n- Able to work independently and communicate within a team environment\n- Results oriented\n- Flexible and open to change\n- Stable and progressive work history\n- Professional appearance and demeanor",
+   "tipo": "analista",
+   "internacional": true,
+   "salario": {
+    "valor": "US$ 2.500 – US$ 4.500/mês (vaga internacional, faixa não divulgada)",
+    "origem": "pesquisado",
+    "fonte_nome": "Referência: vaga remota de Data Engineer da Sezzle no Brasil divulga US$ 2.800–4.500/mês",
+    "fonte_url": "https://www.linkedin.com/jobs/view/4487945636/"
+   },
+   "curriculo": "curriculos/linkedin-4335983507.pdf"
+  },
+  {
+   "id": "linkedin-4497799396",
+   "dia": "2026-12-06",
+   "titulo": "Data Analyst- REMOTE",
+   "empresa": "Remote Hunter",
+   "contrato": "Não informado",
+   "local": "Brasil",
+   "modalidade": "Remoto",
+   "plataformas": [
+    "LinkedIn"
+   ],
+   "link": "https://www.linkedin.com/jobs/view/4497799396/",
+   "links": {
+    "LinkedIn": "https://www.linkedin.com/jobs/view/4497799396/"
+   },
+   "descricao": "",
+   "tipo": "analista",
+   "internacional": true,
+   "salario": {
+    "valor": "US$ 2.500 – US$ 4.500/mês (vaga internacional, faixa não divulgada)",
+    "origem": "pesquisado",
+    "fonte_nome": "Referência: vaga remota de Data Engineer da Sezzle no Brasil divulga US$ 2.800–4.500/mês",
+    "fonte_url": "https://www.linkedin.com/jobs/view/4487945636/"
+   },
+   "curriculo": "curriculos/linkedin-4497799396.pdf"
+  },
+  {
+   "id": "linkedin-4480694001",
+   "dia": "2026-12-06",
+   "titulo": "Data Analyst",
+   "empresa": "Outset",
+   "contrato": "Não informado",
+   "local": "Brasil",
+   "modalidade": "Remoto",
+   "plataformas": [
+    "LinkedIn"
+   ],
+   "link": "https://www.linkedin.com/jobs/view/4480694001/",
+   "links": {
+    "LinkedIn": "https://www.linkedin.com/jobs/view/4480694001/"
+   },
+   "descricao": "Outset pioneered AI-moderated interviews, so teams can hear from hundreds of people in depth instead of a handful. Today that technology powers a platform for customer research, customer experience, and simulations grounded in real interviews, helping companies learn what people need and decide what to build next.\nMicrosoft, Nestlé, Google, and Uber use Outset to understand their customers. We've raised $131M, including an $80M Series C led by Scale Venture Partners, with customers Dropbox, Figma, and HubSpot investing through their venture arms.\nWe're a collaborative team with a lot of autonomy, working to make learning from customers as fast as building for them.\nThis analyst turns Outset's own data into decisions faster than a traditional analytics hire would, by using AI tools as a core part of the workflow rather than bolting them on afterward. They're as comfortable writing a SQL query to understand critical business data accurately, as they are building a small internal tool, script, or AI skill that answers a recurring question without a human re-running it every week.\nThe job is part analysis, part automation - someone who'd rather build the dashboard-that-builds-itself than ship the same report by hand twice. Improving processes and workflows across the company excites them and they love to build tools to help internal teams across the business move, manage and understand data.\n Responsibilities\n - Answer recurring business questions across GTM, People, Product and Engineering using SQL, Python, and whatever AI tooling gets there fastest. \n- Build small internal tools - vibe coded apps, Slack bots, scripts, lightweight dashboards, AI skills - that eliminate a manual report or a repeated ad hoc request. \n- Partner with stakeholders to figure out what they actually need before building anything. \n- Maintain and improve data pipelines so the underlying numbers are trustworthy, not just the tools on top of them. \n- Evaluate new AI tools and workflows as they come out, and decide which are actually worth adopting internally vs. hype. \n- Document what you build well enough that someone else can run it without you in the room. \n- Flag data quality issues and inconsistent definitions before they turn into bad decisions. \n Qualifications\n - 3+ years in a data analyst, analytics engineer, or BI role, with real SQL and Python fluency. \n- Hands-on experience using AI tools (Claude, ChatGPT, Copilot, Cursor, or similar) to build something real - a script, an ",
+   "tipo": "analista",
+   "internacional": true,
+   "salario": {
+    "valor": "US$ 2.500 – US$ 4.500/mês (vaga internacional, faixa não divulgada)",
+    "origem": "pesquisado",
+    "fonte_nome": "Referência: vaga remota de Data Engineer da Sezzle no Brasil divulga US$ 2.800–4.500/mês",
+    "fonte_url": "https://www.linkedin.com/jobs/view/4487945636/"
+   },
+   "curriculo": "curriculos/linkedin-4480694001.pdf"
+  },
+  {
+   "id": "linkedin-4473143711",
+   "dia": "2026-12-06",
+   "titulo": "BI Analyst",
+   "empresa": "Ohio Cat",
+   "contrato": "Não informado",
+   "local": "Brasil",
+   "modalidade": "Remoto",
+   "plataformas": [
+    "LinkedIn"
+   ],
+   "link": "https://www.linkedin.com/jobs/view/4473143711/",
+   "links": {
+    "LinkedIn": "https://www.linkedin.com/jobs/view/4473143711/"
+   },
+   "descricao": "",
+   "tipo": "analista",
+   "internacional": true,
+   "salario": {
+    "valor": "US$ 2.500 – US$ 4.500/mês (vaga internacional, faixa não divulgada)",
+    "origem": "pesquisado",
+    "fonte_nome": "Referência: vaga remota de Data Engineer da Sezzle no Brasil divulga US$ 2.800–4.500/mês",
+    "fonte_url": "https://www.linkedin.com/jobs/view/4487945636/"
+   },
+   "curriculo": "curriculos/linkedin-4473143711.pdf"
+  },
+  {
+   "id": "linkedin-4496405481",
+   "dia": "2026-12-06",
+   "titulo": "Data Analyst",
+   "empresa": "Netrolynx AI",
+   "contrato": "Não informado",
+   "local": "Brasil",
+   "modalidade": "Remoto",
+   "plataformas": [
+    "LinkedIn"
+   ],
+   "link": "https://www.linkedin.com/jobs/view/4496405481/",
+   "links": {
+    "LinkedIn": "https://www.linkedin.com/jobs/view/4496405481/"
+   },
+   "descricao": "About The Company\n Cardinal Health Sonexus™ Access and Patient Support helps specialty pharmaceutical manufacturers reduce barriers to care, enabling patients to access, afford, and remain on therapies that support a better quality of life. Drawing on expertise in pharmaceutical, payer, and patient hub services, Sonexus delivers solutions designed to strengthen outcomes for patients and manufacturers. The organization continues to integrate advanced technologies to streamline patient onboarding, qualification, and adherence. Its non-commercial specialty pharmacy operates from a purpose-built facility near Dallas, Texas, supporting manufacturers as they expand the reach and impact of their therapies.\n About The Role\n As a Data Analyst supporting Manufacturer Patient Services accounts, you will partner with program directors, operations managers, and biopharmaceutical clients to turn complex healthcare data into clear, actionable insight. You will contribute throughout the analytics lifecycle, from defining meaningful measures and querying data to validating results and presenting findings. Your work will help teams understand performance, improve operational decisions, and support patients as they move through their therapy journey.\nThis full-time, remote position requires flexibility to work within Monday through Friday business hours, 7:00 a.m. to 7:00 p.m. Central Time. New-hire training is scheduled from 8:00 a.m. to 5:00 p.m. Central Time, with attendance required. The role requires a dedicated, private work area and a secure, wired broadband connection meeting the employer’s stated speed and reliability requirements. The anticipated salary range is $82,100–$117,200; actual compensation depends on factors including location, relevant experience, education, skills, and internal equity.\n Qualifications\n - Bachelor’s degree in analytics, information systems, business analytics, computer science, health informatics, statistics, or a related quantitative field, or equivalent experience; preferred.\n- Three to five or more years of experience in data analytics, business intelligence, or operational analytics; preferred.\n- Advanced SQL skills, including complex joins, common table expressions, window functions, and conditional aggregations across relational and cloud datasets.\n- Experience with cloud data platforms such as Databricks, Delta Lake, Snowflake, BigQuery, or similar environments.\n- Proficiency with Tableau or comparable visualization tools, includi",
+   "tipo": "analista",
+   "internacional": true,
+   "salario": {
+    "valor": "US$ 2.500 – US$ 4.500/mês (vaga internacional, faixa não divulgada)",
+    "origem": "pesquisado",
+    "fonte_nome": "Referência: vaga remota de Data Engineer da Sezzle no Brasil divulga US$ 2.800–4.500/mês",
+    "fonte_url": "https://www.linkedin.com/jobs/view/4487945636/"
+   },
+   "curriculo": "curriculos/linkedin-4496405481.pdf"
+  },
+  {
+   "id": "linkedin-4473350935",
+   "dia": "2026-12-06",
+   "titulo": "Data Analyst",
+   "empresa": "NYU Langone Health",
+   "contrato": "Não informado",
+   "local": "Brasil",
+   "modalidade": "Remoto",
+   "plataformas": [
+    "LinkedIn"
+   ],
+   "link": "https://www.linkedin.com/jobs/view/4473350935/",
+   "links": {
+    "LinkedIn": "https://www.linkedin.com/jobs/view/4473350935/"
+   },
+   "descricao": "",
+   "tipo": "analista",
+   "internacional": true,
+   "salario": {
+    "valor": "US$ 2.500 – US$ 4.500/mês (vaga internacional, faixa não divulgada)",
+    "origem": "pesquisado",
+    "fonte_nome": "Referência: vaga remota de Data Engineer da Sezzle no Brasil divulga US$ 2.800–4.500/mês",
+    "fonte_url": "https://www.linkedin.com/jobs/view/4487945636/"
+   },
+   "curriculo": "curriculos/linkedin-4473350935.pdf"
+  },
+  {
+   "id": "linkedin-4486641837",
+   "dia": "2026-12-06",
+   "titulo": "BI Engineer",
+   "empresa": "Haystack",
+   "contrato": "Não informado",
+   "local": "Brasil",
+   "modalidade": "Remoto",
+   "plataformas": [
+    "LinkedIn"
+   ],
+   "link": "https://www.linkedin.com/jobs/view/4486641837/",
+   "links": {
+    "LinkedIn": "https://www.linkedin.com/jobs/view/4486641837/"
+   },
+   "descricao": "We're hiring on behalf of an organisation looking to expand and rebuild its data warehouse and analytics ecosystem from the ground up.\nThe Role\n - Design, build, and maintain high-performing BI dashboards, reports, and semantic models that translate complex business requirements into intuitive visualisations.\n- Partner with Data Engineering and QA to shape data pipelines, tune SQL queries, and ensure clean, reliable data delivery.\n- Serve as the primary analytics partner for business stakeholders, answering reporting questions, defining metrics, and driving data literacy.\n- Maintain reporting platform reliability, automate manual workflows, and uphold data governance and documentation standards.\n- Mentor team members, participate in code reviews, and explore opportunities to enhance analytics using modern techniques.\n What You'll Need\n - 5+ years of experience in business intelligence, data engineering, data science, or a related field.\n- Bachelor's degree in a relevant field or equivalent practical experience.\n- Strong expertise in data and semantic modeling alongside BI platforms such as Power BI or Tableau.\n- Advanced SQL proficiency, solid Python skills, and experience with ETL pipelines and version control.\n What's On Offer\n - Annual base salary ranging from $100,000 to $130,000, plus a 10% performance bonus.\n- Comprehensive medical, dental, and vision insurance coverage.\n- 401(k) retirement plan with company match and performance-based contributions.\n- Flexible, fully remote working arrangement.\n Apply via Haystack today!",
+   "tipo": "engenheiro",
+   "internacional": true,
+   "salario": {
+    "valor": "US$ 2.500 – US$ 4.500/mês (vaga internacional, faixa não divulgada)",
+    "origem": "pesquisado",
+    "fonte_nome": "Referência: vaga remota de Data Engineer da Sezzle no Brasil divulga US$ 2.800–4.500/mês",
+    "fonte_url": "https://www.linkedin.com/jobs/view/4487945636/"
+   },
+   "curriculo": "curriculos/linkedin-4486641837.pdf"
+  },
+  {
+   "id": "linkedin-4475042370",
+   "dia": "2026-12-06",
+   "titulo": "Data Analyst",
+   "empresa": "Guidehouse",
+   "contrato": "Não informado",
+   "local": "Brasil",
+   "modalidade": "Remoto",
+   "plataformas": [
+    "LinkedIn"
+   ],
+   "link": "https://www.linkedin.com/jobs/view/4475042370/",
+   "links": {
+    "LinkedIn": "https://www.linkedin.com/jobs/view/4475042370/"
+   },
+   "descricao": "",
+   "tipo": "analista",
+   "internacional": true,
+   "salario": {
+    "valor": "US$ 2.500 – US$ 4.500/mês (vaga internacional, faixa não divulgada)",
+    "origem": "pesquisado",
+    "fonte_nome": "Referência: vaga remota de Data Engineer da Sezzle no Brasil divulga US$ 2.800–4.500/mês",
+    "fonte_url": "https://www.linkedin.com/jobs/view/4487945636/"
+   },
+   "curriculo": "curriculos/linkedin-4475042370.pdf"
+  },
+  {
+   "id": "linkedin-4437373808",
+   "dia": "2026-12-06",
+   "titulo": "Business Intelligence Analyst",
+   "empresa": "Gartner",
+   "contrato": "Não informado",
+   "local": "Brasil",
+   "modalidade": "Remoto",
+   "plataformas": [
+    "LinkedIn"
+   ],
+   "link": "https://www.linkedin.com/jobs/view/4437373808/",
+   "links": {
+    "LinkedIn": "https://www.linkedin.com/jobs/view/4437373808/"
+   },
+   "descricao": "About this role:\n As a BI Analyst within Gartner's Operations & Strategy team, you'll work closely with business partners to answer questions, solve problems, and deliver reporting and analytics solutions. You'll help transform complex data into clear insights that support operational and strategic decision-making across the organization.\n Who You Are:\n You thrive in ambiguity: asking clarifying questions, structuring unclear problems, and adapting as business needs evolve. You’re comfortable when definitions shift and requirements are incomplete, and you can translate the gray into actionable insights.\n What You'll Do:\n - Frame ambiguous business problems into clear analytical questions. Collaborate with stakeholders to clarify objectives, define success measures, identify decision points, and translate evolving requests into practical requirements. \n- Develop and refine KPIs that reflect business process reality. Partner with business teams and SMEs to define metric logic, document assumptions, reconcile competing definitions, and ensure reporting outputs support meaningful operational decisions. \n- Analyze large and complex datasets to identify patterns, root causes, risks, and opportunities. Use structured analysis to improve processes, uncover inefficiencies, and support recommendations that address business challenges. \n- Build decision-ready reporting and analytical outputs. Develop reports, dashboards, datasets, and supporting analyses using tools such as Power BI, Salesforce Native reporting, Salesforce CRM Analytics, Databricks, Excel, Tableau, or comparable platforms. \n- Validate data before insights are shared. Review source data, transformation logic, joins, calculations, business rules, and edge cases to ensure outputs are accurate, explainable, and trusted. \n- Translate data findings into practical business recommendations. Communicate insights clearly, including what the data shows, what remains uncertain, what tradeoffs exist, and what actions should be considered. \n- Clarify stakeholder needs and align expectations. Use thoughtful questioning, active listening, and clear communication to confirm requirements, surface assumptions, explain analytical choices, and keep stakeholders aligned as priorities evolve. \n- Manage competing priorities across cross-functional projects. Balance urgent requests with longer-term improvements, clarify tradeoffs, communicate progress, and keep work aligned to business impact. \n- Improve analytical processes",
+   "tipo": "analista",
+   "internacional": true,
+   "salario": {
+    "valor": "US$ 2.500 – US$ 4.500/mês (vaga internacional, faixa não divulgada)",
+    "origem": "pesquisado",
+    "fonte_nome": "Referência: vaga remota de Data Engineer da Sezzle no Brasil divulga US$ 2.800–4.500/mês",
+    "fonte_url": "https://www.linkedin.com/jobs/view/4487945636/"
+   },
+   "curriculo": "curriculos/linkedin-4437373808.pdf"
+  },
+  {
+   "id": "linkedin-4498826913",
+   "dia": "2026-12-05",
+   "titulo": "Data Analyst, Advancement",
+   "empresa": "University of Houston-Downtown",
+   "contrato": "Não informado",
+   "local": "Brasil",
+   "modalidade": "Remoto",
+   "plataformas": [
+    "LinkedIn"
+   ],
+   "link": "https://www.linkedin.com/jobs/view/4498826913/",
+   "links": {
+    "LinkedIn": "https://www.linkedin.com/jobs/view/4498826913/"
+   },
+   "descricao": "",
+   "tipo": "analista",
+   "internacional": true,
+   "salario": {
+    "valor": "US$ 2.500 – US$ 4.500/mês (vaga internacional, faixa não divulgada)",
+    "origem": "pesquisado",
+    "fonte_nome": "Referência: vaga remota de Data Engineer da Sezzle no Brasil divulga US$ 2.800–4.500/mês",
+    "fonte_url": "https://www.linkedin.com/jobs/view/4487945636/"
+   },
+   "curriculo": "curriculos/linkedin-4498826913.pdf"
+  },
+  {
+   "id": "linkedin-4483136060",
+   "dia": "2026-12-05",
+   "titulo": "BI Developer II",
+   "empresa": "The Boston Beer Company",
+   "contrato": "Não informado",
+   "local": "Brasil",
+   "modalidade": "Remoto",
+   "plataformas": [
+    "LinkedIn"
+   ],
+   "link": "https://www.linkedin.com/jobs/view/4483136060/",
+   "links": {
+    "LinkedIn": "https://www.linkedin.com/jobs/view/4483136060/"
+   },
+   "descricao": "",
+   "tipo": "analista",
+   "internacional": true,
+   "salario": {
+    "valor": "US$ 2.500 – US$ 4.500/mês (vaga internacional, faixa não divulgada)",
+    "origem": "pesquisado",
+    "fonte_nome": "Referência: vaga remota de Data Engineer da Sezzle no Brasil divulga US$ 2.800–4.500/mês",
+    "fonte_url": "https://www.linkedin.com/jobs/view/4487945636/"
+   },
+   "curriculo": "curriculos/linkedin-4483136060.pdf"
+  },
+  {
+   "id": "linkedin-4438105512",
+   "dia": "2026-12-05",
+   "titulo": "Data Analyst II - Marketing & Customer Analytics",
+   "empresa": "Tailored Brands, Inc.",
+   "contrato": "Não informado",
+   "local": "Brasil",
+   "modalidade": "Remoto",
+   "plataformas": [
+    "LinkedIn"
+   ],
+   "link": "https://www.linkedin.com/jobs/view/4438105512/",
+   "links": {
+    "LinkedIn": "https://www.linkedin.com/jobs/view/4438105512/"
+   },
+   "descricao": "T ailored Brands is a leading specialty retailer of menswear, including suits, formalwear, sportswear, and a broad selection of business casual offerings. Our brands include Men's Wearhouse, Jos. A. Bank, Moores and K&G Fashion Superstore, which offers merchandise for the entire family. We help people love the way they look and feel for their most important moments by delivering personalized products and services through our convenient network of stores and e-commerce sites.\n About The Job\n We currently have an opportunity for a Data Analyst II – Marketing & Customer Analytics to join the Tailored Brands Enterprise Analytics team. The Data Analyst II – Marketing & Customer Analytics will partner closely with Marketing and other business stakeholders on customer and marketing activities. In this role, you will help evaluate performance, analyze customer behavior and acquisition, support testing and measurement, and identify opportunities to attract, retain, and delight customers. You will leverage your skills in data analysis, reporting, and storytelling to deliver quality analytical work that informs business decisions and drives measurable outcomes.\nTailored Brands is a collaborative environment where people who are comfortable with ambiguity, curious about the business, and motivated to solve problems with data will thrive. If you enjoy working across business and technical teams, can connect the details to the big picture, and are excited to turn insights into action, we are looking for you.\n What You’ll Do | Key Accountabilities \n - Partner with business stakeholders on customer and marketing analytics, helping answer key business questions and supporting initiatives that improve performance.\n- Interpret data to identify business trends, customer behaviors, and opportunities across acquisition, retention, loyalty, and marketing performance.\n- Support analysis of customer segments, churn, retention, and buying behaviors to generate actionable recommendations.\n- Build, maintain, and improve recurring reporting and dashboards, while identifying the metrics that matter most to the business.\n- Conduct ad-hoc analyses to evaluate marketing tactics, campaign performance, and customer outcomes.\n- Support test design, measurement, and readouts for A/B testing and other marketing experiments, helping translate results into practical next steps.\n- Improve and automate data preparation and reporting processes so more time can be spent on high-value analysis.\n- Col",
+   "tipo": "analista",
+   "internacional": true,
+   "salario": {
+    "valor": "US$ 2.500 – US$ 4.500/mês (vaga internacional, faixa não divulgada)",
+    "origem": "pesquisado",
+    "fonte_nome": "Referência: vaga remota de Data Engineer da Sezzle no Brasil divulga US$ 2.800–4.500/mês",
+    "fonte_url": "https://www.linkedin.com/jobs/view/4487945636/"
+   },
+   "curriculo": "curriculos/linkedin-4438105512.pdf"
+  },
+  {
+   "id": "linkedin-4491008064",
+   "dia": "2026-12-05",
+   "titulo": "Data Analyst",
+   "empresa": "Stripe",
+   "contrato": "Não informado",
+   "local": "Brasil",
+   "modalidade": "Remoto",
+   "plataformas": [
+    "LinkedIn"
+   ],
+   "link": "https://www.linkedin.com/jobs/view/4491008064/",
+   "links": {
+    "LinkedIn": "https://www.linkedin.com/jobs/view/4491008064/"
+   },
+   "descricao": "About Stripe\n Stripe is a financial infrastructure platform for businesses. Millions of companies—from the world's largest enterprises to the most ambitious startups—use Stripe to accept payments, grow their revenue, and accelerate new business opportunities. Our mission is to increase the GDP of the internet, and we have a staggering amount of work ahead. That means you have an unprecedented opportunity to put the global economy within everyone's reach while doing the most important work of your career.\n About The Team\n Data Science at Stripe is a vibrant community where data analysts and data scientists learn and grow together. You'll work with some of the most fundamental data at Stripe, and use that data to help drive company-wide initiatives. We have a variety of Data Analytics roles and teams across Stripe and will seek to align you to the most relevant team based on your background.\nWhat you'll do\nIn this role, you'll partner deeply with teams across Stripe to ensure that our users, our products, and our business have the models, data products, and insights needed to make decisions and grow responsibly. You'll work closely with partners to extract insights from the rich and complex data at Stripe. You'll also work with leaders to translate business needs into data problems. You'll build metrics, scalable data pipelines, dashboards, and reports to inform and run the business. You'll deliver actionable business recommendations through analyses and data storytelling.\nWho you are\nWe're looking for someone who meets the minimum requirements to be considered for the role. If you meet these requirements, you are encouraged to apply. The preferred qualifications are a bonus, not a requirement.\n Minimum Requirements\n - MS or MA plus 6 years, or BS or BA plus 8 years, of full-time experience exclusive of internships in Business Intelligence Engineering, Data Analyst, and Business Analyst roles\n- Proficiency in SQL\n- Proven ability to manage and deliver on multiple projects with great attention to detail\n- Ability to clearly communicate results and drive impact\n- Ability to design, implement, and maintain data pipelines and dashboards to generate actionable insights based on stakeholder requirements\n- Experience collaborating with cross-functional teams to deliver strategic insights, benchmarks, and analyses that provide recommendations\n- Ability to enable stakeholders and partners by building self-service tooling and providing training to empower stakeholder ",
+   "tipo": "analista",
+   "internacional": true,
+   "salario": {
+    "valor": "US$ 2.500 – US$ 4.500/mês (vaga internacional, faixa não divulgada)",
+    "origem": "pesquisado",
+    "fonte_nome": "Referência: vaga remota de Data Engineer da Sezzle no Brasil divulga US$ 2.800–4.500/mês",
+    "fonte_url": "https://www.linkedin.com/jobs/view/4487945636/"
+   },
+   "curriculo": "curriculos/linkedin-4491008064.pdf"
+  },
+  {
+   "id": "linkedin-4498842408",
+   "dia": "2026-12-05",
+   "titulo": "Data Analyst",
+   "empresa": "Signorelli",
+   "contrato": "Não informado",
+   "local": "Brasil",
+   "modalidade": "Remoto",
+   "plataformas": [
+    "LinkedIn"
+   ],
+   "link": "https://www.linkedin.com/jobs/view/4498842408/",
+   "links": {
+    "LinkedIn": "https://www.linkedin.com/jobs/view/4498842408/"
+   },
+   "descricao": "At Signorelli, good decisions start with understanding what is really happening in the business. We are looking for a Data Analyst who can make complex data clear, connect the numbers to the work behind them, and help teams act with confidence.\nThis is a hands-on, business-facing role. You will work with stakeholders and the Data Architect to turn operational questions into reliable analysis, useful reporting, and consistent metrics. You will also help strengthen the data products behind that reporting and explore governed AI agents that make trusted insights easier to access. If you enjoy solving hard problems, taking ownership, and raising the standard for how teams use data, we’d like to meet you.\n What You’ll Do\n - Partner with teams across finance, sales, operations, marketing, and other business areas to understand their decisions, workflows, and reporting needs.\n- Learn how people use source applications and translate that context into clear data requirements, definitions, mappings, and expected outcomes.\n- Use governed Snowflake data products, dimensional models, and semantic models to develop analysis and decision support.\n- Write SQL to explore, join, shape, validate, and model data, including building reusable views and analytical datasets in partnership with the Data Architect.\n- Define, document, and validate KPIs so teams can use consistent measures across reports and divisions.\n- Build and maintain reports, dashboards, and semantic models in Power BI or another business intelligence platform.\n- Look for trends, exceptions, anomalies, and performance changes; explain what the findings mean, what they do not mean, and what action may be useful.\n- Validate data, transformations, measures, and dashboard results against real business processes. Investigate discrepancies and work with data engineering or architecture partners to resolve them at the right layer.\n- Support source-to-target mapping, model reviews, user acceptance testing, and release validation for new or changing data products.\n- Develop and test governed AI agents for reporting use cases, such as answering business questions, summarizing KPI performance, identifying variances, and delivering targeted alerts.\n- Help ensure AI outputs are accurate, traceable, appropriately access-controlled, and subject to human review.\n- Keep clear documentation of metric definitions, report logic, assumptions, filters, and intended use. Follow data governance, security, access, and reporting standa",
+   "tipo": "analista",
+   "internacional": true,
+   "salario": {
+    "valor": "US$ 2.500 – US$ 4.500/mês (vaga internacional, faixa não divulgada)",
+    "origem": "pesquisado",
+    "fonte_nome": "Referência: vaga remota de Data Engineer da Sezzle no Brasil divulga US$ 2.800–4.500/mês",
+    "fonte_url": "https://www.linkedin.com/jobs/view/4487945636/"
+   },
+   "curriculo": "curriculos/linkedin-4498842408.pdf"
+  },
+  {
+   "id": "linkedin-4497598366",
+   "dia": "2026-12-05",
+   "titulo": "Digital Product Data Analyst",
+   "empresa": "Service Corporation International",
+   "contrato": "Não informado",
+   "local": "Brasil",
+   "modalidade": "Remoto",
+   "plataformas": [
+    "LinkedIn"
+   ],
+   "link": "https://www.linkedin.com/jobs/view/4497598366/",
+   "links": {
+    "LinkedIn": "https://www.linkedin.com/jobs/view/4497598366/"
+   },
+   "descricao": "Our associates celebrate lives. We celebrate our associates.\nThe Digital Product Data Analyst supports the Digital Product Analytics Manager in turning raw data into actionable insights that help guide product decisions, measure performance, and drive business impact. This role works closely with product owners/managers, UX/CX, engineering, and other stakeholders to implement tracking, develop reports, and create visualizations that ensure the digital team has clear, reliable metrics for decision-making. The Product Data Analyst contributes to defining and tracking product KPIs, supports experimentation, and maintains the quality and accessibility of analytics deliverables across the product lifecycle.\n Job Responsibilities\n Product Analytics Execution\n - Collect, process, and analyze digital product performance data, customer behaviors, and feature usage patterns.\n- Translate data findings into clear, actionable insights to support product enhancements and growth opportunities.\n- Assist in maintaining and updating key performance indicators (KPIs) for consistency across product lines.\n- Support A/B testing and other product experiments by preparing datasets, tracking results, and summarizing findings.\n- Support the implementation and validation of digital analytics tracking, including event-based data collection, user interactions, and feature adoption metrics.\n- Hands-on experience using AI to enhance analytical productivity and automate repetitive tasks and accelerate actionable insight generation.\n Collaboration & Cross-Functional Support \n - Work with Product Managers, UX/CX, and Engineering to implement tracking strategies aligned with product goals.\n- Partner with Data Engineering and Development teams to maintain accurate data pipelines and troubleshoot data issues.\n- Engage with Product Owners to ensure relevant metrics are captured and surfaced in reporting tools.\n Operational Analytics & Reporting\n - Conduct data cleaning, validation, and transformation to maintain reliable datasets.\n- Build and update dashboards and reports in tools such as Tableau, Power BI, or Looker for self-service stakeholder access.\n- Deliver recurring reports on product engagement, feature adoption, and KPI progress.\n- Respond to ad-hoc data requests in a timely and accurate manner.\n- This is not intended to be an all-inclusive list of the essential functions or duties related to this job\n- undefined \n Minimum Requirements\n Education\n - Bachelor’s degree in Data Science,",
+   "tipo": "analista",
+   "internacional": true,
+   "salario": {
+    "valor": "US$ 2.500 – US$ 4.500/mês (vaga internacional, faixa não divulgada)",
+    "origem": "pesquisado",
+    "fonte_nome": "Referência: vaga remota de Data Engineer da Sezzle no Brasil divulga US$ 2.800–4.500/mês",
+    "fonte_url": "https://www.linkedin.com/jobs/view/4487945636/"
+   },
+   "curriculo": "curriculos/linkedin-4497598366.pdf"
+  },
+  {
+   "id": "linkedin-4474359457",
+   "dia": "2026-12-05",
+   "titulo": "Data Analyst, Marketing (Hybrid)",
+   "empresa": "Rewards Network",
+   "contrato": "Não informado",
+   "local": "Brasil",
+   "modalidade": "Remoto",
+   "plataformas": [
+    "LinkedIn"
+   ],
+   "link": "https://www.linkedin.com/jobs/view/4474359457/",
+   "links": {
+    "LinkedIn": "https://www.linkedin.com/jobs/view/4474359457/"
+   },
+   "descricao": "",
+   "tipo": "analista",
+   "internacional": true,
+   "salario": {
+    "valor": "US$ 2.500 – US$ 4.500/mês (vaga internacional, faixa não divulgada)",
+    "origem": "pesquisado",
+    "fonte_nome": "Referência: vaga remota de Data Engineer da Sezzle no Brasil divulga US$ 2.800–4.500/mês",
+    "fonte_url": "https://www.linkedin.com/jobs/view/4487945636/"
+   },
+   "curriculo": "curriculos/linkedin-4474359457.pdf"
+  },
+  {
+   "id": "linkedin-4480073322",
+   "dia": "2026-12-05",
+   "titulo": "Data Analyst II",
+   "empresa": "Regal Rexnord",
+   "contrato": "Não informado",
+   "local": "Brasil",
+   "modalidade": "Remoto",
+   "plataformas": [
+    "LinkedIn"
+   ],
+   "link": "https://www.linkedin.com/jobs/view/4480073322/",
+   "links": {
+    "LinkedIn": "https://www.linkedin.com/jobs/view/4480073322/"
+   },
+   "descricao": "Work Model: You’ll work in a hybrid model, onsite at your designated Regal Rexnord location at least 3 days per week (Monday–Thursday), with flexibility to work remotely up to 2 days, including Friday.\n____________________\n Position Summary\n The Logistics Business Analyst II will support all aspects of data analytics for the Logistics & Fulfillment organization, providing expertise in data analytics and data mining to help create solutions across the Regal Rexnord network. This role will support our strategy for business intelligence solutions and reporting tools with a focus on data mining and analysis. Working as part of the Data & Analytics team, you will create standardized approaches to data mining, reporting, and visualization, providing leaders with the business insights needed to make informed decisions in a fast-paced environment. Your engagement and insights will support all tactical and strategic needs, ensuring expectations across Safety, Quality, Delivery, Cost, and Growth (SQDCG) are met. At Regal Rexnord, you are expected to model our company values and be a brand ambassador. This role will report directly to the Senior Manager, Data & Analytics.\n Major Responsibilities\n - Conducts analysis for Logistics & Fulfillment to create accurate and timely decisions for business results.\n- Utilize structured and unstructured data sets to create reporting that is descriptive, diagnostic, predictive and / or prescriptive to drive improvements across the business.\n- Maintain and analyze metrics to assess performance and identify improvements across the areas of Safety, Quality, Delivery, Cost, and Growth (SQDCG).\n- Develop and maintain standardization related to data visualization. Conduct training when needed to ensure end users can fully leverage reporting tools.\n- Provide effective and actionable scenario analysis and communication of trade-offs to support business needs.\n- Understand organizational priorities to assist with the design and identification of Key Performance Indicators (KPIs) that align with the business.\n- Creates, identifies and implements effective dashboards for tracking and KPI Metrics to improve SQDCG performance.\n- Ensures that daily, weekly, monthly, quarterly, and yearly KPIs are prepared and published as appropriate.\n- Balance competing priorities while ensuring initiatives maintain momentum delivering against expected ROI.\n- Additional duties as assigned.\n Required Education / Experience / Skills\n - Bachelor’s Degree in Busi",
+   "tipo": "analista",
+   "internacional": true,
+   "salario": {
+    "valor": "US$ 2.500 – US$ 4.500/mês (vaga internacional, faixa não divulgada)",
+    "origem": "pesquisado",
+    "fonte_nome": "Referência: vaga remota de Data Engineer da Sezzle no Brasil divulga US$ 2.800–4.500/mês",
+    "fonte_url": "https://www.linkedin.com/jobs/view/4487945636/"
+   },
+   "curriculo": "curriculos/linkedin-4480073322.pdf"
+  },
+  {
+   "id": "linkedin-4488998172",
+   "dia": "2026-12-05",
+   "titulo": "Business Intelligence Analyst",
+   "empresa": "KLA",
+   "contrato": "Não informado",
+   "local": "Brasil",
+   "modalidade": "Remoto",
+   "plataformas": [
+    "LinkedIn"
+   ],
+   "link": "https://www.linkedin.com/jobs/view/4488998172/",
+   "links": {
+    "LinkedIn": "https://www.linkedin.com/jobs/view/4488998172/"
+   },
+   "descricao": "To make electronics, you need chips, wafers, transistors, reticles, and... To make these, you must see, test and manufacture them at scale—faster and better than ever before. That's where KLA comes in. Whether you're early in your career or an experienced professional, you'll solve complex challenges, work alongside brilliant minds and help shape the future of technology.\n Group/Division\n The KLA Services team consists of Service Sales, Marketing, Spares Supply Chain Management, Field Operations, Engineering, Product Training, Digital Solutions and Analytics, and Technical Product Support. Our services organization maximizes the value of our customers' KLA assets – with highly trained service and product support engineers providing installation services and 24/7 technical support and parts delivery through our extensive supply chain network.\n What You'll Do\n In this role, you will play a key part in advancing business priorities by delivering high-impact work across your area of expertise.\nThe Business Intelligence Analyst will serve as a key partner within the KLA Service Business Intelligence team, working closely with business stakeholders to understand operational challenges, identify analytical opportunities, and develop solutions that improve business processes and decision-making.\nThis role combines business engagement, analytics, process development, and dashboard development, with a strong focus on Power BI and executive-level reporting. The analyst will develop a strong understanding of SSO business processes and planning needs to proactively identify opportunities where data and analytics can drive better business outcomes.\n Key Responsibilities:\n - Develop and maintain Power BI dashboards, executive reporting, and data visualization solutions.\n- Partner with stakeholders to understand business processes and planning needs, and translate them into KPIs, analyses, dashboards, and process improvements.\n- Perform analysis to identify trends, risks, opportunities, and actionable insights.\n- Communicate analytical findings and recommendations effectively to both technical and non-technical audiences, including management.\n- Collaborate with data scientists and BI team members to develop and integrate analytical solutions.\n Preferred Qualifications:\n - Develop and maintain Power BI dashboards, executive reporting, and data visualization solutions.\n- Partner with stakeholders to understand business processes and planning needs, and translate them into ",
+   "tipo": "analista",
+   "internacional": true,
+   "salario": {
+    "valor": "US$ 2.500 – US$ 4.500/mês (vaga internacional, faixa não divulgada)",
+    "origem": "pesquisado",
+    "fonte_nome": "Referência: vaga remota de Data Engineer da Sezzle no Brasil divulga US$ 2.800–4.500/mês",
+    "fonte_url": "https://www.linkedin.com/jobs/view/4487945636/"
+   },
+   "curriculo": "curriculos/linkedin-4488998172.pdf"
+  },
+  {
+   "id": "linkedin-4496163203",
+   "dia": "2026-12-05",
+   "titulo": "Business Intelligence Analyst",
+   "empresa": "Johns Hopkins Health Plans",
+   "contrato": "Não informado",
+   "local": "Brasil",
+   "modalidade": "Remoto",
+   "plataformas": [
+    "LinkedIn"
+   ],
+   "link": "https://www.linkedin.com/jobs/view/4496163203/",
+   "links": {
+    "LinkedIn": "https://www.linkedin.com/jobs/view/4496163203/"
+   },
+   "descricao": "",
+   "tipo": "analista",
+   "internacional": true,
+   "salario": {
+    "valor": "US$ 2.500 – US$ 4.500/mês (vaga internacional, faixa não divulgada)",
+    "origem": "pesquisado",
+    "fonte_nome": "Referência: vaga remota de Data Engineer da Sezzle no Brasil divulga US$ 2.800–4.500/mês",
+    "fonte_url": "https://www.linkedin.com/jobs/view/4487945636/"
+   },
+   "curriculo": "curriculos/linkedin-4496163203.pdf"
+  },
+  {
+   "id": "linkedin-4498854778",
+   "dia": "2026-12-05",
+   "titulo": "Power BI Developer",
+   "empresa": "HUB International",
+   "contrato": "Não informado",
+   "local": "Brasil",
+   "modalidade": "Remoto",
+   "plataformas": [
+    "LinkedIn"
+   ],
+   "link": "https://www.linkedin.com/jobs/view/4498854778/",
+   "links": {
+    "LinkedIn": "https://www.linkedin.com/jobs/view/4498854778/"
+   },
+   "descricao": "",
+   "tipo": "analista",
+   "internacional": true,
+   "salario": {
+    "valor": "US$ 2.500 – US$ 4.500/mês (vaga internacional, faixa não divulgada)",
+    "origem": "pesquisado",
+    "fonte_nome": "Referência: vaga remota de Data Engineer da Sezzle no Brasil divulga US$ 2.800–4.500/mês",
+    "fonte_url": "https://www.linkedin.com/jobs/view/4487945636/"
+   },
+   "curriculo": "curriculos/linkedin-4498854778.pdf"
+  },
+  {
+   "id": "linkedin-4480682252",
+   "dia": "2026-12-05",
+   "titulo": "Commercial Analyst - Advanced Analytics",
+   "empresa": "Essity",
+   "contrato": "Não informado",
+   "local": "Brasil",
+   "modalidade": "Remoto",
+   "plataformas": [
+    "LinkedIn"
+   ],
+   "link": "https://www.linkedin.com/jobs/view/4480682252/",
+   "links": {
+    "LinkedIn": "https://www.linkedin.com/jobs/view/4480682252/"
+   },
+   "descricao": "Commercial Analyst – Advanced Analytics\n Turn complex data into insights that shape commercial decisions. Want to combine advanced analytics with real business impact? Ready to explore smarter ways of working with data and AI? Join Essity and help us innovate for good.\n About The Role\n As a Commercial Analyst – Advanced Analytics within our Pricing and Commercial Analytics team, you will help strengthen data-driven decision-making across our North American organization.\nYou will combine business intelligence, data preparation, and advanced analytics to turn complex commercial questions and end-customer data into clear, actionable insights. Working closely with colleagues across pricing, sales, and product marketing, you will develop analytics that deepen our understanding of customer performance and profitability.\nThis is an opportunity to contribute hands-on technical expertise while exploring new analytical approaches, including practical applications of AI. You will also play an important part in enhancing the quality and usability of end-customer data.\nWhat You Will Do\n - Business Intelligence: Develop and maintain Power BI dashboards and other analytical solutions that provide clear, actionable commercial insights.\n- Advanced Analytics: Apply statistical techniques, predictive modelling, and machine learning approaches to pricing and commercial business questions.\n- Data Analysis: Work with large and complex datasets using tools such as Python and SQL, transforming fragmented information into reliable analytical outputs.\n- Data Quality: Support the collection, structuring, reconciliation, and analysis of end-customer data, including data-quality, deduplication, and matching activities.\n- Analytics Technology: Use platforms such as Databricks to support data engineering and advanced analytics workloads, while exploring practical applications for AI.\n- Stakeholder Partnership: Collaborate with pricing, sales, and product marketing colleagues to understand business needs and translate analytical findings into useful insights.\n- Continuous Improvement: Challenge existing analytical approaches and identify opportunities to improve tools, processes, automation, and ways of working.\n Who You Are\n - You have a degree in Computer Science, Data Science, Statistics, Mathematics, or another relevant analytical discipline.\n- You bring at least 2 years of relevant experience in analytics, business intelligence, machine learning, AI, or a related area, with evidence",
+   "tipo": "analista",
+   "internacional": true,
+   "salario": {
+    "valor": "US$ 2.500 – US$ 4.500/mês (vaga internacional, faixa não divulgada)",
+    "origem": "pesquisado",
+    "fonte_nome": "Referência: vaga remota de Data Engineer da Sezzle no Brasil divulga US$ 2.800–4.500/mês",
+    "fonte_url": "https://www.linkedin.com/jobs/view/4487945636/"
+   },
+   "curriculo": "curriculos/linkedin-4480682252.pdf"
+  },
+  {
+   "id": "linkedin-4474507723",
+   "dia": "2026-12-05",
+   "titulo": "Business Intelligence Analyst",
+   "empresa": "Enclave",
+   "contrato": "Não informado",
+   "local": "Brasil",
+   "modalidade": "Remoto",
+   "plataformas": [
+    "LinkedIn"
+   ],
+   "link": "https://www.linkedin.com/jobs/view/4474507723/",
+   "links": {
+    "LinkedIn": "https://www.linkedin.com/jobs/view/4474507723/"
+   },
+   "descricao": "",
+   "tipo": "analista",
+   "internacional": true,
+   "salario": {
+    "valor": "US$ 2.500 – US$ 4.500/mês (vaga internacional, faixa não divulgada)",
+    "origem": "pesquisado",
+    "fonte_nome": "Referência: vaga remota de Data Engineer da Sezzle no Brasil divulga US$ 2.800–4.500/mês",
+    "fonte_url": "https://www.linkedin.com/jobs/view/4487945636/"
+   },
+   "curriculo": "curriculos/linkedin-4474507723.pdf"
+  },
+  {
+   "id": "linkedin-4482144377",
+   "dia": "2026-12-05",
+   "titulo": "Analytics Engineer II (Microsoft Fabric, Epic Cogito, Power BI)",
+   "empresa": "Children's Health",
+   "contrato": "Não informado",
+   "local": "Brasil",
+   "modalidade": "Remoto",
+   "plataformas": [
+    "LinkedIn"
+   ],
+   "link": "https://www.linkedin.com/jobs/view/4482144377/",
+   "links": {
+    "LinkedIn": "https://www.linkedin.com/jobs/view/4482144377/"
+   },
+   "descricao": "Job Title & Specialty Area: Analytics Engineer II (Microsoft Fabric, Epic Cogito, Power BI)\nDepartment: DPMSC Admin\nLocation: Dallas, TX\nShift: 8:00 am to 5:00 pm\nJob Type: Remote (Texas)\nWhy Children's Health?\nAt Children's Health, our mission is to Make Life Better for Children, and we recognize that their health plays a crucial role in achieving this goal.\nThrough our cutting-edge treatments and affiliation with UT Southwestern, we strive to deliver an extraordinary patient and family experience, ensuring that every moment, big or small, contributes to their overall well-being.\nOur dedication to promoting children's health extends beyond our organization and encompasses the broader community. Together, we can make a significant difference in the lives of children and contribute to a brighter and healthier future for all.\n Summary\n Under the direction of data & analytics engineering leadership, the Analytics Engineer II will own and operationalize analytics artifacts for one or more domains (e.g. pharmacy, pediatrics service line, supply chain), build and maintain metrics stores/semantic layers, improve reuse and performance of data models, and enable domain adoption in a federated model. This role will work closely with operational stakeholders, product team members, and data stewards to ensure successful delivery of analytics products that support business goals. Analytics engineers bridge data engineering and analytics development to deliver analytics-ready data assets, semantic layers, metric stores, analytics models/marts, and operationalized analytics products for clinical and operational domains at Children's Health. This role family supports domain-aligned analytics, federated CI/CD and lifecycle management for analytics artifacts, and close collaboration with clinical, financial, supplychain and operational stakeholders. Epic Cogito Fundamentals and Caboodle Data Model experience highly preferred.\n Responsibilities\n Core Responsibilities:\n - Prepare and model analytically ready datasets; implement and maintain semantic layers, metrics stores or data marts; apply data engineering best practices to analytics (version control, CI/CD, environment management); collaborate with BI analysts, data scientists and domain stakeholders to operationalize analytics products; ensure alignment with governance and data quality requirements\n Level Specific Requirements\n - Design and implement semantic layer components (metrics store objects, analytical models, da",
+   "tipo": "engenheiro",
+   "internacional": true,
+   "salario": {
+    "valor": "US$ 2.500 – US$ 4.500/mês (vaga internacional, faixa não divulgada)",
+    "origem": "pesquisado",
+    "fonte_nome": "Referência: vaga remota de Data Engineer da Sezzle no Brasil divulga US$ 2.800–4.500/mês",
+    "fonte_url": "https://www.linkedin.com/jobs/view/4487945636/"
+   },
+   "curriculo": "curriculos/linkedin-4482144377.pdf"
+  },
+  {
+   "id": "linkedin-4489344529",
+   "dia": "2026-12-05",
+   "titulo": "Data Analyst, Marketing",
+   "empresa": "Cengage",
+   "contrato": "Não informado",
+   "local": "Brasil",
+   "modalidade": "Remoto",
+   "plataformas": [
+    "LinkedIn"
+   ],
+   "link": "https://www.linkedin.com/jobs/view/4489344529/",
+   "links": {
+    "LinkedIn": "https://www.linkedin.com/jobs/view/4489344529/"
+   },
+   "descricao": "We believe in the power and joy of learning\n At Cengage, our employees have a direct impact in helping learners around the world discover the power and joy of learning. We are bonded by our shared purpose – driving innovation that helps millions of learners improve their lives and achieve their dreams through education.\nWe are seeking a data-driven Data Analyst, Marketing with a strong technical background in product analytics to join our innovative team. The Data Analyst, Marketing role at Cengage offers an outstanding chance to craft our marketing strategies through robust data insights. You will join an ambitious team determined to use data to drive outstanding business growth and improve our strategic efforts. Your work will be instrumental in ensuring our strategic investments are optimized and our approaches to opportunities are backed by detailed data analytics.\n Key Responsibilities\n - Analyze user and customer behaviors and interactions, identifying trends, segment differences, and preferences to optimize engagement strategies and improve interactions, conversion rates, and outcomes.\n- Collaborate with sales, marketing, business, and product teams to develop and refine customer segmentation within our funnels based on behavioral and engagement data.\n- Build and maintain dashboard views and reports, guaranteeing data transparency, accessibility, and value.\n- Design and implement experiments that improve efficiency, drive growth, and lead to investment decisions.\n- Partner closely with product, marketing, sales, and UX teams to define meaningful metrics and build dashboards to supervise performance across the user journey.\n- Establish consistent and durable definitions, reporting practices, and calculation methods for critical organizational metrics.\n- Provide regular updates to collaborators, highlighting significant insights, actionable suggestions, and goals based on data.\n- Proactively investigate root causes of aberrant data and find opportunities for optimization.\n- Identify and recommend improvements to data sources and critical metric definitions.\n- Leverage data mining skills and tools (ie, GA4, Amplitude) to track performance and ensure accurate and timely reporting.\n Skills You Will Need Here\n - Bachelor's degree or equivalent experience.\n- 3-6 years of data analytics experience in marketing or product analytics, preferably in a digital-first environment\n- Proficiency in analytics tools (e.g., Amplitude, Google Analytics GA4, Adobe Analyt",
+   "tipo": "analista",
+   "internacional": true,
+   "salario": {
+    "valor": "US$ 2.500 – US$ 4.500/mês (vaga internacional, faixa não divulgada)",
+    "origem": "pesquisado",
+    "fonte_nome": "Referência: vaga remota de Data Engineer da Sezzle no Brasil divulga US$ 2.800–4.500/mês",
+    "fonte_url": "https://www.linkedin.com/jobs/view/4487945636/"
+   },
+   "curriculo": "curriculos/linkedin-4489344529.pdf"
+  },
+  {
+   "id": "linkedin-4489813882",
+   "dia": "2026-12-05",
+   "titulo": "Journeyman Data Analyst",
+   "empresa": "Bart & Associates, Inc.",
+   "contrato": "Não informado",
+   "local": "Brasil",
+   "modalidade": "Remoto",
+   "plataformas": [
+    "LinkedIn"
+   ],
+   "link": "https://www.linkedin.com/jobs/view/4489813882/",
+   "links": {
+    "LinkedIn": "https://www.linkedin.com/jobs/view/4489813882/"
+   },
+   "descricao": "Job Type\nFull-time\n Description\n Journeyman Data Analyst \n At Accora, we foster and embrace a distinct set of values that we live by and instill in all aspects of our organization: dedication, commitment, partnership, trust, and recognition. We have incorporated these values into successful delivery for our customers since 1988. Accora believes in ensuring its employees feel deeply connected to Accora, recognizing successes and hard work, and providing continuous opportunities to learn and grow. Our people are entrepreneurial thinkers who combine mindset, vision, and experience to drive value – not only to us as an organization, but to the clients we support. We promote a collaborative culture with our clients, and with each other, as one team working towards a common vision. We’d love for you to join our team!\n Job Summary\n Accora is looking for a Journeyman Data Analyst to support an important Army mission. In this role, you will turn complex data into clear reports, dashboards, and insights that support informed decisions. You will work with a collaborative team to improve data quality, develop reporting tools, and help users get the most out of their data.\n Responsibilities\n - Evaluate and analyze statistics and trends.\n- Uses various query software tools to produce finished reports, statistics, and/or graphic information reflective of the subject matter.\n- Analyze and evaluate data extracted for the purposes of quality assurance, quality control, and data integrity.\n- Prepare procedures manuals, user guides, and technical documentation, to include but not limited to, report development documentation.\n- Prepare written analyses and recommendations.\n- Develop new reporting tools, views, and interfaces.\n- Train users in new applications, reporting tools or system features.\n- Maintain daily work reports.\n Education And Experience\n - Must have an undergraduate degree, preferably in computer science or information management, and 4 years of progressively more responsible experience in a professional analytical occupation working with relational databases for the purposes of data extraction.\n Required Skills\n - Have experience with Power Query and Power BI. Experience with Army Vantage or Palantir preferred.\n- Be proficient in extracting data from relational databases using various query software tools, graphic displays for data presentation, database tools, and spreadsheet software.\n- Be proficient in creating data visualizations, data cleaning and preparat",
+   "tipo": "analista",
+   "internacional": true,
+   "salario": {
+    "valor": "US$ 2.500 – US$ 4.500/mês (vaga internacional, faixa não divulgada)",
+    "origem": "pesquisado",
+    "fonte_nome": "Referência: vaga remota de Data Engineer da Sezzle no Brasil divulga US$ 2.800–4.500/mês",
+    "fonte_url": "https://www.linkedin.com/jobs/view/4487945636/"
+   },
+   "curriculo": "curriculos/linkedin-4489813882.pdf"
+  },
+  {
+   "id": "linkedin-4498880820",
+   "dia": "2026-12-05",
+   "titulo": "Data Analyst",
+   "empresa": "Ampirical",
+   "contrato": "Não informado",
+   "local": "Brasil",
+   "modalidade": "Remoto",
+   "plataformas": [
+    "LinkedIn"
+   ],
+   "link": "https://www.linkedin.com/jobs/view/4498880820/",
+   "links": {
+    "LinkedIn": "https://www.linkedin.com/jobs/view/4498880820/"
+   },
+   "descricao": "",
+   "tipo": "analista",
+   "internacional": true,
+   "salario": {
+    "valor": "US$ 2.500 – US$ 4.500/mês (vaga internacional, faixa não divulgada)",
+    "origem": "pesquisado",
+    "fonte_nome": "Referência: vaga remota de Data Engineer da Sezzle no Brasil divulga US$ 2.800–4.500/mês",
+    "fonte_url": "https://www.linkedin.com/jobs/view/4487945636/"
+   },
+   "curriculo": "curriculos/linkedin-4498880820.pdf"
+  },
+  {
+   "id": "linkedin-4498858855",
+   "dia": "2026-12-05",
+   "titulo": "BI Developer",
+   "empresa": "American Vision Partners",
+   "contrato": "Não informado",
+   "local": "Brasil",
+   "modalidade": "Remoto",
+   "plataformas": [
+    "LinkedIn"
+   ],
+   "link": "https://www.linkedin.com/jobs/view/4498858855/",
+   "links": {
+    "LinkedIn": "https://www.linkedin.com/jobs/view/4498858855/"
+   },
+   "descricao": "At American Vision Partners (AVP) , we partner with the most respected ophthalmology practices in the country and integrate best-in-class management systems, operational infrastructure, and advanced technology to provide the highest quality patient care possible. Our practices include Barnet Dulaney Perkins Eye Center, Southwestern Eye Center, Retinal Consultants of Arizona, M&M Eye Institute, Abrams Eye Institute, Southwest Eye Institute, Aiello Eye Institute, Moretsky Cassidy Vision Correction, Wellish Vision Institute, West Texas Eye Associates and Vantage Eye Center. We are focused on building the nation’s largest and most comprehensive eye care practices and currently operate more than 100 eye care centers in Arizona, New Mexico, Nevada, California and Texas – including 25 ambulatory surgical centers.\nAt AVP we value teamwork, providing exceptional experiences, continuous improvement, financial strength, and hard work. We are committed to providing best-in-class patient care, pioneering research and technology, and most importantly, rewarding and recognizing our employees!\n Overview\n As a BI Developer, you will use data to catch the pulse of current market trends to better assist our company with profits. You will work with data from multiple sources including the company database, web database, data from other companies, etc. You will then collect the data and use it to create a picture of the current market and the best path for a company to take in the future.\n Responsibilities\n - Use SQL to develop queries to analyze big datasets, validate their quality and visualize outcomes\n- Work across various business departments to define and document business and technical requirements for data analysis and dashboards\n- Develop and maintain databases, data sets, and data processes to help drive business intelligence\n- Utilize financial and operational modeling to drive strategy business decisions\n- Present analytical findings and recommendations to operational leaders and senior leadership\n- Actively work to understand and refine existing processes to develop new analytics views\n- All Other Duties as assigned\n Qualifications\n - BA/BS or HS and equivalent work history required.\n- 4+ year in a similar role\n- 2+ years developing and writing SQL queries\n- Multi site experience required. Healthcare Experience highly preferred.\n- Strong understanding of relational database foundations- creating, structuring, maintaining, and updating databases.\n- Proven experienc",
+   "tipo": "analista",
+   "internacional": true,
+   "salario": {
+    "valor": "US$ 2.500 – US$ 4.500/mês (vaga internacional, faixa não divulgada)",
+    "origem": "pesquisado",
+    "fonte_nome": "Referência: vaga remota de Data Engineer da Sezzle no Brasil divulga US$ 2.800–4.500/mês",
+    "fonte_url": "https://www.linkedin.com/jobs/view/4487945636/"
+   },
+   "curriculo": "curriculos/linkedin-4498858855.pdf"
+  },
   {
    "id": "linkedin-4488399599",
    "dia": "2026-12-02",
