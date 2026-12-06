@@ -148,6 +148,14 @@
     try { antes = JSON.parse(localStorage.getItem(CHAVE) || "null"); } catch (e) { return; }
     const agora = foto(C);
     const salvar = () => { try { localStorage.setItem(CHAVE, JSON.stringify(agora)); } catch (e) {} };
+    // Primeira visita neste navegador: compara com a foto de 02/12 (dados/status_base.js), para mostrar o que mudou durante a pausa
+    if (!antes && !window.STATUS_BASE && !avisoMudancas.tentou) {
+      avisoMudancas.tentou = true;
+      const b = document.createElement("script");
+      b.src = "dados/status_base.js?v=1"; b.onload = b.onerror = avisoMudancas;
+      return document.head.appendChild(b);
+    }
+    if (!antes) antes = window.STATUS_BASE || null;
     if (!antes) return salvar();
     const mud = [];
     C.forEach(c => {
