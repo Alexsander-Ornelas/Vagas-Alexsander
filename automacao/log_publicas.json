@@ -1,20 +1,39 @@
 {
- "desde": "2026-12-05",
+ "desde": "2026-12-02",
  "plataformas": {
   "Gupy": {
    "ok": true,
    "requisicoes": 18,
-   "aprovadas": 0
+   "aprovadas": 3
   },
   "Sólides": {
    "ok": true,
-   "requisicoes": 7,
+   "requisicoes": 17,
    "aprovadas": 0
   },
   "Trampos": {
    "ok": true,
    "requisicoes": 6,
    "aprovadas": 0
+  },
+  "LinkedIn": {
+   "ok": true,
+   "requisicoes": 37,
+   "encontradas": 41,
+   "candidatas": 15,
+   "aprovadas": 14,
+   "erros": [
+    429,
+    429,
+    429,
+    429,
+    429,
+    429,
+    429,
+    429,
+    429,
+    429
+   ]
   }
  },
  "brutas": {
@@ -23,16 +42,32 @@
    "mais_recente": "2026-12-04"
   }
  },
- "total_aprovadas": 0,
+ "total_aprovadas": 17,
  "descartes": {
   "cargo/nível": {
-   "n": 6,
+   "n": 119,
    "ex": [
-    "Especialista em Câmbio | Remoto",
-    "[Vitrio] Analista de Salesforce Marketing Cloud Pleno (Publi",
-    "Analista Financeiro de Núcleo",
-    "Analista Financeiro Administrativo (Meio Período)",
-    "Engenheiro(a) de Marketing de Performance (Tráfego Pago)"
+    "Analista de Banco de Dados Pleno (DBA Cloud & Infraestrutura",
+    "Analista de Dados Sênior - AMD GSC (Automotive Global Suppor",
+    "ANALISTA DE DADOS TRIBUTARIO SENIOR | HIBRIDO - BELO HORIZON",
+    "ANALISTA BANCO DE DADOS SR (003990)",
+    "Analista de Dados Sr - Collection"
+   ]
+  },
+  "local": {
+   "n": 14,
+   "ex": [
+    "Analista de Dados    ",
+    "Analista de RH | Dados e Automação",
+    "Desenvolvedor Python / Analista de dados",
+    "Analista Financeiro | Foco em Dados",
+    "Águas do Sertão / Analista de Dados"
+   ]
+  },
+  "pcd": {
+   "n": 1,
+   "ex": [
+    "Analista de Dados Pleno - Unidade Santana"
    ]
   }
  }

@@ -1,6 +1,6 @@
 // Arquivo reescrito pela automação a cada rodada. Não editar à mão.
 window.VAGAS_DADOS = {
- "atualizado_em": "2026-12-06T18:19:33-03:00",
+ "atualizado_em": "2026-12-06T18:27:08-03:00",
  "vagas": [
   {
    "id": "linkedin-4482723001",
@@ -185,6 +185,320 @@ window.VAGAS_DADOS = {
    "curriculo": "curriculos/linkedin-4483301812.pdf"
   },
   {
+   "id": "gupy-12865010",
+   "dia": "2026-12-04",
+   "titulo": "Analista de Dados Pleno",
+   "empresa": "Quod",
+   "contrato": "CLT",
+   "local": "Brasil",
+   "modalidade": "Remoto",
+   "plataformas": [
+    "Gupy"
+   ],
+   "link": "https://vempraquod.gupy.io/job/eyJqb2JJZCI6MTI4NjUwMTAsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=",
+   "links": {
+    "Gupy": "https://vempraquod.gupy.io/job/eyJqb2JJZCI6MTI4NjUwMTAsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0="
+   },
+   "descricao": "Quem SomosSomos uma datatech apaixonada por dados.Transformamos informações em insights para que você possa tomar as melhores decisões para o seu negócio.Estamos aqui para oferecer soluções que te ajudam a encontrar perfis de clientes que estejam buscando novas linhas de crédito, diminuir a sua exposição ao risco, e proteger sua empresa contra fraudes.Nosso amplo portfólio de soluções inovadoras, estrutura sólida e mindset ágil formam uma combinação poderosa para conectar clientes e consumidores. Assim, qualificamos a tomada de decisão, geramos oportunidades e evoluímos a inteligência em dados para escolhas inteligentes.#VemPraQuodAqui nós Inovamos a cada oportunidade e quando a diversidade cresce, a inovação cresce junto. Você gostaria de trabalhar em uma empresa de inteligência de dados? E, o mais legal, ajudar a transformar positivamente a vida de pessoas e empresa?” Valorizamos a pluralidade e equidade de raça, cor, religião, identidade de gênero, nacionalidade, deficiência, orientação sexual, ascendência ou idade. Se interessou ? Se inscreva já 😉\nO profissional será responsável por extrair, carregar, transformar e integrar dados em diferentes formatos, ambientes e latências, para formar base de dados com a melhor informação de clientes com os dados disponíveis nos bancos de dados disponíveis:\nResponsabilidades e atribuiçõesExperiência criação de pipelines de dados em ambiente AWS;Experiência em ETL e criação de tabelas orientadas ao negócio em ambiente AWS;Experiência Governança em dados, arquivaria de bases, formação de metadados. informacionais;PySpark; SQL;Modelagem de dados relacionais e não-relacionais;Eficiência de processos de consulta de dados;Fortemente desejável: experiência com data literacy.Requisitos e qualificaçõesSuperior completo em cursos das áreas de exatas: Matemática, Física, Estatística, Engenharias e afins;Conhecimentos de ferramentas de ETL;Conhecimento de processamento de dados;Desenvolvimento de queries e scripts em SQL, R ou Python;Conhecimento de banco de dados Teradata e ambientes de datalake;Informações adicionaisNossos BenefíciosAqui na Quod, cuidamos de quem faz tudo acontecer: nossos Quoders. Por isso, oferecemos um pacote completo de benefícios, pensado para seu bem-estar, desenvolvimento e futuro:🍽 Alimentação flexível\nVale Refeição e Vale Alimentação com total flexibilidade para você dividir da forma que fizer mais sentido no seu dia a dia.🏥 Saúde e bem-estar\n• Assistência Médica Bradesco, extensível a dependentes, c",
+   "tipo": "analista",
+   "internacional": false,
+   "salario": {
+    "valor": "R$ 6.000 – R$ 9.000/mês",
+    "origem": "pesquisado",
+    "fonte_nome": "Estimativa de mercado por cargo e nível (JobRise 2026 / Jooble); a empresa não divulga faixa",
+    "fonte_url": "https://jobrise.io/pt/blog/tabela-de-salarios-tech-brasil-2026/"
+   },
+   "curriculo": "curriculos/gupy-12865010.pdf"
+  },
+  {
+   "id": "linkedin-4497347916",
+   "dia": "2026-12-04",
+   "titulo": "Analista de BI Pleno",
+   "empresa": "Grupo Padrão",
+   "contrato": "Não informado",
+   "local": "Brasil",
+   "modalidade": "Remoto",
+   "plataformas": [
+    "LinkedIn"
+   ],
+   "link": "https://www.linkedin.com/jobs/view/4497347916/",
+   "links": {
+    "LinkedIn": "https://www.linkedin.com/jobs/view/4497347916/"
+   },
+   "descricao": "Descrição\nBuscamos uma pessoa Analista de BI Pleno, com domínio de SQL, bancos de dados e ferramentas de BI, para apoiar o time de Marketing do Mercado Livre.\nSua missão será transformar grandes volumes de dados brutos em bases confiáveis, dashboards e relatórios gerenciais que mostrem o que aconteceu, por quê e qual ação tomar.\nÉ uma posição hands-on, que une análise de dados, automação e construção de dashboards e relatórios, com uso intensivo de IA para ganhar eficiência e escala.\nVocê vai cuidar do ciclo completo de BI: da extração e modelagem dos dados até a entrega dos painéis e a leitura dos resultados com as lideranças.\n Principais Atividades\n - Desenvolver e manter dashboards gerenciais e operacionais (Power BI, Looker Studio ou similares), com os KPIs certos para cada público, atualização automatizada e foco em autonomia das áreas (self-service);\n- Escrever e otimizar queries SQL complexas (joins, CTEs, window functions, agregações) sobre grandes volumes de dados;\n- Construir e manter pipelines de dados (ETL/ELT), tabelas, views e data marts que alimentam os painéis e relatórios;\n- Modelar dados para BI (modelo dimensional, tabelas fato e dimensão), documentando regras de negócio e a definição oficial de cada métrica;\n- Extrair, cruzar e consolidar dados de diferentes fontes: mídia paga, CRM, vendas, e-commerce e ferramentas de marketing;\n- Garantir a qualidade, a consistência e a governança dos dados, investigando divergências entre fontes e corrigindo a origem dos problemas;\n- Construir segmentações de clientes em SQL para o disparo de campanhas de marketing (e-mail, push, SMS, WhatsApp e públicos de mídia);\n- Acompanhar e analisar a performance das campanhas e ações de marketing (entrega, cliques, conversão, receita), recomendando ajustes;\n- Elaborar relatórios e apresentações recorrentes (semanais, mensais, pós-campanha) para gerência e diretoria, com leitura dos números, contexto e recomendações de ação;\n- Monitorar os indicadores e investigar variações (quedas, picos, anomalias), sinalizando-as proativamente às lideranças;\n- Automatizar extrações, rotinas de segmentação, atualizações de bases e envio de relatórios, eliminando trabalho manual e repetitivo;\n- Usar IA generativa e ferramentas com IA para acelerar e otimizar o trabalho: escrita e revisão de queries, automação de fluxos, documentação, geração de insights e resumos executivos.\n Requisitos\n - Domínio de SQL para consultas e manipulação de dados;\n- Vivência na criação de dashboards",
+   "tipo": "analista",
+   "internacional": false,
+   "salario": {
+    "valor": "R$ 6.000 – R$ 9.000/mês",
+    "origem": "pesquisado",
+    "fonte_nome": "Estimativa de mercado por cargo e nível (JobRise 2026 / Jooble); a empresa não divulga faixa",
+    "fonte_url": "https://jobrise.io/pt/blog/tabela-de-salarios-tech-brasil-2026/"
+   },
+   "curriculo": "curriculos/linkedin-4497347916.pdf"
+  },
+  {
+   "id": "linkedin-4498812638",
+   "dia": "2026-12-04",
+   "titulo": "Analista de Dados",
+   "empresa": "FIT Economia de Energia",
+   "contrato": "Não informado",
+   "local": "Brasil",
+   "modalidade": "Remoto",
+   "plataformas": [
+    "LinkedIn"
+   ],
+   "link": "https://www.linkedin.com/jobs/view/4498812638/",
+   "links": {
+    "LinkedIn": "https://www.linkedin.com/jobs/view/4498812638/"
+   },
+   "descricao": "Descrição\nA FIT Energia, empresa do grupo Santander, é uma plataforma de geração distribuída com atuação em todo o território nacional, conectando geradores e consumidores de energia. Nosso propósito é viabilizar e ampliar o acesso à energia limpa, de forma mais acessível, sustentável e eficiente.\nDescrição da vaga\nEssa posição faz parte do nosso time de Dados e terá como principal desafio transformar informações em soluções analíticas que contribuam diretamente para a eficiência operacional, o crescimento do negócio e a tomada de decisões estratégicas.\nResponsabilidades e atribuições\n - Atuar em parceria com as áreas de negócio, compreendendo suas necessidades e traduzindo desafios em requisitos e soluções analíticas; \n- Desenvolver e otimizar consultas SQL na camada Gold do Databricks, garantindo a correta aplicação das regras de negócio e dos indicadores; \n- Desenvolver e manter modelos de dados que garantam eficiência, escalabilidade e confiabilidade das informações; \n- Construir dashboards gerenciais e executivos em Power BI, aplicando boas práticas de modelagem, DAX, visualização de dados e Data Storytelling; \n- Contribuir com a organização e governança dos ambientes e workspaces do Power BI; \n- Desenvolver soluções de self-service BI utilizando Metabase, promovendo autonomia na exploração de dados pelas áreas de negócio; \n- Realizar análises aprofundadas para identificar gargalos operacionais, oportunidades de crescimento, retenção, cross-sell e melhorias de performance; \n- Acompanhar e analisar indicadores de desempenho, contribuindo para a identificação de oportunidades e direcionamento de ações; \n- Contribuir para a manutenção do dicionário de métricas, garantindo padronização, qualidade e consistência dos indicadores da companhia; \n- Realizar a apuração e validação dos dados de comissionamento do time comercial e parceiros externos, garantindo integridade e transparência das informações; \n- Apresentar análises e resultados para diferentes públicos, traduzindo informações técnicas em impactos financeiros e operacionais; \n- Identificar oportunidades de melhoria e propor soluções que contribuam para a evolução dos processos analíticos da companhia. \n Requisitos e qualificações\n - Experiência em análise de dados, Business Intelligence ou Analytics; \n- Experiência com Databricks, ambientes de processamento e armazenamento de dados como AWS S3 ou ferramentas correlatas; \n- Conhecimento avançado em SQL, incluindo construção e otimização de consultas co",
+   "tipo": "analista",
+   "internacional": false,
+   "salario": {
+    "valor": "R$ 6.000 – R$ 9.000/mês",
+    "origem": "pesquisado",
+    "fonte_nome": "Estimativa de mercado por cargo e nível (JobRise 2026 / Jooble); a empresa não divulga faixa",
+    "fonte_url": "https://jobrise.io/pt/blog/tabela-de-salarios-tech-brasil-2026/"
+   },
+   "curriculo": "curriculos/linkedin-4498812638.pdf"
+  },
+  {
+   "id": "linkedin-4497391515",
+   "dia": "2026-12-04",
+   "titulo": "Analista Pleno de BI | Cybersecurity e Dados",
+   "empresa": "Accenture Brasil",
+   "contrato": "Não informado",
+   "local": "Brasil",
+   "modalidade": "Remoto",
+   "plataformas": [
+    "LinkedIn"
+   ],
+   "link": "https://www.linkedin.com/jobs/view/4497391515/",
+   "links": {
+    "LinkedIn": "https://www.linkedin.com/jobs/view/4497391515/"
+   },
+   "descricao": "Sobre a Accenture\nA Accenture ajuda as principais empresas do mundo a se reinventar, construindo seu núcleo digital e liberando o poder da IA para gerar valor rapidamente para organizações de todos os setores. Nossa estratégia é ser a parceira de reinvenção preferida de nossos clientes, liderar a adoção segura e ampla da IA e ser a empresa mais focada no cliente, habilitada por IA e um excelente lugar para trabalhar em todo o mundo.\nReunimos o talento de aproximadamente 814 mil pessoas com ativos e plataformas proprietários, profundo conhecimento de processos e setores e relacionamentos líderes no ecossistema para oferecer soluções de ponta a ponta e resultados mensuráveis em escala.\nPor meio de nossos Serviços de Reinvenção, oferecemos ampla experiência em Cibersegurança, Núcleo Digital, Finanças, Indústria e Empresa, Song, Cadeia de Suprimentos e Engenharia e Talentos, com capacidades avançadas em IA e Dados, Indústria e Processos e Tecnologia.\nAtendemos aproximadamente 9 mil clientes e geramos cerca de US$ 74 bilhões em receita no ano fiscal de 2026.\nVisite a Accenture em accenture.com.\nO que você vai fazer no seu dia a dia:\n- Desenvolver e manter dashboards, relatórios gerenciais e indicadores de desempenho (KPIs) em Power BI;\n- Construir consultas SQL e realizar tratamento, transformação e integração de dados;\n- Desenvolver e manter processos de ETL/ELT, modelos de dados dimensionais e rotinas de atualização;\n- Criar medidas e cálculos utilizando DAX e Power Query, garantindo qualidade e integridade dos dados;\n- Automatizar processos recorrentes utilizando Python, SQL e ferramentas de automação;\n- Levantar requisitos com as áreas de negócio e transformar necessidades em soluções analíticas;\n- Realizar testes e homologações, documentar as soluções desenvolvidas e apoiar a sustentação e melhoria contínua do ambiente de BI.\nO que estamos procurando na pessoa que vai fazer parte do time:\n- Conhecimento intermediário a avançado em SQL, incluindo joins, CTEs, funções analíticas e otimização básica;\n- Experiência com Power BI, DAX e Power Query, além de modelagem dimensional e construção de KPIs;\n- Conhecimento em processos ETL/ELT, integração de fontes de dados, bancos relacionais e Python para tratamento e automação de dados;\n- Pensamento analítico, organização e autonomia para solucionar problemas e conduzir demandas de média complexidade;\n- Boa comunicação e colaboração com equipes técnicas e áreas de negócio, com compromisso com qualidade, documentação ",
+   "tipo": "analista",
+   "internacional": false,
+   "salario": {
+    "valor": "R$ 6.000 – R$ 9.000/mês",
+    "origem": "pesquisado",
+    "fonte_nome": "Estimativa de mercado por cargo e nível (JobRise 2026 / Jooble); a empresa não divulga faixa",
+    "fonte_url": "https://jobrise.io/pt/blog/tabela-de-salarios-tech-brasil-2026/"
+   },
+   "curriculo": "curriculos/linkedin-4497391515.pdf"
+  },
+  {
+   "id": "linkedin-4494418176",
+   "dia": "2026-12-03",
+   "titulo": "Engenheiro de dados (Snowflake + AWS)",
+   "empresa": "Tata Consultancy Services",
+   "contrato": "Não informado",
+   "local": "Brasil",
+   "modalidade": "Remoto",
+   "plataformas": [
+    "LinkedIn"
+   ],
+   "link": "https://www.linkedin.com/jobs/view/4494418176/",
+   "links": {
+    "LinkedIn": "https://www.linkedin.com/jobs/view/4494418176/"
+   },
+   "descricao": "Come to one of the biggest IT Services companies in the world!! Here you can transform your career!\n Why to join TCS? Here at TCS we believe that people make the difference, that's why we live a culture of unlimited learning full of opportunities for improvement and mutual development. The ideal scenario to expand ideas through the right tools, contributing to our success in a collaborative environment.\n We are looking for Data Engineer who wants to learn and transform his career.\n Key Responsibilities \n dbt Development & Modernization: Develop and maintain dbt transformation models, migrating existing Snowflake SQL transformation logic into modular, reusable and scalable dbt models.\n Pipeline Performance Optimization: Analyze and optimize existing data pipelines, improving execution time, resource utilization, reliability and cost efficiency.\n Semantic Layer Development: Design, implement and maintain semantic layers to standardize business definitions, metrics and data consumption across analytics platforms.\n Data Engineering & Integration: Build and enhance scalable ETL/ELT pipelines, integrating multiple data sources into Snowflake.\n Data Quality & Monitoring: Implement automated testing, data validation, monitoring and troubleshooting processes to ensure data accuracy and pipeline stability.\n Data Modeling: Develop dimensional and analytical data models that support reporting, business intelligence and advanced analytics.\n Self-Service Analytics Enablement: Deliver curated and business-ready datasets to support non-technical users through BI and self-service analytics tools.\n Mandatory Skills \n dbt (Data Build Tool): Strong hands-on experience developing, optimizing and maintaining dbt models, including incremental models, testing, documentation and dependencies.\n Snowflake & Advanced SQL: Advanced knowledge of Snowflake, SQL optimization, query performance tuning and data warehouse architecture.\n ETL/ELT & Pipeline Optimization: Proven experience designing, troubleshooting and optimizing data pipelines, improving execution performance, reliability and processing efficiency.\n Data Modeling & Semantic Layer: Experience designing dimensional data models and building semantic layers to enable consistent business metrics and self-service analytics.\n Advanced English: Strong written and verbal communication skills to collaborate with international stakeholders and technical teams\n What can you expect from us? \n • Professional development and constant evolu",
+   "tipo": "engenheiro",
+   "internacional": true,
+   "salario": {
+    "valor": "US$ 2.500 – US$ 4.500/mês (vaga internacional, faixa não divulgada)",
+    "origem": "pesquisado",
+    "fonte_nome": "Referência: vaga remota de Data Engineer da Sezzle no Brasil divulga US$ 2.800–4.500/mês",
+    "fonte_url": "https://www.linkedin.com/jobs/view/4487945636/"
+   },
+   "curriculo": "curriculos/linkedin-4494418176.pdf"
+  },
+  {
+   "id": "gupy-12980393",
+   "dia": "2026-12-03",
+   "titulo": "ANALISTA DADOS JR - Brasília - DF",
+   "empresa": "Stefanini Group",
+   "contrato": "CLT",
+   "local": "Brasília, DF",
+   "modalidade": "Presencial",
+   "plataformas": [
+    "Gupy",
+    "LinkedIn"
+   ],
+   "link": "https://stefanini.gupy.io/job/eyJqb2JJZCI6MTI5ODAzOTMsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=",
+   "links": {
+    "Gupy": "https://stefanini.gupy.io/job/eyJqb2JJZCI6MTI5ODAzOTMsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=",
+    "LinkedIn": "https://www.linkedin.com/jobs/view/4498192304/"
+   },
+   "descricao": "No Grupo Stefanini, acreditamos no poder da colaboração. Co-criamos soluções inovadoras em parceria com nossos clientes, combinando tecnologia de ponta, inteligência artificial e a criatividade humana. Estamos na vanguarda da resolução de problemas de negócios, proporcionando impacto real em escala global.Ao se juntar à Stefanini, você se torna parte de uma jornada global de transformação. Estamos empenhados em criar impacto positivo não apenas nos negócios, mas também na vida de nossos colaboradores. Se você procura uma oportunidade de crescimento profissional em uma empresa que valoriza inovação, respeito, autonomia e parceria, você encontra aqui!Junte-se a nós e seja parte da mudança!(Presencial)Requisitos e qualificaçõesColetar, filtrar e limpar dadosDesenvolver sistemas de banco de dadosConhecimento em governanca e gestao de dados, incluindo politicas, normativos, dados abertos, catalogacao e gestao de acessos;Capacidade de pesquisa, analise e interpretacao de normas e documentos, bem como de elaboracao e revisao de documentos institucionais;Habilidade de planejamento, organizacao e acompanhamento simultaneo de projetos, iniciativas, planos de acao e demandas;Capacidade de articulacao e comunicacao com diferentes areas, incluindo acompanhamento de solicitacoes e encaminhamentos;Habilidade para organizar e apoiar as atividades dos curadores, colegiados e das demais instancias e atores da governanca de dados, incluindo reunioes, pautas, atas e acompanhamento de deliberacoes, bem como propor e promover acoes periodicas de comunicacao para fortalecer a cultura de dados institucional.Capacidade de planejar e executar acoes de comunicacao e divulgacao institucional, incluindo acompanhamento de planos de comunicacao;Conhecimento em ferramentas Microsoft Office (Word, Excel e PowerPoint), SharePoint, Sistema Eletronico de Informacoes (SEI) e ferramentas de colaboracao e gestao de atividades;Organizacao, agilidade, autonomia e proatividade, com capacidade de priorizar demandas, cumprir prazos, acompanhar entregas simultaneas, antecipar necessidades e propor solucoes e melhorias.Ensino Superior CompletoInformações adicionais🍛 Vale-alimentação ou vale-refeição;👨🏼‍🎓 Desconto em cursos, universidades e instituições de idiomas;📚 Academia Stefanini — plataforma com cursos on-line, gratuitos, atualizados e com certificado;🗣 Mentoring;💉 Clube de vantagens para consultas e exames;🏥 Assistência médica;🦷 Assistência odontológica;💰 Clube de vantagens e descontos nos melho",
+   "tipo": "analista",
+   "internacional": false,
+   "salario": {
+    "valor": "R$ 4.000 – R$ 6.000/mês",
+    "origem": "pesquisado",
+    "fonte_nome": "Estimativa de mercado por cargo e nível (JobRise 2026 / Jooble); a empresa não divulga faixa",
+    "fonte_url": "https://jobrise.io/pt/blog/tabela-de-salarios-tech-brasil-2026/"
+   },
+   "curriculo": "curriculos/gupy-12980393.pdf"
+  },
+  {
+   "id": "gupy-12983657",
+   "dia": "2026-12-03",
+   "titulo": "Engenheiro de Dados, Analytics e Automação (100% HOME OFFICE)",
+   "empresa": "NÚCLEO ENGENHARIA CONSULTIVA S.A.",
+   "contrato": "CLT",
+   "local": "Brasil",
+   "modalidade": "Remoto",
+   "plataformas": [
+    "Gupy"
+   ],
+   "link": "https://nucleoengenharia.gupy.io/job/eyJqb2JJZCI6MTI5ODM2NTcsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=",
+   "links": {
+    "Gupy": "https://nucleoengenharia.gupy.io/job/eyJqb2JJZCI6MTI5ODM2NTcsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0="
+   },
+   "descricao": "A Núcleo Engenharia é uma empresa colaborativa, que valoriza\nas pessoas e incentiva o desenvolvimento dos profissionais de cada área. Por\nisso, buscamos um profissional que compartilhe da mesma ideia e seja\ncomprometido com os nossos objetivos.\nSomos uma empresa diversa e inclusiva. Nossos processos\nseletivos são conduzidos de forma imparcial, onde prevalece o respeito e a\nigualdade. Todas as vagas são disponíveis para PCD também.\nSe você se identifica com os nossos valores, #VemPraNúcleo!Responsabilidades e atribuiçõesBuscamos profissional com formação em Engenharia e\nperfil voltado ao desenvolvimento de soluções de dados, analytics e\nautomação, capaz de compreender necessidades de negócio e transformá-las em\nsoluções digitais que aumentem a produtividade, confiabilidade das informações\ne eficiência dos processos.\nProcuramos um profissional hands-on, proativo, autônomo,\ncomprometido e com disposição para aprender continuamente, inclusive sobre\nprocessos e áreas de negócio diferentes daquelas em que já possui experiência.\nO profissional deverá ser capaz de atuar desde a compreensão\ne investigação de um problema até o desenvolvimento, implantação e evolução da\nsolução, trabalhando com Databricks, SQL, Power BI, práticas de CI/CD e\ntecnologias de dados, em ambiente corporativo.\nA posição está especialmente voltada à aplicação de dados e\ntecnologia em processos relacionados a engenharia, manutenção e planejamento.Informações adicionais\n Formação\n superior completa em Engenharia, em qualquer modalidade ou área;\n Experiência\n ou conhecimento consistente em desenvolvimento de soluções utilizando Databricks;\n Conhecimento\n sólido em SQL, incluindo consultas, transformação e manipulação de\n dados;\n Conhecimento\n em práticas de CI/CD, versionamento e processos de implantação de\n soluções;\n Conhecimento\n em Microsoft Power BI, contemplando:\n desenvolvimento\n de dashboards e relatórios;\n DAX;\n Power\n Query;\n modelagem\n e transformação de dados;\n publicação,\n atualização e gerenciamento de soluções no Power BI Service.",
+   "tipo": "engenheiro",
+   "internacional": false,
+   "salario": {
+    "valor": "R$ 9.000 – R$ 13.000/mês",
+    "origem": "pesquisado",
+    "fonte_nome": "Estimativa de mercado por cargo e nível (JobRise 2026 / Jooble); a empresa não divulga faixa",
+    "fonte_url": "https://jobrise.io/pt/blog/tabela-de-salarios-tech-brasil-2026/"
+   },
+   "curriculo": "curriculos/gupy-12983657.pdf"
+  },
+  {
+   "id": "linkedin-4497344121",
+   "dia": "2026-12-03",
+   "titulo": "Business Intelligence Analyst",
+   "empresa": "NTT DATA Business Solutions",
+   "contrato": "Não informado",
+   "local": "Brasil",
+   "modalidade": "Remoto",
+   "plataformas": [
+    "LinkedIn"
+   ],
+   "link": "https://www.linkedin.com/jobs/view/4497344121/",
+   "links": {
+    "LinkedIn": "https://www.linkedin.com/jobs/view/4497344121/"
+   },
+   "descricao": "",
+   "tipo": "analista",
+   "internacional": true,
+   "salario": {
+    "valor": "US$ 2.500 – US$ 4.500/mês (vaga internacional, faixa não divulgada)",
+    "origem": "pesquisado",
+    "fonte_nome": "Referência: vaga remota de Data Engineer da Sezzle no Brasil divulga US$ 2.800–4.500/mês",
+    "fonte_url": "https://www.linkedin.com/jobs/view/4487945636/"
+   },
+   "curriculo": "curriculos/linkedin-4497344121.pdf"
+  },
+  {
+   "id": "linkedin-4495738742",
+   "dia": "2026-12-03",
+   "titulo": "Engenheiro de Dados",
+   "empresa": "Hitss Brasil",
+   "contrato": "Não informado",
+   "local": "Brasil",
+   "modalidade": "Remoto",
+   "plataformas": [
+    "LinkedIn"
+   ],
+   "link": "https://www.linkedin.com/jobs/view/4495738742/",
+   "links": {
+    "LinkedIn": "https://www.linkedin.com/jobs/view/4495738742/"
+   },
+   "descricao": "Na Hitss, a inovação é o nosso combustível, a curiosidade é o nosso motor e o respeito pelo cliente é o nosso guia. Se você é movido pela paixão em criar soluções tecnológicas disruptivas, se busca constantemente desafios que ampliem os limites do possível e se acredita que colocar o cliente em primeiro lugar é a chave para o sucesso, então você está no lugar certo.\nQueremos pessoas que se destaquem, que pensem fora da caixa e estejam dispostas a desbravar novos horizontes. Aqui, cada ideia é valorizada, cada pergunta é incentivada e cada desafio é encarado como uma oportunidade de aprendizado e crescimento.\nJunte-se a nós e faça parte de uma cultura vibrante, onde a inovação é alimentada pela curiosidade incessante e onde o respeito pelo cliente permeia todas as nossas ações. Aqui, você terá a liberdade de explorar suas habilidades, colaborar com mentes brilhantes e transformar o futuro da tecnologia.\nSe você está pronto para fazer parte de uma empresa que acredita que o talento é a chave para o sucesso, envie seu currículo e junte-se à nossa equipe.\nEstamos ansiosos para conhecer você e impulsionar juntos a próxima geração de soluções tecnológicas.\n Venha ser um Hit!\n Responsabilidades e atribuições\n - Projetar, implementar e manter pipelines de dados (ETL/ELT) para integração de múltiplas fontes.\n- Desenvolver e otimizar Data Warehouses, Data Lakes e bancos de dados corporativos.\n- Garantir qualidade, consistência e confiabilidade dos dados em todos os processos.\n- Automatizar processos de ingestão, transformação e disponibilização de dados.\n- Trabalhar com arquiteturas on-premise, híbridas e cloud (AWS, Azure, GCP).\n- Monitorar performance, tuning e otimização de pipelines e bases de dados.\n- Implementar práticas de segurança e governança de dados.\n- Colaborar com times de BI, Analytics e Cientistas de Dados para garantir disponibilização adequada dos dados.\n- Documentar processos, pipelines e soluções implementadas. \n Requisitos e qualificações\n Requisitos necessários:\n - Graduação em TI, Engenharia da Computação, Ciência da Computação ou áreas correlatas. \n- Vivência prática em desenvolvimento e sustentação de pipelines de dados, integração de sistemas e otimização de bases de dados.\n- Experiência com projetos em ambientes de Big Data, Cloud e alta escala.\n- Implementação de políticas de governança, qualidade e segurança de dados.\n- Conhecimento em Data Governance / Qualidade de Dados: DAMA, CDMP.\n Requisitos desejáveis:\n - Pós-graduação, MBA ou espe",
+   "tipo": "engenheiro",
+   "internacional": false,
+   "salario": {
+    "valor": "R$ 9.000 – R$ 13.000/mês",
+    "origem": "pesquisado",
+    "fonte_nome": "Estimativa de mercado por cargo e nível (JobRise 2026 / Jooble); a empresa não divulga faixa",
+    "fonte_url": "https://jobrise.io/pt/blog/tabela-de-salarios-tech-brasil-2026/"
+   },
+   "curriculo": "curriculos/linkedin-4495738742.pdf"
+  },
+  {
+   "id": "linkedin-4495724029",
+   "dia": "2026-12-03",
+   "titulo": "Analista de Business Intelligence (BI) - Maracanaú/CE",
+   "empresa": "Freitas",
+   "contrato": "Não informado",
+   "local": "Brasil",
+   "modalidade": "Remoto",
+   "plataformas": [
+    "LinkedIn"
+   ],
+   "link": "https://www.linkedin.com/jobs/view/4495724029/",
+   "links": {
+    "LinkedIn": "https://www.linkedin.com/jobs/view/4495724029/"
+   },
+   "descricao": "Atuar na coleta, extração, integração, tratamento e análise de dados corporativos, transformando informações em indicadores estratégicos e gerenciais que apoiem a tomada de decisão e contribuam para a eficiência operacional da empresa.\nSerá responsável pelo desenvolvimento, manutenção e otimização de dashboards e relatórios em Power BI, integrando informações provenientes do ERP TOTVS Protheus e de outras fontes de dados, atendendo às necessidades das áreas de Logística, Financeiro, Contabilidade, Recursos Humanos, Comercial, entre outras.\n Responsabilidades e atribuições\n - Desenvolver, implementar e manter dashboards, relatórios gerenciais e indicadores de desempenho (KPIs) utilizando Power BI;\n- Realizar a extração, transformação, integração e análise de dados provenientes do ERP TOTVS Protheus e de outras fontes de informação;\n- Desenvolver e otimizar consultas SQL em bancos de dados SQL Server, garantindo eficiência na recuperação das informações;\n- Criar, executar e manter processos de ETL utilizando Apache Hop ou ferramentas similares;\n- Desenvolver modelos de dados e medidas utilizando DAX e Power Query para construção de análises e indicadores;\n- Atuar em parceria com as áreas de Logística, Financeiro, Contabilidade, RH, Comercial e demais setores, compreendendo suas necessidades e transformando-as em soluções de BI;\n- Construir, acompanhar e aprimorar indicadores estratégicos e operacionais, contribuindo para o monitoramento dos resultados;\n- Automatizar rotinas de extração, tratamento e atualização de dados, reduzindo processos manuais;\n- Garantir a qualidade, integridade, consistência, segurança e confiabilidade das informações disponibilizadas;\n- Realizar análises para identificar tendências, desvios, oportunidades de melhoria e apoiar decisões estratégicas;\n- Monitorar o desempenho dos dashboards, consultas e processos de integração, realizando melhorias contínuas;\n- Prestar suporte técnico e funcional aos usuários internos na utilização e interpretação dos dashboards e relatórios.\n Requisitos e qualificações\n - Ensino superior completo ou em andamento em Ciência da Computação, Sistemas de Informação, Análise e Desenvolvimento de Sistemas, Engenharia de Software, Ciência de Dados ou áreas correlatas.\n- Experiência no desenvolvimento de dashboards e relatórios utilizando Power BI;\n- Conhecimento em SQL e banco de dados SQL Server;\n- Conhecimento em ferramentas e processos de ETL, como Apache Hop ou similares;\n- Conhecimento em modelagem de dad",
+   "tipo": "analista",
+   "internacional": false,
+   "salario": {
+    "valor": "R$ 6.000 – R$ 9.000/mês",
+    "origem": "pesquisado",
+    "fonte_nome": "Estimativa de mercado por cargo e nível (JobRise 2026 / Jooble); a empresa não divulga faixa",
+    "fonte_url": "https://jobrise.io/pt/blog/tabela-de-salarios-tech-brasil-2026/"
+   },
+   "curriculo": "curriculos/linkedin-4495724029.pdf"
+  },
+  {
+   "id": "linkedin-4497847049",
+   "dia": "2026-12-02",
+   "titulo": "ANALISTA BI PL (Presencial em Taboão da Serra-SP)",
+   "empresa": "Stefanini Brasil",
+   "contrato": "Não informado",
+   "local": "Brasil",
+   "modalidade": "Remoto",
+   "plataformas": [
+    "LinkedIn"
+   ],
+   "link": "https://www.linkedin.com/jobs/view/4497847049/",
+   "links": {
+    "LinkedIn": "https://www.linkedin.com/jobs/view/4497847049/"
+   },
+   "descricao": "",
+   "tipo": "analista",
+   "internacional": false,
+   "salario": {
+    "valor": "R$ 6.000 – R$ 9.000/mês",
+    "origem": "pesquisado",
+    "fonte_nome": "Estimativa de mercado por cargo e nível (JobRise 2026 / Jooble); a empresa não divulga faixa",
+    "fonte_url": "https://jobrise.io/pt/blog/tabela-de-salarios-tech-brasil-2026/"
+   },
+   "curriculo": "curriculos/linkedin-4497847049.pdf"
+  },
+  {
+   "id": "linkedin-4495433740",
+   "dia": "2026-12-02",
+   "titulo": "ANALISTA BUSINESS INTELLIGENCE JR",
+   "empresa": "Simpress",
+   "contrato": "Não informado",
+   "local": "Brasil",
+   "modalidade": "Remoto",
+   "plataformas": [
+    "LinkedIn"
+   ],
+   "link": "https://www.linkedin.com/jobs/view/4495433740/",
+   "links": {
+    "LinkedIn": "https://www.linkedin.com/jobs/view/4495433740/"
+   },
+   "descricao": "Venha fazer parte da Simpress, líder em outsourcing de TI no Brasil! O que nos move é a nossa missão: tornar a vida do cliente mais fácil. Temos um ambiente inovador, que exige movimento e entrega. Valorizamos o aprendizado contínuo e oferecemos oportunidades para que todo profissional se desenvolva, assuma o protagonismo da sua jornada e impulsione sua carreira. Se você se conecta com o nosso jeito de ser, junte-se ao nosso time de #Simlovers!\n Responsabilidades e atribuições\n Você vai atuar conectando dados de diferentes áreas — logística reversa, estoque e produção — para dar à área de planejamento uma visão completa e confiável do que está previsto, do que precisa ser produzido e do que já retornou. No dia a dia, suas principais entregas serão:\n - Estruturar, tratar e modelar dados brutos em SQL, construindo bases sólidas que sustentem as análises de planejamento.\n- Automatizar a atualização de relatórios e indicadores, criando rotinas frequentes que eliminem atualizações manuais.\n- Conectar e integrar diferentes bases de dados (reversa, estoque, produção) para consolidar uma visão única do fluxo de devolução de equipamentos e peças.\n- Apoiar a área de planejamento com análises de custo e retorno de equipamentos, cruzando o que está em processo logístico reverso com o que já está disponível em estoque.\n- Desenvolver modelagens de dados e dashboards que apoiem decisões sobre necessidade de produção e previsão de chegada de produtos.\n- Construir indicadores de negócio que deem visibilidade ao planejamento de produção e insumos.\n Requisitos e qualificações\n Requisitos e qualificações\n - Ensino superior completo.\n- Experiência com SQL e Power BI.\n- Conhecimento em Python — fundamental para ampliar as formas de conexão e automação entre bases de dados.\n- Vivência em modelagem de dados.\n- Experiência na construção de indicadores de negócio.\n- Conhecimento em integração e conexão entre diferentes bases de dados.\n Diferenciais\n - Experiência prévia com Python (não só conhecimento teórico).\n- Experiência com Power Automate.\n- Vivência em planejamento logístico, planejamento de insumos ou produção.\n Informações adicionais\n Simpress para todos: acreditamos que o sucesso do nosso negócio está na diversidade das nossas pessoas, em suas experiências, conhecimentos, culturas, gêneros, etnias, religiões, pessoas com deficiência e todo tipo de pluralidade. Todas as nossas vagas são abertas a todos e todas. Você se conecta com nossa cultura? Então, vem fazer parte do no",
+   "tipo": "analista",
+   "internacional": false,
+   "salario": {
+    "valor": "R$ 4.000 – R$ 6.000/mês",
+    "origem": "pesquisado",
+    "fonte_nome": "Estimativa de mercado por cargo e nível (JobRise 2026 / Jooble); a empresa não divulga faixa",
+    "fonte_url": "https://jobrise.io/pt/blog/tabela-de-salarios-tech-brasil-2026/"
+   },
+   "curriculo": "curriculos/linkedin-4495433740.pdf"
+  },
+  {
    "id": "linkedin-4488399599",
    "dia": "2026-12-02",
    "titulo": "Analytics Data Engineer - Campinas/SP",
@@ -261,6 +575,32 @@ window.VAGAS_DADOS = {
     "fonte_url": "https://www.linkedin.com/jobs/view/4487945636/"
    },
    "curriculo": "curriculos/linkedin-4497660424.pdf"
+  },
+  {
+   "id": "linkedin-4462070962",
+   "dia": "2026-12-02",
+   "titulo": "Data Engineer (Databricks) - Remote Work | REF#302631",
+   "empresa": "BairesDev",
+   "contrato": "Não informado",
+   "local": "Brasil",
+   "modalidade": "Remoto",
+   "plataformas": [
+    "LinkedIn"
+   ],
+   "link": "https://www.linkedin.com/jobs/view/4462070962/",
+   "links": {
+    "LinkedIn": "https://www.linkedin.com/jobs/view/4462070962/"
+   },
+   "descricao": "",
+   "tipo": "engenheiro",
+   "internacional": true,
+   "salario": {
+    "valor": "US$ 2.500 – US$ 4.500/mês (vaga internacional, faixa não divulgada)",
+    "origem": "pesquisado",
+    "fonte_nome": "Referência: vaga remota de Data Engineer da Sezzle no Brasil divulga US$ 2.800–4.500/mês",
+    "fonte_url": "https://www.linkedin.com/jobs/view/4487945636/"
+   },
+   "curriculo": "curriculos/linkedin-4462070962.pdf"
   },
   {
    "id": "linkedin-4496674455",
