@@ -10,6 +10,10 @@ on:
         description: "Só estas plataformas (gupy,solides,trampos,linkedin); vazio = todas"
         required: false
         default: ""
+      publicar:
+        description: "Publicar no site (não = só teste, mostra o resultado no log)"
+        required: false
+        default: "sim"
 permissions:
   contents: write
 concurrency:
@@ -27,9 +31,13 @@ jobs:
       - run: pip install requests reportlab
       - name: Coletar
         run: python automacao/coletar_publicas.py --vagas dados/vagas.js --saida automacao/busca_publicas.json --log automacao/log_publicas.json --so "${{ github.event.inputs.so }}"
+      - name: Resultado da coleta
+        run: cat automacao/log_publicas.json; python -c "import json;[print(v['src'][0],'|',v['tit'],'|',v['emp'],'|',v['loc'],v['mod']) for v in json.load(open('automacao/busca_publicas.json'))]"
       - name: Gerar vagas e currículos
+        if: github.event.inputs.publicar != 'nao'
         run: python automacao/rodar.py automacao/busca_publicas.json
       - name: Publicar
+        if: github.event.inputs.publicar != 'nao'
         run: |
           rm -f automacao/busca_publicas.json
           git config user.name "Automacao Vagas"

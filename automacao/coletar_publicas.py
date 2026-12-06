@@ -18,6 +18,7 @@ UA = {"User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.3
       "Accept-Language": "pt-BR,pt;q=0.9,en;q=0.8"}
 S = requests.Session(); S.headers.update(UA)
 LOG = {"desde": DESDE, "plataformas": {}}
+MOTIVOS = {}
 
 
 def dia_brt(iso):
@@ -36,6 +37,13 @@ def registra(nome, **k):
 
 def aceita(titulo, desc, remoto, bsb):
     """Aplica as regras; devolve (ok, motivo)."""
+    ok, mot = _aceita(titulo, desc, remoto, bsb)
+    if not ok:
+        MOTIVOS.setdefault(mot.split(" em ")[0], []).append(titulo[:60])
+    return ok, mot
+
+
+def _aceita(titulo, desc, remoto, bsb):
     if eh_pcd(titulo + " " + desc):
         return False, "pcd"
     if not cargo_ok(titulo, desc):
@@ -73,6 +81,7 @@ def gupy():
                     continue
                 vistos.add(j["id"])
                 dia = dia_brt(j.get("publishedDate", ""))
+                LOG.setdefault("brutas", {}).setdefault("Gupy", []).append(dia)
                 if dia < DESDE:
                     continue
                 bsb = bool(re.search(r"distrito federal", j.get("state") or "", re.I) or re.search(r"bras[ií]lia", j.get("city") or "", re.I))
@@ -252,6 +261,9 @@ def main():
     novas = [v for v in todas if v["id"] not in ja]
     json.dump(novas, open(a.saida, "w", encoding="utf-8"), ensure_ascii=False, indent=1)
     LOG["total_aprovadas"] = len(novas)
+    LOG["descartes"] = {k: {"n": len(v), "ex": v[:5]} for k, v in MOTIVOS.items()}
+    if "brutas" in LOG:
+        LOG["brutas"] = {k: {"n": len(v), "mais_recente": max(v) if v else ""} for k, v in LOG["brutas"].items()}
     if a.log:
         json.dump(LOG, open(a.log, "w", encoding="utf-8"), ensure_ascii=False, indent=1)
     print(json.dumps(LOG, ensure_ascii=False))
