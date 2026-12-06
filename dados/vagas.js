@@ -1,7 +1,189 @@
 // Arquivo reescrito pela automação a cada rodada. Não editar à mão.
 window.VAGAS_DADOS = {
- "atualizado_em": "2026-12-02T12:14:29-03:00",
+ "atualizado_em": "2026-12-06T17:09:39-03:00",
  "vagas": [
+  {
+   "id": "linkedin-4482723001",
+   "dia": "2026-12-05",
+   "titulo": "Data Engineer",
+   "empresa": "YouGov",
+   "contrato": "Não informado",
+   "local": "Brasil",
+   "modalidade": "Remoto",
+   "plataformas": [
+    "LinkedIn"
+   ],
+   "link": "https://www.linkedin.com/jobs/view/4482723001/",
+   "links": {
+    "LinkedIn": "https://www.linkedin.com/jobs/view/4482723001/"
+   },
+   "descricao": "Here’s a Summary Of The Role\n The Data Enablement Team is responsible for building and maintaining the foundational data infrastructure that powers decision-making across the company. We focus on the ingestion, transformation, and modeling of data. Our goal is to ensure that our data is clean, reliable, and accessible through our centralized data warehouse.\nBy delivering well-structured and trusted datasets, we enable downstream teams such as product, finance, and marketing to own their analytics and reporting independently. We use modern tools like Snowflake, dbt, and Python to ensure our data platform is scalable, efficient, and aligned with business needs.\nThose in the Data Engineer role are expected to be experienced software engineers with a specialization in data centric programming and tools. The Data Engineer should be comfortable working with a wide variety of data systems, and be able to transform raw datasets into something useful for analysts and data scientists.\nA successful member of the data engineering team should stay up to date and knowledgeable about the industry’s newest tools and best practices.\n Here’s a breakdown of what you’ll do (not all of it, just the important stuff):\n - Design, develop, and maintain robust, scalable data pipelines using Python and Airflow.\n- Collaborate with Analytics Engineers and other team members to deliver clean, well-modeled data to downstream users.\n- Implement monitoring, logging, and alerting to ensure data pipeline reliability and performance.\n- Ensure data quality and integrity through validation frameworks and testing.\n- Optimize performance and cost-efficiency of cloud-based data systems.\n- Contribute to architectural decisions around data storage, workflow orchestration, and infrastructure as code.\n- Document data pipelines and processes\n These are the essentials you’ll need to get an interview:\n - Bachelor’s degree in computer science or related field\n- Proven years of experience in a Data Engineering or Software Engineering role\n- Very good knowledge of Python and experience with SQL\n- Experience with Kubernetes and containerization\n- Experience with Airflow or similar process orchestration tool\n- Familiarity with modern data file formats (Parquet, ORC, JSON)\n- Experience with data architecture, modelling, and pipelines in an enterprise data warehouse (Snowflake, Redshift, BigQuery)\n- Experience with AWS products (S3, Lambda, Athena)\n- Ability to work both independently and in a team-oriented en",
+   "tipo": "engenheiro",
+   "internacional": true,
+   "salario": {
+    "valor": "US$ 2.500 – US$ 4.500/mês (vaga internacional, faixa não divulgada)",
+    "origem": "pesquisado",
+    "fonte_nome": "Referência: vaga remota de Data Engineer da Sezzle no Brasil divulga US$ 2.800–4.500/mês",
+    "fonte_url": "https://www.linkedin.com/jobs/view/4487945636/"
+   },
+   "curriculo": "curriculos/linkedin-4482723001.pdf"
+  },
+  {
+   "id": "linkedin-4480602262",
+   "dia": "2026-12-05",
+   "titulo": "Data Engineer",
+   "empresa": "UL Solutions",
+   "contrato": "Não informado",
+   "local": "Brasil",
+   "modalidade": "Remoto",
+   "plataformas": [
+    "LinkedIn"
+   ],
+   "link": "https://www.linkedin.com/jobs/view/4480602262/",
+   "links": {
+    "LinkedIn": "https://www.linkedin.com/jobs/view/4480602262/"
+   },
+   "descricao": "",
+   "tipo": "engenheiro",
+   "internacional": true,
+   "salario": {
+    "valor": "US$ 2.500 – US$ 4.500/mês (vaga internacional, faixa não divulgada)",
+    "origem": "pesquisado",
+    "fonte_nome": "Referência: vaga remota de Data Engineer da Sezzle no Brasil divulga US$ 2.800–4.500/mês",
+    "fonte_url": "https://www.linkedin.com/jobs/view/4487945636/"
+   },
+   "curriculo": "curriculos/linkedin-4480602262.pdf"
+  },
+  {
+   "id": "linkedin-4437192687",
+   "dia": "2026-12-05",
+   "titulo": "Analista de Dados Pleno - CRM PME",
+   "empresa": "Serasa Experian",
+   "contrato": "Não informado",
+   "local": "Brasil",
+   "modalidade": "Remoto",
+   "plataformas": [
+    "LinkedIn"
+   ],
+   "link": "https://www.linkedin.com/jobs/view/4437192687/",
+   "links": {
+    "LinkedIn": "https://www.linkedin.com/jobs/view/4437192687/"
+   },
+   "descricao": "",
+   "tipo": "analista",
+   "internacional": false,
+   "salario": {
+    "valor": "R$ 6.000 – R$ 9.000/mês",
+    "origem": "pesquisado",
+    "fonte_nome": "Estimativa de mercado por cargo e nível (JobRise 2026 / Jooble); a empresa não divulga faixa",
+    "fonte_url": "https://jobrise.io/pt/blog/tabela-de-salarios-tech-brasil-2026/"
+   },
+   "curriculo": "curriculos/linkedin-4437192687.pdf"
+  },
+  {
+   "id": "linkedin-4490735956",
+   "dia": "2026-12-05",
+   "titulo": "Analista de Dados Pleno",
+   "empresa": "Serasa Experian",
+   "contrato": "Não informado",
+   "local": "Brasil",
+   "modalidade": "Remoto",
+   "plataformas": [
+    "LinkedIn"
+   ],
+   "link": "https://www.linkedin.com/jobs/view/4490735956/",
+   "links": {
+    "LinkedIn": "https://www.linkedin.com/jobs/view/4490735956/"
+   },
+   "descricao": "Company Description\n A Experian é uma empresa global de dados e tecnologia que impulsiona oportunidades para pessoas e empresas ao redor do mundo. Atuamos em diversos mercados, como serviços financeiros, saúde, automotivo, agronegócio, seguros, entre outros. A Experian investe em pessoas e em novas tecnologias avançadas para liberar o poder dos dados. Contamos com uma equipe incrível de 25.200 colaboradores em 32 países.\nNossa singularidade é valorizar a sua. A cultura da Experian, centrada nas pessoas, inclusiva e orientada por propósito, é reconhecida por diversos prêmios — incluindo World’s Best Workplaces™ 2025 (Top 25 global da Fortune) e Great Place To Work™ em 26 países, entre outros. Confira o Experian Life nas redes sociais ou explore nosso site de carreiras para entender o porquê. A Experian também se orgulha de ser uma empregadora que promove igualdade de oportunidades e ação afirmativa.\n Job Description\n - Identificar oportunidades de crescimento ao longo de toda a jornada do cliente, atuando nas etapas de aquisição, ativação, retenção e monetização.\n- Planejar, executar e analisar testes A/B com rigor analítico e estatístico, garantindo tomadas de decisão orientadas por dados.\n- Desenvolver e validar hipóteses com base em análises de dados, comportamento dos usuários e oportunidades de negócio.\n- Trabalhar de forma integrada com os times de Produto, Tecnologia e Marketing para impulsionar resultados e acelerar o crescimento.\n- Monitorar indicadores-chave de desempenho (KPIs), gerando insights acionáveis para otimização contínua da performance.\n- Construir dashboards, relatórios e análises que suportem a tomada de decisão estratégica.\n- Priorizar iniciativas e experimentos considerando potencial de impacto, viabilidade e esforço de implementação.\n- Promover uma cultura de experimentação, aprendizado contínuo e melhoria baseada em evidências.\n Qualifications\n - Experiência em Growth, Produto ou áreas analíticas orientadas por dados.\n- Forte capacidade analítica e habilidade para tomar decisões baseadas em evidências.\n- Conhecimento em SQL para extração, tratamento e manipulação de dados.\n- Experiência com ferramentas de visualização e análise de dados, como Power BI ou similares.\n- Vivência na condução, acompanhamento e interpretação de testes A/B e iniciativas de experimentação.\n- Conhecimento de métricas de negócio, indicadores de performance e funis de conversão.\n- Perfil proativo, com forte orientação para resultados e geração de insights ac",
+   "tipo": "analista",
+   "internacional": false,
+   "salario": {
+    "valor": "R$ 6.000 – R$ 9.000/mês",
+    "origem": "pesquisado",
+    "fonte_nome": "Estimativa de mercado por cargo e nível (JobRise 2026 / Jooble); a empresa não divulga faixa",
+    "fonte_url": "https://jobrise.io/pt/blog/tabela-de-salarios-tech-brasil-2026/"
+   },
+   "curriculo": "curriculos/linkedin-4490735956.pdf"
+  },
+  {
+   "id": "linkedin-4481624786",
+   "dia": "2026-12-05",
+   "titulo": "Analista de Dados Comerciais Pleno",
+   "empresa": "Grupo EMS",
+   "contrato": "Não informado",
+   "local": "Brasil",
+   "modalidade": "Remoto",
+   "plataformas": [
+    "LinkedIn"
+   ],
+   "link": "https://www.linkedin.com/jobs/view/4481624786/",
+   "links": {
+    "LinkedIn": "https://www.linkedin.com/jobs/view/4481624786/"
+   },
+   "descricao": "",
+   "tipo": "analista",
+   "internacional": false,
+   "salario": {
+    "valor": "R$ 6.000 – R$ 9.000/mês",
+    "origem": "pesquisado",
+    "fonte_nome": "Estimativa de mercado por cargo e nível (JobRise 2026 / Jooble); a empresa não divulga faixa",
+    "fonte_url": "https://jobrise.io/pt/blog/tabela-de-salarios-tech-brasil-2026/"
+   },
+   "curriculo": "curriculos/linkedin-4481624786.pdf"
+  },
+  {
+   "id": "linkedin-4497587704",
+   "dia": "2026-12-05",
+   "titulo": "Analista de Dados",
+   "empresa": "Gradus",
+   "contrato": "Não informado",
+   "local": "Brasil",
+   "modalidade": "Remoto",
+   "plataformas": [
+    "LinkedIn"
+   ],
+   "link": "https://www.linkedin.com/jobs/view/4497587704/",
+   "links": {
+    "LinkedIn": "https://www.linkedin.com/jobs/view/4497587704/"
+   },
+   "descricao": "A Gradus é uma consultoria de gestão brasileira de grande prestígio nacional e internacional, com 30 anos de história, reconhecida pela qualidade de seus profissionais e pelo alto impacto que gera em seus clientes através das soluções analíticas que desenvolve. Como exemplo, nos últimos anos, recebemos 3 prêmios internacionais por soluções desenvolvidas por nosso time. Além disso, temos um plano de carreira acelerado e com foco na formação e capacitação de nossos colaboradores, oferecendo acesso a plataformas de aprendizado online, treinamentos presenciais e cursos de MBA patrocinados.\nComo analista de dados, você terá a oportunidade de desenvolver soluções de machine learning , otimização e simulação para grandes empresas do cenário nacional e internacional.\n Responsabilidades e atribuições\n Competências desejadas:\n - Interesse em aprender com empresas de vários setores, em projetos de consultoria\n- Capacidade de traduzir problemas de negócio em problemas matemáticos\n- Trabalho em equipe e bom relacionamento interpessoal\n- Raciocínio lógico e capacidade analítica\n Requisitos e qualificações\n Habilidades desejadas:\n - Conhecimento em ferramentas e de modelagem de dados (Python, R, Alteryx, AMPL, AnyLogic, Arena, etc)\n- Conhecimento em ferramentas de ETL e DataViz (Excel, SQL, Tibco, Power BI, etc)\n- Experiência com gestão de indicadores de negócios\n- Experiência na área de análise/ciência de dados\n- Consistente habilidade analítica e de resolução de problemas\n Informações adicionais\n Remuneração e benefícios:\n - Salário competitivo, pareado com os de consultoria de gestão\n- Vale refeição\n- Bônus anuais por performance\n- Plano de Saúde e Odontológico\n- Treinamentos e eventos",
+   "tipo": "analista",
+   "internacional": false,
+   "salario": {
+    "valor": "R$ 6.000 – R$ 9.000/mês",
+    "origem": "pesquisado",
+    "fonte_nome": "Estimativa de mercado por cargo e nível (JobRise 2026 / Jooble); a empresa não divulga faixa",
+    "fonte_url": "https://jobrise.io/pt/blog/tabela-de-salarios-tech-brasil-2026/"
+   },
+   "curriculo": "curriculos/linkedin-4497587704.pdf"
+  },
+  {
+   "id": "linkedin-4483301812",
+   "dia": "2026-12-05",
+   "titulo": "Engenheiro de Dados",
+   "empresa": "Avanade",
+   "contrato": "Não informado",
+   "local": "Brasil",
+   "modalidade": "Remoto",
+   "plataformas": [
+    "LinkedIn"
+   ],
+   "link": "https://www.linkedin.com/jobs/view/4483301812/",
+   "links": {
+    "LinkedIn": "https://www.linkedin.com/jobs/view/4483301812/"
+   },
+   "descricao": "Estamos em busca de um(a) Engenheiro(a) de Dados para atuar na concepção e implementação de soluções modernas de dados, contribuindo para iniciativas de transformação digital, analytics, inteligência artificial e inovação. Esta posição terá papel estratégico na construção de arquiteturas escaláveis, definindo padrões técnicos e apoiando clientes na evolução de suas plataformas de dados em ambientes de nuvem.\nNa Avanade, você fará parte de uma equipe que desenvolve soluções inovadoras utilizando as tecnologias mais avançadas do mercado, colaborando em projetos de alto impacto para clientes de diversos setores.\nTogether we do what matters.\n Saiba Mais Sobre Alguns Dos Nossos Benefícios\n - Vale refeição ou alimentação\n- Cartão Multibenefícios (até Consultor(a) Sênior)\n- Convênio médico e odontológico\n- Certificações e treinamentos\n- Seguro de vida\n- Previdência privada\n- Avababy: acompanhamento da gestação e kit para novos pais e mães\n- Participação nos resultados da empresa\n- Wellhub\n- Auxílio creche\n- Mentoria de carreira\n- Política de Birthday Off (um dia de folga no mês do seu aniversário)\n- Sessões de bem-estar\n- Para cargos gerenciais: veículo corporativo, estacionamento e auxílio combustível\n Responsabilidades\n - Projetar e desenvolver pipelines de dados escaláveis em processamento batch e streaming.\n- Implementar arquiteturas Lakehouse utilizando Databricks e Microsoft Fabric.\n- Construir processos de ingestão, transformação e disponibilização de dados com Python, PySpark e SQL.\n- Definir e implementar padrões de DataOps, CI/CD, governança e qualidade de dados.\n- Desenvolver modelos de dados analíticos e arquiteturas medalhão (Bronze, Silver e Gold).\n- Integrar fontes corporativas, aplicações, APIs e sistemas legados.\n- Apoiar iniciativas de Analytics, Business Intelligence, Inteligência Artificial e Ciência de Dados.\n- Conduzir workshops técnicos, levantamento de requisitos e discussões de arquitetura.\n- Garantir desempenho, observabilidade, segurança e escalabilidade das soluções de dados.\n Qualifications\n Habilidades e Experiências\n Requisitos obrigatórios\n - Experiência sólida em Engenharia de Dados e implementação de pipelines ETL/ELT.\n- Conhecimento avançado em modelagem de dados, Data Lakes, Data Warehouses e Lakehouses.\n- Experiência comprovada com Databricks e Microsoft Fabric.\n- Conhecimentos em Azure Data Factory, Azure Data Lake Storage Gen2, SQL, Python, PySpark, Git e Azure DevOps.\n- Vivência com Delta Lake, processamento distribuído e o",
+   "tipo": "engenheiro",
+   "internacional": false,
+   "salario": {
+    "valor": "R$ 9.000 – R$ 13.000/mês",
+    "origem": "pesquisado",
+    "fonte_nome": "Estimativa de mercado por cargo e nível (JobRise 2026 / Jooble); a empresa não divulga faixa",
+    "fonte_url": "https://jobrise.io/pt/blog/tabela-de-salarios-tech-brasil-2026/"
+   },
+   "curriculo": "curriculos/linkedin-4483301812.pdf"
+  },
   {
    "id": "linkedin-4488399599",
    "dia": "2026-12-02",

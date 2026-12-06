@@ -1,0 +1,65 @@
+{
+ "desde": "2026-12-05",
+ "plataformas": {
+  "Gupy": {
+   "ok": true,
+   "requisicoes": 18,
+   "aprovadas": 0
+  },
+  "Sólides": {
+   "ok": true,
+   "requisicoes": 7,
+   "aprovadas": 0
+  },
+  "Trampos": {
+   "ok": true,
+   "requisicoes": 6,
+   "aprovadas": 0
+  },
+  "LinkedIn": {
+   "ok": true,
+   "requisicoes": 38,
+   "encontradas": 61,
+   "candidatas": 12,
+   "aprovadas": 10,
+   "erros": [
+    429,
+    429,
+    429,
+    429,
+    429,
+    429,
+    429,
+    429,
+    429,
+    429
+   ]
+  }
+ },
+ "brutas": {
+  "Gupy": {
+   "n": 240,
+   "mais_recente": "2026-12-04"
+  }
+ },
+ "total_aprovadas": 10,
+ "descartes": {
+  "cargo/nível": {
+   "n": 6,
+   "ex": [
+    "Especialista em Câmbio | Remoto",
+    "[Vitrio] Analista de Salesforce Marketing Cloud Pleno (Publi",
+    "Analista Financeiro de Núcleo",
+    "Analista Financeiro Administrativo (Meio Período)",
+    "Engenheiro(a) de Marketing de Performance (Tráfego Pago)"
+   ]
+  },
+  "local": {
+   "n": 2,
+   "ex": [
+    "Analista de Dados de Logística",
+    "Engenheiro de Dados | XP Asset"
+   ]
+  }
+ }
+}
