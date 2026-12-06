@@ -2,6 +2,9 @@
 # Roda de 4 em 4 horas (00, 04, 08, 12, 16, 20 de Brasília) e quando pedida à mão (aba Actions → Run workflow).
 name: Busca de vagas (plataformas abertas)
 on:
+  push:
+    branches: [main]
+    paths: ["automacao/busca_email.json"]
   schedule:
     - cron: "7 3,7,11,15,19,23 * * *"
   workflow_dispatch:
@@ -30,8 +33,12 @@ jobs:
           python-version: "3.12"
       - run: pip install requests reportlab
       - name: Coletar
+        if: github.event_name != 'push'
         run: python automacao/coletar_publicas.py --vagas dados/vagas.js --saida /tmp/busca_publicas.json --log /tmp/log_publicas.json --so "${{ github.event.inputs.so }}"
+      - name: Alertas do Indeed (e-mail)
+        run: python automacao/filtrar_email.py --vagas dados/vagas.js --entrada automacao/busca_email.json --saida /tmp/busca_email_ok.json
       - name: Resultado da coleta
+        if: github.event_name != 'push'
         run: cat /tmp/log_publicas.json; python -c "import json;[print(v['src'][0],'|',v['tit'],'|',v['emp'],'|',v['loc'],v['mod']) for v in json.load(open('/tmp/busca_publicas.json'))]"
       - name: Gerar vagas, currículos e publicar
         if: github.event.inputs.publicar != 'nao'
@@ -40,12 +47,12 @@ jobs:
           git config user.email "Alexsander-Ornelas@users.noreply.github.com"
           for i in 1 2 3; do
             git fetch -q origin && git reset -q --hard origin/main
-            python automacao/rodar.py /tmp/busca_publicas.json
+            python automacao/rodar.py /tmp/busca_publicas.json /tmp/busca_email_ok.json
             cp /tmp/log_publicas.json automacao/log_publicas.json 2>/dev/null || true
             git add -A dados curriculos automacao/ultima_rodada.json automacao/log_publicas.json
             if git diff --cached --quiet; then echo "nada mudou"; exit 0; fi
             N=$(python -c "import json;print(len(json.load(open('automacao/ultima_rodada.json'))['novas']))")
-            git commit -q -m "Busca automática (plataformas abertas): $N vaga(s) nova(s)"
+            git commit -q -m "Busca automática (plataformas abertas + alertas do Indeed): $N vaga(s) nova(s)"
             git push -q origin HEAD:main && exit 0
             sleep 15
           done

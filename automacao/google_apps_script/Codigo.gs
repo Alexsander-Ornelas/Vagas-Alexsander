@@ -128,6 +128,7 @@ function casar(lista, texto, empresaHint, cargoHint) {
 
 // ---------------------------------------------------------------- 1) status pelo e-mail
 function atualizarStatusPeloEmail() {
+  try { coletarAlertasIndeed(); } catch (e) { Logger.log('Alertas do Indeed: ' + e); }
   const props = PropertiesService.getScriptProperties();
   const ultimo = Number(props.getProperty('ULTIMO') || 0);
   const feitos = JSON.parse(props.getProperty('FEITOS') || '[]');
@@ -266,6 +267,53 @@ function enviarResumoDiario() {
   MailApp.sendEmail({ to: PARA, subject: 'Vagas Aplicadas pelo site', htmlBody: html, body: txtp + '\nSite: ' + SITE });
   props.setProperty('RESUMO_ENVIADO', hoje);
   props.setProperty('REVISAR', '[]');
+}
+
+// ---------------------------------------------------------------- 3) vagas dos alertas do Indeed (e-mail)
+// O Indeed bloqueia busca automatizada; os alertas por e-mail são o caminho permitido. Cada vaga do alerta vira um
+// registro em automacao/busca_email.json; o GitHub Actions aplica os filtros, gera o currículo e publica.
+function coletarAlertasIndeed() {
+  const props = PropertiesService.getScriptProperties();
+  const desde = Number(props.getProperty('ULTIMO_INDEED') || Math.floor(Date.now() / 1000) - 2 * 86400);
+  const threads = GmailApp.search('from:jobalert.indeed.com after:' + desde, 0, 50);
+  const novas = [];
+  threads.forEach(th => th.getMessages().forEach(m => {
+    if (m.getDate().getTime() / 1000 <= desde) return;
+    const quando = m.getDate();
+    const remotoAlerta = /remoto/i.test(m.getSubject() + ' ' + (m.getPlainBody() || '').slice(0, 200));
+    (m.getPlainBody() || '').split(/\n\s*\n/).forEach(bloco => {
+      const jk = (bloco.match(/[?&]jk=([0-9a-f]{16})/) || [])[1];
+      if (!jk) return;
+      const L = bloco.split('\n').map(x => x.trim()).filter(x => x && !/^https?:/.test(x));
+      if (L.length < 2) return;
+      const tit = L[0], empLoc = L[1], i = empLoc.lastIndexOf(' - ');
+      const emp = i > 0 ? empLoc.slice(0, i) : empLoc, loc = i > 0 ? empLoc.slice(i + 3) : '';
+      const sal = (L.find(x => /^R\$/.test(x)) || '');
+      const idade = L.find(x => /^(h[áa] \d+ dias?|Recém publicada|Publicada hoje|hoje|ontem)/i.test(x)) || '';
+      const dias = /(\d+) dias?/.test(idade) ? Number(idade.match(/(\d+) dias?/)[1]) : (/ontem/i.test(idade) ? 1 : 0);
+      const dia = hojeISO(new Date(quando.getTime() - dias * 86400000));
+      const trecho = L.slice(2).filter(x => x !== sal && x !== idade && !/Candidate-se facilmente/i.test(x)).join(' ');
+      novas.push({ id: 'indeed-' + jk, src: ['Indeed'], tit, emp, dia, loc_txt: loc, remoto: remotoAlerta || /remoto|home ?office/i.test(loc),
+        sal: sal.replace(/ por mês/, '/mês'), link: 'https://br.indeed.com/viewjob?jk=' + jk, desc: trecho });
+    });
+  }));
+  props.setProperty('ULTIMO_INDEED', String(Math.floor(Date.now() / 1000) - 600));
+  if (!novas.length) return;
+  const caminho = 'automacao/busca_email.json';
+  let atual = { sha: null, lista: [] };
+  try {
+    const j = gh('/contents/' + caminho + '?ref=main');
+    atual = { sha: j.sha, lista: JSON.parse(Utilities.newBlob(Utilities.base64Decode(j.content.replace(/\n/g, ''))).getDataAsString('UTF-8')) };
+  } catch (e) { /* arquivo ainda não existe */ }
+  const ids = new Set(atual.lista.map(v => v.id));
+  const limite = hojeISO(new Date(Date.now() - 7 * 86400000));
+  const lista = atual.lista.filter(v => v.dia >= limite).concat(novas.filter(v => !ids.has(v.id)));
+  const txt = JSON.stringify(lista, null, 1);
+  gh('/contents/' + caminho, { method: 'put', contentType: 'application/json', payload: JSON.stringify(Object.assign({
+    message: 'Alertas do Indeed por e-mail: ' + novas.length + ' vaga(s) recebida(s) (Apps Script)', branch: 'main',
+    content: Utilities.base64Encode(Utilities.newBlob(txt, 'text/plain').getBytes()),
+    committer: { name: 'Automacao Vagas', email: 'Alexsander-Ornelas@users.noreply.github.com' } }, atual.sha ? { sha: atual.sha } : {})) });
+  Logger.log('Alertas do Indeed: ' + novas.length + ' vaga(s) enviadas ao GitHub');
 }
 
 // Teste manual: manda o resumo agora sem marcar o dia como enviado (o das 23h continua valendo)
