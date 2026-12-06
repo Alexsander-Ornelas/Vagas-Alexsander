@@ -14,7 +14,7 @@ from datetime import datetime, timedelta, timezone
 AQUI = os.path.dirname(os.path.abspath(__file__))
 REPO = os.path.dirname(os.path.dirname(AQUI))
 sys.path.insert(0, os.path.dirname(AQUI))
-from filtros import cargo_ok, exige_outra_cidade, eh_pcd, tipo, BSB
+from filtros import titulo_fora_de_bsb, cargo_ok, exige_outra_cidade, eh_pcd, tipo, BSB
 
 PASTA = os.path.dirname(REPO)                       # ...\Documents\Automacao Vagas
 PERFIL = os.path.join(PASTA, "perfil_automacao")
@@ -58,6 +58,8 @@ def dia_relativo(s):
 
 def aceita(tit, desc, remoto, bsb):
     if eh_pcd(tit + " " + desc) or not cargo_ok(tit, desc) or not (remoto or bsb):
+        return False
+    if not bsb and titulo_fora_de_bsb(tit):
         return False
     return not (remoto and not bsb and exige_outra_cidade(desc))
 

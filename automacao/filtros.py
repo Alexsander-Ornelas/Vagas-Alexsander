@@ -39,6 +39,20 @@ def cargo_ok(titulo, desc=""):
     return True
 
 
+UF = r"\b(AC|AL|AP|AM|BA|CE|DF|ES|GO|MA|MT|MS|MG|PA|PB|PR|PE|PI|RJ|RN|RS|RO|RR|SC|SP|SE|TO)\b"
+
+
+def titulo_fora_de_bsb(titulo):
+    """Título que já diz presencial/híbrido ou cidade/UF fora do DF (ex.: 'Presencial em Taboão da Serra-SP', 'Maracanaú/CE')."""
+    t = titulo or ""
+    ufs = [u for u in re.findall(r"[/\-–(]\s*" + UF, t)]
+    if ufs and not all(u == "DF" for u in ufs):
+        return True
+    if re.search(r"presencial|h[íi]brido|hybrid|on-?site", t, re.I) and not BSB.search(t):
+        return True
+    return False
+
+
 def exige_outra_cidade(desc):
     """Para vaga remota no Brasil: descarta se a descrição pede morar/ir presencialmente a outra cidade."""
     for m in MORAR.finditer(desc or ""):

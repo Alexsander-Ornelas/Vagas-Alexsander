@@ -421,58 +421,6 @@ window.VAGAS_DADOS = {
    "curriculo": "curriculos/linkedin-4495738742.pdf"
   },
   {
-   "id": "linkedin-4495724029",
-   "dia": "2026-12-03",
-   "titulo": "Analista de Business Intelligence (BI) - Maracanaú/CE",
-   "empresa": "Freitas",
-   "contrato": "Não informado",
-   "local": "Brasil",
-   "modalidade": "Remoto",
-   "plataformas": [
-    "LinkedIn"
-   ],
-   "link": "https://www.linkedin.com/jobs/view/4495724029/",
-   "links": {
-    "LinkedIn": "https://www.linkedin.com/jobs/view/4495724029/"
-   },
-   "descricao": "Atuar na coleta, extração, integração, tratamento e análise de dados corporativos, transformando informações em indicadores estratégicos e gerenciais que apoiem a tomada de decisão e contribuam para a eficiência operacional da empresa.\nSerá responsável pelo desenvolvimento, manutenção e otimização de dashboards e relatórios em Power BI, integrando informações provenientes do ERP TOTVS Protheus e de outras fontes de dados, atendendo às necessidades das áreas de Logística, Financeiro, Contabilidade, Recursos Humanos, Comercial, entre outras.\n Responsabilidades e atribuições\n - Desenvolver, implementar e manter dashboards, relatórios gerenciais e indicadores de desempenho (KPIs) utilizando Power BI;\n- Realizar a extração, transformação, integração e análise de dados provenientes do ERP TOTVS Protheus e de outras fontes de informação;\n- Desenvolver e otimizar consultas SQL em bancos de dados SQL Server, garantindo eficiência na recuperação das informações;\n- Criar, executar e manter processos de ETL utilizando Apache Hop ou ferramentas similares;\n- Desenvolver modelos de dados e medidas utilizando DAX e Power Query para construção de análises e indicadores;\n- Atuar em parceria com as áreas de Logística, Financeiro, Contabilidade, RH, Comercial e demais setores, compreendendo suas necessidades e transformando-as em soluções de BI;\n- Construir, acompanhar e aprimorar indicadores estratégicos e operacionais, contribuindo para o monitoramento dos resultados;\n- Automatizar rotinas de extração, tratamento e atualização de dados, reduzindo processos manuais;\n- Garantir a qualidade, integridade, consistência, segurança e confiabilidade das informações disponibilizadas;\n- Realizar análises para identificar tendências, desvios, oportunidades de melhoria e apoiar decisões estratégicas;\n- Monitorar o desempenho dos dashboards, consultas e processos de integração, realizando melhorias contínuas;\n- Prestar suporte técnico e funcional aos usuários internos na utilização e interpretação dos dashboards e relatórios.\n Requisitos e qualificações\n - Ensino superior completo ou em andamento em Ciência da Computação, Sistemas de Informação, Análise e Desenvolvimento de Sistemas, Engenharia de Software, Ciência de Dados ou áreas correlatas.\n- Experiência no desenvolvimento de dashboards e relatórios utilizando Power BI;\n- Conhecimento em SQL e banco de dados SQL Server;\n- Conhecimento em ferramentas e processos de ETL, como Apache Hop ou similares;\n- Conhecimento em modelagem de dad",
-   "tipo": "analista",
-   "internacional": false,
-   "salario": {
-    "valor": "R$ 6.000 – R$ 9.000/mês",
-    "origem": "pesquisado",
-    "fonte_nome": "Estimativa de mercado por cargo e nível (JobRise 2026 / Jooble); a empresa não divulga faixa",
-    "fonte_url": "https://jobrise.io/pt/blog/tabela-de-salarios-tech-brasil-2026/"
-   },
-   "curriculo": "curriculos/linkedin-4495724029.pdf"
-  },
-  {
-   "id": "linkedin-4497847049",
-   "dia": "2026-12-02",
-   "titulo": "ANALISTA BI PL (Presencial em Taboão da Serra-SP)",
-   "empresa": "Stefanini Brasil",
-   "contrato": "Não informado",
-   "local": "Brasil",
-   "modalidade": "Remoto",
-   "plataformas": [
-    "LinkedIn"
-   ],
-   "link": "https://www.linkedin.com/jobs/view/4497847049/",
-   "links": {
-    "LinkedIn": "https://www.linkedin.com/jobs/view/4497847049/"
-   },
-   "descricao": "",
-   "tipo": "analista",
-   "internacional": false,
-   "salario": {
-    "valor": "R$ 6.000 – R$ 9.000/mês",
-    "origem": "pesquisado",
-    "fonte_nome": "Estimativa de mercado por cargo e nível (JobRise 2026 / Jooble); a empresa não divulga faixa",
-    "fonte_url": "https://jobrise.io/pt/blog/tabela-de-salarios-tech-brasil-2026/"
-   },
-   "curriculo": "curriculos/linkedin-4497847049.pdf"
-  },
-  {
    "id": "linkedin-4495433740",
    "dia": "2026-12-02",
    "titulo": "ANALISTA BUSINESS INTELLIGENCE JR",

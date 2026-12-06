@@ -9,7 +9,7 @@ from datetime import datetime, timedelta, timezone
 import requests
 
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
-from filtros import cargo_ok, exige_outra_cidade, eh_pcd, tipo, limpa_html, BSB
+from filtros import titulo_fora_de_bsb, cargo_ok, exige_outra_cidade, eh_pcd, tipo, limpa_html, BSB
 
 BRT = timezone(timedelta(hours=-3))
 HOJE = datetime.now(BRT).date()
@@ -50,6 +50,8 @@ def _aceita(titulo, desc, remoto, bsb):
         return False, "cargo/nível"
     if not (remoto or bsb):
         return False, "local"
+    if not bsb and titulo_fora_de_bsb(titulo):
+        return False, "local no título"
     if remoto and not bsb:
         lugar = exige_outra_cidade(desc)
         if lugar:

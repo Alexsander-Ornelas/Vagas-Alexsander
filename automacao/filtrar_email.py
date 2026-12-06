@@ -5,7 +5,7 @@ Uso: python automacao/filtrar_email.py --vagas dados/vagas.js --entrada automaca
 import argparse, json, os, sys
 from datetime import datetime, timedelta, timezone
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
-from filtros import cargo_ok, exige_outra_cidade, eh_pcd, tipo, BSB
+from filtros import titulo_fora_de_bsb, cargo_ok, exige_outra_cidade, eh_pcd, tipo, BSB
 
 ap = argparse.ArgumentParser(); ap.add_argument("--vagas", required=True); ap.add_argument("--entrada", required=True); ap.add_argument("--saida", required=True)
 a = ap.parse_args()
@@ -20,7 +20,7 @@ for r in entrada:
     bsb, remoto, desc = bool(BSB.search(r.get("loc_txt", ""))), bool(r.get("remoto")), r.get("desc", "")
     if eh_pcd(r["tit"] + " " + desc) or not cargo_ok(r["tit"], desc) or not (remoto or bsb):
         continue
-    if remoto and not bsb and exige_outra_cidade(desc):
+    if (not bsb and titulo_fora_de_bsb(r["tit"])) or (remoto and not bsb and exige_outra_cidade(desc)):
         continue
     v = {"id": r["id"], "src": ["Indeed"], "tit": r["tit"], "emp": r["emp"], "dia": r["dia"], "mod": "Remoto" if remoto else "Não informado",
          "loc": "Brasília, DF" if bsb else "Brasil", "ct": "Não informado", "tipo": tipo(r["tit"]), "link": r["link"],
