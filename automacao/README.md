@@ -1,0 +1,18 @@
+# Automação de vagas — como funciona (versão econômica, desde 06/12/2026)
+
+O repositório é a **fonte única** dos dados do site (`dados/vagas.js`, `dados/status.js`, `curriculos/<id>.pdf`).
+Quase tudo roda sem o Claude:
+
+| Parte | Onde roda | Quando |
+|---|---|---|
+| Gupy, Sólides, Trampos, LinkedIn (busca pública) | GitHub Actions — `.github/workflows/busca.yml` → `coletar_publicas.py` | 00, 04, 08, 12, 16, 20h |
+| Catho, InfoJobs, Vagas.com.br, Indeed, WhatsApp Dados BSB | Computador do Alexsander — `local/coletar_local.py` (Agendador do Windows, Chrome com perfil próprio) | 00:20, 04:20, … |
+| Filtros, currículo por vaga, `vagas.js`, publicação | `filtros.py`, `rodar.py` → `rodada.py` → `gerar_curriculo.py` | em cada coleta |
+| Status pelo Gmail + e-mail das 23h | Google Apps Script — `google_apps_script/Codigo.gs` | de 2 em 2 h / 23h |
+| Candidaturas pedidas pelo botão Candidatar | Claude (tarefa agendada), só quando há issue `[Candidatar]` aberta | 09:47, 13:47, 18:47 |
+
+Regras da busca: ver o topo de `filtros.py` (as mesmas de antes). Logs: `automacao/log_publicas.json`, `automacao/ultima_rodada.json`
+e, no computador, `Documents\Automacao Vagas\logs\coleta_local.log`.
+
+Rodar à mão: aba **Actions** → "Busca de vagas (plataformas abertas)" → **Run workflow** (opção "publicar = nao" para só testar).
+Quando um site mudar o layout, o coletor dele falha sozinho (aparece no log) e os outros continuam; aí é só pedir ao Claude para ajustar o coletor.
