@@ -1,7 +1,33 @@
 // Arquivo reescrito pela automação a cada rodada. Não editar à mão.
 window.VAGAS_DADOS = {
- "atualizado_em": "2026-12-07T08:21:45-03:00",
+ "atualizado_em": "2026-12-07T12:21:53-03:00",
  "vagas": [
+  {
+   "id": "catho-39588259",
+   "dia": "2026-12-07",
+   "titulo": "Analista de dados",
+   "empresa": "ESCOLAS CNEC",
+   "contrato": "CLT",
+   "local": "Brasília, DF",
+   "modalidade": "Não informado",
+   "plataformas": [
+    "Catho"
+   ],
+   "link": "https://www.catho.com.br/vagas/analista-de-dados/39588259",
+   "links": {
+    "Catho": "https://www.catho.com.br/vagas/analista-de-dados/39588259"
+   },
+   "descricao": "Seu novo emprego está na palma das suas mãos! Baixe nosso app e obtenha vantagens :)\n Publicada Hoje\n Analista de dados\n ESCOLAS CNEC\n 1 vaga\n - Brasilia\n A Combinar\n Quero me candidatar\n Sobre a vaga\n VAGA ABERTA: Analista de Dados\nInício Imediato!\nBuscamos um(a) Analista de Dados com perfil analítico e forte orientação para negócios para integrar nossa equipe. O(A) profissional será responsável por transformar dados brutos em informações estratégicas, garantindo a integridade, confiabilidade e governança dos indicadores que apoiam a tomada de decisão das nossas áreas de negócio.\nPrincipais Atividades:\nModelagem e Extração de Dados: Desenvolver, otimizar e manter consultas complexas, views, stored procedures e jobs em bancos de dados relacionais para extração eficiente de informações.\nProcessos de ETL e BI: Estruturar fluxos de extração, transformação e carga (ETL), preparando bases consistentes para consumo em ferramentas de visualização de dados (Power BI, Qlik ou Tableau).\nDesenvolvimento de Dashboards: Criar e manter painéis gerenciais e operacionais intuitivos, traduzindo regras de negócio em KPIs claros para a liderança e áreas solicitantes.\nHomologação e Qualidade de Dados: Atuar em parceria direta com as áreas fim para validar métricas, indicadores e resultados extraídos, assegurando a acurácia e a confiabilidade dos dados antes da entrega final.\nMapeamento de Regras de Negócio: Interpretar a estrutura de tabelas e fluxos do ERP (Totvs RM) para garantir que as extrações reflitam fielmente a operação da empresa.\nDocumentação: Documentar dicionários de dados, regras de cálculo de indicadores e fluxos de ETL desenvolvidos.\nRequisitos:\nEnsino superior completo ou em andamento (a partir do 5o semestre) em Ciência da Computação, Sistemas de Informação, Análise e Desenvolvimento de Sistemas, Engenharia, Estatística ou áreas correlatas.\nExperiência sólida na construção de processos de ETL e modelagem de dados voltada para Business Intelligence.\nDomínio prático de ferramentas de visualização de dados (Power BI, Tableau ou Qlik).\nConhecimento avançado em linguagem SQL (criação e otimização de queries, views, stored procedures e jobs). Capacidade analítica para realizar testes de consistência e homologação de dados junto a usuários de negócio.\nDetalhes da Oportunidade:\nRegime: CLT\nCarga Horária: 200h mensais (Segunda a Sexta-feira)\nLocal: Presencial na Mantenedora CNEC (608 Norte, L2 Norte Brasília/DF)\nPacote de Benefícios:\nVale Alimentação/Refeição: R$ 400,",
+   "tipo": "analista",
+   "internacional": false,
+   "salario": {
+    "valor": "R$ 6.000 – R$ 9.000/mês",
+    "origem": "pesquisado",
+    "fonte_nome": "Estimativa de mercado por cargo e nível (JobRise 2026 / Jooble); a empresa não divulga faixa",
+    "fonte_url": "https://jobrise.io/pt/blog/tabela-de-salarios-tech-brasil-2026/"
+   },
+   "curriculo": "curriculos/catho-39588259.pdf"
+  },
   {
    "id": "linkedin-4482723001",
    "dia": "2026-12-05",

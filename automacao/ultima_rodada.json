@@ -1,6 +1,13 @@
 {
- "quando": "2026-12-07T08:21:45-03:00",
- "novas": [],
+ "quando": "2026-12-07T12:21:53-03:00",
+ "novas": [
+  {
+   "id": "catho-39588259",
+   "titulo": "Analista de dados",
+   "empresa": "ESCOLAS CNEC",
+   "plataforma": "Catho"
+  }
+ ],
  "buscas": [
   "busca_local.json"
  ]
