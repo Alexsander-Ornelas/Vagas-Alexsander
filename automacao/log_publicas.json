@@ -4,12 +4,12 @@
   "Gupy": {
    "ok": true,
    "requisicoes": 18,
-   "aprovadas": 0
+   "aprovadas": 4
   },
   "Sólides": {
    "ok": true,
-   "requisicoes": 6,
-   "aprovadas": 0
+   "requisicoes": 15,
+   "aprovadas": 1
   },
   "Trampos": {
    "ok": true,
@@ -17,11 +17,11 @@
    "aprovadas": 0
   },
   "LinkedIn": {
-   "ok": false,
-   "requisicoes": 23,
-   "encontradas": 40,
-   "candidatas": 0,
-   "aprovadas": 0,
+   "ok": true,
+   "requisicoes": 52,
+   "encontradas": 76,
+   "candidatas": 19,
+   "aprovadas": 17,
    "erros": [
     429,
     429,
@@ -38,20 +38,36 @@
  },
  "brutas": {
   "Gupy": {
-   "n": 239,
-   "mais_recente": "2026-12-04"
+   "n": 244,
+   "mais_recente": "2026-12-07"
   }
  },
- "total_aprovadas": 0,
+ "total_aprovadas": 22,
  "descartes": {
-  "cargo/nível": {
-   "n": 5,
+  "local": {
+   "n": 8,
    "ex": [
-    "[Vitrio] Analista de Salesforce Marketing Cloud Pleno (Publi",
-    "Analista de Inbound Marketing | Especialista em RD Station",
-    "Analista Financeiro de Núcleo",
-    "Engenheiro(a) de Marketing de Performance (Tráfego Pago)",
-    "Analista de Automação e IA Sênior"
+    "Analista de Dados de TI Pleno",
+    "Analista de Dados",
+    "Analista de Dados Pleno | Caieiras/SP",
+    "ANALISTA BUSINESS INTELLIGENCE JR",
+    "ANALISTA DE DADOS BI"
+   ]
+  },
+  "cargo/nível": {
+   "n": 67,
+   "ex": [
+    "Analista de Dados Sr (BI)",
+    "Engenheiro de Dados Sênior",
+    "Estágio de Engenharia de Dados - Business Solutions",
+    "ANALISTA DE PCP ",
+    "Analista de Controles Internos Pleno — Financeiro e Operaçõe"
+   ]
+  },
+  "pcd": {
+   "n": 1,
+   "ex": [
+    "Analista de Engenharia de Dados Júnior - Vaga Afirmativa par"
    ]
   }
  }
