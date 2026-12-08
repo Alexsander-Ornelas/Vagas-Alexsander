@@ -2304,7 +2304,11 @@ window.VAGAS_DADOS = {
     "fonte_nome": "Referência: vaga remota de Data Engineer da Sezzle no Brasil divulga US$ 2.800–4.500/mês",
     "fonte_url": "https://www.linkedin.com/jobs/view/4487945636/"
    },
-   "curriculo": "curriculos/linkedin-4483695806.pdf"
+   "curriculo": "curriculos/linkedin-4483695806.pdf",
+   "candidatura": {
+    "status": "solicitada",
+    "data": "2026-12-08"
+   }
   },
   {
    "id": "linkedin-4491846208",
@@ -2330,7 +2334,11 @@ window.VAGAS_DADOS = {
     "fonte_nome": "Glassdoor: AgileEngine, cargo Data Engineer (1 salários informados; faixa típica)",
     "fonte_url": "https://www.glassdoor.com.br/Sal%C3%A1rio/AgileEngine-Data-Engineer-Sal%C3%A1rios-E457910_D_KO12,25.htm"
    },
-   "curriculo": "curriculos/linkedin-4491846208.pdf"
+   "curriculo": "curriculos/linkedin-4491846208.pdf",
+   "candidatura": {
+    "status": "solicitada",
+    "data": "2026-12-08"
+   }
   },
   {
    "id": "gupy-12908225",
@@ -2356,7 +2364,11 @@ window.VAGAS_DADOS = {
     "fonte_nome": "Estimativa de mercado por cargo e nível (JobRise 2026 / Jooble); a empresa não divulga faixa",
     "fonte_url": "https://jobrise.io/pt/blog/tabela-de-salarios-tech-brasil-2026/"
    },
-   "curriculo": "curriculos/gupy-12908225.pdf"
+   "curriculo": "curriculos/gupy-12908225.pdf",
+   "candidatura": {
+    "status": "solicitada",
+    "data": "2026-12-08"
+   }
   },
   {
    "id": "whatsapp-dadosbsb-20261118-nexmuv",
@@ -2413,7 +2425,11 @@ window.VAGAS_DADOS = {
     "fonte_nome": "Referência: vaga remota de Data Engineer da Sezzle no Brasil divulga US$ 2.800–4.500/mês",
     "fonte_url": "https://www.linkedin.com/jobs/view/4487945636/"
    },
-   "curriculo": "curriculos/linkedin-4489484445.pdf"
+   "curriculo": "curriculos/linkedin-4489484445.pdf",
+   "candidatura": {
+    "status": "solicitada",
+    "data": "2026-12-08"
+   }
   },
   {
    "id": "indeed-147a0545f6a63f85",
@@ -2439,7 +2455,11 @@ window.VAGAS_DADOS = {
     "fonte_nome": "Estimativa de mercado por cargo e nível (JobRise 2026 / Jooble); a empresa não divulga faixa",
     "fonte_url": "https://jobrise.io/pt/blog/tabela-de-salarios-tech-brasil-2026/"
    },
-   "curriculo": "curriculos/indeed-147a0545f6a63f85.pdf"
+   "curriculo": "curriculos/indeed-147a0545f6a63f85.pdf",
+   "candidatura": {
+    "status": "solicitada",
+    "data": "2026-12-08"
+   }
   },
   {
    "id": "linkedin-4481638287",
@@ -2495,7 +2515,11 @@ window.VAGAS_DADOS = {
     "fonte_nome": "Glassdoor: EY, cargo Data Engineer (114 salários informados; faixa típica)",
     "fonte_url": "https://www.glassdoor.com.br/Sal%C3%A1rio/EY-Data-Engineer-Sal%C3%A1rios-E2784_D_KO3,16.htm"
    },
-   "curriculo": "curriculos/linkedin-4480707438.pdf"
+   "curriculo": "curriculos/linkedin-4480707438.pdf",
+   "candidatura": {
+    "status": "solicitada",
+    "data": "2026-12-08"
+   }
   },
   {
    "id": "linkedin-4478207011",
