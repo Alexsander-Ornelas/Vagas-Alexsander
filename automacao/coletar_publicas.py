@@ -319,6 +319,9 @@ def linkedin(ja_no_site):
     n_email = 0
     for e in alertas_email():
         jid = str(e.get("id", ""))
+        # e-mails de "alerta criado"/resumo têm outro formato: o título vem errado, então não servem
+        if re.match(r"\s*(Seu alerta|Olá|\d+ vagas? nova|Novas? vagas?)", e.get("t", ""), re.I):
+            continue
         if jid and jid not in mapa:
             mapa[jid] = {"id": jid, "t": e.get("t", ""), "c": e.get("c", ""), "l": e.get("l", ""), "dt": e.get("dia", ""),
                          "bsb": bool(BSB.search(e.get("l", "")))}
