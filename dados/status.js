@@ -3955,14 +3955,15 @@ window.STATUS_DADOS = {
    "plataforma": "Gupy",
    "candidatura": "08/12/2026",
    "data_aprox": "2026-12-08",
-   "status": "Aguardando retorno",
-   "etapa": "Candidatura enviada pela automação (pedido pelo site)",
+   "status": "Não avançou",
+   "etapa": "Candidatura recusada",
    "etapa_atual": null,
    "etapas_total": null,
-   "observacao": "",
+   "observacao": "E-mail de SoftDesign em 08/12/2026",
    "link": "https://softdesign.gupy.io/job/eyJqb2JJZCI6MTI5MDgyMjUsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=",
    "automatica": true,
-   "aplicada_em": "2026-12-08T13:58:06-03:00"
+   "aplicada_em": "2026-12-08T13:58:06-03:00",
+   "fonte_email": true
   },
   {
    "titulo": "Rail BI Advisor",
@@ -4063,5 +4064,5 @@ window.STATUS_DADOS = {
    "conectada": true
   }
  ],
- "email_lido_em": "Gmail, lido em 08/12/2026 às 00:15"
+ "email_lido_em": "Gmail, lido em 08/12/2026 às 14:15"
 };
