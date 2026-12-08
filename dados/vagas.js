@@ -1,6 +1,6 @@
 // Arquivo reescrito pela automação a cada rodada. Não editar à mão.
 window.VAGAS_DADOS = {
- "atualizado_em": "2026-12-08T00:21:44-03:00",
+ "atualizado_em": "2026-12-08T00:25:59-03:00",
  "vagas": [
   {
    "id": "linkedin-4498658957",
@@ -278,11 +278,13 @@ window.VAGAS_DADOS = {
    "local": "Brasil",
    "modalidade": "Remoto",
    "plataformas": [
-    "LinkedIn"
+    "LinkedIn",
+    "Indeed"
    ],
    "link": "https://www.linkedin.com/jobs/view/4498456118/",
    "links": {
-    "LinkedIn": "https://www.linkedin.com/jobs/view/4498456118/"
+    "LinkedIn": "https://www.linkedin.com/jobs/view/4498456118/",
+    "Indeed": "https://br.indeed.com/viewjob?jk=322c159a432cf726"
    },
    "descricao": "Somos inspired by tech powered by people. Por isso, precisamos de pessoas apaixonados por desafios e com sede de aprendizado contínuo.\nBuscamos por novos makers para sonharem com a gente, que enxerguem além do óbvio e que estejam prontos para se juntar a nós nessa jornada de transformação e crescimento. Estamos expandindo nossos horizontes e buscamos pessoas que compartilhem dessa mesma paixão pela tecnologia e pelo aprendizado contínuo. Se você se encaixa nesse perfil, venha fazer parte do nosso time!\nRESPONSABILIDADES E ATRIBUIÇÕES\n - Desenvolver e manter rotinas de extração, transformação e carga de dados (ETL).\n- Monitorar cargas, investigar falhas e propor correções para problemas recorrentes.\n- Elaborar consultas SQL e SOQL para extração, análise e validação de dados.\n- Usar Python para analisar dados e automatizar verificações de qualidade.\n- Participar da manutenção de fluxos no Azure Data Factory e no Databricks, seguindo as práticas de versionamento e implantação da equipe.\n- Colaborar com as áreas de negócio e tecnologia para entender requisitos e documentar regras de transformação de dados.\n REQUISITOS E QUALIFICAÇÕES\n - Experiência prática com integração de dados, processos de ETL e análise de falhas em cargas.\n- Conhecimentos básicos em Python aplicado à análise de dados.\n- Conhecimentos básicos em Oracle (PL/SQL), incluindo comandos DDL e DML.\n- Noções de SOQL (Salesforce Object Query Language) para consultas no Salesforce.\n DIFERENCIAIS\n - Conhecimentos básicos em IBM InfoSphere DataStage e de SQL em IBM Db2.\n- Familiaridade com Azure Data Factory, Databricks e ferramentas de DevOps.",
    "tipo": "analista",

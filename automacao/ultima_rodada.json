@@ -1,20 +1,8 @@
 {
- "quando": "2026-12-08T00:21:44-03:00",
- "novas": [
-  {
-   "id": "infojobs-12286406",
-   "titulo": "Analista De Dados Acadêmico Pleno",
-   "empresa": "Ânima Educação",
-   "plataforma": "InfoJobs"
-  },
-  {
-   "id": "infojobs-12284686",
-   "titulo": "Analista De Dados",
-   "empresa": "SUPERINTENDENCIA NACIONAL DA CNEC",
-   "plataforma": "InfoJobs"
-  }
- ],
+ "quando": "2026-12-08T00:25:59-03:00",
+ "novas": [],
  "buscas": [
-  "busca_local.json"
+  "busca_publicas.json",
+  "busca_email_ok.json"
  ]
 }
