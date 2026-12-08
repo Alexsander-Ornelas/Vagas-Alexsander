@@ -312,7 +312,9 @@ def linkedin_feed(page, ja):
         page.wait_for_timeout(4000)
         for _ in range(4):
             page.mouse.wheel(0, 2500); page.wait_for_timeout(1500)
-        for m in page.evaluate(FEED_JS):
+        posts = page.evaluate(FEED_JS)
+        log("feed:", q, "| url:", page.url[:60], "| posts lidos:", len(posts), "| com 'vaga':", sum(1 for m in posts if re.search(r'(?i)vaga|contrat|hiring', m['tx'])), "| com cargo:", sum(1 for m in posts if any(cargo_ok(l.strip()) for l in m['tx'].split('\\n'))))
+        for m in posts:
             tx = m["tx"]
             if not re.search(r"(?i)vaga|contrat|hiring|oportunidade|estamos buscando|candidat", tx):
                 continue
