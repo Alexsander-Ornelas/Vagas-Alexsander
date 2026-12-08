@@ -1,43 +1,6 @@
 {
- "quando": "2026-12-07T22:13:34-03:00",
- "novas": [
-  {
-   "id": "linkedin-4498658957",
-   "titulo": "Banco de Talentos - Engenheiro (a) de Dados Pleno",
-   "empresa": "EY",
-   "plataforma": "LinkedIn"
-  },
-  {
-   "id": "linkedin-4499455847",
-   "titulo": "Data Engineer - Databricks & PySpark - Remote - Latin America",
-   "empresa": "FullStack",
-   "plataforma": "LinkedIn"
-  },
-  {
-   "id": "linkedin-4496820418",
-   "titulo": "Engenheiro de Dados",
-   "empresa": "Sipal | Agronegócio",
-   "plataforma": "LinkedIn"
-  },
-  {
-   "id": "linkedin-4499428873",
-   "titulo": "Data Engineer",
-   "empresa": "Global Payments Inc.",
-   "plataforma": "LinkedIn"
-  },
-  {
-   "id": "linkedin-4498665537",
-   "titulo": "Analytics Engineering",
-   "empresa": "MATH Group",
-   "plataforma": "LinkedIn"
-  },
-  {
-   "id": "linkedin-4498673047",
-   "titulo": "Engenheiro de Dados Pleno - IA Generativa",
-   "empresa": "Webmotors",
-   "plataforma": "LinkedIn"
-  }
- ],
+ "quando": "2026-12-07T22:15:27-03:00",
+ "novas": [],
  "buscas": [
   "busca_publicas.json",
   "busca_email_ok.json"

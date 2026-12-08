@@ -1,6 +1,6 @@
 // Arquivo reescrito pela automação a cada rodada. Não editar à mão.
 window.VAGAS_DADOS = {
- "atualizado_em": "2026-12-07T22:13:34-03:00",
+ "atualizado_em": "2026-12-07T22:15:27-03:00",
  "vagas": [
   {
    "id": "linkedin-4498673047",
@@ -172,11 +172,11 @@ window.VAGAS_DADOS = {
    "local": "Brasil",
    "modalidade": "Remoto",
    "plataformas": [
-    "LinkedIn"
+    "LinkedIn (Simplificada)"
    ],
    "link": "https://www.linkedin.com/jobs/view/4496491623/",
    "links": {
-    "LinkedIn": "https://www.linkedin.com/jobs/view/4496491623/"
+    "LinkedIn (Simplificada)": "https://www.linkedin.com/jobs/view/4496491623/"
    },
    "descricao": "",
    "tipo": "analista",
@@ -187,7 +187,8 @@ window.VAGAS_DADOS = {
     "fonte_nome": "Referência: vaga remota de Data Engineer da Sezzle no Brasil divulga US$ 2.800–4.500/mês",
     "fonte_url": "https://www.linkedin.com/jobs/view/4487945636/"
    },
-   "curriculo": "curriculos/linkedin-4496491623.pdf"
+   "curriculo": "curriculos/linkedin-4496491623.pdf",
+   "li_ap": "simplificada"
   },
   {
    "id": "linkedin-4496494488",
@@ -213,7 +214,8 @@ window.VAGAS_DADOS = {
     "fonte_nome": "Estimativa de mercado por cargo e nível (JobRise 2026 / Jooble); a empresa não divulga faixa",
     "fonte_url": "https://jobrise.io/pt/blog/tabela-de-salarios-tech-brasil-2026/"
    },
-   "curriculo": "curriculos/linkedin-4496494488.pdf"
+   "curriculo": "curriculos/linkedin-4496494488.pdf",
+   "li_ap": "externa"
   },
   {
    "id": "linkedin-4498665537",
@@ -515,11 +517,13 @@ window.VAGAS_DADOS = {
    "local": "Brasil",
    "modalidade": "Remoto",
    "plataformas": [
-    "Gupy"
+    "Gupy",
+    "Indeed"
    ],
    "link": "https://vemprabip.gupy.io/job/eyJqb2JJZCI6MTI5MzY3NDQsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=",
    "links": {
-    "Gupy": "https://vemprabip.gupy.io/job/eyJqb2JJZCI6MTI5MzY3NDQsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0="
+    "Gupy": "https://vemprabip.gupy.io/job/eyJqb2JJZCI6MTI5MzY3NDQsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=",
+    "Indeed": "https://br.indeed.com/viewjob?jk=a03b5fcd83b038ff"
    },
    "descricao": "Buscamos um(a) profissional com experiência em Microsoft Power Platform, para atuar no desenvolvimento, sustentação e otimização de automações corporativas utilizando Power Automate Cloud e Desktop, Power Apps Canvas, Dataverse e SharePoint.Será responsável pela manutenção de fluxos e aplicações, automações RPA, tratamento de dados com Power Query e Dataflows, resolução de incidentes e implementação de melhorias.\nResponsabilidades e atribuiçõesPrincipais atividades:\nDesenvolver, manter e otimizar fluxos no Power Automate Cloud e Power Automate Desktop (RPA)Realizar sustentação, manutenção corretiva e evolutiva de aplicações Power Apps Canvas, utilizando Power FxDesenvolver e manter integrações entre Power Apps, Power Automate, Dataverse, SharePointAtuar na automação de processos SAP por meio do Power Automate DesktopCriar, ajustar e monitorar Dataflows, incluindo tratamento e transformação de dados com Power QueryGerenciar tabelas, relacionamentos, consultas, atualizações e regras de negócio no Microsoft DataverseImplementar tratamento de erros, mecanismos de retry, monitoramento, logs e notificações automatizadasAdministrar conexões, máquinas de execução RPA, permissões e referências de conexãoRealizar implantação e manutenção de soluções entre ambientes de Desenvolvimento, Homologação e ProduçãoExecutar testes integrados, homologações técnicas e validações de processos automatizadosDocumentar fluxos, integrações, regras de negócio e procedimentos de sustentaçãoTrabalhar em conjunto com equipes funcionais, técnicas e de infraestrutura na análise de incidentes e implementação de melhorias\nRequisitos e qualificaçõesFormação:Ciência da computação, engenharia e áreas relacionadasCompetências esperadas:\nObrigatórias:Experiência sólida com Microsoft Power Platform, especialmente Power Automate Cloud e DesktopExperiência com Microsoft Dataverse, incluindo modelagem de dados, relacionamentos, consultas e operações CRUDConhecimento em Power Automate Dataflows e Power Query (linguagem M)Experiência prática com RPA e automação de aplicações desktop, preferencialmente SAPDiferenciais:Conhecimento em APIs REST, HTTP, OData e FetchXMLExperiência com Microsoft Entra ID, Azure e administração do Power PlatformInformações adicionaisCONHEÇA NOSSOS BENEFÍCIOSAlguns dos nossos benefícios são flexíveis para que você possa distribuí-los de acordo com suas necessidades, interesses e momento de vida. São eles:All Points (Programa de pontos para passagens áreas e hospedagens);Ass",
    "tipo": "engenheiro",
