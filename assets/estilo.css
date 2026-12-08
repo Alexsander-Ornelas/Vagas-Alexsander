@@ -24,6 +24,12 @@
   .toolbar select option { background:var(--surface); }
   .count { font-family:"DM Mono", monospace; font-size:11px; letter-spacing:1px; text-transform:uppercase; color:var(--dim); margin:4px 0 14px; }
   .count b { color:var(--acid); font-weight:500; }
+  .count-linha { display:flex; align-items:center; justify-content:space-between; gap:12px; flex-wrap:wrap; margin:4px 0 14px; }
+  .count-linha .count { margin:0; }
+  .ordem { font:12px "DM Mono", monospace; letter-spacing:.3px; padding:9px 12px; border:1px solid var(--line); border-radius:0;
+    background:var(--surface); color:var(--text); outline:none; cursor:pointer; min-width:232px; }
+  .ordem:focus { border-color:var(--acid); }
+  .ordem option { background:var(--surface); }
   .vaga { background:var(--surface); border:1px solid var(--line); padding:24px 26px; margin-bottom:12px; transition:border-color .3s, transform .3s, opacity .6s; }
   .vaga:hover { border-color:#d7f51066; transform:translateY(-3px); }
   .top { display:flex; justify-content:space-between; align-items:flex-start; gap:20px; flex-wrap:nowrap; }

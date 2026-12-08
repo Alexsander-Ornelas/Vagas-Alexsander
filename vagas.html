@@ -49,7 +49,13 @@
     <button type="button" class="limpar" id="limpar">Limpar filtros ×</button>
     <button type="button" class="btn primary candidatar-sel" id="candSel" hidden>Candidatar</button>
   </div>
-  <div class="count" id="count"></div>
+  <div class="count-linha">
+    <div class="count" id="count"></div>
+    <select id="ordem" class="ordem" aria-label="Ordem da lista">
+      <option value="">Mais recentes primeiro</option>
+      <option value="antigas">Mais antigas primeiro</option>
+    </select>
+  </div>
   <div id="lista"></div>
 </div>
 <footer class="rodape">
@@ -123,7 +129,8 @@
     const grupo = v => v.internacional ? 5 : !/Bras[ií]lia/.test(v.local || "") ? 4
       : /remot/i.test(v.modalidade || "") ? 0 : /h[ií]brid/i.test(v.modalidade || "") ? 1 : /presencial/i.test(v.modalidade || "") ? 2 : 3;
     const contr = v => v.contrato === "CLT" ? 0 : v.contrato === "PJ" ? 1 : 2;
-    const ordem = (a, b) => (b.dia || "").localeCompare(a.dia || "") || grupo(a) - grupo(b) || contr(a) - contr(b) || (a.empresa || "").localeCompare(b.empresa || "");
+    const sentido = $("ordem").value === "antigas" ? -1 : 1;
+    const ordem = (a, b) => sentido * (b.dia || "").localeCompare(a.dia || "") || grupo(a) - grupo(b) || contr(a) - contr(b) || (a.empresa || "").localeCompare(b.empresa || "");
     const base = pf === "BairesDev" ? BAIRES : DADOS.vagas;
     const lista = base.filter(v =>
       (pf === "BairesDev" || dia === "*" || v.dia === dia) &&
@@ -230,7 +237,7 @@
   document.addEventListener("keydown", e => { if (e.key === "Escape") fechar(); });
 
   // Filtros: vêm da URL (atalhos da home) e ficam salvos nela
-  const FILTROS = ["busca", "dia", "origem", "local", "contrato", "plataforma"];
+  const FILTROS = ["busca", "dia", "origem", "local", "contrato", "plataforma", "ordem"];
   FILTROS.forEach(id => $(id).addEventListener("input", render));
   filtrosDaURL(FILTROS);
   document.querySelectorAll("[data-filtro]").forEach(b => b.addEventListener("click", () => definirFiltros(JSON.parse(b.dataset.filtro), FILTROS)));
