@@ -111,12 +111,13 @@ window.STATUS_DADOS = {
    "plataforma": "LinkedIn",
    "candidatura": "há 10 m",
    "data_aprox": "2026-01-28",
-   "status": "Em andamento",
-   "etapa": "Marcada como em andamento no LinkedIn",
+   "status": "Encerrada sem retorno",
+   "etapa": "Sem retorno há cerca de 10 meses",
    "etapa_atual": null,
    "etapas_total": null,
-   "observacao": "",
-   "link": "https://www.linkedin.com/jobs/search-results/?keywords=Analista%20de%20Dados%20Power%20BI%20ASSURANCE%20IT"
+   "observacao": "Estava marcada como em andamento no LinkedIn; nenhuma novidade desde então",
+   "link": "https://www.linkedin.com/jobs/search-results/?keywords=Analista%20de%20Dados%20Power%20BI%20ASSURANCE%20IT",
+   "fonte_email": true
   },
   {
    "titulo": "Power BI Junior Analyst - Remote",
@@ -125,12 +126,13 @@ window.STATUS_DADOS = {
    "plataforma": "LinkedIn",
    "candidatura": "há 11 m",
    "data_aprox": "2025-12-29",
-   "status": "Em andamento",
-   "etapa": "Marcada como em andamento no LinkedIn",
+   "status": "Encerrada sem retorno",
+   "etapa": "Sem retorno há cerca de 10 meses",
    "etapa_atual": null,
    "etapas_total": null,
-   "observacao": "",
-   "link": "https://www.linkedin.com/jobs/search-results/?keywords=Power%20BI%20Junior%20Analyst%20-%20Remote%20INDI%20Staffing%20Services"
+   "observacao": "Estava marcada como em andamento no LinkedIn; nenhuma novidade desde então",
+   "link": "https://www.linkedin.com/jobs/search-results/?keywords=Power%20BI%20Junior%20Analyst%20-%20Remote%20INDI%20Staffing%20Services",
+   "fonte_email": true
   },
   {
    "titulo": "Analista de Engenharia de Dados Pleno",
@@ -139,12 +141,13 @@ window.STATUS_DADOS = {
    "plataforma": "LinkedIn",
    "candidatura": "há 11 m",
    "data_aprox": "2025-12-29",
-   "status": "Em andamento",
-   "etapa": "Marcada como em andamento no LinkedIn",
+   "status": "Encerrada sem retorno",
+   "etapa": "Sem retorno há cerca de 10 meses",
    "etapa_atual": null,
    "etapas_total": null,
-   "observacao": "",
-   "link": "https://www.linkedin.com/jobs/search-results/?keywords=Analista%20de%20Engenharia%20de%20Dados%20Pleno%20Serasa%20Experian"
+   "observacao": "Estava marcada como em andamento no LinkedIn; nenhuma novidade desde então",
+   "link": "https://www.linkedin.com/jobs/search-results/?keywords=Analista%20de%20Engenharia%20de%20Dados%20Pleno%20Serasa%20Experian",
+   "fonte_email": true
   },
   {
    "titulo": "Analista de Dados e ETL Sênior",
@@ -153,12 +156,13 @@ window.STATUS_DADOS = {
    "plataforma": "LinkedIn",
    "candidatura": "há 11 m",
    "data_aprox": "2025-12-29",
-   "status": "Em andamento",
-   "etapa": "Marcada como em andamento no LinkedIn",
+   "status": "Encerrada sem retorno",
+   "etapa": "Sem retorno há cerca de 10 meses",
    "etapa_atual": null,
    "etapas_total": null,
-   "observacao": "",
-   "link": "https://www.linkedin.com/jobs/search-results/?keywords=Analista%20de%20Dados%20e%20ETL%20S%C3%AAnior%20Target%20Software%20-%20Solu%C3%A7%C3%B5es%20em%20Tecnologia"
+   "observacao": "Estava marcada como em andamento no LinkedIn; nenhuma novidade desde então",
+   "link": "https://www.linkedin.com/jobs/search-results/?keywords=Analista%20de%20Dados%20e%20ETL%20S%C3%AAnior%20Target%20Software%20-%20Solu%C3%A7%C3%B5es%20em%20Tecnologia",
+   "fonte_email": true
   },
   {
    "titulo": "Business Data Analyst",
@@ -167,12 +171,13 @@ window.STATUS_DADOS = {
    "plataforma": "LinkedIn",
    "candidatura": "há 11 m",
    "data_aprox": "2025-12-29",
-   "status": "Em andamento",
-   "etapa": "Marcada como em andamento no LinkedIn",
+   "status": "Encerrada sem retorno",
+   "etapa": "Sem retorno há cerca de 10 meses",
    "etapa_atual": null,
    "etapas_total": null,
-   "observacao": "",
-   "link": "https://www.linkedin.com/jobs/search-results/?keywords=Business%20Data%20Analyst%20VDart%20Digital"
+   "observacao": "Estava marcada como em andamento no LinkedIn; nenhuma novidade desde então",
+   "link": "https://www.linkedin.com/jobs/search-results/?keywords=Business%20Data%20Analyst%20VDart%20Digital",
+   "fonte_email": true
   },
   {
    "titulo": "Power BI Developer",
@@ -181,12 +186,13 @@ window.STATUS_DADOS = {
    "plataforma": "LinkedIn",
    "candidatura": "há 11 m",
    "data_aprox": "2025-12-29",
-   "status": "Em andamento",
-   "etapa": "Marcada como em andamento no LinkedIn",
+   "status": "Encerrada sem retorno",
+   "etapa": "Sem retorno há cerca de 10 meses",
    "etapa_atual": null,
    "etapas_total": null,
-   "observacao": "",
-   "link": "https://www.linkedin.com/jobs/search-results/?keywords=Power%20BI%20Developer%20Tata%20Consultancy%20Services"
+   "observacao": "Estava marcada como em andamento no LinkedIn; nenhuma novidade desde então",
+   "link": "https://www.linkedin.com/jobs/search-results/?keywords=Power%20BI%20Developer%20Tata%20Consultancy%20Services",
+   "fonte_email": true
   },
   {
    "titulo": "Freelancer BI | Web Analytics & Dados",
@@ -2665,11 +2671,11 @@ window.STATUS_DADOS = {
    "plataforma": "InHire",
    "candidatura": "",
    "data_aprox": "2026-10-30",
-   "status": "Em andamento",
-   "etapa": "Teste DISC solicitado (30/10/2026)",
+   "status": "Encerrada sem retorno",
+   "etapa": "Sem retorno há mais de 30 dias (Teste DISC pedido em 30/10/2026)",
    "etapa_atual": null,
    "etapas_total": null,
-   "observacao": "Se ainda não respondeu o Teste DISC, veja o e-mail da DUX Company",
+   "observacao": "Nenhum e-mail da DUX depois do pedido do teste",
    "link": "https://mail.google.com/mail/u/0/#search/DUX%20Company",
    "fonte_email": true
   },
@@ -3280,11 +3286,11 @@ window.STATUS_DADOS = {
    "plataforma": "LinkedIn",
    "candidatura": "24/11/2026",
    "data_aprox": "2026-11-24",
-   "status": "Aguardando retorno",
-   "etapa": "Candidatura enviada pela automação (pedido pelo site) · site da empresa (Ashby)",
+   "status": "Não avançou",
+   "etapa": "Candidatura recusada (e-mail de 03/12/2026)",
    "etapa_atual": null,
    "etapas_total": null,
-   "observacao": "Recebimento confirmado pela Chainlink Labs (Ashby) por e-mail em 24/11",
+   "observacao": "E-mail da Chainlink Labs (Ashby) em 03/12/2026: não vão seguir nesta etapa",
    "link": "https://www.linkedin.com/jobs/view/4478511422/",
    "fonte_email": true,
    "automatica": true,
@@ -3301,10 +3307,11 @@ window.STATUS_DADOS = {
    "etapa": "Candidatura enviada pela automação (pedido pelo site)",
    "etapa_atual": null,
    "etapas_total": null,
-   "observacao": "",
+   "observacao": "LinkedIn em 08/12: anúncio não aceita mais candidaturas",
    "link": "https://www.linkedin.com/jobs/view/4493049313/",
    "automatica": true,
-   "aplicada_em": "2026-11-25T11:01:28-03:00"
+   "aplicada_em": "2026-11-25T11:01:28-03:00",
+   "fonte_email": true
   },
   {
    "titulo": "Analista de BI",
@@ -3317,7 +3324,7 @@ window.STATUS_DADOS = {
    "etapa": "Candidatura enviada pela automação (pedido pelo site)",
    "etapa_atual": null,
    "etapas_total": null,
-   "observacao": "Enviada no LinkedIn e por e-mail (careers@42datalabs.com); candidatura vista pela 42 Data Labs no LinkedIn em 25/11",
+   "observacao": "Enviada no LinkedIn e por e-mail (careers@42datalabs.com); candidatura vista pela 42 Data Labs no LinkedIn em 25/11; LinkedIn em 08/12: anúncio não aceita mais candidaturas",
    "link": "https://www.linkedin.com/jobs/view/4494170286/",
    "automatica": true,
    "aplicada_em": "2026-11-25T11:01:28-03:00",
@@ -3462,10 +3469,11 @@ window.STATUS_DADOS = {
    "etapa": "Candidatura enviada pela automação (pedido pelo site)",
    "etapa_atual": null,
    "etapas_total": null,
-   "observacao": "Enviada pela Candidatura simplificada do LinkedIn",
+   "observacao": "Enviada pela Candidatura simplificada do LinkedIn; LinkedIn em 08/12: anúncio não aceita mais candidaturas",
    "link": "https://www.linkedin.com/jobs/view/4493899452/",
    "automatica": true,
-   "aplicada_em": "2026-11-29T12:26:41-03:00"
+   "aplicada_em": "2026-11-29T12:26:41-03:00",
+   "fonte_email": true
   },
   {
    "titulo": "Consultor de Sistemas | Dados | SIA",
@@ -3526,10 +3534,11 @@ window.STATUS_DADOS = {
    "etapa": "Candidatura enviada pela automação (pedido pelo site)",
    "etapa_atual": null,
    "etapas_total": null,
-   "observacao": "",
+   "observacao": "LinkedIn em 08/12: anúncio não aceita mais candidaturas",
    "link": "https://www.linkedin.com/jobs/view/4493832151/",
    "automatica": true,
-   "aplicada_em": "2026-11-29T17:36:25-03:00"
+   "aplicada_em": "2026-11-29T17:36:25-03:00",
+   "fonte_email": true
   },
   {
    "titulo": "ENGENHEIRO DE DADOS PL - RHA4725",
@@ -3607,10 +3616,11 @@ window.STATUS_DADOS = {
    "etapa": "Candidatura enviada pela automação (pedido pelo site)",
    "etapa_atual": null,
    "etapas_total": null,
-   "observacao": "",
+   "observacao": "LinkedIn em 08/12: anúncio não aceita mais candidaturas",
    "link": "https://www.linkedin.com/jobs/view/4494546187/",
    "automatica": true,
-   "aplicada_em": "2026-11-30T17:11:18-03:00"
+   "aplicada_em": "2026-11-30T17:11:18-03:00",
+   "fonte_email": true
   },
   {
    "titulo": "Administrador de Dados",
@@ -3623,7 +3633,7 @@ window.STATUS_DADOS = {
    "etapa": "Candidatura vista pela empresa (LinkedIn, 01/12/2026)",
    "etapa_atual": null,
    "etapas_total": null,
-   "observacao": "E-mail do LinkedIn em 01/12/2026: candidatura vista",
+   "observacao": "E-mail do LinkedIn em 01/12/2026: candidatura vista; LinkedIn em 08/12: anúncio não aceita mais candidaturas",
    "link": "https://www.linkedin.com/jobs/view/4495822352/",
    "automatica": true,
    "aplicada_em": "2026-11-30T17:11:18-03:00",
@@ -3653,14 +3663,15 @@ window.STATUS_DADOS = {
    "plataforma": "InfoJobs",
    "candidatura": "01/12/2026",
    "data_aprox": "2026-12-01",
-   "status": "Aguardando retorno",
-   "etapa": "Candidatura enviada pela automação (pedido pelo site)",
+   "status": "Encerrada sem retorno",
+   "etapa": "Sem retorno há mais de 30 dias",
    "etapa_atual": null,
    "etapas_total": null,
-   "observacao": "",
+   "observacao": "InfoJobs mostra a candidatura enviada em 15/09, ainda sem análise (conferido em 08/12)",
    "link": "https://www.infojobs.com.br/vaga-de-desenvolvedor-bi-em-sao-paulo__11892422.aspx",
    "automatica": true,
-   "aplicada_em": "2026-12-01T12:20:39-03:00"
+   "aplicada_em": "2026-12-01T12:20:39-03:00",
+   "fonte_email": true
   },
   {
    "titulo": "Engenheiro(a) de Dados Pleno",
@@ -3686,10 +3697,10 @@ window.STATUS_DADOS = {
    "candidatura": "01/12/2026",
    "data_aprox": "2026-12-01",
    "status": "Em andamento",
-   "etapa": "Gravar resposta de até 60 s (desafio de programação de que se orgulha) no link do e-mail da Looqbox — prazo 03/12/2026",
+   "etapa": "Resposta em áudio (até 60 s) pedida com prazo 03/12/2026: prazo vencido, sem retorno depois do lembrete",
    "etapa_atual": null,
    "etapas_total": null,
-   "observacao": "E-mail da Looqbox (Breezy) em 01/12/2026: avançou para a próxima etapa",
+   "observacao": "Conferido no Gmail em 08/12; se você não gravou, veja se o link ainda abre",
    "link": "https://www.linkedin.com/jobs/view/4492824149/",
    "automatica": true,
    "aplicada_em": "2026-12-01T12:20:39-03:00",
@@ -3706,10 +3717,11 @@ window.STATUS_DADOS = {
    "etapa": "Candidatura enviada pela automação (pedido pelo site)",
    "etapa_atual": null,
    "etapas_total": null,
-   "observacao": "",
+   "observacao": "Indeed em 08/12: vaga fechada ou expirada",
    "link": "https://br.indeed.com/viewjob?jk=e701fb10777eb76a",
    "automatica": true,
-   "aplicada_em": "2026-12-01T12:20:39-03:00"
+   "aplicada_em": "2026-12-01T12:20:39-03:00",
+   "fonte_email": true
   },
   {
    "titulo": "Data Developer Jr, Brazil",
@@ -3943,10 +3955,11 @@ window.STATUS_DADOS = {
    "etapa": "Candidatura enviada pela automação (pedido pelo site)",
    "etapa_atual": null,
    "etapas_total": null,
-   "observacao": "",
+   "observacao": "LinkedIn em 08/12: anúncio não aceita mais candidaturas",
    "link": "https://www.linkedin.com/jobs/view/4489484445/",
    "automatica": true,
-   "aplicada_em": "2026-12-08T13:49:52-03:00"
+   "aplicada_em": "2026-12-08T13:49:52-03:00",
+   "fonte_email": true
   },
   {
    "titulo": "Data Engineer",
