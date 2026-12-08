@@ -7,10 +7,11 @@
 """
 import re, unicodedata
 
-CARGO = re.compile(r"(analista|analyst|engenheir[oa]|engineer|desenvolvedor[a]?|developer|consultor[a]?|especialista em bi)", re.I)
-AREA = re.compile(r"(dados|\bdata\b|\bbi\b|business intelligence|analytics|power ?bi)", re.I)
+CARGO = re.compile(r"(analista|analyst|engenheir[oa]|engineer|desenvolvedor[a]?|developer|consultor[a]?|especialista)", re.I)
+AREA = re.compile(r"(dados|\bdata\b|\bbi\b|business intelligence|analytics|power ?bi|intelig[êe]ncia (de )?(neg[óo]cios|mercado|comercial|anal[íi]tica)|informa[çc][õo]es gerenciais|indicadores|insights?|reporting|\betl\b)", re.I)
 FORA = re.compile(r"(cientista|scientist|est[áa]gi|intern\b|trainee|aprendiz|machine learning|\bml\b|professor|instrutor|student|custos|backend|banco de dados|\bdba\b|\bredes\b|comunica[çc][ãa]o de dados)", re.I)
-SENIOR = re.compile(r"(s[eê]nior|\bsr\.?\b|\biii\b|\biv\b|especialista|specialist|\blead\b|l[ií]der|coordenador|gerente|manager|principal|staff|\bhead\b|expert)", re.I)
+SENIOR = re.compile(r"(s[eê]nior|\bsr\.?\b|\biii\b|\biv\b|\blead\b|l[ií]der|coordenador|gerente|manager|principal|staff|\bhead\b|expert)", re.I)
+ESPEC = re.compile(r"(especialista|specialist)", re.I)
 TEM_NIVEL = re.compile(r"(j[uú]nior|\bjr\.?\b|pleno|\bpl\b|\bi\b|\bii\b|mid[- ]?level|\bmid\b|associate)", re.I)
 ANOS = re.compile(r"(?:(mais de|m[íi]nimo(?: de)?|pelo menos|at least|minimum(?: of)?|over)\s*)?(\d{1,2})\s*\+?\s*(?:anos?|years?)(?:\s*(?:de|of))?\s*(?:experi[êe]ncia|experience|atua[çc][ãa]o|in |como|as |trabalhando|working)", re.I)
 # "residir em São Paulo", "morar na região de Campinas", "presencial em SP" etc. (Brasília/DF não conta)
@@ -34,6 +35,8 @@ def cargo_ok(titulo, desc=""):
     t = titulo or ""
     if not (CARGO.search(t) and AREA.search(t)) or FORA.search(t) or SENIOR.search(t):
         return False
+    if ESPEC.search(t) and not re.search(r"(j[uú]nior|\bjr\.?\b|pleno|\bpl\b|mid[- ]?level|\bmid\b)", t, re.I):
+        return False   # "Especialista" sem nível pleno/júnior no título = sênior
     if not TEM_NIVEL.search(t) and anos(desc) > 5:
         return False
     return True

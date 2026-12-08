@@ -13,7 +13,19 @@ from filtros import titulo_fora_de_bsb, cargo_ok, exige_outra_cidade, eh_pcd, ti
 
 BRT = timezone(timedelta(hours=-3))
 HOJE = datetime.now(BRT).date()
-DESDE = os.environ.get("DESDE") or (HOJE - timedelta(days=1)).isoformat()   # DESDE=AAAA-MM-DD para recuperar dias parados
+def _desde_padrao():
+    """Ontem, ou o dia anterior à última coleta bem-sucedida se ela ficou para trás (máx. 14 dias)."""
+    d = HOJE - timedelta(days=1)
+    try:
+        ult = json.load(open(os.path.join(os.path.dirname(os.path.abspath(__file__)), "log_publicas.json"), encoding="utf-8")).get("ultima_ok")
+        if ult:
+            d = min(d, datetime.fromisoformat(ult).date() - timedelta(days=1))
+    except Exception:
+        pass
+    return max(d, HOJE - timedelta(days=14)).isoformat()
+
+
+DESDE = os.environ.get("DESDE") or _desde_padrao()   # DESDE=AAAA-MM-DD para recuperar dias parados
 UA = {"User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0 Safari/537.36",
       "Accept-Language": "pt-BR,pt;q=0.9,en;q=0.8"}
 S = requests.Session(); S.headers.update(UA)
@@ -73,10 +85,10 @@ def vaga(id_, src, tit, emp, dia, mod, loc, ct, link, desc, sal=""):
 # ---------------- Gupy ----------------
 def gupy():
     termos = ["analista de dados", "engenheiro de dados", "business intelligence", "analista de bi", "data engineer",
-              "data analyst", "analytics engineer", "power bi", "engenharia de dados"]
+              "data analyst", "analytics engineer", "power bi", "engenharia de dados", "inteligência de negócios", "analista de informações gerenciais", "analista de indicadores", "especialista em dados", "especialista em bi", "analista de insights", "analista de reporting"]
     out, vistos, req = [], set(), 0
     for termo in termos:
-        for off in range(0, 400, 100):
+        for off in range(0, 1000, 100):
             r = S.get("https://portal.api.gupy.io/api/v1/jobs", params={"jobName": termo, "limit": 100, "offset": off}, timeout=30); req += 1
             if r.status_code != 200:
                 r = S.get("https://portal.gupy.io/api/job-search/jobs", params={"jobName": termo, "limit": 100, "offset": off}, timeout=30); req += 1
@@ -109,7 +121,7 @@ def gupy():
 
 # ---------------- Sólides ----------------
 def solides():
-    termos = ["analista de dados", "engenheiro de dados", "analista de bi", "business intelligence", "data engineer", "power bi"]
+    termos = ["analista de dados", "engenheiro de dados", "analista de bi", "business intelligence", "data engineer", "power bi", "inteligência de negócios", "analista de informações gerenciais", "analista de indicadores", "especialista em dados", "especialista em bi", "analista de insights", "analista de reporting"]
     out, vistos, req = [], set(), 0
     for termo in termos:
         for page in range(1, 8):
@@ -161,7 +173,7 @@ def solides():
 
 # ---------------- Trampos ----------------
 def trampos():
-    termos = ["analista de dados", "engenheiro de dados", "analista de bi", "business intelligence", "data engineer", "power bi"]
+    termos = ["analista de dados", "engenheiro de dados", "analista de bi", "business intelligence", "data engineer", "power bi", "inteligência de negócios", "analista de informações gerenciais", "analista de indicadores", "especialista em dados", "especialista em bi", "analista de insights", "analista de reporting"]
     out, vistos, req = [], set(), 0
     for termo in termos:
         r = S.get("https://trampos.co/api/v2/opportunities", params={"tr": termo}, timeout=30); req += 1
@@ -192,19 +204,37 @@ def txt(s):
     return re.sub(r"\s+", " ", limpa_html(s or "")).strip()
 
 
+def get_li(url, params, tentativas=3):
+    """GET no LinkedIn; no 429 espera (60s, 120s, 180s) e tenta de novo antes de desistir."""
+    r = None
+    for i in range(tentativas):
+        try:
+            r = S.get(url, params=params, timeout=30)
+        except Exception:
+            r = None
+        if r is not None and r.status_code == 200:
+            return r
+        if r is not None and r.status_code not in (429, 500, 502, 503, 999):
+            return r
+        time.sleep(60 * (i + 1))
+    return r
+
+
 def linkedin(ja_no_site):
     kws = ["analista de dados", "engenheiro de dados", "analista de bi", "business intelligence", "data engineer",
-           "data analyst", "analytics engineer", "power bi", "engenharia de dados"]
+           "data analyst", "analytics engineer", "power bi", "engenharia de dados", "inteligência de negócios", "especialista em dados", "analista de indicadores"]
     # geoId fixa o país/cidade (o texto de "location" é ignorado quando a busca vem de servidor fora do Brasil)
     locs = [("Brasil", {"f_WT": "2", "geoId": "106057199"}, False), ("Brasília, Distrito Federal, Brasil", {"geoId": "104413988"}, True)]
-    mapa, req, erros = {}, 0, []
+    mapa, req, erros, interrompidas = {}, 0, [], []
     for k in kws:
         for loc, extra, bsb in locs:
+            if len(interrompidas) >= 4:   # LinkedIn bloqueou de vez: não adianta insistir (evita estourar o tempo da execução)
+                break
             for start in range(0, 120, 10):
                 p = {"keywords": k, "location": loc, "f_TPR": "r%d" % (max(2, (HOJE - datetime.fromisoformat(DESDE).date()).days + 1) * 86400), "start": start, **extra}
-                r = S.get("https://www.linkedin.com/jobs-guest/jobs/api/seeMoreJobPostings/search", params=p, timeout=30); req += 1
-                if r.status_code != 200:
-                    erros.append(r.status_code); time.sleep(30 if r.status_code == 429 else 5); break
+                r = get_li("https://www.linkedin.com/jobs-guest/jobs/api/seeMoreJobPostings/search", p); req += 1
+                if r is None or r.status_code != 200:
+                    erros.append(r.status_code if r is not None else "falha"); interrompidas.append((k, loc, start)); break
                 partes = r.text.split("<li>")[1:]
                 n = 0
                 for pt in partes:
@@ -259,8 +289,9 @@ def linkedin(ja_no_site):
         if ap:
             v["li_ap"] = ap
         out.append(v)
-    registra("LinkedIn", ok=not erros or len(erros) < req / 2, requisicoes=req, encontradas=len(mapa),
-             candidatas=len(cand), aprovadas=len(out), erros=erros[:10])
+    registra("LinkedIn", ok=not interrompidas, requisicoes=req, encontradas=len(mapa),
+             candidatas=len(cand), aprovadas=len(out), buscas_interrompidas=len(interrompidas),
+             interrompidas=["%s | %s | pág %d" % (a, b.split(",")[0], c // 10 + 1) for a, b, c in interrompidas[:20]], erros=erros[:10])
     return out
 
 
@@ -283,6 +314,14 @@ def main():
     novas = [v for v in todas if v["id"] not in ja]
     json.dump(novas, open(a.saida, "w", encoding="utf-8"), ensure_ascii=False, indent=1)
     LOG["total_aprovadas"] = len(novas)
+    ok_pub = all(LOG["plataformas"].get(n, {}).get("ok") for n in ("Gupy", "Sólides", "Trampos"))
+    if ok_pub and not LOG["plataformas"].get("LinkedIn", {}).get("buscas_interrompidas") and not a.so:
+        LOG["ultima_ok"] = HOJE.isoformat()
+    else:   # mantém a data da última coleta completa
+        try:
+            LOG["ultima_ok"] = json.load(open(os.path.join(os.path.dirname(os.path.abspath(__file__)), "log_publicas.json"), encoding="utf-8")).get("ultima_ok", "")
+        except Exception:
+            LOG["ultima_ok"] = ""
     LOG["descartes"] = {k: {"n": len(v), "ex": v[:5]} for k, v in MOTIVOS.items()}
     if "brutas" in LOG:
         LOG["brutas"] = {k: {"n": len(v), "mais_recente": max(v) if v else ""} for k, v in LOG["brutas"].items()}

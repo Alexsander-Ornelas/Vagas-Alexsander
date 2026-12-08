@@ -263,8 +263,14 @@ def whatsapp(page, ja):
     return out
 
 
+def linkedin_local(page, ja):
+    """LinkedIn (busca pública) pelo IP de casa: o GitHub leva 429 do LinkedIn, aqui costuma passar."""
+    import coletar_publicas as cp   # precisa do pacote requests (pip install requests)
+    return cp.linkedin(ja)
+
+
 COLETORES = [("catho", catho, "Catho"), ("infojobs", infojobs, "InfoJobs"), ("vagascom", vagascom, "Vagas.com.br"),
-             ("whatsapp", whatsapp, "WhatsApp")]
+             ("linkedin", linkedin_local, "LinkedIn"), ("whatsapp", whatsapp, "WhatsApp")]
 # O Indeed bloqueia navegador automatizado; as vagas dele chegam pelos alertas de e-mail (Apps Script -> busca_email.json).
 
 
