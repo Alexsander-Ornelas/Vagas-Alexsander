@@ -1136,7 +1136,12 @@ window.VAGAS_DADOS = {
     "fonte_nome": "Referência: vaga remota de Data Engineer da Sezzle no Brasil divulga US$ 2.800–4.500/mês",
     "fonte_url": "https://www.linkedin.com/jobs/view/4487945636/"
    },
-   "curriculo": "curriculos/linkedin-4415699380.pdf"
+   "curriculo": "curriculos/linkedin-4415699380.pdf",
+   "candidatura": {
+    "status": "enviada",
+    "data": "2026-12-08",
+    "aplicada_em": "2026-12-08T15:01:25-03:00"
+   }
   },
   {
    "id": "indeed-2986715f2f00c7a7",
@@ -1282,7 +1287,12 @@ window.VAGAS_DADOS = {
     "fonte_nome": "Glassdoor · Tata Consultancy Services · Engenheiro de Dados (40 salários enviados)",
     "fonte_url": "https://www.glassdoor.com.br/Sal%C3%A1rio/Tata-Consultancy-Services-Engenheiro-De-Dados-Sal%C3%A1rios-E13461_D_KO26,45.htm"
    },
-   "curriculo": "curriculos/linkedin-4495870861.pdf"
+   "curriculo": "curriculos/linkedin-4495870861.pdf",
+   "candidatura": {
+    "status": "enviada",
+    "data": "2026-12-08",
+    "aplicada_em": "2026-12-08T15:01:25-03:00"
+   }
   },
   {
    "id": "linkedin-4493828932",
@@ -1368,7 +1378,12 @@ window.VAGAS_DADOS = {
     "fonte_nome": "Glassdoor · Capgemini · Data Engineer (52 salários enviados)",
     "fonte_url": "https://www.glassdoor.com.br/Sal%C3%A1rio/Capgemini-Data-Engineer-Sal%C3%A1rios-E3803_D_KO10,23.htm"
    },
-   "curriculo": "curriculos/linkedin-4486286379.pdf"
+   "curriculo": "curriculos/linkedin-4486286379.pdf",
+   "candidatura": {
+    "status": "enviada",
+    "data": "2026-12-08",
+    "aplicada_em": "2026-12-08T15:01:25-03:00"
+   }
   },
   {
    "id": "linkedin-4495843484",
@@ -1394,7 +1409,12 @@ window.VAGAS_DADOS = {
     "fonte_nome": "Glassdoor · Ambev (AB InBev) · Engenheiro de Dados (58 salários enviados)",
     "fonte_url": "https://www.glassdoor.com.br/Sal%C3%A1rio/Ambev-Engenheiro-De-Dados-Sal%C3%A1rios-E5797_D_KO6,25.htm"
    },
-   "curriculo": "curriculos/linkedin-4495843484.pdf"
+   "curriculo": "curriculos/linkedin-4495843484.pdf",
+   "candidatura": {
+    "status": "enviada",
+    "data": "2026-12-08",
+    "aplicada_em": "2026-12-08T15:01:25-03:00"
+   }
   },
   {
    "id": "gupy-12941708",
