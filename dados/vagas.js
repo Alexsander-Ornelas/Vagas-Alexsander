@@ -2516,7 +2516,12 @@ window.VAGAS_DADOS = {
     "fonte_nome": "Glassdoor: Capgemini, cargo Engenheiro de Dados (64 salários informados; faixa típica)",
     "fonte_url": "https://www.glassdoor.com.br/Sal%C3%A1rio/Capgemini-Engenheiro-De-Dados-Sal%C3%A1rios-E3803_D_KO10,29.htm"
    },
-   "curriculo": "curriculos/linkedin-4478207011.pdf"
+   "curriculo": "curriculos/linkedin-4478207011.pdf",
+   "candidatura": {
+    "status": "enviada",
+    "data": "2026-12-08",
+    "aplicada_em": "2026-12-08T13:35:50-03:00"
+   }
   },
   {
    "id": "linkedin-4488994148",

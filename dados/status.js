@@ -1,6 +1,6 @@
 // Arquivo reescrito pela automação. Não editar à mão.
 window.STATUS_DADOS = {
- "atualizado_em": "2026-12-07T23:30:07-03:00",
+ "atualizado_em": "2026-12-08T13:35:50-03:00",
  "candidaturas": [
   {
    "titulo": "Engenheiro de Dados SR (Integração SAP)",
@@ -3867,6 +3867,22 @@ window.STATUS_DADOS = {
    "link": "https://globalhitss.gupy.io/job/eyJqb2JJZCI6MTI4Nzk2MTksInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=",
    "automatica": true,
    "aplicada_em": "2026-12-07T23:30:06-03:00"
+  },
+  {
+   "titulo": "FBS Data Engineer (Insurance Experience) (SQL & Power BI) (Remote)",
+   "empresa": "Capgemini",
+   "local": "Brasil · Remoto",
+   "plataforma": "LinkedIn",
+   "candidatura": "08/12/2026",
+   "data_aprox": "2026-12-08",
+   "status": "Aguardando retorno",
+   "etapa": "Candidatura enviada pela automação (pedido pelo site)",
+   "etapa_atual": null,
+   "etapas_total": null,
+   "observacao": "",
+   "link": "https://www.linkedin.com/jobs/view/4478207011/",
+   "automatica": true,
+   "aplicada_em": "2026-12-08T13:35:50-03:00"
   }
  ],
  "plataformas": [
