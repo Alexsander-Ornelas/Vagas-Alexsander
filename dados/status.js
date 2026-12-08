@@ -1,6 +1,6 @@
 // Arquivo reescrito pela automação. Não editar à mão.
 window.STATUS_DADOS = {
- "atualizado_em": "2026-12-08T13:58:00-03:00",
+ "atualizado_em": "2026-12-08T13:58:06-03:00",
  "candidaturas": [
   {
    "titulo": "Engenheiro de Dados SR (Integração SAP)",
@@ -3947,6 +3947,38 @@ window.STATUS_DADOS = {
    "link": "https://www.linkedin.com/jobs/view/4489484445/",
    "automatica": true,
    "aplicada_em": "2026-12-08T13:49:52-03:00"
+  },
+  {
+   "titulo": "Data Engineer",
+   "empresa": "SoftDesign",
+   "local": "Brasil · Remoto",
+   "plataforma": "Gupy",
+   "candidatura": "08/12/2026",
+   "data_aprox": "2026-12-08",
+   "status": "Aguardando retorno",
+   "etapa": "Candidatura enviada pela automação (pedido pelo site)",
+   "etapa_atual": null,
+   "etapas_total": null,
+   "observacao": "",
+   "link": "https://softdesign.gupy.io/job/eyJqb2JJZCI6MTI5MDgyMjUsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=",
+   "automatica": true,
+   "aplicada_em": "2026-12-08T13:58:06-03:00"
+  },
+  {
+   "titulo": "Rail BI Advisor",
+   "empresa": "Pantheon Inc",
+   "local": "Brasil · Remoto",
+   "plataforma": "Indeed",
+   "candidatura": "08/12/2026",
+   "data_aprox": "2026-12-08",
+   "status": "Aguardando retorno",
+   "etapa": "Candidatura enviada pela automação (pedido pelo site)",
+   "etapa_atual": null,
+   "etapas_total": null,
+   "observacao": "",
+   "link": "https://br.indeed.com/viewjob?jk=147a0545f6a63f85",
+   "automatica": true,
+   "aplicada_em": "2026-12-08T13:58:06-03:00"
   }
  ],
  "plataformas": [
