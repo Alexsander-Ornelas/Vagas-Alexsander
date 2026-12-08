@@ -3837,8 +3837,9 @@ window.VAGAS_DADOS = {
    },
    "curriculo": "curriculos/indeed-5a1e5b31b1645e8e.pdf",
    "candidatura": {
-    "status": "solicitada",
-    "data": "2026-12-07"
+    "status": "erro",
+    "data": "2026-12-07",
+    "obs": "vaga expirada no Indeed"
    }
   },
   {
@@ -3957,8 +3958,9 @@ window.VAGAS_DADOS = {
    },
    "curriculo": "curriculos/linkedin-4487170732.pdf",
    "candidatura": {
-    "status": "solicitada",
-    "data": "2026-12-07"
+    "status": "erro",
+    "data": "2026-12-07",
+    "obs": "vaga encerrada (Softtek não aceita mais inscrições)"
    }
   },
   {
