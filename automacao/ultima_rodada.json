@@ -1,31 +1,6 @@
 {
- "quando": "2026-12-08T19:19:48-03:00",
- "novas": [
-  {
-   "id": "gupy-12989673",
-   "titulo": "Analista de Dados Pleno",
-   "empresa": "Compass UOL",
-   "plataforma": "Gupy"
-  },
-  {
-   "id": "gupy-13003325",
-   "titulo": "Engenheiro de Dados",
-   "empresa": "+A Educação",
-   "plataforma": "Gupy"
-  },
-  {
-   "id": "gupy-12999644",
-   "titulo": "ANALISTA BI PL",
-   "empresa": "ADMINISTRADOR DE REDES",
-   "plataforma": "Gupy"
-  },
-  {
-   "id": "solides-964084",
-   "titulo": "Engenheiro(a) de Analytics Pleno",
-   "empresa": "PORTAL TELEMEDICINA LTDA",
-   "plataforma": "Sólides"
-  }
- ],
+ "quando": "2026-12-08T20:15:27-03:00",
+ "novas": [],
  "buscas": [
   "busca_publicas.json",
   "busca_email_ok.json"
