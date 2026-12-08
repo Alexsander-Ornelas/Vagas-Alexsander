@@ -1,6 +1,6 @@
 // Arquivo reescrito pela automação. Não editar à mão.
 window.STATUS_DADOS = {
- "atualizado_em": "2026-12-08T13:44:39-03:00",
+ "atualizado_em": "2026-12-08T13:49:52-03:00",
  "candidaturas": [
   {
    "titulo": "Engenheiro de Dados SR (Integração SAP)",
@@ -3931,6 +3931,22 @@ window.STATUS_DADOS = {
    "link": "https://www.linkedin.com/jobs/view/4488992289/",
    "automatica": true,
    "aplicada_em": "2026-12-08T13:44:39-03:00"
+  },
+  {
+   "titulo": "Data Engineer (AWS)",
+   "empresa": "Velozient",
+   "local": "Brasil · Remoto",
+   "plataforma": "LinkedIn",
+   "candidatura": "08/12/2026",
+   "data_aprox": "2026-12-08",
+   "status": "Aguardando retorno",
+   "etapa": "Candidatura enviada pela automação (pedido pelo site)",
+   "etapa_atual": null,
+   "etapas_total": null,
+   "observacao": "",
+   "link": "https://www.linkedin.com/jobs/view/4489484445/",
+   "automatica": true,
+   "aplicada_em": "2026-12-08T13:49:52-03:00"
   }
  ],
  "plataformas": [

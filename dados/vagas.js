@@ -2427,8 +2427,9 @@ window.VAGAS_DADOS = {
    },
    "curriculo": "curriculos/linkedin-4489484445.pdf",
    "candidatura": {
-    "status": "solicitada",
-    "data": "2026-12-08"
+    "status": "enviada",
+    "data": "2026-12-08",
+    "aplicada_em": "2026-12-08T13:49:52-03:00"
    }
   },
   {
