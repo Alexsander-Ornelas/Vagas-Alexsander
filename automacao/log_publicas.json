@@ -1,63 +1,43 @@
 {
- "desde": "2026-11-30",
+ "desde": "2026-11-29",
  "plataformas": {
   "Gupy": {
    "ok": true,
    "requisicoes": 32,
-   "aprovadas": 7
+   "aprovadas": 10
   },
   "Sólides": {
    "ok": true,
-   "requisicoes": 44,
-   "aprovadas": 0
+   "requisicoes": 46,
+   "aprovadas": 2
   },
   "Trampos": {
    "ok": true,
    "requisicoes": 13,
    "aprovadas": 0
-  },
-  "LinkedIn": {
-   "ok": false,
-   "requisicoes": 14,
-   "encontradas": 28,
-   "candidatas": 7,
-   "aprovadas": 4,
-   "buscas_interrompidas": 4,
-   "interrompidas": [
-    "analista de dados | Brasil | pág 2",
-    "analista de dados | Brasília | pág 2",
-    "engenheiro de dados | Brasil | pág 1",
-    "engenheiro de dados | Brasília | pág 2"
-   ],
-   "erros": [
-    429,
-    429,
-    429,
-    429
-   ]
   }
  },
  "brutas": {
   "Gupy": {
-   "n": 307,
-   "mais_recente": "2026-12-07"
+   "n": 304,
+   "mais_recente": "2026-12-08"
   }
  },
  "total_aprovadas": 5,
- "ultima_ok": "2026-11-30",
+ "ultima_ok": "2026-12-08",
  "descartes": {
   "cargo/nível": {
-   "n": 349,
+   "n": 378,
    "ex": [
+    "Analista Sênior de Dados & Performance ",
+    "Power BI Analista de Dados | Senior (Remoto)",
     "Analista III de Dados e Transformação Digital - FP&A",
     "Analista de Dados Sr (BI)",
-    "Analista de Banco de Dados Pleno (DBA Cloud & Infraestrutura",
-    "Analista de Dados Sênior - AMD GSC (Automotive Global Suppor",
-    "ANALISTA DE DADOS TRIBUTARIO SENIOR | HIBRIDO - BELO HORIZON"
+    "Analista de Banco de Dados Pleno (DBA Cloud & Infraestrutura"
    ]
   },
   "local": {
-   "n": 31,
+   "n": 33,
    "ex": [
     "Analista de Dados de TI Pleno",
     "Analista de Dados",
@@ -70,14 +50,6 @@
    "n": 1,
    "ex": [
     "Engenheiro(a) de Integração de Dados Pl. - Brasil"
-   ]
-  },
-  "modalidade não confirmada (fora de BSB)": {
-   "n": 3,
-   "ex": [
-    "🚀 Data Analyst",
-    "Analista de Dados",
-    "Analista de Dados Pleno"
    ]
   }
  }

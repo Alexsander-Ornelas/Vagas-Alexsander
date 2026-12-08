@@ -1,6 +1,6 @@
 // Arquivo reescrito pela automação a cada rodada. Não editar à mão.
 window.VAGAS_DADOS = {
- "atualizado_em": "2026-12-08T17:29:58-03:00",
+ "atualizado_em": "2026-12-08T19:19:47-03:00",
  "vagas": [
   {
    "id": "linkedin-4497459820",
@@ -111,6 +111,84 @@ window.VAGAS_DADOS = {
    "curriculo": "curriculos/linkedin-4498658957.pdf"
   },
   {
+   "id": "gupy-12989673",
+   "dia": "2026-12-08",
+   "titulo": "Analista de Dados Pleno",
+   "empresa": "Compass UOL",
+   "contrato": "CLT",
+   "local": "Brasil",
+   "modalidade": "Remoto",
+   "plataformas": [
+    "Gupy"
+   ],
+   "link": "https://compass.gupy.io/job/eyJqb2JJZCI6MTI5ODk2NzMsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=",
+   "links": {
+    "Gupy": "https://compass.gupy.io/job/eyJqb2JJZCI6MTI5ODk2NzMsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0="
+   },
+   "descricao": "A AI/R Company é um ecossistema global de tecnologia que reúne empresas especializadas em transformação digital, desenvolvimento de software, dados, inteligência artificial, cloud e plataformas de negócios. Atuamos com clientes de diferentes segmentos e portes, desenvolvendo soluções inovadoras que geram impacto real nos negócios.\nResponsabilidades e atribuiçõesConstruir dashboards e relatórios analíticos;Realizar análises exploratórias e diagnósticas;Apoiar áreas de negócio com insights;Automatizar rotinas de análise de dados;Garantir consistência e qualidade das informações.Diferenciais:Python básico para análise;Experiência com modelagem de dados.Requisitos e qualificaçõesSQL intermediário;Experiência com ferramentas de BI;Experiência com análise de dados.Informações adicionaisBenefícios:Vale-alimentação e/ou vale-refeição;Plano de saúde e plano odontológico;Plano de saúde para o seu pet;Auxílio home office (para vagas remotas);Kit de boas-vindas no onboarding;Seguro de vida;Zenklub, com acompanhamento psicológico e nutricional;TotalPass;Programa de Certificações e Capacitação Contínua com parceiros (Adobe, Anthropic, AWS, Google, Microsoft, Salesforce);Parcerias e descontos para o seu desenvolvimento;Acesso ao conteúdo UOL;Kit Maternidade;Licença maternidade e paternidade estendidas;Programa de indicações.",
+   "tipo": "analista",
+   "internacional": false,
+   "salario": {
+    "valor": "R$ 6.000 – R$ 9.000/mês",
+    "origem": "pesquisado",
+    "fonte_nome": "Estimativa de mercado por cargo e nível (JobRise 2026 / Jooble); a empresa não divulga faixa",
+    "fonte_url": "https://jobrise.io/pt/blog/tabela-de-salarios-tech-brasil-2026/"
+   },
+   "curriculo": "curriculos/gupy-12989673.pdf"
+  },
+  {
+   "id": "gupy-12999644",
+   "dia": "2026-12-08",
+   "titulo": "ANALISTA BI PL",
+   "empresa": "ADMINISTRADOR DE REDES",
+   "contrato": "CLT",
+   "local": "Brasil",
+   "modalidade": "Remoto",
+   "plataformas": [
+    "Gupy"
+   ],
+   "link": "https://vagasstefanini.gupy.io/job/eyJqb2JJZCI6MTI5OTk2NDQsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=",
+   "links": {
+    "Gupy": "https://vagasstefanini.gupy.io/job/eyJqb2JJZCI6MTI5OTk2NDQsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0="
+   },
+   "descricao": "No Grupo Stefanini, acreditamos no poder da colaboração. Co-criamos soluções inovadoras em parceria com nossos clientes, combinando tecnologia de ponta, inteligência artificial e a criatividade humana. Estamos na vanguarda da resolução de problemas de negócios, proporcionando impacto real em escala global.Ao se juntar à Stefanini, você se torna parte de uma jornada global de transformação. Estamos empenhados em criar impacto positivo não apenas nos negócios, mas também na vida de nossos colaboradores. Se você procura uma oportunidade de crescimento profissional em uma empresa que valoriza inovação, respeito, autonomia e parceria, você encontra aqui!Junte-se a nós e seja parte da mudança!(Homeoffice)Requisitos e qualificaçõesContato com a área de sistema da informação e tratamento de dados há no mínimo 3 anos;Domínio da língua vernacula e habilidade de redação técnica;Conhecimento do pacote office 365;Experiencia em analises de banco de dados e linguagem SQL;Domínio de Power BI; Spotfire; VBA;Graduação concluída.Conhecimentos Desejáveis:- SAP BW;- SAP FI, MM, SD;- Salesforce;- Web design.Informações adicionais🍛 Vale-alimentação ou vale-refeição;👨🏼‍🎓 Desconto em cursos, universidades e instituições de idiomas;📚 Academia Stefanini — plataforma com cursos on-line, gratuitos, atualizados e com certificado;🗣 Mentoring;💉 Clube de vantagens para consultas e exames;🏥 Assistência médica;🦷 Assistência odontológica;💰 Clube de vantagens e descontos nos melhores estabelecimentos;🛫 Clube de viagens;🐶 Convênio para pets.",
+   "tipo": "analista",
+   "internacional": false,
+   "salario": {
+    "valor": "R$ 6.000 – R$ 9.000/mês",
+    "origem": "pesquisado",
+    "fonte_nome": "Estimativa de mercado por cargo e nível (JobRise 2026 / Jooble); a empresa não divulga faixa",
+    "fonte_url": "https://jobrise.io/pt/blog/tabela-de-salarios-tech-brasil-2026/"
+   },
+   "curriculo": "curriculos/gupy-12999644.pdf"
+  },
+  {
+   "id": "gupy-13003325",
+   "dia": "2026-12-08",
+   "titulo": "Engenheiro de Dados",
+   "empresa": "+A Educação",
+   "contrato": "CLT",
+   "local": "Brasil",
+   "modalidade": "Remoto",
+   "plataformas": [
+    "Gupy"
+   ],
+   "link": "https://maisaedu.gupy.io/job/eyJqb2JJZCI6MTMwMDMzMjUsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=",
+   "links": {
+    "Gupy": "https://maisaedu.gupy.io/job/eyJqb2JJZCI6MTMwMDMzMjUsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0="
+   },
+   "descricao": "A +A Educação é o único ecossistema de educação do país que integra soluções em conteúdo, tecnologia e serviços, com propósito de expandir os horizontes do conhecimento!Hoje contamos com mais de 4 mil livros publicados, 1 mil instituições de ensino impactadas, mais de 800 colaboradores e 3,5 milhões de estudantes.Essa posição é para atuar na área de Engenharia de Dados, com foco na construção, evolução e sustentação da arquitetura de dados da empresa. A atuação envolve o desenvolvimento de soluções robustas e escaláveis, incluindo data warehouse, data lake e lakehouse, garantindo a ingestão, transformação e disponibilização dos dados para apoiar a tomada de decisão estratégica. A pessoa será responsável por estruturar e otimizar pipelines de dados, realizar modelagem de bancos de dados seguindo boas práticas e padrões consolidados. Demais, né? 😍\nResponsabilidades e atribuiçõesEngenharia e Arquitetura de Dados:Estruturar e evoluir a arquitetura de data warehouse, data lake e lakehouse da empresa;Criar e otimizar fluxos de ETL/ELT para ingestão e transformação de dados;Desenvolver e manter pipelines de dados robustos e escaláveis;Realizar a modelagem de bancos de dados seguindo padrões de projetos e modelagem dimensional (Kimball).Infraestrutura e Sustentação:Configurar e manter a infraestrutura de dados em ambiente AWS;Sustentar e aprimorar a infraestrutura já existente;Orquestrar fluxos de dados utilizando DBT e Prefect;Trabalhar com plataformas de data warehouse como Postgres, Redshift, Snowflake;Garantir a disponibilidade, performance e confiabilidade dos sistemas de dados.Governança e Boas Práticas:Estabelecer e garantir a governança de dados na empresa;Implementar boas práticas de engenharia de dados e qualidade de dados;Dar sustentação aos times de governança e backoffice.Colaboração e Suporte ao Negócio:Trabalhar em conjunto com áreas de marketing, vendas, tecnologia e outras áreas de negócio;Desenvolver automações, dashboards e métricas que atendam às necessidades das áreas;Traduzir regras de negócio em soluções técnicas de dados.\nRequisitos e qualificaçõesFormação superior completa ou em andamento em Ciência da Computação, Engenharia da Computação, Matemática ou Engenharias.Conhecimentos Técnicos Obrigatórios:Experiência sólida em SQL e programação (preferencialmente Python);Experiência com PostgreSQL;Conhecimento em infraestrutura AWS;Domínio de ferramentas de orquestração de dados: Prefect e dbt.Conhecimentos Técnicos que são diferenciais:Conheci",
+   "tipo": "engenheiro",
+   "internacional": false,
+   "salario": {
+    "valor": "R$ 9.000 – R$ 13.000/mês",
+    "origem": "pesquisado",
+    "fonte_nome": "Estimativa de mercado por cargo e nível (JobRise 2026 / Jooble); a empresa não divulga faixa",
+    "fonte_url": "https://jobrise.io/pt/blog/tabela-de-salarios-tech-brasil-2026/"
+   },
+   "curriculo": "curriculos/gupy-13003325.pdf"
+  },
+  {
    "id": "infojobs-12286406",
    "dia": "2026-12-07",
    "titulo": "Analista De Dados Acadêmico Pleno",
@@ -164,7 +242,8 @@ window.VAGAS_DADOS = {
     "fonte_nome": "Estimativa de mercado por cargo e nível (JobRise 2026 / Jooble); a empresa não divulga faixa",
     "fonte_url": "https://jobrise.io/pt/blog/tabela-de-salarios-tech-brasil-2026/"
    },
-   "curriculo": "curriculos/glassdoor-zallpy-engenheira-bi-jr.pdf"
+   "curriculo": "curriculos/glassdoor-zallpy-engenheira-bi-jr.pdf",
+   "li_ap": "externa"
   },
   {
    "id": "infojobs-12284686",
@@ -193,6 +272,32 @@ window.VAGAS_DADOS = {
     "fonte_url": "https://jobrise.io/pt/blog/tabela-de-salarios-tech-brasil-2026/"
    },
    "curriculo": "curriculos/infojobs-12284686.pdf"
+  },
+  {
+   "id": "solides-964084",
+   "dia": "2026-12-07",
+   "titulo": "Engenheiro(a) de Analytics Pleno",
+   "empresa": "PORTAL TELEMEDICINA LTDA",
+   "contrato": "PJ",
+   "local": "Brasil",
+   "modalidade": "Remoto",
+   "plataformas": [
+    "Sólides"
+   ],
+   "link": "https://portaltelemedicina.vagas.solides.com.br/vaga/215914",
+   "links": {
+    "Sólides": "https://portaltelemedicina.vagas.solides.com.br/vaga/215914"
+   },
+   "descricao": "Engenheiro(a) de Analytics Pleno \n O que você vai faze r \n- Modelar dados no DBT (arquitetura Medalhão) sobre o BigQuery, a partir de especificações de negócio.\n- Escrever regras de negócio em SQL, com testes e documentação.\n- Manter o catálogo de métricas e garantir que cada indicador tenha uma única definição.\n- Construir e manter painéis no Superset e reports automáticos com os números do catálogo.\n- Garantir a qualidade e a integridade dos dados que alimentam painéis, reports e integrações.\n- Conversar com as áreas de negócio para entender pedidos e validar resultados.\n- Desenvolver, manter e evoluir modelos de dados, transformando dados brutos em estruturas organizadas e prontas para consumo analítico. \n- Realizar processos de limpeza, transformação, tratamento e padronização de dados. \n- Desenvolver consultas e transformações utilizando SQL e, quando necessário, Python. \n- Trabalhar na organização e estruturação de bases de dados para atender às necessidades analíticas e de negócio. \n- Colaborar com analistas, engenheiros de dados e demais áreas na construção de soluções de Analytics. \n- Apoiar a disponibilização de dados estruturados para diferentes necessidades analíticas e ferramentas de visualização. \n Requisitos \n- Formação superior na área da tecnologia (Engenharia de Software, Ciência da Computação, Engenharia de Computação etc.).\n- Experiência sólida com SQL.\n- Experiência com data warehouse em nuvem (BigQuery, Athena, Snowflake etc.).\n- Experiência com ferramenta de BI (Superset, QuickSight, Looker, Power BI ou similar).\n- Experiência com modelagem de dados em arquitetura Medalhão utilizando DBT.\n- Uso de Git no dia a dia.\n- Capacidade de transformar necessidades dos times de negócio em soluções de dados.\n- Ótima comunicação e capacidade de trabalhar em equipe.\n- Experiência profissional em Engenharia de Analytics, Analytics Engineering ou áreas correlatas. \n- Conhecimento em Python para manipulação e tratamento de dados. \n- Conhecimento em boas práticas de modelagem de dados, garantindo a qualidade, consistência e confiabilidade das informações. \n- Organização e capacidade de gerenciar demandas e prioridades. \n- Perfil colaborativo, com facilidade para compartilhar conhecimentos e construir soluções em conjunto. \n- Proatividade e autonomia na identificação e resolução de problemas. \n- Pensamento analítico e atenção aos detalhes. \n Diferenciais \n- Uso de IA no desenvolvimento (Claude Code, Cursor ou similares).\n- Perfil proativo para automaç",
+   "tipo": "engenheiro",
+   "internacional": false,
+   "salario": {
+    "valor": "R$ 9.000 – R$ 13.000/mês",
+    "origem": "pesquisado",
+    "fonte_nome": "Estimativa de mercado por cargo e nível (JobRise 2026 / Jooble); a empresa não divulga faixa",
+    "fonte_url": "https://jobrise.io/pt/blog/tabela-de-salarios-tech-brasil-2026/"
+   },
+   "curriculo": "curriculos/solides-964084.pdf"
   },
   {
    "id": "gupy-12973335",
