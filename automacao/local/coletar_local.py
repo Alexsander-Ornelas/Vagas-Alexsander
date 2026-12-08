@@ -288,13 +288,13 @@ def linkedin_local(page, ja):
     return cp.linkedin(ja)
 
 
-FEED_JS = """() => [...document.querySelectorAll('div.feed-shared-update-v2, div[data-urn*="activity"], li.reusable-search__result-container, div[role="article"]')].map(e => {
-  const tx = (e.innerText || '').replace(/[ \\t]+/g, ' ').replace(/\\n\\s*\\n+/g, '\\n').trim();
+FEED_JS = """() => [...document.querySelectorAll('[role="listitem"]')].filter(e => /^\\s*Publica..o no feed/i.test(e.innerText || '')).map(e => {
+  const tx = (e.innerText || '').replace(/^\\s*Publica..o no feed\\s*/i, '').replace(/[ \\t]+/g, ' ').replace(/\\n\\s*\\n+/g, '\\n').trim();
   const a = [...e.querySelectorAll('a[href]')].map(x => x.href);
-  const urn = e.getAttribute('data-urn') || (e.querySelector('[data-urn]') || {}).getAttribute?.('data-urn') || '';
-  const link = a.find(h => /\\/feed\\/update\\/|\\/posts\\//.test(h)) || '';
+  const html = e.outerHTML.match(/urn:li:(?:activity|ugcPost|share):\\d+/);
+  const link = a.find(h => /\\/feed\\/update\\/|\\/posts\\//.test(h)) || (html ? 'https://www.linkedin.com/feed/update/' + html[0] + '/' : '');
   const ext = a.filter(h => !/linkedin\\.com/.test(h));
-  return {tx: tx.slice(0, 3000), urn, link: link.split('?')[0], ext: ext.slice(0, 3)};
+  return {tx: tx.slice(0, 3000), urn: html ? html[0] : '', link: link.split('?')[0], ext: ext.slice(0, 3)};
 }).filter(x => x.tx.length > 80)"""
 BUSCAS_FEED = ["contratando analista de dados", "vaga engenheiro de dados", "vaga analista de BI", "estamos contratando power bi",
                "vaga analista de dados remoto", "hiring data engineer brasil", "vaga dados Brasília"]
