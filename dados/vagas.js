@@ -1,6 +1,6 @@
 // Arquivo reescrito pela automação a cada rodada. Não editar à mão.
 window.VAGAS_DADOS = {
- "atualizado_em": "2026-12-08T01:17:56-03:00",
+ "atualizado_em": "2026-12-08T03:01:23-03:00",
  "vagas": [
   {
    "id": "linkedin-4498658957",
@@ -92,11 +92,13 @@ window.VAGAS_DADOS = {
    "local": "Brasília, DF",
    "modalidade": "Presencial",
    "plataformas": [
-    "InfoJobs"
+    "InfoJobs",
+    "Indeed"
    ],
    "link": "https://www.infojobs.com.br/vaga-de-analista-dados-em-distrito-federal__12284686.aspx",
    "links": {
-    "InfoJobs": "https://www.infojobs.com.br/vaga-de-analista-dados-em-distrito-federal__12284686.aspx"
+    "InfoJobs": "https://www.infojobs.com.br/vaga-de-analista-dados-em-distrito-federal__12284686.aspx",
+    "Indeed": "https://br.indeed.com/viewjob?jk=422233fa04e1195e"
    },
    "descricao": "O quê?\n Onde?\n ACHAR VAGAS\n Analista De Dados\nSUPERINTENDENCIA NACIONAL DA\n CNEC\n Brasília - DF, km de você.\nSalário a combinar \nPresencial \n Ontem\n CANDIDATAR-ME\n VAGA\n EMPRESA\n COMPARATIVO\n Veja se esta vaga combina com você\n Saiba quantos já se inscreveram\n VAGA ABERTA: Analista de Dados \n Início Imediato!\nBuscamos um(a) Analista de Dados com perfil analítico e forte orientação para negócios para integrar nossa equipe. O(A) profissional será responsável por transformar dados brutos em informações estratégicas, garantindo a integridade, confiabilidade e governança dos indicadores que apoiam a tomada de decisão das nossas áreas de negócio.\n Principais Atividades:\n Modelagem e Extração de Dados: Desenvolver, otimizar e manter consultas complexas, views, stored procedures e jobs em bancos de dados relacionais para extração eficiente de informações.\n Processos de ETL e BI: Estruturar fluxos de extração, transformação e carga (ETL), preparando bases consistentes para consumo em ferramentas de visualização de dados (Power BI, Qlik ou Tableau).\n Desenvolvimento de Dashboards: Criar e manter painéis gerenciais e operacionais intuitivos, traduzindo regras de negócio em KPIs claros para a liderança e áreas solicitantes.\n Homologação e Qualidade de Dados: Atuar em parceria direta com as áreas fim para validar métricas, indicadores e resultados extraídos, assegurando a acurácia e a confiabilidade dos dados antes da entrega final.\n Mapeamento de Regras de Negócio: Interpretar a estrutura de tabelas e fluxos do ERP (Totvs RM) para garantir que as extrações reflitam fielmente a operação da empresa.\n Documentação: Documentar dicionários de dados, regras de cálculo de indicadores e fluxos de ETL desenvolvidos.\n Requisitos:\n Ensino superior completo ou em andamento (a partir do 5º semestre) em Ciência da Computação, Sistemas de Informação, Análise e Desenvolvimento de Sistemas, Engenharia, Estatística ou áreas correlatas.\n Experiência sólida na construção de processos de ETL e modelagem de dados voltada para Business Intelligence.\n Domínio prático de ferramentas de visualização de dados (Power BI, Tableau ou Qlik).\n Conhecimento avançado em linguagem SQL (criação e otimização de queries, views, stored procedures e jobs). Capacidade analítica para realizar testes de consistência e homologação de dados junto a usuários de negócio.\n Detalhes da Oportunidade:\n Regime: CLT\n Carga Horária: 200h mensais (Segunda a Sexta-feira)\n Local: Presencial na Mantenedora CNEC (608 Norte, L",
    "tipo": "analista",
@@ -119,12 +121,14 @@ window.VAGAS_DADOS = {
    "modalidade": "Presencial",
    "plataformas": [
     "Gupy",
-    "LinkedIn"
+    "LinkedIn",
+    "Indeed"
    ],
    "link": "https://globalhitss.gupy.io/job/eyJqb2JJZCI6MTI5NzMzMzUsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=",
    "links": {
     "Gupy": "https://globalhitss.gupy.io/job/eyJqb2JJZCI6MTI5NzMzMzUsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=",
-    "LinkedIn": "https://www.linkedin.com/jobs/view/4496817537/"
+    "LinkedIn": "https://www.linkedin.com/jobs/view/4496817537/",
+    "Indeed": "https://br.indeed.com/viewjob?jk=c46af356916144d1"
    },
    "descricao": "Na Hitss, a inovação é o nosso combustível, a curiosidade é o nosso motor e o respeito pelo cliente é o nosso guia. Se você é movido pela paixão em criar soluções tecnológicas disruptivas, se busca constantemente desafios que ampliem os limites do possível e se acredita que colocar o cliente em primeiro lugar é a chave para o sucesso, então você está no lugar certo.Queremos pessoas que se destaquem, que pensem fora da caixa e estejam dispostas a desbravar novos horizontes. Aqui, cada ideia é valorizada, cada pergunta é incentivada e cada desafio é encarado como uma oportunidade de aprendizado e crescimento.Junte-se a nós e faça parte de uma cultura vibrante, onde a inovação é alimentada pela curiosidade incessante e onde o respeito pelo cliente permeia todas as nossas ações. Aqui, você terá a liberdade de explorar suas habilidades, colaborar com mentes brilhantes e transformar o futuro da tecnologia.Se você está pronto para fazer parte de uma empresa que acredita que o talento é a chave para o sucesso, envie seu currículo e junte-se à nossa equipe.Estamos ansiosos para conhecer você e impulsionar juntos a próxima geração de soluções tecnológicas.Venha ser um Hit!Responsabilidades e atribuiçõesDesenvolver e manter pipelines de ingestão, integração e transformação de dados provenientes de múltiplos provedores de nuvem;Integrar dados de consumo e faturamento em nuvem a um Data Lake corporativo;Realizar a normalização e padronização dos dados conforme o padrão FOCUS;Implementar processos de tratamento, validação e organização dos dados;Desenvolver e manter estruturas de dados voltadas ao consumo analítico;Automatizar processos de integração e processamento de dados por meio de linguagens de programação e scripts;Implementar práticas de monitoramento, observabilidade e controle de qualidade dos dados;Garantir a segurança, integridade e controle de acesso às informações;Disponibilizar bases de dados confiáveis para análises, indicadores e soluções de Inteligência Artificial.Requisitos e qualificaçõesRequisitos necessáriosFormação superior em Tecnologia da Informação ou áreas correlatas, acrescida de pós graduação em TI;Experiência em Engenharia de Dados e arquitetura de Data Lake;Experiência na integração de dados provenientes de múltiplos provedores de nuvem;Conhecimento em normalização e padronização de dados de consumo e faturamento em nuvem, preferencialmente seguindo o padrão FOCUS;Domínio de SQL avançado e modelagem de dados para consumo analítico;Experiên",
    "tipo": "engenheiro",
@@ -148,12 +152,14 @@ window.VAGAS_DADOS = {
    "modalidade": "Presencial",
    "plataformas": [
     "Gupy",
-    "LinkedIn"
+    "LinkedIn",
+    "Indeed"
    ],
    "link": "https://globalhitss.gupy.io/job/eyJqb2JJZCI6MTI5NzMzMzQsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=",
    "links": {
     "Gupy": "https://globalhitss.gupy.io/job/eyJqb2JJZCI6MTI5NzMzMzQsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=",
-    "LinkedIn": "https://www.linkedin.com/jobs/view/4496812989/"
+    "LinkedIn": "https://www.linkedin.com/jobs/view/4496812989/",
+    "Indeed": "https://br.indeed.com/viewjob?jk=1202e500791c762b"
    },
    "descricao": "Na Hitss, a inovação é o nosso combustível, a curiosidade é o nosso motor e o respeito pelo cliente é o nosso guia. Se você é movido pela paixão em criar soluções tecnológicas disruptivas, se busca constantemente desafios que ampliem os limites do possível e se acredita que colocar o cliente em primeiro lugar é a chave para o sucesso, então você está no lugar certo.Queremos pessoas que se destaquem, que pensem fora da caixa e estejam dispostas a desbravar novos horizontes. Aqui, cada ideia é valorizada, cada pergunta é incentivada e cada desafio é encarado como uma oportunidade de aprendizado e crescimento.Junte-se a nós e faça parte de uma cultura vibrante, onde a inovação é alimentada pela curiosidade incessante e onde o respeito pelo cliente permeia todas as nossas ações. Aqui, você terá a liberdade de explorar suas habilidades, colaborar com mentes brilhantes e transformar o futuro da tecnologia.Se você está pronto para fazer parte de uma empresa que acredita que o talento é a chave para o sucesso, envie seu currículo e junte-se à nossa equipe.Estamos ansiosos para conhecer você e impulsionar juntos a próxima geração de soluções tecnológicas.Venha ser um Hit!Responsabilidades e atribuiçõesDesenvolver, implementar e evoluir dashboards financeiros e operacionais de FinOps;Realizar a modelagem analítica dos dados disponibilizados pela equipe de Engenharia de Dados, utilizando Power BI;Desenvolver medidas, cálculos e indicadores por meio de DAX, contemplando métricas de custos, desperdícios, otimização e eficiência;Construir e publicar relatórios de transparência financeira (Showback), proporcionando visibilidade sobre o consumo e os custos dos serviços em nuvem;Realizar manutenção, otimização e monitoramento da performance dos modelos e relatórios;Desenvolver e aprimorar visualizações executivas e operacionais, considerando as necessidades das áreas técnicas e financeiras;Garantir a consistência, a qualidade e a confiabilidade das informações apresentadas nos dashboards.Requisitos e qualificaçõesRequisitos necessáriosEnsino superior completo em Tecnologia da Informação ou áreas correlatas acrescido de pós graduação em TI;Pós-graduação completa na área de Tecnologia da Informação;Experiência com Power BI, incluindo modelagem de dados, publicação de relatórios e gestão de capacidade;Domínio avançado de DAX e Power Query;Conhecimento em modelagem de dados dimensional;Conhecimento intermediário em SQL;Experiência na construção de dashboards executivos e opera",
    "tipo": "analista",

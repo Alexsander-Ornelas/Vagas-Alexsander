@@ -1,19 +1,6 @@
 {
- "quando": "2026-12-08T01:17:56-03:00",
- "novas": [
-  {
-   "id": "indeed-c154690214c9aaed",
-   "titulo": "Pessoa Engenheira de BI PL",
-   "empresa": "Zallpy Digital",
-   "plataforma": "Indeed"
-  },
-  {
-   "id": "indeed-eb9f742ce8605a02",
-   "titulo": "Analista de Dados PL",
-   "empresa": "Zallpy Digital",
-   "plataforma": "Indeed"
-  }
- ],
+ "quando": "2026-12-08T03:01:23-03:00",
+ "novas": [],
  "buscas": [
   "busca_publicas.json",
   "busca_email_ok.json"
