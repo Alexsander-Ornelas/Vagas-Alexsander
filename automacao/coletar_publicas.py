@@ -237,7 +237,9 @@ def linkedin(ja_no_site):
         elif not wp and not re.fullmatch(r"\s*(Brasil|Brazil)\s*", j["l"] or ""):
             # a página pública não mostra a modalidade e a vaga é de uma cidade fora do DF:
             # o filtro "remoto" do LinkedIn às vezes falha, então não dá para afirmar que é remota
-            mod = "A confirmar"
+            # regra: fora de Brasília só entra vaga remota confirmada -> fica fora do site
+            MOTIVOS.setdefault("modalidade não confirmada (fora de BSB)", []).append(j["t"][:60])
+            continue
         else:
             mod = {"Remote": "Remoto", "Hybrid": "Híbrido", "On-site": "Presencial"}.get(wp, wp or "Remoto")
         ok, _ = aceita(j["t"], desc, remoto, bsb)

@@ -10,6 +10,8 @@ Preparar: add_repo Alexsander-Ornelas/Vagas-Alexsander (push), clonar, `pip inst
    cargo de dados/BI (Analista de Dados, Engenheiro de Dados, BI e parecidos); só Júnior, Pleno ou sem nível no título;
    sem nível no título + mais de 5 anos exigidos = fora; Brasil só remoto, Brasília/DF qualquer modelo; remota que exige morar
    em outra cidade = fora; PcD exclusiva/afirmativa = fora; a mesma vaga repetida com outro título = fica uma só.
+   Fora de Brasília só fica vaga **remota confirmada**: se a descrição falar em híbrido/presencial, citar escritório em outra
+   cidade ou não deixar claro que é remota, descartar (o filtro de remoto do LinkedIn às vezes falha).
    Errada → `revisao.py descartar <id> --motivo "..."` (não volta mais). Dado errado (título, empresa, local, modalidade, contrato;
    comum nas vagas do WhatsApp e do Indeed) → `revisao.py corrigir <id> ...`.
 2. **Pretensão salarial** — para as vagas novas cujo salário é estimativa (fonte começa com "Estimativa" ou "Referência") e que não

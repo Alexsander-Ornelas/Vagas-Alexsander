@@ -164,32 +164,6 @@ window.VAGAS_DADOS = {
    "curriculo": "curriculos/linkedin-4498628346.pdf"
   },
   {
-   "id": "linkedin-4388869393",
-   "dia": "2026-12-07",
-   "titulo": "Data Engineer (AWS, Redshift & Spark)",
-   "empresa": "EY",
-   "contrato": "Não informado",
-   "local": "Brasil",
-   "modalidade": "Remoto",
-   "plataformas": [
-    "LinkedIn"
-   ],
-   "link": "https://www.linkedin.com/jobs/view/4388869393/",
-   "links": {
-    "LinkedIn": "https://www.linkedin.com/jobs/view/4388869393/"
-   },
-   "descricao": "Sabemos que carreiras podem ser tão diferentes quanto as próprias pessoas. Por isso, na EY, você terá a liberdade, as ferramentas e as condições para se desenvolver e construir uma carreira tão única quanto você.\nEm Tech Financial Services (Tech FSO), estamos construindo um mundo de negócios melhor apoiando as necessidades e desafios tecnológicos dos nossos clientes do segmento financeiro (Mercado de Capitais, Bancos, Fintechs, Seguros e Gestão de Ativos). Entregamos soluções sob medida com base nas necessidades específicas de cada negócio, a partir de uma equipe multidisciplinar de especialistas com diferentes perfis, como especialistas em Dados, UX, até analistas de negócios e scrum masters.\n #TechEY #TechFSO #CarreiraTech #TechEYNearshore \n Qual será o seu papel nesse propósito?\n Como Data Engineer , você irá atuar em cliente de grande porte em projeto internacional, com oportunidade de crescimento em frentes diversas para o segmento financeiro. Você poderá contar com ferramentas, conhecimentos e oportunidades para avançar e estar pronto/a para construir um mundo de negócios melhor para nossas pessoas, clientes e as comunidades que nos apoiam.\n Por que você?\n Se você possui os requisitos abaixo, essa oportunidade pode ser sua:\n - Graduação em Sistemas de Informação, Ciência da Computação, Engenharia de Dados ou área relacionada;\n- Inglês Avançado/Fluente - C2 (haverá contato com cliente internacional);\n- Experiência comprovada com desenvolvimento AWS com foco em Glue, Spark e Redshift;\n- Proficiência em linguagens de programação como Python ou Scala para processamento de dados;\n- Forte entendimento dos conceitos e melhores práticas de data warehousing;\n- Experiência com SQL e sistemas de gerenciamento de banco de dados é necessária.\n Principais responsabilidades:\n - Projetar, desenvolver e implementar soluções de dados na AWS utilizando Glue, Spark e Redshift. Colaborar com engenheiros de dados e cientistas de dados para entender os requisitos de dados e traduzi-los em pipelines de dados escaláveis;\n- Criar e gerenciar processos ETL usando AWS Glue para extrair, transformar e carregar dados de várias fontes;\n- Otimizar fluxos de trabalho de processamento de dados no Apache Spark para garantir um manuseio e análise de dados eficientes;\n- Desenvolver e manter modelos e esquemas de dados no Amazon Redshift para suportar relatórios e análises;\n- Monitorar e solucionar problemas em pipelines de dados para garantir a qualidade e integridade dos dados;\n- Docum",
-   "tipo": "engenheiro",
-   "internacional": false,
-   "salario": {
-    "valor": "R$ 9.000 – R$ 13.000/mês",
-    "origem": "pesquisado",
-    "fonte_nome": "Estimativa de mercado por cargo e nível (JobRise 2026 / Jooble); a empresa não divulga faixa",
-    "fonte_url": "https://jobrise.io/pt/blog/tabela-de-salarios-tech-brasil-2026/"
-   },
-   "curriculo": "curriculos/linkedin-4388869393.pdf"
-  },
-  {
    "id": "catho-39588259",
    "dia": "2026-12-07",
    "titulo": "Analista de dados",
@@ -348,32 +322,6 @@ window.VAGAS_DADOS = {
    "curriculo": "curriculos/linkedin-4437192687.pdf"
   },
   {
-   "id": "linkedin-4483301812",
-   "dia": "2026-12-05",
-   "titulo": "Engenheiro de Dados",
-   "empresa": "Avanade",
-   "contrato": "Não informado",
-   "local": "Brasil",
-   "modalidade": "Remoto",
-   "plataformas": [
-    "LinkedIn"
-   ],
-   "link": "https://www.linkedin.com/jobs/view/4483301812/",
-   "links": {
-    "LinkedIn": "https://www.linkedin.com/jobs/view/4483301812/"
-   },
-   "descricao": "Estamos em busca de um(a) Engenheiro(a) de Dados para atuar na concepção e implementação de soluções modernas de dados, contribuindo para iniciativas de transformação digital, analytics, inteligência artificial e inovação. Esta posição terá papel estratégico na construção de arquiteturas escaláveis, definindo padrões técnicos e apoiando clientes na evolução de suas plataformas de dados em ambientes de nuvem.\nNa Avanade, você fará parte de uma equipe que desenvolve soluções inovadoras utilizando as tecnologias mais avançadas do mercado, colaborando em projetos de alto impacto para clientes de diversos setores.\nTogether we do what matters.\n Saiba Mais Sobre Alguns Dos Nossos Benefícios\n - Vale refeição ou alimentação\n- Cartão Multibenefícios (até Consultor(a) Sênior)\n- Convênio médico e odontológico\n- Certificações e treinamentos\n- Seguro de vida\n- Previdência privada\n- Avababy: acompanhamento da gestação e kit para novos pais e mães\n- Participação nos resultados da empresa\n- Wellhub\n- Auxílio creche\n- Mentoria de carreira\n- Política de Birthday Off (um dia de folga no mês do seu aniversário)\n- Sessões de bem-estar\n- Para cargos gerenciais: veículo corporativo, estacionamento e auxílio combustível\n Responsabilidades\n - Projetar e desenvolver pipelines de dados escaláveis em processamento batch e streaming.\n- Implementar arquiteturas Lakehouse utilizando Databricks e Microsoft Fabric.\n- Construir processos de ingestão, transformação e disponibilização de dados com Python, PySpark e SQL.\n- Definir e implementar padrões de DataOps, CI/CD, governança e qualidade de dados.\n- Desenvolver modelos de dados analíticos e arquiteturas medalhão (Bronze, Silver e Gold).\n- Integrar fontes corporativas, aplicações, APIs e sistemas legados.\n- Apoiar iniciativas de Analytics, Business Intelligence, Inteligência Artificial e Ciência de Dados.\n- Conduzir workshops técnicos, levantamento de requisitos e discussões de arquitetura.\n- Garantir desempenho, observabilidade, segurança e escalabilidade das soluções de dados.\n Qualifications\n Habilidades e Experiências\n Requisitos obrigatórios\n - Experiência sólida em Engenharia de Dados e implementação de pipelines ETL/ELT.\n- Conhecimento avançado em modelagem de dados, Data Lakes, Data Warehouses e Lakehouses.\n- Experiência comprovada com Databricks e Microsoft Fabric.\n- Conhecimentos em Azure Data Factory, Azure Data Lake Storage Gen2, SQL, Python, PySpark, Git e Azure DevOps.\n- Vivência com Delta Lake, processamento distribuído e o",
-   "tipo": "engenheiro",
-   "internacional": false,
-   "salario": {
-    "valor": "R$ 9.000 – R$ 13.000/mês",
-    "origem": "pesquisado",
-    "fonte_nome": "Estimativa de mercado por cargo e nível (JobRise 2026 / Jooble); a empresa não divulga faixa",
-    "fonte_url": "https://jobrise.io/pt/blog/tabela-de-salarios-tech-brasil-2026/"
-   },
-   "curriculo": "curriculos/linkedin-4483301812.pdf"
-  },
-  {
    "id": "gupy-12865010",
    "dia": "2026-12-04",
    "titulo": "Analista de Dados Pleno",
@@ -398,32 +346,6 @@ window.VAGAS_DADOS = {
     "fonte_url": "https://jobrise.io/pt/blog/tabela-de-salarios-tech-brasil-2026/"
    },
    "curriculo": "curriculos/gupy-12865010.pdf"
-  },
-  {
-   "id": "linkedin-4498812638",
-   "dia": "2026-12-04",
-   "titulo": "Analista de Dados",
-   "empresa": "FIT Economia de Energia",
-   "contrato": "Não informado",
-   "local": "Brasil",
-   "modalidade": "Remoto",
-   "plataformas": [
-    "LinkedIn"
-   ],
-   "link": "https://www.linkedin.com/jobs/view/4498812638/",
-   "links": {
-    "LinkedIn": "https://www.linkedin.com/jobs/view/4498812638/"
-   },
-   "descricao": "Descrição\nA FIT Energia, empresa do grupo Santander, é uma plataforma de geração distribuída com atuação em todo o território nacional, conectando geradores e consumidores de energia. Nosso propósito é viabilizar e ampliar o acesso à energia limpa, de forma mais acessível, sustentável e eficiente.\nDescrição da vaga\nEssa posição faz parte do nosso time de Dados e terá como principal desafio transformar informações em soluções analíticas que contribuam diretamente para a eficiência operacional, o crescimento do negócio e a tomada de decisões estratégicas.\nResponsabilidades e atribuições\n - Atuar em parceria com as áreas de negócio, compreendendo suas necessidades e traduzindo desafios em requisitos e soluções analíticas; \n- Desenvolver e otimizar consultas SQL na camada Gold do Databricks, garantindo a correta aplicação das regras de negócio e dos indicadores; \n- Desenvolver e manter modelos de dados que garantam eficiência, escalabilidade e confiabilidade das informações; \n- Construir dashboards gerenciais e executivos em Power BI, aplicando boas práticas de modelagem, DAX, visualização de dados e Data Storytelling; \n- Contribuir com a organização e governança dos ambientes e workspaces do Power BI; \n- Desenvolver soluções de self-service BI utilizando Metabase, promovendo autonomia na exploração de dados pelas áreas de negócio; \n- Realizar análises aprofundadas para identificar gargalos operacionais, oportunidades de crescimento, retenção, cross-sell e melhorias de performance; \n- Acompanhar e analisar indicadores de desempenho, contribuindo para a identificação de oportunidades e direcionamento de ações; \n- Contribuir para a manutenção do dicionário de métricas, garantindo padronização, qualidade e consistência dos indicadores da companhia; \n- Realizar a apuração e validação dos dados de comissionamento do time comercial e parceiros externos, garantindo integridade e transparência das informações; \n- Apresentar análises e resultados para diferentes públicos, traduzindo informações técnicas em impactos financeiros e operacionais; \n- Identificar oportunidades de melhoria e propor soluções que contribuam para a evolução dos processos analíticos da companhia. \n Requisitos e qualificações\n - Experiência em análise de dados, Business Intelligence ou Analytics; \n- Experiência com Databricks, ambientes de processamento e armazenamento de dados como AWS S3 ou ferramentas correlatas; \n- Conhecimento avançado em SQL, incluindo construção e otimização de consultas co",
-   "tipo": "analista",
-   "internacional": false,
-   "salario": {
-    "valor": "R$ 6.000 – R$ 9.000/mês",
-    "origem": "pesquisado",
-    "fonte_nome": "Estimativa de mercado por cargo e nível (JobRise 2026 / Jooble); a empresa não divulga faixa",
-    "fonte_url": "https://jobrise.io/pt/blog/tabela-de-salarios-tech-brasil-2026/"
-   },
-   "curriculo": "curriculos/linkedin-4498812638.pdf"
   },
   {
    "id": "linkedin-4497391515",

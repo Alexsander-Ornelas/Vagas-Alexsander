@@ -232,5 +232,23 @@
   "chave": "abler vagas|analista de business intelligence bi pleno",
   "motivo": "Vaga encerrada no LinkedIn (não aceita mais candidaturas)",
   "em": "2026-12-07"
+ },
+ {
+  "id": "linkedin-4388869393",
+  "chave": "ey|data engineer aws redshift spark",
+  "motivo": "Modalidade não confirmada no LinkedIn (fora de Brasília só entra remota)",
+  "em": "2026-12-07"
+ },
+ {
+  "id": "linkedin-4483301812",
+  "chave": "avanade|engenheiro de dados",
+  "motivo": "Modalidade não confirmada no LinkedIn (fora de Brasília só entra remota)",
+  "em": "2026-12-07"
+ },
+ {
+  "id": "linkedin-4498812638",
+  "chave": "fit economia de energia|analista de dados",
+  "motivo": "Modalidade não confirmada no LinkedIn (fora de Brasília só entra remota)",
+  "em": "2026-12-07"
  }
 ]
