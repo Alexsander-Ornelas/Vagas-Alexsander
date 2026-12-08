@@ -1,7 +1,14 @@
 {
- "quando": "2026-12-07T20:21:48-03:00",
- "novas": [],
+ "quando": "2026-12-07T22:11:52-03:00",
+ "novas": [
+  {
+   "id": "glassdoor-zallpy-engenheira-bi-jr",
+   "titulo": "Pessoa Engenheira de BI JR",
+   "empresa": "Zallpy Digital",
+   "plataforma": "Glassdoor"
+  }
+ ],
  "buscas": [
-  "busca_local.json"
+  "busca_revisao.json"
  ]
 }
