@@ -270,32 +270,6 @@ window.VAGAS_DADOS = {
    "curriculo": "curriculos/linkedin-4498456118.pdf"
   },
   {
-   "id": "solides-hjK4QTM5OU",
-   "dia": "2026-12-06",
-   "titulo": "ENGENHEIRO DE DADOS (AZURE)",
-   "empresa": "BRID SOLUÇÕES",
-   "contrato": "Não informado",
-   "local": "Brasil",
-   "modalidade": "Remoto",
-   "plataformas": [
-    "Sólides"
-   ],
-   "link": "https://bridsolucoes./vacancies/hjK4QTM5OU?origem=portal",
-   "links": {
-    "Sólides": "https://bridsolucoes./vacancies/hjK4QTM5OU?origem=portal"
-   },
-   "descricao": "E se o seu trabalho ajudasse o agro a tomar decisões melhores todos os dias?\r\nNa Brid, acreditamos que dados só fazem sentido quando geram resultado no campo.\r\nSomos a inteligência por trás de decisões estratégicas no agronegócio, conectando dados, tecnologia e pessoas para transformar informação em ação.\r\nTrabalhamos ao lado de grandes players do agro, ajudando empresas a entenderem melhor seus resultados, otimizarem suas operações e tomarem decisões com mais segurança em um mercado cada vez mais complexo e competitivo.\r\nSe você quer fazer parte dessa inteligência e trabalhar com algo que realmente faz sentido, seu lugar pode ser aqui.\r\nO desafio aqui será:\r\nEstamos procurando alguém que não apenas mova dados, mas que entenda o que eles querem dizer — e, principalmente, o que ainda não estão dizendo.\r\nVocê será responsável por estruturar, evoluir e sustentar um ecossistema moderno de dados, garantindo que a informação flua com qualidade, governança e propósito até quem decide.\r\nMais do que engenharia, buscamos inteligência aplicada ao negócio.\r\nO que você vai fazer:\r\n- Projetar e implementar arquiteturas modernas de dados (Data Lake, Lakehouse, Data Warehouse)\r\n- Desenvolver pipelines de ingestão e transformação (batch e near real-time)\r\n- Orquestrar fluxos de dados (ETL/ELT)\r\n- Garantir qualidade, confiabilidade e governança dos dados\r\n- Construir camadas analíticas para consumo (BI, IA, analytics)\r\n- Trabalhar junto às áreas de negócio, traduzindo demandas em soluções de dados\r\n- Propor melhorias contínuas (não buscamos apenas execução, buscamos evolução)\r\n- Apoiar o desenvolvimento da cultura de dados na empresa\r\nPara essa posição, você vai precisar de:\r\n- Experiência como Engenheiro de Dados\r\n- Domínio de SQL\r\n- Experiência com Python ou Scala\r\n- Conhecimento em modelagem de dados (dimensional e analítica)\r\n- Vivência com pipelines de dados em cloud\r\n- Experiência com orquestração de dados\r\n- Capacidade de traduzir problemas de negócio em soluções técnicas\r\n- Boa comunicação (sem “tecniquês vazio”)\r\nStack principal (Microsoft):\r\n- Azure Data Lake / ADLS\r\n- Azure Data Factory / Synapse Pipelines\r\n- Azure Synapse Analytics\r\n- Azure SQL / SQL Server\r\n- Integração com APIs e diferentes fontes de dados\r\nSerá ainda melhor (mas não obrigatório) se você tiver:\r\n- Experiência com Databricks\r\n- Conhecimento em arquitetura Lakehouse / Medallion (bronze, silver, gold)\r\n- Experiência com Power BI (modelagem e consumo)\r\n- Vivência com dados no agronegócio\r\n- Experi",
-   "tipo": "engenheiro",
-   "internacional": false,
-   "salario": {
-    "valor": "R$ 9.000 – R$ 13.000/mês",
-    "origem": "pesquisado",
-    "fonte_nome": "Estimativa de mercado por cargo e nível (JobRise 2026 / Jooble); a empresa não divulga faixa",
-    "fonte_url": "https://jobrise.io/pt/blog/tabela-de-salarios-tech-brasil-2026/"
-   },
-   "curriculo": "curriculos/solides-hjK4QTM5OU.pdf"
-  },
-  {
    "id": "linkedin-4437192687",
    "dia": "2026-12-05",
    "titulo": "Analista de Dados Pleno - CRM PME",
@@ -610,32 +584,6 @@ window.VAGAS_DADOS = {
    "curriculo": "curriculos/linkedin-4494881107.pdf"
   },
   {
-   "id": "linkedin-4494870478",
-   "dia": "2026-12-01",
-   "titulo": "Clinical Data Engineer (Open to Mexico, Colombia, Brazil, Costa Rica)",
-   "empresa": "Praxis",
-   "contrato": "PJ",
-   "local": "Brasil",
-   "modalidade": "Remoto",
-   "plataformas": [
-    "LinkedIn"
-   ],
-   "link": "https://www.linkedin.com/jobs/view/4494870478/",
-   "links": {
-    "LinkedIn": "https://www.linkedin.com/jobs/view/4494870478/"
-   },
-   "descricao": "This position is open to Mexico, Colombia, Brazil, Costa Rica - 100% remote.\nHands-on Clinical Data Engineer to design, build, maintain, and improve data pipelines that support clinical data operations, with AWS, Python and SQL.\nWhat We're Looking For: 5+ years of experience in Data Engineering, ETL development, or Data Pipeline Engineering; strong hands-on experience with AWS and cloud-based data solutions; advanced Python; strong SQL (querying, transformation, optimization); end-to-end ETL/ELT pipelines; data integration, data modeling and data quality processes; strong communication; advanced English is a must; availability to work as a contractor.\nNice to Have: clinical, pharmaceutical or healthcare data; CDISC, CDASH, SDTM; GxP and data integrity (ALCOA+); Snowflake, Databricks or Spark; Azure, Power BI, Tableau, GitHub or CI/CD.",
-   "tipo": "engenheiro",
-   "internacional": true,
-   "salario": {
-    "valor": "US$ 2.500 – US$ 4.500/mês (vaga internacional, faixa não divulgada)",
-    "origem": "pesquisado",
-    "fonte_nome": "Referência: vaga remota de Data Engineer da Sezzle no Brasil divulga US$ 2.800–4.500/mês",
-    "fonte_url": "https://www.linkedin.com/jobs/view/4487945636/"
-   },
-   "curriculo": "curriculos/linkedin-4494870478.pdf"
-  },
-  {
    "id": "linkedin-4495101733",
    "dia": "2026-12-01",
    "titulo": "Pessoa Engenheira de Dados Pleno",
@@ -738,32 +686,6 @@ window.VAGAS_DADOS = {
     "fonte_url": "https://www.glassdoor.com.br/Sal%C3%A1rio/BairesDev-Data-Engineer-Sal%C3%A1rios-E864485_D_KO10,23.htm"
    },
    "curriculo": "curriculos/linkedin-4489669496.pdf"
-  },
-  {
-   "id": "catho-39501677",
-   "dia": "2026-12-01",
-   "titulo": "Analista de Dados - CRM e Power BI",
-   "empresa": "ASSET Consultoria de Recursos Humanos",
-   "contrato": "PJ",
-   "local": "Brasília, DF",
-   "modalidade": "Presencial",
-   "plataformas": [
-    "Catho"
-   ],
-   "link": "https://www.catho.com.br/vagas/analista-de-dados-crm-e-power-bi/39501677/",
-   "links": {
-    "Catho": "https://www.catho.com.br/vagas/analista-de-dados-crm-e-power-bi/39501677/"
-   },
-   "descricao": "Empresa da área de Engenharia Civil, consolidada no mercado, contrata ANALISTA DE DADOS, com foco em CRM e Power BI e capacidade já desenvolvida de análise crítica e interpretação de dados.\nSalário e benefícios: R$ 5.000,00\nModalidade: PJ\nHorário de trabalho: 8h às 18h, com 1h30 de almoço\nLocal que irá trabalhar: SIA - Brasília/DF (presencial)\nAtividades a serem desenvolvidas:\nAcompanhamento, treinamento, supervisão e apoio aos funcionários e prestadores de serviço da empresa relacionados com o Setor;\nDesenvolver dashboards e acompanhar KPIs;\nConfigurar e parametrizar funcionalidades dos módulos de CRM e Vendas do sistema informatizado da empresa, garantindo que todas as suas funções estejam operantes para a utilização da equipe;\nDesenvolver e implementar estratégias para análise e interpretação de dados para fornecer insights acionáveis que auxiliem no desenvolvimento de ações institucionais e comerciais;\nAnalisar dados de leads e clientes para identificar padrões, tendências e oportunidades de melhoria, fornecendo relatórios personalizados para cada necessidade;\nColaborar com equipes de Marketing e Comercial, visando o alcance de metas e identificação de melhorias de processo;\nSer o principal incentivador do uso do CRM, por meio de rotinas, treinamento e acompanhamento;\nConduzir programas de treinamento para diretores, gerentes e corretores, visando aprimorar a experiência do cliente e aumentar a taxa de conversão nas vendas de imóveis de alto padrão, tanto novos quanto na planta.\nOutros Requisitos:\nAtuação direta com times de SDR, domínio de funil de vendas, CRM e Power BI.\nQue tenha senso de educação corporativa, entendimento de nível hierárquico e cumpra regras.\nBoa comunicação interpessoal, senso colaborativo\nDiferenciais: Experiência no ramo da construção civil será um diferencial.",
-   "tipo": "analista",
-   "internacional": false,
-   "salario": {
-    "valor": "R$ 5.000,00/mês (PJ)",
-    "origem": "divulgado",
-    "fonte_nome": "Descrição da vaga",
-    "fonte_url": ""
-   },
-   "curriculo": "curriculos/catho-39501677.pdf"
   },
   {
    "id": "infojobs-11892422",
@@ -983,65 +905,6 @@ window.VAGAS_DADOS = {
     "data": "2026-12-01",
     "obs": "Enviada no LinkedIn; Indeed não enviado (mesmo processo da CI&T e pedia salário atual)",
     "aplicada_em": "2026-12-01T12:20:39-03:00"
-   }
-  },
-  {
-   "id": "indeed-f6f525710b368ca8",
-   "dia": "2026-11-30",
-   "titulo": "Data & Analytics Engineer",
-   "empresa": "Braintrust",
-   "contrato": "Freelance (projeto)",
-   "local": "Brasil",
-   "modalidade": "Remoto",
-   "plataformas": [
-    "Indeed",
-    "LinkedIn"
-   ],
-   "link": "https://br.indeed.com/viewjob?jk=f6f525710b368ca8",
-   "links": {
-    "Indeed": "https://br.indeed.com/viewjob?jk=f6f525710b368ca8",
-    "LinkedIn": "https://www.linkedin.com/jobs/view/4496583372/"
-   },
-   "descricao": "Electiv (via Braintrust) is looking for an experienced Data Engineer to help rebuild the data warehouse and supporting data platform for a pharmaceutical company's Marketing team. You'll work alongside a Senior Data Architect to build secure, reliable pipelines, analytics-ready data models, and a secure, governed foundation for reporting and marketing activation.\n\nEngagement: 3 – 3.5 months, averaging approximately 15 hours per week (higher during the first two months).\nStart date: December 7 or December 14, 2026.\nLocation: U.S.-based preferred; open to LATAM. Must be available to collaborate with a team working Pacific Time.",
-   "tipo": "engenheiro",
-   "internacional": true,
-   "salario": {
-    "valor": "US$ 2.500 – US$ 4.500/mês (vaga internacional, faixa não divulgada)",
-    "origem": "pesquisado",
-    "fonte_nome": "Referência: vaga remota de Data Engineer da Sezzle no Brasil divulga US$ 2.800–4.500/mês",
-    "fonte_url": "https://www.linkedin.com/jobs/view/4487945636/"
-   },
-   "curriculo": "curriculos/indeed-f6f525710b368ca8.pdf"
-  },
-  {
-   "id": "linkedin-4494565402",
-   "dia": "2026-11-30",
-   "titulo": "[Banco de Talentos] Analista de Governança de Dados (Remoto) PJ",
-   "empresa": "Almeida Consultoria em TI",
-   "contrato": "PJ",
-   "local": "Brasil",
-   "modalidade": "Remoto",
-   "plataformas": [
-    "LinkedIn"
-   ],
-   "link": "https://www.linkedin.com/jobs/view/4494565402/",
-   "links": {
-    "LinkedIn": "https://www.linkedin.com/jobs/view/4494565402/"
-   },
-   "descricao": "Banco de talentos para Analista de Governança de Dados em projetos de consultoria da Almeida Consultoria em TI (empresa de governança de dados fundada em 2026). Regime PJ, tempo integral, atuação remota com equipes de clientes de manufatura, varejo e serviços financeiros.\n\nAtividades: apoiar o desenho e a implantação de programas de governança de dados (modelos operacionais, políticas, papéis como data owners e data stewards); construir glossários de negócio, catálogos de dados e processos de gestão de metadados e linhagem; definir regras de qualidade de dados, configurar monitoramentos e acompanhar métricas; apoiar classificação de dados sensíveis e conformidade com a LGPD.\n\nQualificações: experiência em governança de dados; glossário de negócios, catálogo de dados, metadados e linhagem; processos de qualidade de dados (regras, indicadores, monitoramento, tratamento de inconsistências); LGPD. Plataformas citadas: Informatica CDGC, Databricks Unity Catalog, IBM Knowledge Catalog; boas práticas DAMA-DMBOK.",
-   "tipo": "analista",
-   "internacional": false,
-   "salario": {
-    "valor": "R$ 6.000 – R$ 9.000/mês",
-    "origem": "pesquisado",
-    "fonte_nome": "Estimativa de mercado por cargo e nível (JobRise 2026 / Jooble); a empresa não divulga faixa",
-    "fonte_url": "https://jobrise.io/pt/blog/tabela-de-salarios-tech-brasil-2026/"
-   },
-   "curriculo": "curriculos/linkedin-4494565402.pdf",
-   "candidatura": {
-    "status": "erro",
-    "data": "2026-12-01",
-    "obs": "Vaga encerrada no LinkedIn (não aceita candidaturas)"
    }
   },
   {
@@ -1301,32 +1164,6 @@ window.VAGAS_DADOS = {
     "fonte_url": "https://www.glassdoor.com.br/Sal%C3%A1rio/Capgemini-Data-Engineer-Sal%C3%A1rios-E3803_D_KO10,23.htm"
    },
    "curriculo": "curriculos/linkedin-4486286379.pdf"
-  },
-  {
-   "id": "linkedin-4486923639",
-   "dia": "2026-11-27",
-   "titulo": "Data Engineer – Python, PySpark & AWS",
-   "empresa": "Avenue Code",
-   "contrato": "Não informado",
-   "local": "Brasil",
-   "modalidade": "Remoto",
-   "plataformas": [
-    "LinkedIn"
-   ],
-   "link": "https://www.linkedin.com/jobs/view/4486923639/",
-   "links": {
-    "LinkedIn": "https://www.linkedin.com/jobs/view/4486923639/"
-   },
-   "descricao": "Remote (Brazil). Vaga em inglês.\nWe are looking for a Data Engineer to design, develop and optimize scalable data solutions in an AWS cloud environment: robust ETL/ELT pipelines, data integration from multiple sources and efficient data-processing solutions.\nStack: Python, SQL, PySpark, AWS Glue, S3, Athena, Lambda and Redshift; Data Lakes and Data Warehouses.\nResponsibilities: design, test and maintain ETL/ELT pipelines; build data-processing solutions with Python, SQL and PySpark; cloud-native solutions on AWS; data models and transformation workflows for analytics, reporting and BI; data-quality checks, validation and monitoring; optimize pipelines and SQL queries; collaborate with business stakeholders and analysts; documentation and technical handoff.",
-   "tipo": "engenheiro",
-   "internacional": true,
-   "salario": {
-    "valor": "US$ 2.500 – US$ 4.500/mês (vaga internacional, faixa não divulgada)",
-    "origem": "pesquisado",
-    "fonte_nome": "Referência: vaga remota de Data Engineer da Sezzle no Brasil divulga US$ 2.800–4.500/mês",
-    "fonte_url": "https://www.linkedin.com/jobs/view/4487945636/"
-   },
-   "curriculo": "curriculos/linkedin-4486923639.pdf"
   },
   {
    "id": "linkedin-4495843484",
@@ -2181,37 +2018,6 @@ window.VAGAS_DADOS = {
    }
   },
   {
-   "id": "linkedin-4491960167",
-   "dia": "2026-11-21",
-   "titulo": "Engenheiro(a) de dados (100% remoto)",
-   "empresa": "Cargill",
-   "contrato": "Não informado",
-   "local": "Brasil",
-   "modalidade": "Remoto",
-   "plataformas": [
-    "LinkedIn"
-   ],
-   "link": "https://www.linkedin.com/jobs/view/4491960167/",
-   "descricao": "Experiência na construção e sustentação de produtos de dados; AWS; SQL e modelagem para data warehouses/lakehouses; Python (diferencial); Power BI com modelagem semântica; inglês intermediário.\n\nDescrição completa no link da vaga (LinkedIn).",
-   "tipo": "engenheiro",
-   "links": {
-    "LinkedIn": "https://www.linkedin.com/jobs/view/4491960167/"
-   },
-   "internacional": false,
-   "salario": {
-    "valor": "R$ 15.000 – R$ 17.000/mês",
-    "origem": "pesquisado",
-    "fonte_nome": "Glassdoor: Cargill, cargo Data Engineer (20 salários informados; faixa típica)",
-    "fonte_url": "https://www.glassdoor.com.br/Sal%C3%A1rio/Cargill-Data-Engineer-Sal%C3%A1rios-E2739_D_KO8,21.htm"
-   },
-   "curriculo": "curriculos/linkedin-4491960167.pdf",
-   "candidatura": {
-    "status": "erro",
-    "data": "2026-12-01",
-    "obs": "Vaga encerrada no LinkedIn (não aceita candidaturas)"
-   }
-  },
-  {
    "id": "linkedin-4422836523",
    "dia": "2026-11-21",
    "titulo": "Data Platform Engineer",
@@ -2236,136 +2042,6 @@ window.VAGAS_DADOS = {
     "fonte_url": "https://www.linkedin.com/jobs/view/4487945636/"
    },
    "curriculo": "curriculos/linkedin-4422836523.pdf"
-  },
-  {
-   "id": "linkedin-4489664720",
-   "dia": "2026-11-21",
-   "titulo": "Analytics Engineer (Power BI & Azure Data Factory) - Remote Work | REF#309431",
-   "empresa": "BairesDev",
-   "contrato": "Não informado",
-   "local": "Brasil",
-   "modalidade": "Remoto",
-   "plataformas": [
-    "LinkedIn"
-   ],
-   "link": "https://www.linkedin.com/jobs/view/4489664720/",
-   "descricao": "4+ years in analytics or data engineering; pipelines with Azure Data Factory; Power BI reports; SQL and data modeling.\n\nDescrição completa no link da vaga (LinkedIn).\nVaga em inglês.",
-   "tipo": "engenheiro",
-   "links": {
-    "LinkedIn": "https://www.linkedin.com/jobs/view/4489664720/"
-   },
-   "internacional": true,
-   "salario": {
-    "valor": "R$ 15.000 – R$ 21.000/mês",
-    "origem": "pesquisado",
-    "fonte_nome": "Glassdoor: BairesDev, cargo equivalente Data Engineer (34 salários; não há dado de Analytics Engineer)",
-    "fonte_url": "https://www.glassdoor.com.br/Sal%C3%A1rio/BairesDev-Data-Engineer-Sal%C3%A1rios-E864485_D_KO10,23.htm"
-   },
-   "curriculo": "curriculos/linkedin-4489664720.pdf"
-  },
-  {
-   "id": "linkedin-4489667250",
-   "dia": "2026-11-21",
-   "titulo": "Business Analyst (Azure Data Platform & Power BI) - Remote Work | REF#309474",
-   "empresa": "BairesDev",
-   "contrato": "Não informado",
-   "local": "Brasil",
-   "modalidade": "Remoto",
-   "plataformas": [
-    "LinkedIn"
-   ],
-   "link": "https://www.linkedin.com/jobs/view/4489667250/",
-   "descricao": "4+ years as Business Analyst; define KPIs and metrics; map data sources; validate data quality; Azure and Power BI.\n\nDescrição completa no link da vaga (LinkedIn).\nVaga em inglês.",
-   "tipo": "analista",
-   "links": {
-    "LinkedIn": "https://www.linkedin.com/jobs/view/4489667250/"
-   },
-   "internacional": true,
-   "salario": {
-    "valor": "R$ 22.250 – R$ 25.900/mês",
-    "origem": "pesquisado",
-    "fonte_nome": "Levels.fyi: BairesDev, cargo Business Analyst, Brasil, R$ 267 mil – R$ 311 mil/ano de remuneração total ÷ 12 (poucos relatos)",
-    "fonte_url": "https://www.levels.fyi/companies/bairesdev/salaries/business-analyst"
-   },
-   "curriculo": "curriculos/linkedin-4489667250.pdf"
-  },
-  {
-   "id": "linkedin-4489655768",
-   "dia": "2026-11-21",
-   "titulo": "BI Developer (Google Data Studio & QuickBooks) - Remote Work | REF#309501",
-   "empresa": "BairesDev",
-   "contrato": "Não informado",
-   "local": "Brasil",
-   "modalidade": "Remoto",
-   "plataformas": [
-    "LinkedIn"
-   ],
-   "link": "https://www.linkedin.com/jobs/view/4489655768/",
-   "descricao": "4+ years in BI development; dashboards in Data Studio; QuickBooks data; SQL and financial reporting.\n\nDescrição completa no link da vaga (LinkedIn).\nVaga em inglês.",
-   "tipo": "analista",
-   "links": {
-    "LinkedIn": "https://www.linkedin.com/jobs/view/4489655768/"
-   },
-   "internacional": true,
-   "salario": {
-    "valor": "R$ 5.000/mês",
-    "origem": "pesquisado",
-    "fonte_nome": "Glassdoor: BairesDev, cargo BI Developer (2 salários informados; faixa típica)",
-    "fonte_url": "https://www.glassdoor.com.br/Sal%C3%A1rio/BairesDev-BI-Developer-Sal%C3%A1rios-E864485_D_KO10,22.htm"
-   },
-   "curriculo": "curriculos/linkedin-4489655768.pdf"
-  },
-  {
-   "id": "linkedin-4489673460",
-   "dia": "2026-11-21",
-   "titulo": "Data Analyst (Azure Data Platform & Power BI) - Remote Work | REF#309515",
-   "empresa": "BairesDev",
-   "contrato": "Não informado",
-   "local": "Brasil",
-   "modalidade": "Remoto",
-   "plataformas": [
-    "LinkedIn"
-   ],
-   "link": "https://www.linkedin.com/jobs/view/4489673460/",
-   "descricao": "4+ years in data analysis; Azure Data Platform; Power BI reports and semantic models; SQL, DAX; advanced English.\n\nDescrição completa no link da vaga (LinkedIn).\nVaga em inglês.",
-   "tipo": "analista",
-   "links": {
-    "LinkedIn": "https://www.linkedin.com/jobs/view/4489673460/"
-   },
-   "internacional": true,
-   "salario": {
-    "valor": "R$ 8.000 – R$ 10.000/mês",
-    "origem": "pesquisado",
-    "fonte_nome": "Glassdoor: BairesDev, cargo Data Analyst (20 salários informados; faixa típica)",
-    "fonte_url": "https://www.glassdoor.com.br/Sal%C3%A1rio/BairesDev-Data-Analyst-Sal%C3%A1rios-E864485_D_KO10,22.htm"
-   },
-   "curriculo": "curriculos/linkedin-4489673460.pdf"
-  },
-  {
-   "id": "linkedin-4489677380",
-   "dia": "2026-11-21",
-   "titulo": "Analytics Engineer (Athena) - Remote Work | REF#309429",
-   "empresa": "BairesDev",
-   "contrato": "Não informado",
-   "local": "Brasil",
-   "modalidade": "Remoto",
-   "plataformas": [
-    "LinkedIn"
-   ],
-   "link": "https://www.linkedin.com/jobs/view/4489677380/",
-   "descricao": "4+ years in analytics or data engineering; Amazon Athena; Data Warehouse; SQL.\n\nDescrição completa no link da vaga (LinkedIn).\nVaga em inglês.",
-   "tipo": "engenheiro",
-   "links": {
-    "LinkedIn": "https://www.linkedin.com/jobs/view/4489677380/"
-   },
-   "internacional": true,
-   "salario": {
-    "valor": "R$ 15.000 – R$ 21.000/mês",
-    "origem": "pesquisado",
-    "fonte_nome": "Glassdoor: BairesDev, cargo equivalente Data Engineer (34 salários; não há dado de Analytics Engineer)",
-    "fonte_url": "https://www.glassdoor.com.br/Sal%C3%A1rio/BairesDev-Data-Engineer-Sal%C3%A1rios-E864485_D_KO10,23.htm"
-   },
-   "curriculo": "curriculos/linkedin-4489677380.pdf"
   },
   {
    "id": "linkedin-4489664701",
@@ -2522,32 +2198,6 @@ window.VAGAS_DADOS = {
     "fonte_url": "https://www.glassdoor.com.br/Sal%C3%A1rio/BairesDev-Data-Engineer-Sal%C3%A1rios-E864485_D_KO10,23.htm"
    },
    "curriculo": "curriculos/linkedin-4489669184.pdf"
-  },
-  {
-   "id": "linkedin-4492965780",
-   "dia": "2026-11-21",
-   "titulo": "Data Engineer (Azure Data Factory & SSIS) - Remote Work | REF#311253",
-   "empresa": "BairesDev",
-   "contrato": "Não informado",
-   "local": "Brasil",
-   "modalidade": "Remoto",
-   "plataformas": [
-    "LinkedIn"
-   ],
-   "link": "https://www.linkedin.com/jobs/view/4492965780/",
-   "descricao": "4+ years; Azure Data Factory; SSIS; SQL Server, T-SQL.\n\nDescrição completa no link da vaga (LinkedIn).\nVaga em inglês.",
-   "tipo": "engenheiro",
-   "links": {
-    "LinkedIn": "https://www.linkedin.com/jobs/view/4492965780/"
-   },
-   "internacional": true,
-   "salario": {
-    "valor": "R$ 15.000 – R$ 21.000/mês",
-    "origem": "pesquisado",
-    "fonte_nome": "Glassdoor: BairesDev, cargo Data Engineer (34 salários informados; faixa típica)",
-    "fonte_url": "https://www.glassdoor.com.br/Sal%C3%A1rio/BairesDev-Data-Engineer-Sal%C3%A1rios-E864485_D_KO10,23.htm"
-   },
-   "curriculo": "curriculos/linkedin-4492965780.pdf"
   },
   {
    "id": "linkedin-4489659500",
@@ -2920,32 +2570,6 @@ window.VAGAS_DADOS = {
    "curriculo": "curriculos/linkedin-4491726060.pdf"
   },
   {
-   "id": "linkedin-4491704615",
-   "dia": "2026-11-18",
-   "titulo": "Engenheiro de Dados (Junior) - Trabalho Remoto | REF#309873",
-   "empresa": "BairesDev",
-   "contrato": "Não informado",
-   "local": "Brasil",
-   "modalidade": "Remoto",
-   "plataformas": [
-    "LinkedIn"
-   ],
-   "link": "https://www.linkedin.com/jobs/view/4491704615/",
-   "descricao": "Engenheiro de dados júnior: aprender e aplicar tecnologias e boas práticas de engenharia de dados; ETL; qualidade de dados.\n\nDescrição completa no link da vaga (LinkedIn).",
-   "tipo": "engenheiro",
-   "links": {
-    "LinkedIn": "https://www.linkedin.com/jobs/view/4491704615/"
-   },
-   "internacional": false,
-   "salario": {
-    "valor": "R$ 15.000 – R$ 21.000/mês",
-    "origem": "pesquisado",
-    "fonte_nome": "Glassdoor: BairesDev, cargo Data Engineer (34 salários informados; faixa típica); todos os níveis",
-    "fonte_url": "https://www.glassdoor.com.br/Sal%C3%A1rio/BairesDev-Data-Engineer-Sal%C3%A1rios-E864485_D_KO10,23.htm"
-   },
-   "curriculo": "curriculos/linkedin-4491704615.pdf"
-  },
-  {
    "id": "linkedin-4487008876",
    "dia": "2026-11-18",
    "titulo": "Data Engineer - Remote Work | REF#308432",
@@ -3232,58 +2856,6 @@ window.VAGAS_DADOS = {
    "curriculo": "curriculos/linkedin-4489484445.pdf"
   },
   {
-   "id": "gupy-12899976",
-   "dia": "2026-11-17",
-   "titulo": "Engenheiro de Dados PL",
-   "empresa": "Stefanini Group",
-   "contrato": "CLT",
-   "local": "Brasil",
-   "modalidade": "Remoto",
-   "plataformas": [
-    "LinkedIn"
-   ],
-   "link": "https://www.linkedin.com/jobs/view/4491586706/",
-   "descricao": "Requisitos\n- Graduação completa em TI\n- Databricks: notebooks, jobs/workflows, clusters e arquitetura Lakehouse\n- Arquitetura e engenharia de dados, desenvolvimento e sustentação de soluções\n- Apache Spark/PySpark e SQL para grandes volumes\n- Delta Lake: organização, processamento e otimização\n- Modelagem de dados",
-   "tipo": "engenheiro",
-   "links": {
-    "LinkedIn": "https://www.linkedin.com/jobs/view/4491586706/"
-   },
-   "internacional": false,
-   "salario": {
-    "valor": "R$ 7.000 – R$ 12.000/mês",
-    "origem": "pesquisado",
-    "fonte_nome": "Glassdoor: Stefanini, cargo Engenheiro de Dados (200 salários informados; faixa típica)",
-    "fonte_url": "https://www.glassdoor.com.br/Sal%C3%A1rio/Stefanini-Engenheiro-De-Dados-Sal%C3%A1rios-E716148_D_KO10,29.htm"
-   },
-   "curriculo": "curriculos/gupy-12899976.pdf"
-  },
-  {
-   "id": "linkedin-4491453501",
-   "dia": "2026-11-17",
-   "titulo": "Engenheiro de Dados",
-   "empresa": "Semantix",
-   "contrato": "Não informado",
-   "local": "Brasil",
-   "modalidade": "Remoto",
-   "plataformas": [
-    "LinkedIn"
-   ],
-   "link": "https://www.linkedin.com/jobs/view/4491453501/",
-   "descricao": "PySpark e SQL para processamento distribuído; Databricks (clusters, jobs, Unity Catalog); modelagem de dados analíticos em camadas; Git.\n\nDescrição completa no link da vaga (LinkedIn).",
-   "tipo": "engenheiro",
-   "links": {
-    "LinkedIn": "https://www.linkedin.com/jobs/view/4491453501/"
-   },
-   "internacional": false,
-   "salario": {
-    "valor": "R$ 6.000 – R$ 10.000/mês",
-    "origem": "pesquisado",
-    "fonte_nome": "Glassdoor: Semantix, cargo Data Engineer (253 salários informados; faixa típica)",
-    "fonte_url": "https://www.glassdoor.com.br/Sal%C3%A1rio/Semantix-Data-Engineer-Sal%C3%A1rios-E2165061_D_KO9,22.htm"
-   },
-   "curriculo": "curriculos/linkedin-4491453501.pdf"
-  },
-  {
    "id": "indeed-147a0545f6a63f85",
    "dia": "2026-11-17",
    "titulo": "Rail BI Advisor",
@@ -3338,58 +2910,6 @@ window.VAGAS_DADOS = {
     "status": "enviada",
     "data": "2026-12-07"
    }
-  },
-  {
-   "id": "linkedin-4481636302",
-   "dia": "2026-11-17",
-   "titulo": "Consultor de Dados SAS Pleno",
-   "empresa": "EY",
-   "contrato": "Não informado",
-   "local": "Brasília, DF",
-   "modalidade": "Presencial",
-   "plataformas": [
-    "LinkedIn"
-   ],
-   "link": "https://www.linkedin.com/jobs/view/4481636302/",
-   "descricao": "Formação em Computação/SI/ADS; alto conhecimento em SAS; SQL Server; Azure Data Factory; Power BI; Git.\n\nDescrição completa no link da vaga (LinkedIn).",
-   "tipo": "analista",
-   "links": {
-    "LinkedIn": "https://www.linkedin.com/jobs/view/4481636302/"
-   },
-   "internacional": false,
-   "salario": {
-    "valor": "R$ 4.000/mês",
-    "origem": "pesquisado",
-    "fonte_nome": "Glassdoor: EY, cargo Consultor de Dados (4 salários informados; faixa típica)",
-    "fonte_url": "https://www.glassdoor.com.br/Sal%C3%A1rio/EY-Consultor-De-Dados-Sal%C3%A1rios-E2784_D_KO3,21.htm"
-   },
-   "curriculo": "curriculos/linkedin-4481636302.pdf"
-  },
-  {
-   "id": "linkedin-4488602578",
-   "dia": "2026-11-17",
-   "titulo": "Engenheiro(a) de Dados - Pleno",
-   "empresa": "EY",
-   "contrato": "Não informado",
-   "local": "Brasília, DF",
-   "modalidade": "Presencial",
-   "plataformas": [
-    "LinkedIn"
-   ],
-   "link": "https://www.linkedin.com/jobs/view/4488602578/",
-   "descricao": "Levantar requisitos e traduzi-los em soluções de dados; SQL, Python, ETL; documentação.\n\nDescrição completa no link da vaga (LinkedIn).",
-   "tipo": "engenheiro",
-   "links": {
-    "LinkedIn": "https://www.linkedin.com/jobs/view/4488602578/"
-   },
-   "internacional": false,
-   "salario": {
-    "valor": "R$ 4.000 – R$ 7.000/mês",
-    "origem": "pesquisado",
-    "fonte_nome": "Glassdoor: EY, cargo Data Engineer (114 salários informados; faixa típica)",
-    "fonte_url": "https://www.glassdoor.com.br/Sal%C3%A1rio/EY-Data-Engineer-Sal%C3%A1rios-E2784_D_KO3,16.htm"
-   },
-   "curriculo": "curriculos/linkedin-4488602578.pdf"
   },
   {
    "id": "linkedin-4480707438",
@@ -3782,37 +3302,6 @@ window.VAGAS_DADOS = {
    "curriculo": "curriculos/linkedin-4489672167.pdf"
   },
   {
-   "id": "indeed-5a1e5b31b1645e8e",
-   "dia": "2026-11-13",
-   "titulo": "Business Analyst / Power BI Developer",
-   "empresa": "Sigma Software",
-   "contrato": "Não informado",
-   "local": "Brasília, DF",
-   "modalidade": "Não informada",
-   "plataformas": [
-    "Indeed"
-   ],
-   "link": "https://br.indeed.com/viewjob?jk=5a1e5b31b1645e8e",
-   "descricao": "Projeto para uma líder global em soluções de segurança contra incêndio. Descrição em inglês.\n\nAtividades\n- Levantar, analisar e esclarecer requisitos de negócio com stakeholders\n- Desenhar, desenvolver e manter dashboards e relatórios em Power BI\n- Apoiar testes de aceitação (UAT) e validar relatórios com usuários\n- Administrar acessos do Power BI\n- Trabalhar com fontes de dados como Snowflake\n- Explorar ferramentas de IA como Microsoft Copilot",
-   "tipo": "analista",
-   "links": {
-    "Indeed": "https://br.indeed.com/viewjob?jk=5a1e5b31b1645e8e"
-   },
-   "internacional": true,
-   "salario": {
-    "valor": "US$ 2.500 – US$ 4.500/mês (vaga internacional, faixa não divulgada)",
-    "origem": "pesquisado",
-    "fonte_nome": "Referência: vaga remota de Data Engineer da Sezzle no Brasil divulga US$ 2.800–4.500/mês",
-    "fonte_url": "https://www.linkedin.com/jobs/view/4487945636/"
-   },
-   "curriculo": "curriculos/indeed-5a1e5b31b1645e8e.pdf",
-   "candidatura": {
-    "status": "erro",
-    "data": "2026-12-07",
-    "obs": "vaga expirada no Indeed"
-   }
-  },
-  {
    "id": "whatsapp-dadosbsb-20261113-intel-mercado",
    "dia": "2026-11-13",
    "titulo": "Analista de Inteligência de Mercado (BI)",
@@ -3903,37 +3392,6 @@ window.VAGAS_DADOS = {
     "status": "enviada",
     "data": "2026-12-07",
     "aplicada_em": "2026-12-07T23:25:02-03:00"
-   }
-  },
-  {
-   "id": "linkedin-4487170732",
-   "dia": "2026-11-10",
-   "titulo": "Analista de dados Pleno - Remoto",
-   "empresa": "Softtek",
-   "contrato": "Não informado",
-   "local": "Brasil",
-   "modalidade": "Remoto",
-   "plataformas": [
-    "LinkedIn"
-   ],
-   "link": "https://www.linkedin.com/jobs/view/4487170732/",
-   "descricao": "Experiência como Analista ou Engenheiro de Dados; SQL e Python; ETL/ELT e integração de dados; Data Lake e Data Warehouse; ferramentas de visualização.\n\nDescrição completa no link da vaga (LinkedIn).",
-   "tipo": "analista",
-   "links": {
-    "LinkedIn": "https://www.linkedin.com/jobs/view/4487170732/"
-   },
-   "internacional": false,
-   "salario": {
-    "valor": "R$ 6.000/mês",
-    "origem": "pesquisado",
-    "fonte_nome": "Glassdoor: Softtek, cargo Analista de Dados (8 salários informados; faixa típica)",
-    "fonte_url": "https://www.glassdoor.com.br/Sal%C3%A1rio/Softtek-Analista-De-Dados-Sal%C3%A1rios-E108072_D_KO8,25.htm"
-   },
-   "curriculo": "curriculos/linkedin-4487170732.pdf",
-   "candidatura": {
-    "status": "erro",
-    "data": "2026-12-07",
-    "obs": "vaga encerrada (Softtek não aceita mais inscrições)"
    }
   },
   {

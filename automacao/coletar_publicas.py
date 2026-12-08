@@ -141,11 +141,17 @@ def solides():
                     sal = " – ".join(str(sal[k]) for k in ("initialRange", "finalRange") if sal.get(k)) if any(sal.values()) else ""
                 ct = j.get("recruitmentContractType") or ""
                 ct = ", ".join(x.get("name", "") for x in ct) if isinstance(ct, list) else str(ct)
+                link = j.get("redirectLink") or ""
+                if not re.match(r"https?://[a-z0-9-]+(\.[a-z0-9-]+)+/", link, re.I):
+                    if j.get("slug") and j.get("referenceId"):
+                        link = "https://%s.vagas.solides.com.br/vaga/%s" % (j["slug"], j["referenceId"])
+                    else:
+                        continue   # link de candidatura quebrado na Sólides: sem como se candidatar
                 out.append(vaga("solides-%s" % j["id"], "Sólides", j.get("title", ""), j.get("companyName"), dia,
                                 "Remoto" if remoto else "Híbrido" if "h" in jt[:2] else "Presencial",
                                 "Brasília, DF" if bsb else "Brasil",
                                 "CLT" if "clt" in ct.lower() else "PJ" if "pj" in ct.lower() else "",
-                                j.get("redirectLink") or "https://vagas.solides.com.br/vaga/%s" % j["id"], desc,
+                                link, desc,
                                 ("R$ " + str(sal)) if sal and str(sal)[:1].isdigit() else ""))
             if antigas == len(itens):
                 break

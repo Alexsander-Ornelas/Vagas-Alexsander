@@ -1,0 +1,44 @@
+# Todo domingo às 05:00 de Brasília (08:00 UTC): confere se as vagas da aba Vagas ainda aceitam candidatura
+# e tira do site as encerradas (não voltam). Também pode ser rodado à mão (Actions → Run workflow).
+name: Conferir vagas abertas
+on:
+  schedule:
+    - cron: "0 8 * * 0"
+  workflow_dispatch:
+    inputs:
+      simular:
+        description: "Só mostrar o que sairia (sim/não)"
+        required: false
+        default: "nao"
+permissions:
+  contents: write
+concurrency:
+  group: dados-do-site
+  cancel-in-progress: false
+jobs:
+  conferir:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install requests
+      - name: Conferir e publicar
+        run: |
+          git config user.name "Automacao Vagas"
+          git config user.email "Alexsander-Ornelas@users.noreply.github.com"
+          if [ "${{ github.event.inputs.simular }}" = "sim" ]; then python automacao/verificar_abertas.py --simular; exit 0; fi
+          for i in 1 2 3; do
+            git fetch -q origin && git reset -q --hard origin/main
+            python automacao/verificar_abertas.py | tee /tmp/verif.txt
+            python automacao/limpar_curriculos.py
+            git add -A dados curriculos automacao/descartadas.json
+            if git diff --cached --quiet; then echo "nenhuma vaga encerrada"; exit 0; fi
+            N=$(grep -c '^ - ' /tmp/verif.txt || true)
+            git commit -q -m "Conferência semanal: $N vaga(s) encerrada(s) saíram do site"
+            git push -q origin HEAD:main && exit 0
+            sleep 15
+          done
+          exit 1
