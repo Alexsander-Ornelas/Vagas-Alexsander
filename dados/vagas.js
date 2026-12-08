@@ -1021,33 +1021,6 @@ window.VAGAS_DADOS = {
    }
   },
   {
-   "id": "linkedin-4496513470",
-   "dia": "2026-11-30",
-   "titulo": "Analista de Inteligência Comercial [Oliva & Souza Advogados]",
-   "empresa": "Jurídico Vagas",
-   "contrato": "Não informado",
-   "local": "Brasília, DF",
-   "modalidade": "Presencial",
-   "plataformas": [
-    "LinkedIn"
-   ],
-   "link": "https://www.linkedin.com/jobs/view/4496513470/",
-   "links": {
-    "LinkedIn": "https://www.linkedin.com/jobs/view/4496513470/"
-   },
-   "descricao": "Informações básicas\n - Empresa: Faça login ou cadastre-se para ter acesso à essa informação.\n- Quantidade de vagas: 1\n- Área: Administrativo\n- Nível hierárquico: Operacional\n- Vínculo: Autônomo/PJ\n- Modalidade: Presencial\n Pré-requisitos\n - Jornada: Período Integral\n- Necessário registro na OAB: Não\n- Vaga para portadores de necessidades especiais: Não\n- Escolaridade mínima: Superior Completo\n Benefícios\n - Salário: a combinar\n- Benefícios: OPORTUNIDADE DE CRESCIMENTO + ACESSOS A CURSOS\n Detalhes\nFaça login ou cadastre-se para ter acesso à essa informação.\nEnviar seu Currículo Indicar essa vaga Voltar",
-   "tipo": "analista",
-   "li_ap": "externa",
-   "internacional": false,
-   "salario": {
-    "valor": "R$ 6.000 – R$ 9.000/mês",
-    "origem": "pesquisado",
-    "fonte_nome": "Estimativa de mercado por cargo e nível (JobRise 2026 / Jooble); a empresa não divulga faixa",
-    "fonte_url": "https://jobrise.io/pt/blog/tabela-de-salarios-tech-brasil-2026/"
-   },
-   "curriculo": "curriculos/linkedin-4496513470.pdf"
-  },
-  {
    "id": "linkedin-4496223028",
    "dia": "2026-11-30",
    "titulo": "Engenheiro de Dados Pleno",
@@ -1206,32 +1179,6 @@ window.VAGAS_DADOS = {
     "data": "2026-11-29",
     "aplicada_em": "2026-11-29T12:26:41-03:00"
    }
-  },
-  {
-   "id": "linkedin-4495854493",
-   "dia": "2026-11-28",
-   "titulo": "Data Integration Engineer (Microsoft Fabric)",
-   "empresa": "Applaudo",
-   "contrato": "Não informado",
-   "local": "Brasília, DF",
-   "modalidade": "Remoto",
-   "plataformas": [
-    "LinkedIn"
-   ],
-   "link": "https://www.linkedin.com/jobs/view/4495854493/",
-   "links": {
-    "LinkedIn": "https://www.linkedin.com/jobs/view/4495854493/"
-   },
-   "descricao": "About you \n You are an experienced Data Integration Engineer who enjoys building reliable, scalable data pipelines and solving complex data integration challenges. You have hands-on experience working with Microsoft Fabric in production environments and are comfortable managing data ingestion, transformation, and reconciliation across enterprise data platforms.\n You bring to Applaudo the following competencies: \n Bachelor’s Degree in Computer Science, Information Systems, Engineering, or a related field with 5+ years of Data Engineering experience, or 7+ years of relevant experience without a degree.\n 2+ years of hands-on experience building and maintaining production data pipelines using Microsoft Fabric Data Pipelines and Spark notebooks.\n Strong proficiency in PySpark, SQL, Spark SQL, and Delta Lake MERGE for incremental data processing.\n Experience with CDC, incremental ingestion, schema evolution, and source-to-target data reconciliation.\n Knowledge of Delta Lake, medallion architecture (Bronze, Silver, Gold), and data transformation patterns.\n Experience using Git, pull requests, code reviews, and CI/CD workflows, preferably with Azure DevOps.\n Ability to implement data quality checks, automated tests, monitoring, and technical documentation.\n Understanding of data security, classification, and least-privilege access controls.\n English proficiency at B2 level or higher. \n Nice to Have: Experience with Oracle GoldenGate, SQL Server CDC; migrating legacy data warehouses; Fabric Deployment Pipelines; Microsoft Fabric Data Engineer Associate (DP-700) certification.\n Responsibilities: Build and maintain production data ingestion pipelines using Microsoft Fabric (Data Pipelines and Spark notebooks, Bronze and Silver layers), incremental loading/CDC/upserts with PySpark, SQL and Delta Lake MERGE, automated data quality checks, monitoring and alerting, reconciliation against source systems, documentation and CI/CD delivery.",
-   "tipo": "engenheiro",
-   "internacional": true,
-   "salario": {
-    "valor": "R$ 11.000 – R$ 12.000/mês",
-    "origem": "pesquisado",
-    "fonte_nome": "Glassdoor – Applaudo Studios – Data Engineer (1 salário enviado)",
-    "fonte_url": "https://www.glassdoor.com.br/Sal%C3%A1rio/Applaudo-Studios-Data-Engineer-Sal%C3%A1rios-E1290758_D_KO17,30.htm"
-   },
-   "curriculo": "curriculos/linkedin-4495854493.pdf"
   },
   {
    "id": "linkedin-4493899452",
@@ -1546,34 +1493,6 @@ window.VAGAS_DADOS = {
    }
   },
   {
-   "id": "indeed-c0c5e8316dde01b1",
-   "dia": "2026-11-26",
-   "titulo": "Data Engineer",
-   "empresa": "EPAM Systems",
-   "contrato": "Não informado",
-   "local": "Brasil",
-   "modalidade": "Remoto",
-   "plataformas": [
-    "Indeed",
-    "LinkedIn"
-   ],
-   "link": "https://br.indeed.com/viewjob?jk=c0c5e8316dde01b1",
-   "links": {
-    "Indeed": "https://br.indeed.com/viewjob?jk=c0c5e8316dde01b1",
-    "LinkedIn": "https://www.linkedin.com/jobs/view/4498496574/"
-   },
-   "descricao": "Remote (Brazil). Vaga em inglês.\nWe're looking for a Data Engineer with substantial hands-on Databricks expertise, capable of independently architecting and deploying production-grade data pipelines and automation solutions, with strength in Python, data processing, orchestration and CI/CD. Exposure to ML workflows matters, though building models is not necessary.\nResponsibilities: build and maintain data preprocessing routines and pipelines that power ML workflows; integrate existing ML models and training code into Databricks-based data infrastructure; automate data preparation for recurring model retraining; build inference pipelines; establish reliable data flows with Databricks; automated testing, monitoring and data-quality safeguards; troubleshoot Databricks jobs and integrations; partner with data, model operations and engineering teams.\nRequirements: at least 2 years of hands-on Data Engineering or Data Platform Engineering; substantial experience with Databricks and large-scale data processing; strong PySpark; production-grade ETL/ELT and automated workflows; Databricks Unity Catalog; CI/CD for pipelines; Apache Airflow; integrating existing ML models into production data workflows.\nNice to have: AI serving, AWS, Apache Spark and Delta Lake, Databricks Asset Bundles and MLflow.\nWe offer: international projects, global teams, healthcare benefits, paid time off, learning and certification courses.",
-   "tipo": "engenheiro",
-   "internacional": true,
-   "salario": {
-    "valor": "R$ 28.000 – R$ 30.000/mês",
-    "origem": "pesquisado",
-    "fonte_nome": "Glassdoor · EPAM Systems · Data Engineer (2 salários enviados)",
-    "fonte_url": "https://www.glassdoor.com.br/Sal%C3%A1rio/EPAM-Systems-Data-Engineer-Sal%C3%A1rios-E15544_D_KO13,26.htm"
-   },
-   "curriculo": "curriculos/indeed-c0c5e8316dde01b1.pdf"
-  },
-  {
    "id": "jobgether-6b07a8441870ab7f4cca41b3",
    "dia": "2026-11-26",
    "titulo": "Data Analyst",
@@ -1597,7 +1516,12 @@ window.VAGAS_DADOS = {
     "fonte_nome": "Referência: vaga remota de Data Engineer da Sezzle no Brasil divulga US$ 2.800–4.500/mês",
     "fonte_url": "https://www.linkedin.com/jobs/view/4487945636/"
    },
-   "curriculo": "curriculos/jobgether-6b07a8441870ab7f4cca41b3.pdf"
+   "curriculo": "curriculos/jobgether-6b07a8441870ab7f4cca41b3.pdf",
+   "candidatura": {
+    "status": "enviada",
+    "data": "2026-12-08",
+    "aplicada_em": "2026-12-08T15:05:12-03:00"
+   }
   },
   {
    "id": "linkedin-4493832151",

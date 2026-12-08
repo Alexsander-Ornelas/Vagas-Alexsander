@@ -1,6 +1,6 @@
 // Arquivo reescrito pela automação. Não editar à mão.
 window.STATUS_DADOS = {
- "atualizado_em": "2026-12-08T15:01:25-03:00",
+ "atualizado_em": "2026-12-08T15:05:12-03:00",
  "candidaturas": [
   {
    "titulo": "Engenheiro de Dados SR (Integração SAP)",
@@ -4188,6 +4188,22 @@ window.STATUS_DADOS = {
    "link": "https://www.linkedin.com/jobs/view/4495843484/",
    "automatica": true,
    "aplicada_em": "2026-12-08T15:01:25-03:00"
+  },
+  {
+   "titulo": "Data Analyst",
+   "empresa": "Darkroom",
+   "local": "Brasil · Remoto",
+   "plataforma": "Jobgether",
+   "candidatura": "08/12/2026",
+   "data_aprox": "2026-12-08",
+   "status": "Aguardando retorno",
+   "etapa": "Candidatura enviada pela automação (pedido pelo site)",
+   "etapa_atual": null,
+   "etapas_total": null,
+   "observacao": "",
+   "link": "https://jobgether.com/offer/6b07a8441870ab7f4cca41b3-data-analyst",
+   "automatica": true,
+   "aplicada_em": "2026-12-08T15:05:12-03:00"
   }
  ],
  "plataformas": [
