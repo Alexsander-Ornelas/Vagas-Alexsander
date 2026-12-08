@@ -2382,7 +2382,12 @@ window.VAGAS_DADOS = {
     "fonte_nome": "Estimativa de mercado por cargo e nível (JobRise 2026 / Jooble); a empresa não divulga faixa",
     "fonte_url": "https://jobrise.io/pt/blog/tabela-de-salarios-tech-brasil-2026/"
    },
-   "curriculo": "curriculos/whatsapp-dadosbsb-20261118-nexmuv.pdf"
+   "curriculo": "curriculos/whatsapp-dadosbsb-20261118-nexmuv.pdf",
+   "candidatura": {
+    "status": "enviada",
+    "data": "2026-12-08",
+    "aplicada_em": "2026-12-08T13:44:39-03:00"
+   }
   },
   {
    "id": "linkedin-4489484445",
@@ -2547,7 +2552,12 @@ window.VAGAS_DADOS = {
     "fonte_nome": "Glassdoor: Capgemini, cargo Engenheiro de Dados (64 salários informados; faixa típica) (equivalente; não há dado de Analytics Engineer)",
     "fonte_url": "https://www.glassdoor.com.br/Sal%C3%A1rio/Capgemini-Engenheiro-De-Dados-Sal%C3%A1rios-E3803_D_KO10,29.htm"
    },
-   "curriculo": "curriculos/linkedin-4488994148.pdf"
+   "curriculo": "curriculos/linkedin-4488994148.pdf",
+   "candidatura": {
+    "status": "enviada",
+    "data": "2026-12-08",
+    "aplicada_em": "2026-12-08T13:44:39-03:00"
+   }
   },
   {
    "id": "linkedin-4488992289",
@@ -2573,7 +2583,12 @@ window.VAGAS_DADOS = {
     "fonte_nome": "Glassdoor: Capgemini, cargo Engenheiro de Dados (64 salários informados; faixa típica) (equivalente; não há dado de Analytics Engineer)",
     "fonte_url": "https://www.glassdoor.com.br/Sal%C3%A1rio/Capgemini-Engenheiro-De-Dados-Sal%C3%A1rios-E3803_D_KO10,29.htm"
    },
-   "curriculo": "curriculos/linkedin-4488992289.pdf"
+   "curriculo": "curriculos/linkedin-4488992289.pdf",
+   "candidatura": {
+    "status": "enviada",
+    "data": "2026-12-08",
+    "aplicada_em": "2026-12-08T13:44:39-03:00"
+   }
   },
   {
    "id": "whatsapp-dadosbsb-20261113-intel-mercado",
