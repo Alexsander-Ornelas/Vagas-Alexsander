@@ -1,7 +1,34 @@
 // Arquivo reescrito pela automação a cada rodada. Não editar à mão.
 window.VAGAS_DADOS = {
- "atualizado_em": "2026-12-08T13:19:39-03:00",
+ "atualizado_em": "2026-12-08T17:29:58-03:00",
  "vagas": [
+  {
+   "id": "linkedin-4497459820",
+   "dia": "2026-12-08",
+   "titulo": "Data Engineer",
+   "empresa": "OSF Digital",
+   "contrato": "Não informado",
+   "local": "Brasil",
+   "modalidade": "Remoto",
+   "plataformas": [
+    "LinkedIn"
+   ],
+   "link": "https://www.linkedin.com/jobs/view/4497459820/",
+   "links": {
+    "LinkedIn": "https://www.linkedin.com/jobs/view/4497459820/"
+   },
+   "descricao": "Buscamos um(a) Engenheiro(a) de Dados Sênior com foco em Inteligência Artificial para atuar na construção e evolução da infraestrutura de dados que suporta soluções de IA e Machine Learning. \n Esse profissional será responsável por desenvolver arquiteturas escaláveis de dados, garantir qualidade, disponibilidade e segurança das informações, além de viabilizar a operacionalização de modelos de IA em ambiente produtivo. A posição exige forte interação com áreas de negócio, cientistas de dados, engenharia de software e arquitetura de dados, transformando necessidades estratégicas em soluções tecnológicas de alto impacto. \n Atuação 100% remoto\n Principais Responsabilidades:\n - Desenvolver, otimizar e orquestrar pipelines de dados (ETL/ELT) para ambientes de Data Lake e Data Warehouse em AWS e GCP. \n - Implementar processos de ingestão, transformação, padronização, enriquecimento e disponibilização de grandes volumes de dados para projetos de IA e Machine Learning. \n - Construir e gerenciar Feature Stores, garantindo o uso de dados reutilizáveis e padronizados para modelos analíticos. \n - Automatizar fluxos de treinamento, validação, deploy e monitoramento de modelos utilizando práticas de MLOps. \n - Operacionalizar modelos desenvolvidos pelos times de Data Science, assegurando escalabilidade, estabilidade e eficiência em produção. \n - Projetar soluções de dados voltadas para todo o ciclo de vida da IA, desde a coleta até a disponibilização de features para consumo dos modelos. \n - Garantir qualidade, observabilidade, governança e segurança dos dados, atuando em conformidade com a LGPD. \n - Provisionar e otimizar ambientes em nuvem utilizando Infraestrutura como Código (IaC). \n - Atuar como interface técnica entre áreas de negócio e tecnologia, apoiando decisões baseadas em dados e IA. \n Requisitos\n - Experiência sólida na construção e manutenção de pipelines de dados para projetos de Inteligência Artificial e Machine Learning. \n - Vivência com arquitetura de dados em ambientes cloud (AWS e/ou GCP). \n - Experiência em MLOps e automação de ciclos de Machine Learning. \n - Conhecimento em desenvolvimento e orquestração de pipelines de dados. \n - Experiência com Data Lakes, Data Warehouses e grandes volumes de dados. \n - Atuação em ambientes ágeis utilizando Scrum e/ou Kanban. \n - Experiência com observabilidade, monitoramento e governança de dados. \n Competências técnicas:\n Linguagens e programação\n - Python (obrigatório) \n - Bash/Shell Script \n Frameworks de IA e",
+   "tipo": "engenheiro",
+   "li_ap": "externa",
+   "internacional": false,
+   "salario": {
+    "valor": "R$ 9.000 – R$ 13.000/mês",
+    "origem": "pesquisado",
+    "fonte_nome": "Estimativa de mercado por cargo e nível (JobRise 2026 / Jooble); a empresa não divulga faixa",
+    "fonte_url": "https://jobrise.io/pt/blog/tabela-de-salarios-tech-brasil-2026/"
+   },
+   "curriculo": "curriculos/linkedin-4497459820.pdf"
+  },
   {
    "id": "linkedin-4497415628",
    "dia": "2026-12-08",
@@ -28,6 +55,33 @@ window.VAGAS_DADOS = {
     "fonte_url": "https://www.linkedin.com/jobs/view/4487945636/"
    },
    "curriculo": "curriculos/linkedin-4497415628.pdf"
+  },
+  {
+   "id": "linkedin-4499887198",
+   "dia": "2026-12-08",
+   "titulo": "Network Data & BI Engineer",
+   "empresa": "GeorgiaTEK Systems Inc.",
+   "contrato": "Não informado",
+   "local": "Brasil",
+   "modalidade": "Remoto",
+   "plataformas": [
+    "LinkedIn (Simplificada)"
+   ],
+   "link": "https://www.linkedin.com/jobs/view/4499887198/",
+   "links": {
+    "LinkedIn (Simplificada)": "https://www.linkedin.com/jobs/view/4499887198/"
+   },
+   "descricao": "Network Data & BI Engineer \n Location: Brazil (Remote/Hybrid) \n Job Description \n We are seeking an experienced Network Data & BI Engineer to design and develop a centralized network system of record that provides accurate, real-time visibility into edge network assets and associated risks. The solution will integrate with the organization's CMDB to improve asset discovery, data accuracy, and risk identification.\n The ideal candidate should have strong experience in CMDB development, network infrastructure, data engineering, and BI , with the ability to correlate configuration data across multiple network technologies.\n Key Responsibilities \n - Design, build, and maintain network systems of record for enterprise infrastructure assets.\n- Develop and enhance CMDB solutions, ensuring accurate and reliable network asset information.\n- Integrate and correlate configuration data across routers, switches, firewalls, load balancers, and DNS.\n- Build data pipelines to collect, normalize, validate, and reconcile network configuration data.\n- Establish relationships between network assets, configurations, dependencies, and associated risks.\n- Integrate network asset data with enterprise CMDB platforms.\n- Develop dashboards, reports, and analytics to provide visibility into network assets and risk exposure.\n- Ensure data quality, consistency, completeness, and timely updates across systems.\n Required Skills & Experience \n - Proven experience building systems of record and enterprise CMDB solutions.\n- Extensive hands-on experience with CMDB development, data modeling, and integrations.\n- Strong understanding of networking concepts, including routers, switches, firewalls, load balancers, and DNS.\n- Experience correlating configuration data across different network devices and technologies.\n- Strong data engineering skills, including data ingestion, transformation, normalization, and validation.\n- Experience with BI tools and reporting platforms such as Power BI or Tableau.\n- Understanding of network asset discovery, configuration management, dependencies, and risk assessment.\n- Strong analytical and problem-solving skills.\n Preferred Qualifications \n - Experience with ServiceNow CMDB or similar enterprise configuration management platforms.\n- Knowledge of network automation and configuration management tools.\n- Experience integrating multiple infrastructure data sources into a centralized system.\n- Understanding of IT asset management, network security, and infrastructu",
+   "tipo": "engenheiro",
+   "li_ap": "simplificada",
+   "internacional": true,
+   "salario": {
+    "valor": "US$ 2.500 – US$ 4.500/mês (vaga internacional, faixa não divulgada)",
+    "origem": "pesquisado",
+    "fonte_nome": "Referência: vaga remota de Data Engineer da Sezzle no Brasil divulga US$ 2.800–4.500/mês",
+    "fonte_url": "https://www.linkedin.com/jobs/view/4487945636/"
+   },
+   "curriculo": "curriculos/linkedin-4499887198.pdf"
   },
   {
    "id": "linkedin-4498658957",
@@ -92,12 +146,14 @@ window.VAGAS_DADOS = {
    "modalidade": "Remoto",
    "plataformas": [
     "Glassdoor",
-    "Indeed"
+    "Indeed",
+    "LinkedIn"
    ],
    "link": "https://mail.google.com/mail/u/0/#search/from%3Aglassdoor.com+Zallpy",
    "links": {
     "Glassdoor": "https://mail.google.com/mail/u/0/#search/from%3Aglassdoor.com+Zallpy",
-    "Indeed": "https://br.indeed.com/viewjob?jk=35e498117e1115f2"
+    "Indeed": "https://br.indeed.com/viewjob?jk=35e498117e1115f2",
+    "LinkedIn": "https://www.linkedin.com/jobs/view/4497593084/"
    },
    "descricao": "Vaga recebida no alerta do Glassdoor de 07/12 (trabalho remoto, nível Júnior, área de BI). O alerta não traz a descrição; o link abre o e-mail do alerta para você chegar ao anúncio.",
    "tipo": "",

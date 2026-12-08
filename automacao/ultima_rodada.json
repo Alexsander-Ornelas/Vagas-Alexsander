@@ -1,41 +1,17 @@
 {
- "quando": "2026-12-08T13:19:39-03:00",
+ "quando": "2026-12-08T17:29:58-03:00",
  "novas": [
   {
-   "id": "linkedin-4498508683",
-   "titulo": "Data Analyst",
-   "empresa": "TurnKey Tech Staffing",
+   "id": "linkedin-4499887198",
+   "titulo": "Network Data & BI Engineer",
+   "empresa": "GeorgiaTEK Systems Inc.",
    "plataforma": "LinkedIn (Simplificada)"
   },
   {
-   "id": "linkedin-4497415628",
+   "id": "linkedin-4497459820",
    "titulo": "Data Engineer",
-   "empresa": "Jobgether",
-   "plataforma": "LinkedIn (Simplificada)"
-  },
-  {
-   "id": "linkedin-4497512827",
-   "titulo": "Engenheiro de Dados e Integração",
-   "empresa": "Auren Growth | Consultoria Executiva",
+   "empresa": "OSF Digital",
    "plataforma": "LinkedIn"
-  },
-  {
-   "id": "linkedin-4497851765",
-   "titulo": "Mid-Level Data Engineer (GCP)",
-   "empresa": "CESAR",
-   "plataforma": "LinkedIn"
-  },
-  {
-   "id": "linkedin-4497844943",
-   "titulo": "Mid-Level Data Engineer Analyst (GCP)",
-   "empresa": "CESAR",
-   "plataforma": "LinkedIn"
-  },
-  {
-   "id": "linkedin-4496136184",
-   "titulo": "Engenheiro de Dados Pleno",
-   "empresa": "FI Group",
-   "plataforma": "LinkedIn (Simplificada)"
   }
  ],
  "buscas": [
