@@ -1,6 +1,6 @@
 // Arquivo reescrito pela automação a cada rodada. Não editar à mão.
 window.VAGAS_DADOS = {
- "atualizado_em": "2026-12-08T05:18:18-03:00",
+ "atualizado_em": "2026-12-08T10:01:44-03:00",
  "vagas": [
   {
    "id": "linkedin-4498658957",
@@ -571,6 +571,33 @@ window.VAGAS_DADOS = {
    "curriculo": "curriculos/linkedin-4497660424.pdf"
   },
   {
+   "id": "linkedin-4496936585",
+   "dia": "2026-12-02",
+   "titulo": "Power BI Data Analyst",
+   "empresa": "EPAM Systems",
+   "contrato": "Não informado",
+   "local": "Brasil",
+   "modalidade": "Remoto",
+   "plataformas": [
+    "LinkedIn"
+   ],
+   "link": "https://www.linkedin.com/jobs/view/4496936585/",
+   "links": {
+    "LinkedIn": "https://www.linkedin.com/jobs/view/4496936585/"
+   },
+   "descricao": "We are seeking a Power BI Data Analyst to turn prepared data from Snowflake into clear, useful dashboards and reports for the Customer Data Platform (CDP) across Latin America. You will work with business and technical teams to understand client needs, develop visual insights, and support integration with the client's other solutions.\n Responsibilities\n - Build and maintain Power BI dashboards and reports for client and business users\n- Connect to Snowflake datasets and create or refine reporting models\n- Use DAX and Power Query to prepare data and develop measures and visualizations\n- Gather reporting requirements and translate them into clear, user-friendly dashboards\n- Validate data, investigate discrepancies, and support dashboard quality and performance\n- Collaborate with data engineers and client teams on reporting and integration needs\n Requirements\n - 2+ years of experience developing reports and dashboards in Power BI\n- Proficiency in DAX, Power Query, data modeling, and data visualization\n- Experience using SQL and working with Snowflake or similar data platforms\n- Strong analytical skills and attention to data accuracy\n- Ability to communicate findings clearly to technical and non-technical stakeholders\n- Proficiency in English at a B2+ level\n Nice to have\n - Experience working in an Agile/Scrum environment\n We offer\n - International projects with top brands\n- Work with global teams of highly skilled, diverse peers\n- Healthcare benefits\n- Employee financial programs\n- Paid time off and sick leave\n- Upskilling, reskilling and certification courses\n- Unlimited access to the LinkedIn Learning library and 22,000+ courses\n- Global career opportunities\n- Volunteer and community involvement opportunities\n- EPAM Employee Groups\n- Award-winning culture recognized by Glassdoor, Newsweek and LinkedIn\n EPAM is an Equal Opportunity Employer. All qualified applicants will receive consideration for employment without regard to race, color, religion, sex, national origin, age, sexual orientation, gender identity or expression, disability, protected veteran status, or any other characteristic protected by applicable law.",
+   "tipo": "analista",
+   "li_ap": "externa",
+   "internacional": true,
+   "salario": {
+    "valor": "US$ 2.500 – US$ 4.500/mês (vaga internacional, faixa não divulgada)",
+    "origem": "pesquisado",
+    "fonte_nome": "Referência: vaga remota de Data Engineer da Sezzle no Brasil divulga US$ 2.800–4.500/mês",
+    "fonte_url": "https://www.linkedin.com/jobs/view/4487945636/"
+   },
+   "curriculo": "curriculos/linkedin-4496936585.pdf"
+  },
+  {
    "id": "linkedin-4496674455",
    "dia": "2026-12-01",
    "titulo": "Pessoa Engenheira de Dados PL",
@@ -830,6 +857,33 @@ window.VAGAS_DADOS = {
     "data": "2026-12-01",
     "aplicada_em": "2026-12-01T12:27:02-03:00"
    }
+  },
+  {
+   "id": "linkedin-4496513470",
+   "dia": "2026-11-30",
+   "titulo": "Analista de Inteligência Comercial [Oliva & Souza Advogados]",
+   "empresa": "Jurídico Vagas",
+   "contrato": "Não informado",
+   "local": "Brasília, DF",
+   "modalidade": "Presencial",
+   "plataformas": [
+    "LinkedIn"
+   ],
+   "link": "https://www.linkedin.com/jobs/view/4496513470/",
+   "links": {
+    "LinkedIn": "https://www.linkedin.com/jobs/view/4496513470/"
+   },
+   "descricao": "Informações básicas\n - Empresa: Faça login ou cadastre-se para ter acesso à essa informação.\n- Quantidade de vagas: 1\n- Área: Administrativo\n- Nível hierárquico: Operacional\n- Vínculo: Autônomo/PJ\n- Modalidade: Presencial\n Pré-requisitos\n - Jornada: Período Integral\n- Necessário registro na OAB: Não\n- Vaga para portadores de necessidades especiais: Não\n- Escolaridade mínima: Superior Completo\n Benefícios\n - Salário: a combinar\n- Benefícios: OPORTUNIDADE DE CRESCIMENTO + ACESSOS A CURSOS\n Detalhes\nFaça login ou cadastre-se para ter acesso à essa informação.\nEnviar seu Currículo Indicar essa vaga Voltar",
+   "tipo": "analista",
+   "li_ap": "externa",
+   "internacional": false,
+   "salario": {
+    "valor": "R$ 6.000 – R$ 9.000/mês",
+    "origem": "pesquisado",
+    "fonte_nome": "Estimativa de mercado por cargo e nível (JobRise 2026 / Jooble); a empresa não divulga faixa",
+    "fonte_url": "https://jobrise.io/pt/blog/tabela-de-salarios-tech-brasil-2026/"
+   },
+   "curriculo": "curriculos/linkedin-4496513470.pdf"
   },
   {
    "id": "linkedin-4496223028",

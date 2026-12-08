@@ -1,6 +1,19 @@
 {
- "quando": "2026-12-08T05:18:18-03:00",
- "novas": [],
+ "quando": "2026-12-08T10:01:44-03:00",
+ "novas": [
+  {
+   "id": "linkedin-4496936585",
+   "titulo": "Power BI Data Analyst",
+   "empresa": "EPAM Systems",
+   "plataforma": "LinkedIn"
+  },
+  {
+   "id": "linkedin-4496513470",
+   "titulo": "Analista de Inteligência Comercial [Oliva & Souza Advogados]",
+   "empresa": "Jurídico Vagas",
+   "plataforma": "LinkedIn"
+  }
+ ],
  "buscas": [
   "busca_local.json"
  ]
