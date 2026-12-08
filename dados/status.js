@@ -3799,13 +3799,14 @@ window.STATUS_DADOS = {
    "candidatura": "07/12/2026",
    "data_aprox": "2026-12-07",
    "status": "Aguardando retorno",
-   "etapa": "Candidatura enviada pela automação (pedido pelo site)",
+   "etapa": "Candidatura confirmada",
    "etapa_atual": null,
    "etapas_total": null,
-   "observacao": "",
+   "observacao": "E-mail de gupy.com.br em 07/12/2026",
    "link": "https://globalhitss.gupy.io/job/eyJqb2JJZCI6MTI4Nzk3MDcsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=",
    "automatica": true,
-   "aplicada_em": "2026-12-07T23:25:02-03:00"
+   "aplicada_em": "2026-12-07T23:25:02-03:00",
+   "fonte_email": true
   },
   {
    "titulo": "Data Engineer | Remote",
@@ -3902,5 +3903,5 @@ window.STATUS_DADOS = {
    "conectada": true
   }
  ],
- "email_lido_em": "Gmail, lido em 06/12/2026 às 18:15"
+ "email_lido_em": "Gmail, lido em 08/12/2026 às 00:15"
 };
