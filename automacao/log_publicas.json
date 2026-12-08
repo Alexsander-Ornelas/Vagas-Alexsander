@@ -18,10 +18,10 @@
   },
   "LinkedIn": {
    "ok": true,
-   "requisicoes": 52,
-   "encontradas": 76,
-   "candidatas": 19,
-   "aprovadas": 17,
+   "requisicoes": 44,
+   "encontradas": 78,
+   "candidatas": 16,
+   "aprovadas": 15,
    "erros": [
     429,
     429,
@@ -38,30 +38,30 @@
  },
  "brutas": {
   "Gupy": {
-   "n": 244,
+   "n": 243,
    "mais_recente": "2026-12-07"
   }
  },
- "total_aprovadas": 22,
+ "total_aprovadas": 15,
  "descartes": {
+  "cargo/nível": {
+   "n": 73,
+   "ex": [
+    "Analista III de Dados e Transformação Digital - FP&A",
+    "Analista de Dados Sr (BI)",
+    "Engenheiro de Dados Sênior",
+    "Estágio de Engenharia de Dados - Business Solutions",
+    "ANALISTA DE PCP "
+   ]
+  },
   "local": {
-   "n": 8,
+   "n": 7,
    "ex": [
     "Analista de Dados de TI Pleno",
     "Analista de Dados",
     "Analista de Dados Pleno | Caieiras/SP",
     "ANALISTA BUSINESS INTELLIGENCE JR",
     "ANALISTA DE DADOS BI"
-   ]
-  },
-  "cargo/nível": {
-   "n": 67,
-   "ex": [
-    "Analista de Dados Sr (BI)",
-    "Engenheiro de Dados Sênior",
-    "Estágio de Engenharia de Dados - Business Solutions",
-    "ANALISTA DE PCP ",
-    "Analista de Controles Internos Pleno — Financeiro e Operaçõe"
    ]
   },
   "pcd": {
