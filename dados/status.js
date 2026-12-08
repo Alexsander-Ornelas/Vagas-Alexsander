@@ -1,6 +1,6 @@
 // Arquivo reescrito pela automação. Não editar à mão.
 window.STATUS_DADOS = {
- "atualizado_em": "2026-12-07T23:25:02-03:00",
+ "atualizado_em": "2026-12-07T23:30:07-03:00",
  "candidaturas": [
   {
    "titulo": "Engenheiro de Dados SR (Integração SAP)",
@@ -3850,6 +3850,22 @@ window.STATUS_DADOS = {
    "etapas_total": null,
    "observacao": "Aguardando retorno pelo WhatsApp",
    "link": "https://web.whatsapp.com/"
+  },
+  {
+   "titulo": "Engenheiro de Dados Multicloud",
+   "empresa": "Hitss Brasil",
+   "local": "Brasil · Remoto",
+   "plataforma": "Gupy",
+   "candidatura": "07/12/2026",
+   "data_aprox": "2026-12-07",
+   "status": "Aguardando retorno",
+   "etapa": "Candidatura enviada pela automação (pedido pelo site)",
+   "etapa_atual": null,
+   "etapas_total": null,
+   "observacao": "",
+   "link": "https://globalhitss.gupy.io/job/eyJqb2JJZCI6MTI4Nzk2MTksInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=",
+   "automatica": true,
+   "aplicada_em": "2026-12-07T23:30:06-03:00"
   }
  ],
  "plataformas": [

@@ -3782,36 +3782,6 @@ window.VAGAS_DADOS = {
    "curriculo": "curriculos/linkedin-4489672167.pdf"
   },
   {
-   "id": "solides-954465",
-   "dia": "2026-11-16",
-   "titulo": "Analista de BI",
-   "empresa": "NOVA S.A.",
-   "contrato": "PJ",
-   "local": "Brasília, DF",
-   "modalidade": "Presencial",
-   "plataformas": [
-    "Sólides"
-   ],
-   "link": "https://novagencia.vagas.solides.com.br/vaga/954465",
-   "descricao": "Analista de BI com experiência em agências de comunicação ou consultorias, com foco em performance digital.\n\nResponsabilidades\n- Estruturar relatórios e análises de performance de campanhas de mídia paga\n- Extrair e tratar dados de plataformas como Meta, Google Ads, TikTok e Analytics\n- Interpretar dados com foco em diagnóstico e recomendações\n- Apoiar mídia e atendimento em apresentações e acompanhamentos\n\nRequisitos\n- 1 a 3 anos de experiência em agência de comunicação, consultoria ou área correlata\n- Métricas digitais (CPM, CPC, CTR, conversões)\n- Excel/Google Sheets e noções de visualização (Data Studio, Power BI)",
-   "tipo": "analista",
-   "links": {
-    "Sólides": "https://novagencia.vagas.solides.com.br/vaga/954465"
-   },
-   "internacional": false,
-   "salario": {
-    "valor": "R$ 6.000 – R$ 9.000/mês",
-    "origem": "pesquisado",
-    "fonte_nome": "Estimativa de mercado por cargo e nível (JobRise 2026 / Jooble); a empresa não divulga faixa",
-    "fonte_url": "https://jobrise.io/pt/blog/tabela-de-salarios-tech-brasil-2026/"
-   },
-   "curriculo": "curriculos/solides-954465.pdf",
-   "candidatura": {
-    "status": "solicitada",
-    "data": "2026-12-07"
-   }
-  },
-  {
    "id": "indeed-5a1e5b31b1645e8e",
    "dia": "2026-11-13",
    "titulo": "Business Analyst / Power BI Developer",
@@ -3899,8 +3869,9 @@ window.VAGAS_DADOS = {
    },
    "curriculo": "curriculos/gupy-12879619.pdf",
    "candidatura": {
-    "status": "solicitada",
-    "data": "2026-12-07"
+    "status": "enviada",
+    "data": "2026-12-07",
+    "aplicada_em": "2026-12-07T23:30:06-03:00"
    }
   },
   {
@@ -3963,36 +3934,6 @@ window.VAGAS_DADOS = {
     "status": "erro",
     "data": "2026-12-07",
     "obs": "vaga encerrada (Softtek não aceita mais inscrições)"
-   }
-  },
-  {
-   "id": "linkedin-4487945636",
-   "dia": "2026-11-10",
-   "titulo": "Data Engineer II, Credit Reporting",
-   "empresa": "Sezzle",
-   "contrato": "Não informado",
-   "local": "Brasil",
-   "modalidade": "Remoto",
-   "plataformas": [
-    "LinkedIn"
-   ],
-   "link": "https://www.linkedin.com/jobs/view/4487945636/",
-   "descricao": "Salary range $2,800 - $4,500 per month (gross, USD). Fintech.\n\nDescrição completa no link da vaga (LinkedIn).",
-   "tipo": "engenheiro",
-   "links": {
-    "LinkedIn": "https://www.linkedin.com/jobs/view/4487945636/"
-   },
-   "internacional": true,
-   "salario": {
-    "valor": "US$ 2.800 – 4.500/mês",
-    "origem": "divulgado",
-    "fonte_nome": "Descrição da vaga",
-    "fonte_url": ""
-   },
-   "curriculo": "curriculos/linkedin-4487945636.pdf",
-   "candidatura": {
-    "status": "solicitada",
-    "data": "2026-12-07"
    }
   },
   {
