@@ -288,8 +288,56 @@ def linkedin_local(page, ja):
     return cp.linkedin(ja)
 
 
+FEED_JS = """() => [...document.querySelectorAll('div.feed-shared-update-v2, div[data-urn*="activity"], li.reusable-search__result-container, div[role="article"]')].map(e => {
+  const tx = (e.innerText || '').replace(/[ \\t]+/g, ' ').replace(/\\n\\s*\\n+/g, '\\n').trim();
+  const a = [...e.querySelectorAll('a[href]')].map(x => x.href);
+  const urn = e.getAttribute('data-urn') || (e.querySelector('[data-urn]') || {}).getAttribute?.('data-urn') || '';
+  const link = a.find(h => /\\/feed\\/update\\/|\\/posts\\//.test(h)) || '';
+  const ext = a.filter(h => !/linkedin\\.com/.test(h));
+  return {tx: tx.slice(0, 3000), urn, link: link.split('?')[0], ext: ext.slice(0, 3)};
+}).filter(x => x.tx.length > 80)"""
+BUSCAS_FEED = ["contratando analista de dados", "vaga engenheiro de dados", "vaga analista de BI", "estamos contratando power bi",
+               "vaga analista de dados remoto", "hiring data engineer brasil", "vaga dados Brasília"]
+
+
+def linkedin_feed(page, ja):
+    """Posts de vaga no feed do LinkedIn (recrutadores que postam a vaga sem anunciar na aba Vagas).
+    Usa a sessão logada do perfil da automação; poucas buscas, devagar, só leitura (não curte, não comenta, não manda mensagem)."""
+    out, vistos = [], set()
+    for q in BUSCAS_FEED:
+        url = "https://www.linkedin.com/search/results/content/?keywords=%s&datePosted=%%22past-24h%%22&sortBy=%%22date_posted%%22" % q.replace(" ", "%20")
+        page.goto(url, wait_until="domcontentloaded")
+        if "/login" in page.url or "authwall" in page.url or "checkpoint" in page.url:
+            raise RuntimeError("LinkedIn pediu login (rode --primeira-vez e entre no LinkedIn)")
+        page.wait_for_timeout(4000)
+        for _ in range(4):
+            page.mouse.wheel(0, 2500); page.wait_for_timeout(1500)
+        for m in page.evaluate(FEED_JS):
+            tx = m["tx"]
+            if not re.search(r"(?i)vaga|contrat|hiring|oportunidade|estamos buscando|candidat", tx):
+                continue
+            linhas = [l.strip() for l in tx.split("\n") if l.strip()]
+            tit = next((l for l in linhas if cargo_ok(l)), "")
+            if not tit:
+                continue
+            remoto = bool(re.search(r"(?i)remot|home ?office|100% online", tx))
+            bsb = bool(BSB.search(tx))
+            desc = re.sub(r"\+?\d[\d ()-]{8,}\d", "(contato no post)", tx)
+            desc = re.sub(r"[\w.+-]+@[\w-]+\.[\w.]+", "(contato no post)", desc)
+            ref = m["urn"] or m["link"] or hashlib.md5(tx[:300].encode()).hexdigest()
+            jid = "linkedin-post-" + hashlib.md5(ref.encode()).hexdigest()[:12]
+            if jid in ja or jid in vistos or not aceita(tit, desc, remoto, bsb):
+                continue
+            vistos.add(jid)
+            emp = linhas[0][:60] if linhas else "Post no LinkedIn"
+            link = m["link"] or (m["ext"][0] if m["ext"] else "https://www.linkedin.com/feed/")
+            out.append(registro(jid, "LinkedIn (post)", tit[:120], emp, HOJE.isoformat(), remoto, bsb, link, desc))
+        page.wait_for_timeout(3000 + 1000 * len(vistos) % 3000)
+    return out
+
+
 COLETORES = [("catho", catho, "Catho"), ("infojobs", infojobs, "InfoJobs"), ("vagascom", vagascom, "Vagas.com.br"),
-             ("linkedin", linkedin_local, "LinkedIn"), ("whatsapp", whatsapp, "WhatsApp")]
+             ("linkedin", linkedin_local, "LinkedIn"), ("feed", linkedin_feed, "LinkedIn (posts)"), ("whatsapp", whatsapp, "WhatsApp")]
 # O Indeed bloqueia navegador automatizado; as vagas dele chegam pelos alertas de e-mail (Apps Script -> busca_email.json).
 
 
@@ -334,8 +382,9 @@ def main():
         page = ctx.pages[0] if ctx.pages else ctx.new_page()
         if a.primeira_vez:
             page.goto("https://web.whatsapp.com/")
+            p3 = ctx.new_page(); p3.goto("https://www.linkedin.com/login")
             p2 = ctx.new_page(); p2.goto("https://br.indeed.com/jobs?q=analista+de+dados&l=Brasil")
-            input("Entre no WhatsApp (QR code) e resolva a checagem do Indeed, se aparecer. Depois aperte Enter aqui...")
+            input("Entre no WhatsApp (QR code), entre no LinkedIn (aba nova) e resolva a checagem do Indeed, se aparecer. Depois aperte Enter aqui...")
             ctx.close(); return
         # a pasta do repositório é só da automação: começa sempre igual ao GitHub (desfaz rebase/merge pela metade)
         git("rebase", "--abort", ok=True); git("merge", "--abort", ok=True)
