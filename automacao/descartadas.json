@@ -10,5 +10,11 @@
   "chave": "stefanini brasil|analista bi pl presencial em taboao da serra sp",
   "motivo": "presencial em Taboão da Serra/SP",
   "em": "2026-12-06"
+ },
+ {
+  "id": "gupy-12936680",
+  "chave": "bip brasil|pessoa engenheira de dados foco em automacao sap",
+  "motivo": "Duplicada: mesma vaga da BIP (Foco em Power Platform), só muda o título e o foco SAP",
+  "em": "2026-12-07"
  }
 ]

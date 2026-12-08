@@ -1,7 +1,33 @@
 // Arquivo reescrito pela automação a cada rodada. Não editar à mão.
 window.VAGAS_DADOS = {
- "atualizado_em": "2026-12-07T20:21:48-03:00",
+ "atualizado_em": "2026-12-07T22:11:52-03:00",
  "vagas": [
+  {
+   "id": "glassdoor-zallpy-engenheira-bi-jr",
+   "dia": "2026-12-07",
+   "titulo": "Pessoa Engenheira de BI JR",
+   "empresa": "Zallpy Digital",
+   "contrato": "Não informado",
+   "local": "Brasil",
+   "modalidade": "Remoto",
+   "plataformas": [
+    "Glassdoor"
+   ],
+   "link": "https://mail.google.com/mail/u/0/#search/from%3Aglassdoor.com+Zallpy",
+   "links": {
+    "Glassdoor": "https://mail.google.com/mail/u/0/#search/from%3Aglassdoor.com+Zallpy"
+   },
+   "descricao": "Vaga recebida no alerta do Glassdoor de 07/12 (trabalho remoto, nível Júnior, área de BI). O alerta não traz a descrição; o link abre o e-mail do alerta para você chegar ao anúncio.",
+   "tipo": "",
+   "internacional": false,
+   "salario": {
+    "valor": "R$ 4.000 – R$ 6.000/mês",
+    "origem": "pesquisado",
+    "fonte_nome": "Estimativa de mercado por cargo e nível (JobRise 2026 / Jooble); a empresa não divulga faixa",
+    "fonte_url": "https://jobrise.io/pt/blog/tabela-de-salarios-tech-brasil-2026/"
+   },
+   "curriculo": "curriculos/glassdoor-zallpy-engenheira-bi-jr.pdf"
+  },
   {
    "id": "linkedin-4496803694",
    "dia": "2026-12-07",
@@ -269,7 +295,7 @@ window.VAGAS_DADOS = {
    "empresa": "ESCOLAS CNEC",
    "contrato": "CLT",
    "local": "Brasília, DF",
-   "modalidade": "Não informado",
+   "modalidade": "Presencial",
    "plataformas": [
     "Catho"
    ],
@@ -313,32 +339,6 @@ window.VAGAS_DADOS = {
     "fonte_url": "https://www.linkedin.com/jobs/view/4487945636/"
    },
    "curriculo": "curriculos/linkedin-4498607158.pdf"
-  },
-  {
-   "id": "gupy-12936680",
-   "dia": "2026-12-07",
-   "titulo": "Pessoa Engenheira de Dados - Foco em Automação SAP",
-   "empresa": "BIP Brasil",
-   "contrato": "CLT",
-   "local": "Brasil",
-   "modalidade": "Remoto",
-   "plataformas": [
-    "Gupy"
-   ],
-   "link": "https://vemprabip.gupy.io/job/eyJqb2JJZCI6MTI5MzY2ODAsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=",
-   "links": {
-    "Gupy": "https://vemprabip.gupy.io/job/eyJqb2JJZCI6MTI5MzY2ODAsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0="
-   },
-   "descricao": "Buscamos um(a) profissional com experiência em Microsoft Power Platform, para atuar no desenvolvimento, sustentação e otimização de automações corporativas utilizando Power Automate Cloud e Desktop, Power Apps Canvas, Dataverse e SharePoint.Será responsável pela manutenção de fluxos e aplicações, integrações com SAP, automações RPA, tratamento de dados com Power Query e Dataflows, resolução de incidentes e implementação de melhorias.\nResponsabilidades e atribuiçõesPrincipais atividades:\nDesenvolver, manter e otimizar fluxos no Power Automate Cloud e Power Automate Desktop (RPA)Realizar sustentação, manutenção corretiva e evolutiva de aplicações Power Apps Canvas, utilizando Power FxDesenvolver e manter integrações entre Power Apps, Power Automate, Dataverse, SharePoint e SAPAtuar na automação de processos SAP por meio do Power Automate Desktop, SAP GUI Scripting e VBScriptCriar, ajustar e monitorar Dataflows, incluindo tratamento e transformação de dados com Power QueryGerenciar tabelas, relacionamentos, consultas, atualizações e regras de negócio no Microsoft DataverseImplementar tratamento de erros, mecanismos de retry, monitoramento, logs e notificações automatizadasAdministrar conexões, máquinas de execução RPA, permissões e referências de conexãoRealizar implantação e manutenção de soluções entre ambientes de Desenvolvimento, Homologação e ProduçãoExecutar testes integrados, homologações técnicas e validações de processos automatizadosDocumentar fluxos, integrações, regras de negócio e procedimentos de sustentaçãoTrabalhar em conjunto com equipes funcionais, técnicas e de infraestrutura na análise de incidentes e implementação de melhorias\nRequisitos e qualificaçõesFormação:Ciência da computação, engenharia e áreas relacionadas.Competências esperadas:\nObrigatórias:Experiência com integrações SAPExperiência sólida com Microsoft Power Platform, especialmente Power Automate Cloud e DesktopExperiência com Microsoft Dataverse, incluindo modelagem de dados, relacionamentos, consultas e operações CRUDConhecimento em Power Automate Dataflows e Power Query (linguagem M)Experiência prática com RPA e automação de aplicações desktop, preferencialmente SAPConhecimento em SAP GUI Scripting, VBScript e manipulação de interfaces SAPDiferenciais:Conhecimento em APIs REST, HTTP, OData e FetchXMLExperiência com Microsoft Entra ID, Azure e administração do Power PlatformInformações adicionaisCONHEÇA NOSSOS BENEFÍCIOSAlguns dos nossos benefícios são flexíveis para que voc",
-   "tipo": "engenheiro",
-   "internacional": false,
-   "salario": {
-    "valor": "R$ 9.000 – R$ 13.000/mês",
-    "origem": "pesquisado",
-    "fonte_nome": "Estimativa de mercado por cargo e nível (JobRise 2026 / Jooble); a empresa não divulga faixa",
-    "fonte_url": "https://jobrise.io/pt/blog/tabela-de-salarios-tech-brasil-2026/"
-   },
-   "curriculo": "curriculos/gupy-12936680.pdf"
   },
   {
    "id": "gupy-12936744",
