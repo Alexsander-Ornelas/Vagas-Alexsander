@@ -4,7 +4,7 @@ Gupy, Sólides, Trampos e a busca pública do LinkedIn (jobs-guest). Janela: ont
 Saída: busca.json no formato que o rodada.py espera, mais um log curto em saida/log_publicas.json.
 Uso: python automacao/coletar_publicas.py --vagas dados/vagas.js --saida busca.json
 """
-import argparse, json, os, re, sys, time
+import argparse, json, os, random, re, sys, time
 from datetime import datetime, timedelta, timezone
 import requests
 
@@ -204,7 +204,42 @@ def txt(s):
     return re.sub(r"\s+", " ", limpa_html(s or "")).strip()
 
 
-def get_li(url, params, tentativas=3):
+REGRAS_VERSAO = 3          # sobe quando os filtros mudam: vagas recusadas antes são reavaliadas
+ORCAMENTO_BUSCAS = int(os.environ.get("LI_ORCAMENTO", "70"))   # máx. de requisições de busca por execução
+MAX_DETALHES = int(os.environ.get("LI_DETALHES", "60"))        # máx. de páginas de vaga abertas por execução
+AUTO_DIR = os.path.dirname(os.path.abspath(__file__))
+ESTADO_DIR = os.environ.get("LI_ESTADO_DIR") or AUTO_DIR
+ESTADO_NOME = "linkedin_estado.json"
+
+
+def pausa(a, b):
+    time.sleep(random.uniform(a, b))
+
+
+def carregar_estado():
+    """Vagas do LinkedIn já avaliadas (não abrir de novo) e quando cada busca foi concluída pela última vez."""
+    est = {"vistos": {}, "pares": {}}
+    for d in {AUTO_DIR, ESTADO_DIR}:
+        try:
+            e = json.load(open(os.path.join(d, ESTADO_NOME), encoding="utf-8"))
+        except Exception:
+            continue
+        for i, x in e.get("vistos", {}).items():
+            if i not in est["vistos"] or x.get("d", "") >= est["vistos"][i].get("d", ""):
+                est["vistos"][i] = x
+        for k, dd in e.get("pares", {}).items():
+            est["pares"][k] = max(est["pares"].get(k, ""), dd)
+    return est
+
+
+def salvar_estado(est):
+    limite = (HOJE - timedelta(days=30)).isoformat()
+    est["vistos"] = {i: x for i, x in est["vistos"].items() if x.get("d", "") >= limite}
+    os.makedirs(ESTADO_DIR, exist_ok=True)
+    json.dump(est, open(os.path.join(ESTADO_DIR, ESTADO_NOME), "w", encoding="utf-8"), ensure_ascii=False, indent=0)
+
+
+def get_li(url, params=None, tentativas=3):
     """GET no LinkedIn; no 429 espera (60s, 120s, 180s) e tenta de novo antes de desistir."""
     r = None
     for i in range(tentativas):
@@ -216,53 +251,95 @@ def get_li(url, params, tentativas=3):
             return r
         if r is not None and r.status_code not in (429, 500, 502, 503, 999):
             return r
-        time.sleep(60 * (i + 1))
+        time.sleep(60 * (i + 1) + random.uniform(0, 20))
     return r
+
+
+def alertas_email():
+    """Vagas dos alertas do LinkedIn que chegaram no e-mail (Apps Script grava automacao/busca_linkedin_email.json)."""
+    try:
+        return json.load(open(os.path.join(AUTO_DIR, "busca_linkedin_email.json"), encoding="utf-8"))
+    except Exception:
+        return []
 
 
 def linkedin(ja_no_site):
     kws = ["analista de dados", "engenheiro de dados", "analista de bi", "business intelligence", "data engineer",
-           "data analyst", "analytics engineer", "power bi", "engenharia de dados", "inteligência de negócios", "especialista em dados", "analista de indicadores"]
+           "data analyst", "analytics engineer", "power bi", "engenharia de dados", "inteligência de negócios",
+           "especialista em dados", "analista de indicadores"]
     # geoId fixa o país/cidade (o texto de "location" é ignorado quando a busca vem de servidor fora do Brasil)
     locs = [("Brasil", {"f_WT": "2", "geoId": "106057199"}, False), ("Brasília, Distrito Federal, Brasil", {"geoId": "104413988"}, True)]
-    mapa, req, erros, interrompidas = {}, 0, [], []
-    for k in kws:
-        for loc, extra, bsb in locs:
-            if len(interrompidas) >= 4:   # LinkedIn bloqueou de vez: não adianta insistir (evita estourar o tempo da execução)
+    est = carregar_estado()
+    hoje_d = HOJE
+    desde_d = datetime.fromisoformat(DESDE).date()
+    mapa, req, erros, interrompidas, nao_feitas, n_busca = {}, 0, [], [], [], 0
+    pares = [(k, loc, extra, bsb) for k in kws for loc, extra, bsb in locs]
+    pares.sort(key=lambda x: est["pares"].get(x[0] + "|" + x[1], ""))   # as que nunca terminaram (ou as mais antigas) primeiro
+    desde_efetivo = desde_d
+    for k, loc, extra, bsb in pares:
+        chave = k + "|" + loc
+        if len(interrompidas) >= 4 or n_busca >= ORCAMENTO_BUSCAS:   # bloqueou de vez ou acabou o orçamento: o resto fica para a próxima
+            nao_feitas.append(chave); continue
+        ult = est["pares"].get(chave)
+        d_par = desde_d
+        if ult:
+            d_par = min(desde_d, datetime.fromisoformat(ult).date() - timedelta(days=1))
+        d_par = max(d_par, hoje_d - timedelta(days=14))
+        desde_efetivo = min(desde_efetivo, d_par)
+        completa = True
+        for start in range(0, 120, 10):
+            p = {"keywords": k, "location": loc, "f_TPR": "r%d" % (max(2, (hoje_d - d_par).days + 1) * 86400), "start": start, **extra}
+            r = get_li("https://www.linkedin.com/jobs-guest/jobs/api/seeMoreJobPostings/search", p); req += 1; n_busca += 1
+            if r is None or r.status_code != 200:
+                erros.append(r.status_code if r is not None else "falha"); interrompidas.append((k, loc, start)); completa = False; break
+            partes = r.text.split("<li>")[1:]
+            n = 0
+            for pt in partes:
+                m = re.search(r"jobPosting:(\d+)", pt)
+                if not m:
+                    continue
+                n += 1
+                jid = m.group(1)
+                if jid in mapa:
+                    mapa[jid]["bsb"] = mapa[jid]["bsb"] or bsb
+                    continue
+                g = lambda rx: (re.search(rx, pt, re.S) or [None, ""])[1]
+                mapa[jid] = {"id": jid, "t": txt(g(r"base-search-card__title[^>]*>(.*?)</h3>")),
+                             "c": txt(g(r"base-search-card__subtitle[^>]*>(.*?)</h4>")),
+                             "l": txt(g(r"job-search-card__location[^>]*>(.*?)</span>")),
+                             "dt": g(r'datetime="([^"]+)"'), "bsb": bsb}
+            pausa(2.5, 6.0)
+            if n < 10 or n_busca >= ORCAMENTO_BUSCAS:
+                if n >= 10:
+                    completa = False
                 break
-            for start in range(0, 120, 10):
-                p = {"keywords": k, "location": loc, "f_TPR": "r%d" % (max(2, (HOJE - datetime.fromisoformat(DESDE).date()).days + 1) * 86400), "start": start, **extra}
-                r = get_li("https://www.linkedin.com/jobs-guest/jobs/api/seeMoreJobPostings/search", p); req += 1
-                if r is None or r.status_code != 200:
-                    erros.append(r.status_code if r is not None else "falha"); interrompidas.append((k, loc, start)); break
-                partes = r.text.split("<li>")[1:]
-                n = 0
-                for pt in partes:
-                    m = re.search(r"jobPosting:(\d+)", pt)
-                    if not m:
-                        continue
-                    n += 1
-                    jid = m.group(1)
-                    if jid in mapa:
-                        mapa[jid]["bsb"] = mapa[jid]["bsb"] or bsb
-                        continue
-                    g = lambda rx: (re.search(rx, pt, re.S) or [None, ""])[1]
-                    mapa[jid] = {"id": jid, "t": txt(g(r"base-search-card__title[^>]*>(.*?)</h3>")),
-                                 "c": txt(g(r"base-search-card__subtitle[^>]*>(.*?)</h4>")),
-                                 "l": txt(g(r"job-search-card__location[^>]*>(.*?)</span>")),
-                                 "dt": g(r'datetime="([^"]+)"'), "bsb": bsb}
-                time.sleep(2.0)
-                if n < 10:
-                    break
+        if completa:
+            est["pares"][chave] = hoje_d.isoformat()
+    # vagas dos alertas do LinkedIn no e-mail entram no mesmo funil
+    n_email = 0
+    for e in alertas_email():
+        jid = str(e.get("id", ""))
+        if jid and jid not in mapa:
+            mapa[jid] = {"id": jid, "t": e.get("t", ""), "c": e.get("c", ""), "l": e.get("l", ""), "dt": e.get("dia", ""),
+                         "bsb": bool(BSB.search(e.get("l", "")))}
+            n_email += 1
     # só vagas cuja localização é no Brasil (proteção extra contra resultados de outros países)
     no_br = lambda l: bool(re.search(r"Brasil|Brazil|\bDF\b|Distrito Federal|Bras[ií]lia|\b(SP|RJ|MG|PR|SC|RS|BA|PE|CE|GO|ES|PA|AM)\b", l or ""))
-    cand = [j for j in mapa.values() if (j["dt"] or "") >= DESDE and "linkedin-" + j["id"] not in ja_no_site and cargo_ok(j["t"]) and no_br(j["l"])]
-    out = []
-    for j in cand:
-        try:
-            h = S.get("https://www.linkedin.com/jobs-guest/jobs/api/jobPosting/" + j["id"], timeout=30).text; req += 1
-        except Exception:
-            erros.append("det"); continue
+    ja_visto = lambda i: est["vistos"].get(i, {}).get("v") == REGRAS_VERSAO
+    cand = [j for j in mapa.values() if (j["dt"] or "") >= desde_efetivo.isoformat() and "linkedin-" + j["id"] not in ja_no_site
+            and not ja_visto(j["id"]) and cargo_ok(j["t"]) and no_br(j["l"])]
+    pendentes = max(0, len(cand) - MAX_DETALHES)
+    out, falhas_seguidas, falhas_det = [], 0, 0
+    for j in cand[:MAX_DETALHES]:
+        if falhas_seguidas >= 3:     # LinkedIn bloqueando: o resto fica para a próxima execução (sem marcar como visto)
+            pendentes += 1; continue
+        r = get_li("https://www.linkedin.com/jobs-guest/jobs/api/jobPosting/" + j["id"], tentativas=2); req += 1
+        if r is None or r.status_code != 200:
+            erros.append("det"); falhas_seguidas += 1; falhas_det += 1; pendentes += 1; continue
+        falhas_seguidas = 0
+        h = r.text
+        pausa(1.5, 3.5)
+        est["vistos"][j["id"]] = {"d": hoje_d.isoformat(), "v": REGRAS_VERSAO}
         desc = limpa_html((re.search(r"show-more-less-html__markup[^>]*>(.*?)</div>", h, re.S) or [None, ""])[1])
         bloco = re.sub(r"<[^>]+>", " ", h)
         wp = (re.search(r"\b(Remoto|Híbrido|Presencial|Remote|Hybrid|On-site)\b", bloco) or [None, ""])[1]
@@ -272,25 +349,26 @@ def linkedin(ja_no_site):
             mod = "Não informado"
         elif not wp and not re.fullmatch(r"\s*(Brasil|Brazil)\s*", j["l"] or ""):
             # a página pública não mostra a modalidade e a vaga é de uma cidade fora do DF:
-            # o filtro "remoto" do LinkedIn às vezes falha, então não dá para afirmar que é remota
             # regra: fora de Brasília só entra vaga remota confirmada -> fica fora do site
             MOTIVOS.setdefault("modalidade não confirmada (fora de BSB)", []).append(j["t"][:60])
             continue
         else:
             mod = {"Remote": "Remoto", "Hybrid": "Híbrido", "On-site": "Presencial"}.get(wp, wp or "Remoto")
         ok, _ = aceita(j["t"], desc, remoto, bsb)
-        time.sleep(1.2)
         if not ok:
             continue
         # Candidatura simplificada (Easy Apply) aparece no site como plataforma própria
         ap = classificar_html(h)
-        v = vaga("linkedin-" + j["id"], PLAT_SIMPL if ap == "simplificada" else "LinkedIn", j["t"], j["c"], j["dt"][:10], mod,
+        v = vaga("linkedin-" + j["id"], PLAT_SIMPL if ap == "simplificada" else "LinkedIn", j["t"], j["c"], (j["dt"] or "")[:10] or HOJE.isoformat(), mod,
                  "Brasília, DF" if bsb else "Brasil", "", "https://www.linkedin.com/jobs/view/%s/" % j["id"], desc)
         if ap:
             v["li_ap"] = ap
         out.append(v)
-    registra("LinkedIn", ok=not interrompidas, requisicoes=req, encontradas=len(mapa),
+    salvar_estado(est)
+    completo = not interrompidas and not nao_feitas and not pendentes and not falhas_det
+    registra("LinkedIn", ok=completo, completo=completo, requisicoes=req, encontradas=len(mapa), do_email=n_email,
              candidatas=len(cand), aprovadas=len(out), buscas_interrompidas=len(interrompidas),
+             buscas_para_proxima=len(nao_feitas), detalhes_para_proxima=pendentes,
              interrompidas=["%s | %s | pág %d" % (a, b.split(",")[0], c // 10 + 1) for a, b, c in interrompidas[:20]], erros=erros[:10])
     return out
 
@@ -315,7 +393,7 @@ def main():
     json.dump(novas, open(a.saida, "w", encoding="utf-8"), ensure_ascii=False, indent=1)
     LOG["total_aprovadas"] = len(novas)
     ok_pub = all(LOG["plataformas"].get(n, {}).get("ok") for n in ("Gupy", "Sólides", "Trampos"))
-    if ok_pub and not LOG["plataformas"].get("LinkedIn", {}).get("buscas_interrompidas") and not a.so:
+    if ok_pub and LOG["plataformas"].get("LinkedIn", {}).get("completo") and not a.so:
         LOG["ultima_ok"] = HOJE.isoformat()
     else:   # mantém a data da última coleta completa
         try:

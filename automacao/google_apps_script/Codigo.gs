@@ -129,6 +129,7 @@ function casar(lista, texto, empresaHint, cargoHint) {
 // ---------------------------------------------------------------- 1) status pelo e-mail
 function atualizarStatusPeloEmail() {
   try { coletarAlertasIndeed(); } catch (e) { Logger.log('Alertas do Indeed: ' + e); }
+  try { coletarAlertasLinkedIn(); } catch (e) { Logger.log('Alertas do LinkedIn: ' + e); }
   const props = PropertiesService.getScriptProperties();
   const ultimo = Number(props.getProperty('ULTIMO') || 0);
   const feitos = JSON.parse(props.getProperty('FEITOS') || '[]');
@@ -314,6 +315,47 @@ function coletarAlertasIndeed() {
     content: Utilities.base64Encode(Utilities.newBlob(txt, 'text/plain').getBytes()),
     committer: { name: 'Automacao Vagas', email: 'Alexsander-Ornelas@users.noreply.github.com' } }, atual.sha ? { sha: atual.sha } : {})) });
   Logger.log('Alertas do Indeed: ' + novas.length + ' vaga(s) enviadas ao GitHub');
+}
+
+// ---------------------------------------------------------------- 4) vagas dos alertas do LinkedIn (e-mail)
+// O LinkedIn limita a busca pública feita por robô; os alertas de vaga por e-mail chegam sempre. Cada vaga do alerta
+// (cargo, empresa, local, número) vira um registro em automacao/busca_linkedin_email.json; o coletor da busca abre a página
+// pública de cada vaga nova só para confirmar a modalidade (remoto/híbrido) e aplica os mesmos filtros.
+function coletarAlertasLinkedIn() {
+  const props = PropertiesService.getScriptProperties();
+  const desde = Number(props.getProperty('ULTIMO_LINKEDIN') || Math.floor(Date.now() / 1000) - 8 * 86400);
+  const threads = GmailApp.search('from:jobalerts-noreply@linkedin.com after:' + desde, 0, 100);
+  const novas = [];
+  threads.forEach(th => th.getMessages().forEach(m => {
+    if (m.getDate().getTime() / 1000 <= desde) return;
+    const dia = hojeISO(m.getDate());
+    (m.getPlainBody() || '').split(/\n-{10,}\n/).forEach(bloco => {
+      const id = (bloco.match(/linkedin\.com\/comm\/jobs\/view\/(\d+)/) || [])[1];
+      if (!id) return;
+      let L = bloco.split('\n').map(x => x.trim()).filter(x => x);
+      const k = L.findIndex(x => /Isso é baseado no seu alerta/i.test(x));
+      if (k >= 0) L = L.slice(k + 1);
+      if (L.length < 3 || /^Visualizar vaga/i.test(L[2])) return;
+      novas.push({ id: id, t: L[0], c: L[1], l: L[2], dia: dia });
+    });
+  }));
+  props.setProperty('ULTIMO_LINKEDIN', String(Math.floor(Date.now() / 1000) - 600));
+  if (!novas.length) return;
+  const caminho = 'automacao/busca_linkedin_email.json';
+  let atual = { sha: null, lista: [] };
+  try {
+    const j = gh('/contents/' + caminho + '?ref=main');
+    atual = { sha: j.sha, lista: JSON.parse(Utilities.newBlob(Utilities.base64Decode(j.content.replace(/\n/g, ''))).getDataAsString('UTF-8')) };
+  } catch (e) { /* arquivo ainda não existe */ }
+  const ids = new Set(atual.lista.map(v => v.id));
+  const limite = hojeISO(new Date(Date.now() - 10 * 86400000));
+  const lista = atual.lista.filter(v => v.dia >= limite).concat(novas.filter((v, i, a) => !ids.has(v.id) && a.findIndex(x => x.id === v.id) === i));
+  const txt = JSON.stringify(lista, null, 1);
+  gh('/contents/' + caminho, { method: 'put', contentType: 'application/json', payload: JSON.stringify(Object.assign({
+    message: 'Alertas do LinkedIn por e-mail: ' + novas.length + ' vaga(s) recebida(s) (Apps Script)', branch: 'main',
+    content: Utilities.base64Encode(Utilities.newBlob(txt, 'text/plain').getBytes()),
+    committer: { name: 'Automacao Vagas', email: 'Alexsander-Ornelas@users.noreply.github.com' } }, atual.sha ? { sha: atual.sha } : {})) });
+  Logger.log('Alertas do LinkedIn: ' + novas.length + ' vaga(s) enviadas ao GitHub');
 }
 
 // Teste manual: manda o resumo agora sem marcar o dia como enviado (o das 23h continua valendo)

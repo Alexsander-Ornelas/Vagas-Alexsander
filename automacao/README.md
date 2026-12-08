@@ -18,3 +18,11 @@ e, no computador, `Documents\Automacao Vagas\logs\coleta_local.log`.
 
 Rodar à mão: aba **Actions** → "Busca de vagas (plataformas abertas)" → **Run workflow** (opção "publicar = nao" para só testar).
 Quando um site mudar o layout, o coletor dele falha sozinho (aparece no log) e os outros continuam; aí é só pedir ao Claude para ajustar o coletor.
+
+## LinkedIn: como a varredura fica completa (desde 08/12/2026)
+- **Cache** (`linkedin_estado.json`): vagas já avaliadas não são abertas de novo; só as novas gastam requisição.
+- **Retomada**: cada busca (palavra-chave × região) guarda quando terminou. Se o LinkedIn bloquear (429), as que faltam vão na frente da fila na próxima execução, buscando desde a última vez que terminaram.
+- **Ritmo**: pausas variáveis, no máximo 70 buscas e 60 páginas de vaga por execução; para sozinho quando o bloqueio é firme.
+- **Dois lugares**: GitHub (4 em 4 h) e o computador do Alexsander (IP de casa); os dois compartilham o mesmo estado pelo repositório.
+- **Alertas por e-mail**: o Apps Script lê os e-mails "Alertas de vaga do LinkedIn" e grava `busca_linkedin_email.json`; essas vagas entram no mesmo funil (a página pública só é aberta para confirmar remoto/híbrido). É o que cobre a vaga mesmo quando a busca é bloqueada.
+- O log (`log_publicas.json`) mostra `completo`, `buscas_interrompidas`, `buscas_para_proxima` e `detalhes_para_proxima`.

@@ -31,6 +31,7 @@ jobs:
     runs-on: ubuntu-latest
     env:
       DESDE: ${{ github.event.inputs.desde }}
+      LI_ESTADO_DIR: /tmp/li_estado
     timeout-minutes: 90
     steps:
       - uses: actions/checkout@v4
@@ -56,7 +57,9 @@ jobs:
             python automacao/rodar.py /tmp/busca_publicas.json /tmp/busca_email_ok.json
             python automacao/linkedin_simplificada.py dados/vagas.js --max 60 || true
             cp /tmp/log_publicas.json automacao/log_publicas.json 2>/dev/null || true
+            cp /tmp/li_estado/linkedin_estado.json automacao/ 2>/dev/null || true
             git add -A dados curriculos automacao/ultima_rodada.json automacao/log_publicas.json
+            [ -f automacao/linkedin_estado.json ] && git add automacao/linkedin_estado.json || true
             if git diff --cached --quiet; then echo "nada mudou"; exit 0; fi
             N=$(python -c "import json;print(len(json.load(open('automacao/ultima_rodada.json'))['novas']))")
             git commit -q -m "Busca automática (plataformas abertas + alertas do Indeed): $N vaga(s) nova(s)"

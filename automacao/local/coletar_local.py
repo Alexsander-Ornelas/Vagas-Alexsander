@@ -280,6 +280,7 @@ def whatsapp(page, ja):
 
 def linkedin_local(page, ja):
     """LinkedIn (busca pública) pelo IP de casa: o GitHub leva 429 do LinkedIn, aqui costuma passar."""
+    os.environ["LI_ESTADO_DIR"] = os.path.join(PASTA, "logs", "estado")   # o publicar() copia o estado de volta para o repositório
     import coletar_publicas as cp   # precisa do pacote requests (pip install requests)
     return cp.linkedin(ja)
 
@@ -303,7 +304,11 @@ def publicar(busca):
         log(r.stdout.strip().splitlines()[-1] if r.stdout.strip() else "", r.stderr[-300:] if r.returncode else "")
         if r.returncode:
             raise RuntimeError("rodar.py falhou")
+        est = os.path.join(PASTA, "logs", "estado", "linkedin_estado.json")
+        if os.path.exists(est):   # vagas do LinkedIn já avaliadas + quando cada busca terminou (usado também pelo GitHub)
+            import shutil; shutil.copy(est, os.path.join(REPO, "automacao", "linkedin_estado.json"))
         git("add", "-A", "dados", "curriculos", "automacao/ultima_rodada.json")
+        git("add", "automacao/linkedin_estado.json", ok=True)
         if not git("diff", "--cached", "--quiet", ok=True).returncode:
             log("nada novo para publicar"); return
         n = len(json.load(open(os.path.join(REPO, "automacao", "ultima_rodada.json"), encoding="utf-8"))["novas"])
