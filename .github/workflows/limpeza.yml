@@ -1,0 +1,35 @@
+# Limpeza diária dos currículos: fica no site só o PDF das vagas que aparecem na aba Vagas.
+# Roda às 02:55 de Brasília (05:55 UTC); às 03:00 o computador atualiza a cópia local e limpa as pastas de lá.
+name: Limpeza dos currículos
+on:
+  schedule:
+    - cron: "55 5 * * *"
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency:
+  group: dados-do-site
+  cancel-in-progress: false
+jobs:
+  limpar:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Apagar currículos de vagas fora da aba Vagas
+        run: |
+          git config user.name "Automacao Vagas"
+          git config user.email "Alexsander-Ornelas@users.noreply.github.com"
+          for i in 1 2 3; do
+            git fetch -q origin && git reset -q --hard origin/main
+            python automacao/limpar_curriculos.py
+            git add -A curriculos
+            if git diff --cached --quiet; then echo "nada para apagar"; exit 0; fi
+            git commit -q -m "Limpeza diária: currículos de vagas fora da aba Vagas"
+            git push -q origin HEAD:main && exit 0
+            sleep 15
+          done
+          exit 1
