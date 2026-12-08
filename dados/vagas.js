@@ -1,6 +1,6 @@
 // Arquivo reescrito pela automação a cada rodada. Não editar à mão.
 window.VAGAS_DADOS = {
- "atualizado_em": "2026-12-08T00:25:59-03:00",
+ "atualizado_em": "2026-12-08T01:17:56-03:00",
  "vagas": [
   {
    "id": "linkedin-4498658957",
@@ -64,11 +64,13 @@ window.VAGAS_DADOS = {
    "local": "Brasil",
    "modalidade": "Remoto",
    "plataformas": [
-    "Glassdoor"
+    "Glassdoor",
+    "Indeed"
    ],
    "link": "https://mail.google.com/mail/u/0/#search/from%3Aglassdoor.com+Zallpy",
    "links": {
-    "Glassdoor": "https://mail.google.com/mail/u/0/#search/from%3Aglassdoor.com+Zallpy"
+    "Glassdoor": "https://mail.google.com/mail/u/0/#search/from%3Aglassdoor.com+Zallpy",
+    "Indeed": "https://br.indeed.com/viewjob?jk=35e498117e1115f2"
    },
    "descricao": "Vaga recebida no alerta do Glassdoor de 07/12 (trabalho remoto, nível Júnior, área de BI). O alerta não traz a descrição; o link abre o e-mail do alerta para você chegar ao anúncio.",
    "tipo": "",
@@ -133,7 +135,8 @@ window.VAGAS_DADOS = {
     "fonte_nome": "Estimativa de mercado por cargo e nível (JobRise 2026 / Jooble); a empresa não divulga faixa",
     "fonte_url": "https://jobrise.io/pt/blog/tabela-de-salarios-tech-brasil-2026/"
    },
-   "curriculo": "curriculos/gupy-12973335.pdf"
+   "curriculo": "curriculos/gupy-12973335.pdf",
+   "li_ap": "externa"
   },
   {
    "id": "gupy-12973334",
@@ -324,6 +327,58 @@ window.VAGAS_DADOS = {
    "curriculo": "curriculos/linkedin-4437192687.pdf"
   },
   {
+   "id": "indeed-c154690214c9aaed",
+   "dia": "2026-12-04",
+   "titulo": "Pessoa Engenheira de BI PL",
+   "empresa": "Zallpy Digital",
+   "contrato": "Não informado",
+   "local": "Brasil",
+   "modalidade": "Remoto",
+   "plataformas": [
+    "Indeed"
+   ],
+   "link": "https://br.indeed.com/viewjob?jk=c154690214c9aaed",
+   "links": {
+    "Indeed": "https://br.indeed.com/viewjob?jk=c154690214c9aaed"
+   },
+   "descricao": "&lt;ul style=\"list-style-type:circle;Margin-top: 0px;Margin-bottom: 0px;padding-left:20px;\"&gt; &lt;li style=\"Margin-bottom:0px;\"&gt;Um mimo especial para celebrar a chegada de novos babies zallpers.&lt;/li&gt;&lt;li&gt;Estamos buscando uma pessoa para atuar em um time que pensa grande, trabalha com atenção aos…&lt;/li&gt;&lt;/ul&gt;\n\nDescrição completa no link da vaga (Indeed).",
+   "tipo": "engenheiro",
+   "internacional": false,
+   "salario": {
+    "valor": "R$ 9.000 – R$ 13.000/mês",
+    "origem": "pesquisado",
+    "fonte_nome": "Estimativa de mercado por cargo e nível (JobRise 2026 / Jooble); a empresa não divulga faixa",
+    "fonte_url": "https://jobrise.io/pt/blog/tabela-de-salarios-tech-brasil-2026/"
+   },
+   "curriculo": "curriculos/indeed-c154690214c9aaed.pdf"
+  },
+  {
+   "id": "indeed-eb9f742ce8605a02",
+   "dia": "2026-12-04",
+   "titulo": "Analista de Dados PL",
+   "empresa": "Zallpy Digital",
+   "contrato": "Não informado",
+   "local": "Brasil",
+   "modalidade": "Remoto",
+   "plataformas": [
+    "Indeed"
+   ],
+   "link": "https://br.indeed.com/viewjob?jk=eb9f742ce8605a02",
+   "links": {
+    "Indeed": "https://br.indeed.com/viewjob?jk=eb9f742ce8605a02"
+   },
+   "descricao": "&lt;ul style=\"list-style-type:circle;Margin-top: 0px;Margin-bottom: 0px;padding-left:20px;\"&gt; &lt;li style=\"Margin-bottom:0px;\"&gt;Domínio de SQL e técnicas de análise exploratória de dados;&lt;/li&gt;&lt;li style=\"Margin-bottom:0px;\"&gt;Explorar, consultar e analisar dados utilizando SQL;&lt;/li&gt;&lt;li&gt;Conhecimento em Power BI e Excel;&lt;/li&gt;&lt;/ul&gt;\n\nDescrição completa no link da vaga (Indeed).",
+   "tipo": "analista",
+   "internacional": false,
+   "salario": {
+    "valor": "R$ 6.000 – R$ 9.000/mês",
+    "origem": "pesquisado",
+    "fonte_nome": "Estimativa de mercado por cargo e nível (JobRise 2026 / Jooble); a empresa não divulga faixa",
+    "fonte_url": "https://jobrise.io/pt/blog/tabela-de-salarios-tech-brasil-2026/"
+   },
+   "curriculo": "curriculos/indeed-eb9f742ce8605a02.pdf"
+  },
+  {
    "id": "gupy-12865010",
    "dia": "2026-12-04",
    "titulo": "Analista de Dados Pleno",
@@ -332,11 +387,13 @@ window.VAGAS_DADOS = {
    "local": "Brasil",
    "modalidade": "Remoto",
    "plataformas": [
-    "Gupy"
+    "Gupy",
+    "Indeed"
    ],
    "link": "https://vempraquod.gupy.io/job/eyJqb2JJZCI6MTI4NjUwMTAsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=",
    "links": {
-    "Gupy": "https://vempraquod.gupy.io/job/eyJqb2JJZCI6MTI4NjUwMTAsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0="
+    "Gupy": "https://vempraquod.gupy.io/job/eyJqb2JJZCI6MTI4NjUwMTAsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=",
+    "Indeed": "https://br.indeed.com/viewjob?jk=a91055b1c11640f2"
    },
    "descricao": "Quem SomosSomos uma datatech apaixonada por dados.Transformamos informações em insights para que você possa tomar as melhores decisões para o seu negócio.Estamos aqui para oferecer soluções que te ajudam a encontrar perfis de clientes que estejam buscando novas linhas de crédito, diminuir a sua exposição ao risco, e proteger sua empresa contra fraudes.Nosso amplo portfólio de soluções inovadoras, estrutura sólida e mindset ágil formam uma combinação poderosa para conectar clientes e consumidores. Assim, qualificamos a tomada de decisão, geramos oportunidades e evoluímos a inteligência em dados para escolhas inteligentes.#VemPraQuodAqui nós Inovamos a cada oportunidade e quando a diversidade cresce, a inovação cresce junto. Você gostaria de trabalhar em uma empresa de inteligência de dados? E, o mais legal, ajudar a transformar positivamente a vida de pessoas e empresa?” Valorizamos a pluralidade e equidade de raça, cor, religião, identidade de gênero, nacionalidade, deficiência, orientação sexual, ascendência ou idade. Se interessou ? Se inscreva já 😉\nO profissional será responsável por extrair, carregar, transformar e integrar dados em diferentes formatos, ambientes e latências, para formar base de dados com a melhor informação de clientes com os dados disponíveis nos bancos de dados disponíveis:\nResponsabilidades e atribuiçõesExperiência criação de pipelines de dados em ambiente AWS;Experiência em ETL e criação de tabelas orientadas ao negócio em ambiente AWS;Experiência Governança em dados, arquivaria de bases, formação de metadados. informacionais;PySpark; SQL;Modelagem de dados relacionais e não-relacionais;Eficiência de processos de consulta de dados;Fortemente desejável: experiência com data literacy.Requisitos e qualificaçõesSuperior completo em cursos das áreas de exatas: Matemática, Física, Estatística, Engenharias e afins;Conhecimentos de ferramentas de ETL;Conhecimento de processamento de dados;Desenvolvimento de queries e scripts em SQL, R ou Python;Conhecimento de banco de dados Teradata e ambientes de datalake;Informações adicionaisNossos BenefíciosAqui na Quod, cuidamos de quem faz tudo acontecer: nossos Quoders. Por isso, oferecemos um pacote completo de benefícios, pensado para seu bem-estar, desenvolvimento e futuro:🍽 Alimentação flexível\nVale Refeição e Vale Alimentação com total flexibilidade para você dividir da forma que fizer mais sentido no seu dia a dia.🏥 Saúde e bem-estar\n• Assistência Médica Bradesco, extensível a dependentes, c",
    "tipo": "analista",
@@ -516,11 +573,13 @@ window.VAGAS_DADOS = {
    "local": "Brasil",
    "modalidade": "Remoto",
    "plataformas": [
-    "LinkedIn"
+    "LinkedIn",
+    "Indeed"
    ],
    "link": "https://www.linkedin.com/jobs/view/4496674455/",
    "links": {
-    "LinkedIn": "https://www.linkedin.com/jobs/view/4496674455/"
+    "LinkedIn": "https://www.linkedin.com/jobs/view/4496674455/",
+    "Indeed": "https://br.indeed.com/viewjob?jk=44fbdda0d7075c18"
    },
    "descricao": "Aqui na Zallpy, tecnologia nasce de pessoas curiosas, colaborativas e com vontade de fazer bem feito.\nEstamos buscando uma pessoa para atuar em um time que pensa grande, trabalha com atenção aos detalhes, parceria no dia a dia e responsabilidade compartilhada.\nO Que Você Vai Fazer\nDesenvolver e evoluir capacidades analíticas nas plataformas digitais;\nConstruir e manter pipelines de dados e integração com sistemas corporativos;\nImplementar soluções que garantam a qualidade, a consistência e a rastreabilidade dos dados;\nAtuar na integração e disponibilização de dados entre diferentes sistemas e plataformas;\nContribuir para a evolução da arquitetura e dos processos de integração, buscando escalabilidade e reutilização das soluções.\nO Que Estamos Buscando\nExperiência com desenvolvimento de pipelines de dados;\nConhecimento em SQL e Python;\nExperiência com integração de sistemas corporativos;\nConhecimento em Event-Driven Architecture (EDA);\nVivência com containers, CI/CD e ferramentas de versionamento de código.\nSerá Um Diferencial Se Você\nPossui experiência com arquitetura de dados;\nTem vivência em projetos de Data Analytics;\nConhece boas práticas de modelagem, integração e governança de dados.\nOnde Você Vai Trabalhar\nEsta é uma posição para atuação 100% remota.\nModalidades de contratação: Cooperado; PJ.\nBenefícios: vale alimentação/refeição (Caju), plano de saúde Unimed e plano odontológico (exclusivos CLT).",
    "tipo": "engenheiro",

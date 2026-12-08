@@ -1,34 +1,35 @@
 {
- "desde": "2026-12-06",
+ "desde": "2026-11-30",
  "plataformas": {
   "Gupy": {
    "ok": true,
-   "requisicoes": 18,
-   "aprovadas": 4
+   "requisicoes": 32,
+   "aprovadas": 7
   },
   "Sólides": {
    "ok": true,
-   "requisicoes": 15,
-   "aprovadas": 1
+   "requisicoes": 44,
+   "aprovadas": 0
   },
   "Trampos": {
    "ok": true,
-   "requisicoes": 6,
+   "requisicoes": 13,
    "aprovadas": 0
   },
   "LinkedIn": {
-   "ok": true,
-   "requisicoes": 44,
-   "encontradas": 78,
-   "candidatas": 16,
-   "aprovadas": 15,
+   "ok": false,
+   "requisicoes": 14,
+   "encontradas": 28,
+   "candidatas": 7,
+   "aprovadas": 4,
+   "buscas_interrompidas": 4,
+   "interrompidas": [
+    "analista de dados | Brasil | pág 2",
+    "analista de dados | Brasília | pág 2",
+    "engenheiro de dados | Brasil | pág 1",
+    "engenheiro de dados | Brasília | pág 2"
+   ],
    "erros": [
-    429,
-    429,
-    429,
-    429,
-    429,
-    429,
     429,
     429,
     429,
@@ -38,36 +39,45 @@
  },
  "brutas": {
   "Gupy": {
-   "n": 243,
+   "n": 307,
    "mais_recente": "2026-12-07"
   }
  },
- "total_aprovadas": 15,
+ "total_aprovadas": 5,
+ "ultima_ok": "",
  "descartes": {
   "cargo/nível": {
-   "n": 73,
+   "n": 349,
    "ex": [
     "Analista III de Dados e Transformação Digital - FP&A",
     "Analista de Dados Sr (BI)",
-    "Engenheiro de Dados Sênior",
-    "Estágio de Engenharia de Dados - Business Solutions",
-    "ANALISTA DE PCP "
+    "Analista de Banco de Dados Pleno (DBA Cloud & Infraestrutura",
+    "Analista de Dados Sênior - AMD GSC (Automotive Global Suppor",
+    "ANALISTA DE DADOS TRIBUTARIO SENIOR | HIBRIDO - BELO HORIZON"
    ]
   },
   "local": {
-   "n": 7,
+   "n": 31,
    "ex": [
     "Analista de Dados de TI Pleno",
     "Analista de Dados",
     "Analista de Dados Pleno | Caieiras/SP",
-    "ANALISTA BUSINESS INTELLIGENCE JR",
-    "ANALISTA DE DADOS BI"
+    "Analista de Dados    ",
+    "Analista de RH | Dados e Automação"
    ]
   },
-  "pcd": {
+  "exige morar": {
    "n": 1,
    "ex": [
-    "Analista de Engenharia de Dados Júnior - Vaga Afirmativa par"
+    "Engenheiro(a) de Integração de Dados Pl. - Brasil"
+   ]
+  },
+  "modalidade não confirmada (fora de BSB)": {
+   "n": 3,
+   "ex": [
+    "🚀 Data Analyst",
+    "Analista de Dados",
+    "Analista de Dados Pleno"
    ]
   }
  }
