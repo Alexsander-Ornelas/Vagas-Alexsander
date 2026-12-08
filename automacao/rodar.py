@@ -13,6 +13,7 @@ AUTO = os.path.join(RAIZ, "automacao")
 VAGAS = os.path.join(RAIZ, "dados", "vagas.js")
 SAIDA = os.path.join(AUTO, "_saida")
 NOME = "Currículo Alexsander Ornelas.pdf"
+EMPRESAS_BLOQUEADAS = r"baires\s*dev"
 
 
 def main(buscas):
@@ -29,6 +30,9 @@ def main(buscas):
             continue
         for v in json.load(open(b, encoding="utf-8")):
             if v["id"] in ids_bloq or nn(v.get("emp")) + "|" + nn(v.get("tit")) in chaves_bloq:
+                continue
+            # empresas que o Alexsander não quer mais ver (nenhuma vaga delas entra no site)
+            if re.search(EMPRESAS_BLOQUEADAS, (v.get("emp") or "") + " " + (v.get("tit") or ""), re.I):
                 continue
             if v["id"] not in vistos:
                 vistos.add(v["id"]); juntas.append(v)

@@ -382,5 +382,251 @@
   "chave": "softtek|analista de dados pleno remoto",
   "motivo": "Vaga encerrada (Softtek não aceita mais inscrições no site da empresa)",
   "em": "2026-12-07"
+ },
+ {
+  "id": "linkedin-4498607158",
+  "chave": "bairesdev|data engineer aws remote work",
+  "motivo": "BairesDev: o Alexsander não quer mais vagas dessa empresa",
+  "em": "2026-12-08"
+ },
+ {
+  "id": "linkedin-4462070962",
+  "chave": "bairesdev|data engineer databricks remote work ref 302631",
+  "motivo": "BairesDev: o Alexsander não quer mais vagas dessa empresa",
+  "em": "2026-12-08"
+ },
+ {
+  "id": "linkedin-4497013529",
+  "chave": "bairesdev|data analyst python remote work ref 311473",
+  "motivo": "BairesDev: o Alexsander não quer mais vagas dessa empresa",
+  "em": "2026-12-08"
+ },
+ {
+  "id": "linkedin-4497027750",
+  "chave": "bairesdev|data engineer azure data factory ssis remote work ref 311817",
+  "motivo": "BairesDev: o Alexsander não quer mais vagas dessa empresa",
+  "em": "2026-12-08"
+ },
+ {
+  "id": "linkedin-4489669496",
+  "chave": "bairesdev|analytics engineer python superset remote work ref 309442",
+  "motivo": "BairesDev: o Alexsander não quer mais vagas dessa empresa",
+  "em": "2026-12-08"
+ },
+ {
+  "id": "linkedin-4487021414",
+  "chave": "bairesdev|bi developer power bi ux ui design remote work ref 309174",
+  "motivo": "BairesDev: o Alexsander não quer mais vagas dessa empresa",
+  "em": "2026-12-08"
+ },
+ {
+  "id": "linkedin-4487008954",
+  "chave": "bairesdev|analytics engineer power bi microsoft fabric remote work ref 309171",
+  "motivo": "BairesDev: o Alexsander não quer mais vagas dessa empresa",
+  "em": "2026-12-08"
+ },
+ {
+  "id": "linkedin-4487018733",
+  "chave": "bairesdev|bi developer power bi power platform remote work ref 309173",
+  "motivo": "BairesDev: o Alexsander não quer mais vagas dessa empresa",
+  "em": "2026-12-08"
+ },
+ {
+  "id": "linkedin-4489664701",
+  "chave": "bairesdev|data engineer azure data factory microsoft fabric remote work ref 309534",
+  "motivo": "BairesDev: o Alexsander não quer mais vagas dessa empresa",
+  "em": "2026-12-08"
+ },
+ {
+  "id": "linkedin-4492959886",
+  "chave": "bairesdev|analytics engineer snowflake remote work ref 294757",
+  "motivo": "BairesDev: o Alexsander não quer mais vagas dessa empresa",
+  "em": "2026-12-08"
+ },
+ {
+  "id": "linkedin-4489678005",
+  "chave": "bairesdev|data engineer datadog presto remote work ref 309547",
+  "motivo": "BairesDev: o Alexsander não quer mais vagas dessa empresa",
+  "em": "2026-12-08"
+ },
+ {
+  "id": "linkedin-4489675109",
+  "chave": "bairesdev|analytics engineer azure remote work ref 309432",
+  "motivo": "BairesDev: o Alexsander não quer mais vagas dessa empresa",
+  "em": "2026-12-08"
+ },
+ {
+  "id": "linkedin-4489663396",
+  "chave": "bairesdev|data engineer azure data factory yardi remote work ref 309537",
+  "motivo": "BairesDev: o Alexsander não quer mais vagas dessa empresa",
+  "em": "2026-12-08"
+ },
+ {
+  "id": "linkedin-4489669184",
+  "chave": "bairesdev|data engineer graph data modeling vector databases remote work ref 309555",
+  "motivo": "BairesDev: o Alexsander não quer mais vagas dessa empresa",
+  "em": "2026-12-08"
+ },
+ {
+  "id": "linkedin-4489659500",
+  "chave": "bairesdev|data engineer azure cosmos db sql server remote work ref 309532",
+  "motivo": "BairesDev: o Alexsander não quer mais vagas dessa empresa",
+  "em": "2026-12-08"
+ },
+ {
+  "id": "linkedin-4489663704",
+  "chave": "bairesdev|data engineer azure data factory postgresql remote work ref 309536",
+  "motivo": "BairesDev: o Alexsander não quer mais vagas dessa empresa",
+  "em": "2026-12-08"
+ },
+ {
+  "id": "linkedin-4489661530",
+  "chave": "bairesdev|data engineer fastapi vector databases remote work ref 309552",
+  "motivo": "BairesDev: o Alexsander não quer mais vagas dessa empresa",
+  "em": "2026-12-08"
+ },
+ {
+  "id": "linkedin-4489656682",
+  "chave": "bairesdev|bi developer bigquery power bi remote work ref 309500",
+  "motivo": "BairesDev: o Alexsander não quer mais vagas dessa empresa",
+  "em": "2026-12-08"
+ },
+ {
+  "id": "linkedin-4489672528",
+  "chave": "bairesdev|analytics engineer power bi sap remote work ref 309441",
+  "motivo": "BairesDev: o Alexsander não quer mais vagas dessa empresa",
+  "em": "2026-12-08"
+ },
+ {
+  "id": "linkedin-4491726060",
+  "chave": "bairesdev|analytics engineer dbt sigma remote work ref 310824",
+  "motivo": "BairesDev: o Alexsander não quer mais vagas dessa empresa",
+  "em": "2026-12-08"
+ },
+ {
+  "id": "linkedin-4487008876",
+  "chave": "bairesdev|data engineer remote work ref 308432",
+  "motivo": "BairesDev: o Alexsander não quer mais vagas dessa empresa",
+  "em": "2026-12-08"
+ },
+ {
+  "id": "linkedin-4491716236",
+  "chave": "bairesdev|analytics engineer dbt redshift remote work ref 310752",
+  "motivo": "BairesDev: o Alexsander não quer mais vagas dessa empresa",
+  "em": "2026-12-08"
+ },
+ {
+  "id": "linkedin-4491597984",
+  "chave": "bairesdev|data engineer palantir remote work ref 310414",
+  "motivo": "BairesDev: o Alexsander não quer mais vagas dessa empresa",
+  "em": "2026-12-08"
+ },
+ {
+  "id": "linkedin-4491700848",
+  "chave": "bairesdev|data engineer python bigquery remote work ref 310777",
+  "motivo": "BairesDev: o Alexsander não quer mais vagas dessa empresa",
+  "em": "2026-12-08"
+ },
+ {
+  "id": "linkedin-4491715345",
+  "chave": "bairesdev|data engineer snowflake talend remote work ref 310840",
+  "motivo": "BairesDev: o Alexsander não quer mais vagas dessa empresa",
+  "em": "2026-12-08"
+ },
+ {
+  "id": "linkedin-4491706625",
+  "chave": "bairesdev|software engineer data remote work ref 310297",
+  "motivo": "BairesDev: o Alexsander não quer mais vagas dessa empresa",
+  "em": "2026-12-08"
+ },
+ {
+  "id": "linkedin-4491709530",
+  "chave": "bairesdev|data engineer azure databricks remote work ref 294127",
+  "motivo": "BairesDev: o Alexsander não quer mais vagas dessa empresa",
+  "em": "2026-12-08"
+ },
+ {
+  "id": "linkedin-4489657535",
+  "chave": "bairesdev|data engineer kafka snowflake remote work ref 309531",
+  "motivo": "BairesDev: o Alexsander não quer mais vagas dessa empresa",
+  "em": "2026-12-08"
+ },
+ {
+  "id": "linkedin-4489657534",
+  "chave": "bairesdev|data engineer databricks spark sql remote work ref 309546",
+  "motivo": "BairesDev: o Alexsander não quer mais vagas dessa empresa",
+  "em": "2026-12-08"
+ },
+ {
+  "id": "linkedin-4487011918",
+  "chave": "bairesdev|snowflake data modeler oracle erp remote work ref 309127",
+  "motivo": "BairesDev: o Alexsander não quer mais vagas dessa empresa",
+  "em": "2026-12-08"
+ },
+ {
+  "id": "linkedin-4489671541",
+  "chave": "bairesdev|bi developer cognos data engineering remote work ref 309497",
+  "motivo": "BairesDev: o Alexsander não quer mais vagas dessa empresa",
+  "em": "2026-12-08"
+ },
+ {
+  "id": "linkedin-4489672165",
+  "chave": "bairesdev|business analyst google analytics shopify remote work ref 309487",
+  "motivo": "BairesDev: o Alexsander não quer mais vagas dessa empresa",
+  "em": "2026-12-08"
+ },
+ {
+  "id": "linkedin-4489662777",
+  "chave": "bairesdev|data engineer elasticsearch remote work ref 309549",
+  "motivo": "BairesDev: o Alexsander não quer mais vagas dessa empresa",
+  "em": "2026-12-08"
+ },
+ {
+  "id": "linkedin-4489659497",
+  "chave": "bairesdev|data engineer mongodb postgresql remote work ref 309422",
+  "motivo": "BairesDev: o Alexsander não quer mais vagas dessa empresa",
+  "em": "2026-12-08"
+ },
+ {
+  "id": "linkedin-4489666633",
+  "chave": "bairesdev|data engineer elasticsearch vector databases remote work ref 309551",
+  "motivo": "BairesDev: o Alexsander não quer mais vagas dessa empresa",
+  "em": "2026-12-08"
+ },
+ {
+  "id": "linkedin-4489670496",
+  "chave": "bairesdev|data engineer airflow vector databases remote work ref 309527",
+  "motivo": "BairesDev: o Alexsander não quer mais vagas dessa empresa",
+  "em": "2026-12-08"
+ },
+ {
+  "id": "linkedin-4489668194",
+  "chave": "bairesdev|data engineer redshift airflow remote work ref 309524",
+  "motivo": "BairesDev: o Alexsander não quer mais vagas dessa empresa",
+  "em": "2026-12-08"
+ },
+ {
+  "id": "linkedin-4489660833",
+  "chave": "bairesdev|data engineer kafka aws glue remote work ref 309528",
+  "motivo": "BairesDev: o Alexsander não quer mais vagas dessa empresa",
+  "em": "2026-12-08"
+ },
+ {
+  "id": "linkedin-4489679081",
+  "chave": "bairesdev|data engineer kafka neo4j remote work ref 309530",
+  "motivo": "BairesDev: o Alexsander não quer mais vagas dessa empresa",
+  "em": "2026-12-08"
+ },
+ {
+  "id": "linkedin-4489663743",
+  "chave": "bairesdev|data engineer airflow neo4j remote work ref 309526",
+  "motivo": "BairesDev: o Alexsander não quer mais vagas dessa empresa",
+  "em": "2026-12-08"
+ },
+ {
+  "id": "linkedin-4489672167",
+  "chave": "bairesdev|data engineer dynamodb postgresql remote work ref 309523",
+  "motivo": "BairesDev: o Alexsander não quer mais vagas dessa empresa",
+  "em": "2026-12-08"
  }
 ]

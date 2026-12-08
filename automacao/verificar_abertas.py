@@ -26,23 +26,27 @@ FECHADA = re.compile(r"closed-job|N[ãa]o aceita (mais )?candidaturas|No longer 
                      r"Essa vaga expirou|This job has expired|vaga (foi )?encerrada|Vaga n[ãa]o encontrada|inscri[çc][õo]es encerradas", re.I)
 
 
-def get(url, tent=3, **kw):
+BLOQ = {"n": 0}   # 429 seguidos do LinkedIn: depois de 6, para de insistir (fica "não deu para conferir")
+
+
+def get(url, tent=2, **kw):
     for i in range(tent):
         try:
             r = S.get(url, timeout=30, **kw)
         except Exception:
             time.sleep(5); continue
         if r.status_code == 429:
-            time.sleep(30 * (i + 1)); continue
+            time.sleep(15); continue
         return r
     return None
 
 
 def linkedin(url):
     m = re.search(r"view/(\d+)", url)
-    if not m:
+    if not m or BLOQ["n"] >= 6:
         return "?"
-    r = get("https://www.linkedin.com/jobs-guest/jobs/api/jobPosting/" + m.group(1)); time.sleep(2)
+    r = get("https://www.linkedin.com/jobs-guest/jobs/api/jobPosting/" + m.group(1)); time.sleep(3)
+    BLOQ["n"] = BLOQ["n"] + 1 if (r is None or r.status_code == 429) else 0
     if r is None or r.status_code != 200:
         return "fechada" if r is not None and r.status_code in (404, 410) else "?"
     if FECHADA.search(r.text):
