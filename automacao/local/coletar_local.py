@@ -21,7 +21,22 @@ PERFIL = os.path.join(PASTA, "perfil_automacao")
 LOGF = os.path.join(PASTA, "logs", "coleta_local.log")
 BRT = timezone(timedelta(hours=-3))
 HOJE = datetime.now(BRT).date()
-DESDE = os.environ.get("DESDE") or (HOJE - timedelta(days=1)).isoformat()   # DESDE=AAAA-MM-DD para recuperar dias parados
+_ULT = os.path.join(PASTA, "logs", "ultima_coleta_local.json")
+
+
+def _desde_padrao():
+    """Ontem, ou o dia anterior à última coleta local completa se ela ficou para trás (máx. 14 dias)."""
+    d = HOJE - timedelta(days=1)
+    try:
+        ult = json.load(open(_ULT, encoding="utf-8")).get("ultima_ok")
+        if ult:
+            d = min(d, datetime.fromisoformat(ult).date() - timedelta(days=1))
+    except Exception:
+        pass
+    return max(d, HOJE - timedelta(days=14)).isoformat()
+
+
+DESDE = os.environ.get("DESDE") or _desde_padrao()   # DESDE=AAAA-MM-DD para recuperar dias parados
 MESES = {m: i for i, m in enumerate("jan fev mar abr mai jun jul ago set out nov dez".split(), 1)}
 TERMOS = ["analista de dados", "engenheiro de dados", "analista de bi", "business intelligence", "data engineer", "power bi"]
 RES = {}
@@ -333,8 +348,14 @@ def main():
     log("coleta:", json.dumps(RES, ensure_ascii=False), "| aprovadas:", len(todas))
     for v in todas:
         log("  -", v["src"][0], "|", v["tit"], "|", v["emp"], "|", v["loc"], v["mod"])
-    json.dump({"quando": datetime.now(BRT).isoformat(timespec="seconds"), "plataformas": RES, "aprovadas": len(todas)},
-              open(os.path.join(PASTA, "logs", "ultima_coleta_local.json"), "w", encoding="utf-8"), ensure_ascii=False, indent=1)
+    completa = bool(RES) and all(str(x).startswith("ok") for x in RES.values()) and not a.so
+    try:
+        antes = json.load(open(_ULT, encoding="utf-8")).get("ultima_ok", "")
+    except Exception:
+        antes = ""
+    json.dump({"quando": datetime.now(BRT).isoformat(timespec="seconds"), "plataformas": RES, "aprovadas": len(todas),
+               "ultima_ok": HOJE.isoformat() if completa else antes},
+              open(_ULT, "w", encoding="utf-8"), ensure_ascii=False, indent=1)
     if not a.sem_publicar:
         publicar(busca)
 
