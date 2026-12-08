@@ -37,3 +37,13 @@ Preparar: add_repo Alexsander-Ornelas/Vagas-Alexsander (push), clonar, `pip inst
    falhas da coleta (ver automacao/log_publicas.json e as mensagens dos commits "Busca automática" do dia). Link: https://alexsander-ornelas.github.io/Vagas-Alexsander/
 
 Nunca: candidatar-se, responder/apagar e-mails, mexer em contas, abrir navegador, criar conta, digitar senha ou código.
+
+## Passo extra — última busca do dia (20h): conferir TODAS as candidaturas abertas (pedido do Alexsander, 08/12/2026)
+Na última busca de 4 em 4 h (20h, rodando no computador dele com Claude in Chrome logado) e antes do resumo das 22:10:
+1. Pegar todas as candidaturas em **Em andamento**, **Aguardando retorno** e **Banco de talentos** (`dados/status.js`).
+2. Para cada uma, ver o estado real **no e-mail (Gmail, só leitura) e na plataforma** (Gupy, LinkedIn, Indeed etc.) e atualizar com
+   `revisao.py status ...`: recusa → Não avançou; vaga fechada/cancelada → Vaga cancelada; sem resposta por muito tempo → Encerrada sem retorno;
+   teste/entrevista/documento pedido → Em andamento com o que foi pedido e a data (aparece em "precisa de atenção"); nova etapa → atualizar etapa_atual/etapas_total.
+3. Ordem exibida na aba Status (já aplicada em `status.html`): 1) etapas mais longes; 2) precisam de atenção; 3) aguardando retorno;
+   4) não avançou; 5) vaga cancelada; 6) encerrada sem retorno.
+4. Publicar (commit + push) e incluir no resumo o que mudou. Nunca responder/apagar e-mails, nunca digitar senha/código; fechar as abas que abrir.
