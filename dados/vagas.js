@@ -1665,7 +1665,12 @@ window.VAGAS_DADOS = {
     "fonte_nome": "Vaga de Azure Data Engineer da TCS no Brasil com faixa de R$ 120–160 mil/ano (JobLeads); mesma faixa das outras vagas de dados da TCS no site",
     "fonte_url": "https://www.jobleads.com/br/job/azure-data-engineer--olinda--e40522c384852353a030e0539266a5a4a"
    },
-   "curriculo": "curriculos/linkedin-4494150447.pdf"
+   "curriculo": "curriculos/linkedin-4494150447.pdf",
+   "candidatura": {
+    "status": "enviada",
+    "data": "2026-12-08",
+    "aplicada_em": "2026-12-08T14:36:43-03:00"
+   }
   },
   {
    "id": "linkedin-4494726103",
@@ -2034,33 +2039,12 @@ window.VAGAS_DADOS = {
    "links": {
     "LinkedIn": "https://www.linkedin.com/jobs/view/4492638742/"
    },
-   "internacional": true
-  },
-  {
-   "id": "linkedin-4485111533",
-   "dia": "2026-11-22",
-   "titulo": "Data Operations and AI Solutions Developer",
-   "empresa": "Syneos Health",
-   "contrato": "Não informado",
-   "local": "Brasil",
-   "modalidade": "Remoto",
-   "plataformas": [
-    "LinkedIn"
-   ],
-   "link": "https://www.linkedin.com/jobs/view/4485111533/",
-   "descricao": "AnswerSuite (Syneos Health), pesquisa de mercado biofarmacêutica. Em inglês.\n\nDescrição completa no link da vaga (LinkedIn).",
-   "tipo": "engenheiro",
-   "links": {
-    "LinkedIn": "https://www.linkedin.com/jobs/view/4485111533/"
-   },
    "internacional": true,
-   "salario": {
-    "valor": "US$ 2.500 – US$ 4.500/mês (vaga internacional, faixa não divulgada)",
-    "origem": "pesquisado",
-    "fonte_nome": "Referência: vaga remota de Data Engineer da Sezzle no Brasil divulga US$ 2.800–4.500/mês",
-    "fonte_url": "https://www.linkedin.com/jobs/view/4487945636/"
-   },
-   "curriculo": "curriculos/linkedin-4485111533.pdf"
+   "candidatura": {
+    "status": "enviada",
+    "data": "2026-12-08",
+    "aplicada_em": "2026-12-08T14:36:43-03:00"
+   }
   },
   {
    "id": "linkedin-4459393718",
@@ -2112,7 +2096,12 @@ window.VAGAS_DADOS = {
     "fonte_nome": "Referência: vaga remota de Data Engineer da Sezzle no Brasil divulga US$ 2.800–4.500/mês",
     "fonte_url": "https://www.linkedin.com/jobs/view/4487945636/"
    },
-   "curriculo": "curriculos/linkedin-4488892527.pdf"
+   "curriculo": "curriculos/linkedin-4488892527.pdf",
+   "candidatura": {
+    "status": "enviada",
+    "data": "2026-12-08",
+    "aplicada_em": "2026-12-08T14:36:43-03:00"
+   }
   },
   {
    "id": "linkedin-4492824149",
@@ -2145,32 +2134,6 @@ window.VAGAS_DADOS = {
    }
   },
   {
-   "id": "linkedin-4422836523",
-   "dia": "2026-11-21",
-   "titulo": "Data Platform Engineer",
-   "empresa": "Block Labs",
-   "contrato": "Não informado",
-   "local": "Brasil",
-   "modalidade": "Remoto",
-   "plataformas": [
-    "LinkedIn"
-   ],
-   "link": "https://www.linkedin.com/jobs/view/4422836523/",
-   "descricao": "Estúdio de tecnologia (Web3, IA, iGaming). Em inglês.\n\nDescrição completa no link da vaga (LinkedIn).",
-   "tipo": "engenheiro",
-   "links": {
-    "LinkedIn": "https://www.linkedin.com/jobs/view/4422836523/"
-   },
-   "internacional": true,
-   "salario": {
-    "valor": "US$ 2.500 – US$ 4.500/mês (vaga internacional, faixa não divulgada)",
-    "origem": "pesquisado",
-    "fonte_nome": "Referência: vaga remota de Data Engineer da Sezzle no Brasil divulga US$ 2.800–4.500/mês",
-    "fonte_url": "https://www.linkedin.com/jobs/view/4487945636/"
-   },
-   "curriculo": "curriculos/linkedin-4422836523.pdf"
-  },
-  {
    "id": "linkedin-4474968083",
    "dia": "2026-11-20",
    "titulo": "Analytics Engineer - Campaign Intelligence [Ads]",
@@ -2197,32 +2160,6 @@ window.VAGAS_DADOS = {
    "curriculo": "curriculos/linkedin-4474968083.pdf"
   },
   {
-   "id": "linkedin-4492542575",
-   "dia": "2026-11-20",
-   "titulo": "Data Engineer",
-   "empresa": "Formulated Automation",
-   "contrato": "Não informado",
-   "local": "Brasil",
-   "modalidade": "Remoto",
-   "plataformas": [
-    "LinkedIn"
-   ],
-   "link": "https://www.linkedin.com/jobs/view/4492542575/",
-   "descricao": "Vaga para residentes da América Latina, CV em inglês.\n\nDescrição completa no link da vaga (LinkedIn).",
-   "tipo": "engenheiro",
-   "links": {
-    "LinkedIn": "https://www.linkedin.com/jobs/view/4492542575/"
-   },
-   "internacional": true,
-   "salario": {
-    "valor": "US$ 2.500 – US$ 4.500/mês (vaga internacional, faixa não divulgada)",
-    "origem": "pesquisado",
-    "fonte_nome": "Referência: vaga remota de Data Engineer da Sezzle no Brasil divulga US$ 2.800–4.500/mês",
-    "fonte_url": "https://www.linkedin.com/jobs/view/4487945636/"
-   },
-   "curriculo": "curriculos/linkedin-4492542575.pdf"
-  },
-  {
    "id": "linkedin-4491636019",
    "dia": "2026-11-20",
    "titulo": "FBS Informatica Power Center Data Engineer",
@@ -2246,7 +2183,12 @@ window.VAGAS_DADOS = {
     "fonte_nome": "Glassdoor: Capgemini, cargo Engenheiro de Dados (64 salários informados; faixa típica)",
     "fonte_url": "https://www.glassdoor.com.br/Sal%C3%A1rio/Capgemini-Engenheiro-De-Dados-Sal%C3%A1rios-E3803_D_KO10,29.htm"
    },
-   "curriculo": "curriculos/linkedin-4491636019.pdf"
+   "curriculo": "curriculos/linkedin-4491636019.pdf",
+   "candidatura": {
+    "status": "enviada",
+    "data": "2026-12-08",
+    "aplicada_em": "2026-12-08T14:36:43-03:00"
+   }
   },
   {
    "id": "indeed-e701fb10777eb76a",

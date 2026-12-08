@@ -1,6 +1,6 @@
 // Arquivo reescrito pela automação. Não editar à mão.
 window.STATUS_DADOS = {
- "atualizado_em": "2026-12-08T14:13:59-03:00",
+ "atualizado_em": "2026-12-08T14:36:43-03:00",
  "candidaturas": [
   {
    "titulo": "Engenheiro de Dados SR (Integração SAP)",
@@ -4028,6 +4028,70 @@ window.STATUS_DADOS = {
    "link": "https://www.linkedin.com/jobs/view/4480707438/",
    "automatica": true,
    "aplicada_em": "2026-12-08T14:13:59-03:00"
+  },
+  {
+   "titulo": "Engenheiro de dados",
+   "empresa": "Tata Consultancy Services",
+   "local": "Brasil · Remoto",
+   "plataforma": "LinkedIn",
+   "candidatura": "08/12/2026",
+   "data_aprox": "2026-12-08",
+   "status": "Aguardando retorno",
+   "etapa": "Candidatura enviada pela automação (pedido pelo site)",
+   "etapa_atual": null,
+   "etapas_total": null,
+   "observacao": "",
+   "link": "https://www.linkedin.com/jobs/view/4494150447/",
+   "automatica": true,
+   "aplicada_em": "2026-12-08T14:36:43-03:00"
+  },
+  {
+   "titulo": "FBS Data Analyst (Power BI & SQL) (Remote)",
+   "empresa": "Capgemini (para Farmers Business Services)",
+   "local": "Brasil · Remoto",
+   "plataforma": "LinkedIn",
+   "candidatura": "08/12/2026",
+   "data_aprox": "2026-12-08",
+   "status": "Aguardando retorno",
+   "etapa": "Candidatura enviada pela automação (pedido pelo site)",
+   "etapa_atual": null,
+   "etapas_total": null,
+   "observacao": "",
+   "link": "https://www.linkedin.com/jobs/view/4492638742/",
+   "automatica": true,
+   "aplicada_em": "2026-12-08T14:36:43-03:00"
+  },
+  {
+   "titulo": "Data Engineer",
+   "empresa": "Pathfinder Recruitment",
+   "local": "Brasil · Remoto",
+   "plataforma": "LinkedIn",
+   "candidatura": "08/12/2026",
+   "data_aprox": "2026-12-08",
+   "status": "Aguardando retorno",
+   "etapa": "Candidatura enviada pela automação (pedido pelo site)",
+   "etapa_atual": null,
+   "etapas_total": null,
+   "observacao": "",
+   "link": "https://www.linkedin.com/jobs/view/4488892527/",
+   "automatica": true,
+   "aplicada_em": "2026-12-08T14:36:43-03:00"
+  },
+  {
+   "titulo": "FBS Informatica Power Center Data Engineer",
+   "empresa": "Capgemini",
+   "local": "Brasil · Remoto",
+   "plataforma": "LinkedIn",
+   "candidatura": "08/12/2026",
+   "data_aprox": "2026-12-08",
+   "status": "Aguardando retorno",
+   "etapa": "Candidatura enviada pela automação (pedido pelo site)",
+   "etapa_atual": null,
+   "etapas_total": null,
+   "observacao": "",
+   "link": "https://www.linkedin.com/jobs/view/4491636019/",
+   "automatica": true,
+   "aplicada_em": "2026-12-08T14:36:43-03:00"
   }
  ],
  "plataformas": [
