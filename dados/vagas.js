@@ -3333,7 +3333,11 @@ window.VAGAS_DADOS = {
     "fonte_nome": "Glassdoor: EY, cargo equivalente Analista de Dados (17 salários; não há dado de Analista de BI)",
     "fonte_url": "https://www.glassdoor.com.br/Sal%C3%A1rio/EY-Analista-De-Dados-Sal%C3%A1rios-E2784_D_KO3,20.htm"
    },
-   "curriculo": "curriculos/linkedin-4481638287.pdf"
+   "curriculo": "curriculos/linkedin-4481638287.pdf",
+   "candidatura": {
+    "status": "solicitada",
+    "data": "2026-12-07"
+   }
   },
   {
    "id": "linkedin-4481636302",
@@ -3801,7 +3805,11 @@ window.VAGAS_DADOS = {
     "fonte_nome": "Estimativa de mercado por cargo e nível (JobRise 2026 / Jooble); a empresa não divulga faixa",
     "fonte_url": "https://jobrise.io/pt/blog/tabela-de-salarios-tech-brasil-2026/"
    },
-   "curriculo": "curriculos/solides-954465.pdf"
+   "curriculo": "curriculos/solides-954465.pdf",
+   "candidatura": {
+    "status": "solicitada",
+    "data": "2026-12-07"
+   }
   },
   {
    "id": "indeed-5a1e5b31b1645e8e",
@@ -3827,7 +3835,11 @@ window.VAGAS_DADOS = {
     "fonte_nome": "Referência: vaga remota de Data Engineer da Sezzle no Brasil divulga US$ 2.800–4.500/mês",
     "fonte_url": "https://www.linkedin.com/jobs/view/4487945636/"
    },
-   "curriculo": "curriculos/indeed-5a1e5b31b1645e8e.pdf"
+   "curriculo": "curriculos/indeed-5a1e5b31b1645e8e.pdf",
+   "candidatura": {
+    "status": "solicitada",
+    "data": "2026-12-07"
+   }
   },
   {
    "id": "whatsapp-dadosbsb-20261113-intel-mercado",
@@ -3853,7 +3865,11 @@ window.VAGAS_DADOS = {
     "fonte_nome": "Descrição da vaga",
     "fonte_url": ""
    },
-   "curriculo": "curriculos/whatsapp-dadosbsb-20261113-intel-mercado.pdf"
+   "curriculo": "curriculos/whatsapp-dadosbsb-20261113-intel-mercado.pdf",
+   "candidatura": {
+    "status": "solicitada",
+    "data": "2026-12-07"
+   }
   },
   {
    "id": "gupy-12879619",
@@ -3879,7 +3895,11 @@ window.VAGAS_DADOS = {
     "fonte_nome": "Glassdoor: Global Hitss, cargo Engenheiro de Dados (26 salários informados; faixa típica)",
     "fonte_url": "https://www.glassdoor.com.br/Sal%C3%A1rio/GLOBAL-HITSS-Engenheiro-De-Dados-Sal%C3%A1rios-E749686_D_KO13,32.htm"
    },
-   "curriculo": "curriculos/gupy-12879619.pdf"
+   "curriculo": "curriculos/gupy-12879619.pdf",
+   "candidatura": {
+    "status": "solicitada",
+    "data": "2026-12-07"
+   }
   },
   {
    "id": "gupy-12879707",
@@ -3905,7 +3925,11 @@ window.VAGAS_DADOS = {
     "fonte_nome": "Glassdoor: Global Hitss, cargo Analista de Dados (12 salários informados; faixa típica)",
     "fonte_url": "https://www.glassdoor.com.br/Sal%C3%A1rio/GLOBAL-HITSS-Analista-De-Dados-Sal%C3%A1rios-E749686_D_KO13,30.htm"
    },
-   "curriculo": "curriculos/gupy-12879707.pdf"
+   "curriculo": "curriculos/gupy-12879707.pdf",
+   "candidatura": {
+    "status": "solicitada",
+    "data": "2026-12-07"
+   }
   },
   {
    "id": "linkedin-4487170732",
@@ -3931,7 +3955,11 @@ window.VAGAS_DADOS = {
     "fonte_nome": "Glassdoor: Softtek, cargo Analista de Dados (8 salários informados; faixa típica)",
     "fonte_url": "https://www.glassdoor.com.br/Sal%C3%A1rio/Softtek-Analista-De-Dados-Sal%C3%A1rios-E108072_D_KO8,25.htm"
    },
-   "curriculo": "curriculos/linkedin-4487170732.pdf"
+   "curriculo": "curriculos/linkedin-4487170732.pdf",
+   "candidatura": {
+    "status": "solicitada",
+    "data": "2026-12-07"
+   }
   },
   {
    "id": "linkedin-4487945636",
@@ -3957,7 +3985,11 @@ window.VAGAS_DADOS = {
     "fonte_nome": "Descrição da vaga",
     "fonte_url": ""
    },
-   "curriculo": "curriculos/linkedin-4487945636.pdf"
+   "curriculo": "curriculos/linkedin-4487945636.pdf",
+   "candidatura": {
+    "status": "solicitada",
+    "data": "2026-12-07"
+   }
   },
   {
    "id": "whatsapp-dadosbsb-20261110-gcp",
@@ -3983,7 +4015,11 @@ window.VAGAS_DADOS = {
     "fonte_nome": "Estimativa de mercado por cargo e nível (JobRise 2026 / Jooble); a empresa não divulga faixa",
     "fonte_url": "https://jobrise.io/pt/blog/tabela-de-salarios-tech-brasil-2026/"
    },
-   "curriculo": "curriculos/whatsapp-dadosbsb-20261110-gcp.pdf"
+   "curriculo": "curriculos/whatsapp-dadosbsb-20261110-gcp.pdf",
+   "candidatura": {
+    "status": "solicitada",
+    "data": "2026-12-07"
+   }
   },
   {
    "id": "linkedin-4487947895",
@@ -4009,7 +4045,11 @@ window.VAGAS_DADOS = {
     "fonte_nome": "riseme.ai: vaga da própria Crossing Hurdles, Data Engineer | Remote, US$ 50 – US$ 120/hora",
     "fonte_url": "https://riseme.ai/jobs/crossing-hurdles/de766354-784f-4f67-937d-c3b2dc0e02a7/data-engineer-remote"
    },
-   "curriculo": "curriculos/linkedin-4487947895.pdf"
+   "curriculo": "curriculos/linkedin-4487947895.pdf",
+   "candidatura": {
+    "status": "solicitada",
+    "data": "2026-12-07"
+   }
   }
  ]
 };
