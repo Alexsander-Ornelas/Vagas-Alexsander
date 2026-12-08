@@ -1,6 +1,6 @@
 // Arquivo reescrito pela automação a cada rodada. Não editar à mão.
 window.VAGAS_DADOS = {
- "atualizado_em": "2026-12-07T22:15:27-03:00",
+ "atualizado_em": "2026-12-08T00:21:44-03:00",
  "vagas": [
   {
    "id": "linkedin-4498658957",
@@ -30,6 +30,32 @@ window.VAGAS_DADOS = {
    "curriculo": "curriculos/linkedin-4498658957.pdf"
   },
   {
+   "id": "infojobs-12286406",
+   "dia": "2026-12-07",
+   "titulo": "Analista De Dados Acadêmico Pleno",
+   "empresa": "Ânima Educação",
+   "contrato": "CLT",
+   "local": "Brasil",
+   "modalidade": "Remoto",
+   "plataformas": [
+    "InfoJobs"
+   ],
+   "link": "https://www.infojobs.com.br/vaga-de-analista-dados-academico-pleno-em-__12286406.aspx",
+   "links": {
+    "InfoJobs": "https://www.infojobs.com.br/vaga-de-analista-dados-academico-pleno-em-__12286406.aspx"
+   },
+   "descricao": "O quê?\n Onde?\n ACHAR VAGAS\n ANALISTA DE DADOS ACADÊMICO PLENO\n 4,5\nÂnima\n Educação\n 946 avaliações\n Todo Brasil\nSalário a combinar \nHome office \n Ontem\n CANDIDATAR-ME\n VAGA\n EMPRESA\n AVALIAÇÕES\n COMPARATIVO\n Veja se esta vaga combina com você\n Saiba quantos já se inscreveram\n Recrutamento Interno - sua próxima oportunidade pode estar aqui!\nNa Ânima, a gente acredita que talento se desenvolve de dentro para fora. Por isso, o recrutamento interno é mais do que uma movimentação de carreira, é uma porta aberta para novas possibilidades, desafios e crescimento.\nAqui, você não precisa sair para evoluir. Pode explorar novas áreas, assumir projetos estratégicos, ampliar seu impacto e construir uma trajetória ainda mais alinhada com seus sonhos.\nA Ânima é um ecossistema cheio de caminhos: você pode se reinventar, se especializar, liderar, aprender algo completamente novo — tudo isso sem deixar de fazer parte do que já construiu até aqui.\nSe você sente que está pronto(a) para dar o próximo passo, esse é o momento. Fique atento(a) às oportunidades internas, converse com sua liderança e venha descobrir o quanto você pode crescer.\nConfira mais sobre a nossa oportunidade.\nDo que você precisa para concorrer à vaga:\nConhecimento em : SQL, Power BI, DAX e modelagem de dados, Databricks, Python;\nAnálise e validação de dados;\nCriação de indicadores e métricas;\nBoa comunicação e organização;\nEnsino superior em Tecnologia, Engenharia, Matemática, Estatística, Administração, Economia ou áreas correlatas;\nGrandes volumes de dados;\nGovernança e qualidade de dados;\nConhecimento em Indicadores acadêmicos ou educacionais.\nPerfil Analítico;\nInteresse em transformar dados em insights para o negócio.\nComo será seu dia a dia como educador(a):\nDesenvolver e manter dashboards e relatórios no Power BI;\nConstruir e otimizar consultas SQL no Databricks;\nDesenvolver e manter modelos de dados;\nCriar indicadores e medidas utilizando DAX;\nTransformar demandas de negócio em análises e KPIs;\nExplorar, tratar e validar dados;\nInvestigar inconsistências e garantir a qualidade das informações;\nDocumentar indicadores, métricas e regras de negócio;\nAtuar em parceria com áreas de negócio, tecnologia e dados;\nContribuir para a evolução contínua das soluções de BI e Analytics.\nEntenda como é o modelo para essa vaga:\nPara essa posição a atuação é: 100% remota\nHorário: 09:00 ás 18:48 (2a á 6a) 1h de intervalo \nLocal de trabalho: 100% HOME OFFICE \nRegras de Elegibilidade:\nCandidatura recebida dentro do prazo",
+   "tipo": "analista",
+   "internacional": false,
+   "salario": {
+    "valor": "R$ 6.000 – R$ 9.000/mês",
+    "origem": "pesquisado",
+    "fonte_nome": "Estimativa de mercado por cargo e nível (JobRise 2026 / Jooble); a empresa não divulga faixa",
+    "fonte_url": "https://jobrise.io/pt/blog/tabela-de-salarios-tech-brasil-2026/"
+   },
+   "curriculo": "curriculos/infojobs-12286406.pdf"
+  },
+  {
    "id": "glassdoor-zallpy-engenheira-bi-jr",
    "dia": "2026-12-07",
    "titulo": "Pessoa Engenheira de BI JR",
@@ -54,6 +80,32 @@ window.VAGAS_DADOS = {
     "fonte_url": "https://jobrise.io/pt/blog/tabela-de-salarios-tech-brasil-2026/"
    },
    "curriculo": "curriculos/glassdoor-zallpy-engenheira-bi-jr.pdf"
+  },
+  {
+   "id": "infojobs-12284686",
+   "dia": "2026-12-07",
+   "titulo": "Analista De Dados",
+   "empresa": "SUPERINTENDENCIA NACIONAL DA CNEC",
+   "contrato": "CLT",
+   "local": "Brasília, DF",
+   "modalidade": "Presencial",
+   "plataformas": [
+    "InfoJobs"
+   ],
+   "link": "https://www.infojobs.com.br/vaga-de-analista-dados-em-distrito-federal__12284686.aspx",
+   "links": {
+    "InfoJobs": "https://www.infojobs.com.br/vaga-de-analista-dados-em-distrito-federal__12284686.aspx"
+   },
+   "descricao": "O quê?\n Onde?\n ACHAR VAGAS\n Analista De Dados\nSUPERINTENDENCIA NACIONAL DA\n CNEC\n Brasília - DF, km de você.\nSalário a combinar \nPresencial \n Ontem\n CANDIDATAR-ME\n VAGA\n EMPRESA\n COMPARATIVO\n Veja se esta vaga combina com você\n Saiba quantos já se inscreveram\n VAGA ABERTA: Analista de Dados \n Início Imediato!\nBuscamos um(a) Analista de Dados com perfil analítico e forte orientação para negócios para integrar nossa equipe. O(A) profissional será responsável por transformar dados brutos em informações estratégicas, garantindo a integridade, confiabilidade e governança dos indicadores que apoiam a tomada de decisão das nossas áreas de negócio.\n Principais Atividades:\n Modelagem e Extração de Dados: Desenvolver, otimizar e manter consultas complexas, views, stored procedures e jobs em bancos de dados relacionais para extração eficiente de informações.\n Processos de ETL e BI: Estruturar fluxos de extração, transformação e carga (ETL), preparando bases consistentes para consumo em ferramentas de visualização de dados (Power BI, Qlik ou Tableau).\n Desenvolvimento de Dashboards: Criar e manter painéis gerenciais e operacionais intuitivos, traduzindo regras de negócio em KPIs claros para a liderança e áreas solicitantes.\n Homologação e Qualidade de Dados: Atuar em parceria direta com as áreas fim para validar métricas, indicadores e resultados extraídos, assegurando a acurácia e a confiabilidade dos dados antes da entrega final.\n Mapeamento de Regras de Negócio: Interpretar a estrutura de tabelas e fluxos do ERP (Totvs RM) para garantir que as extrações reflitam fielmente a operação da empresa.\n Documentação: Documentar dicionários de dados, regras de cálculo de indicadores e fluxos de ETL desenvolvidos.\n Requisitos:\n Ensino superior completo ou em andamento (a partir do 5º semestre) em Ciência da Computação, Sistemas de Informação, Análise e Desenvolvimento de Sistemas, Engenharia, Estatística ou áreas correlatas.\n Experiência sólida na construção de processos de ETL e modelagem de dados voltada para Business Intelligence.\n Domínio prático de ferramentas de visualização de dados (Power BI, Tableau ou Qlik).\n Conhecimento avançado em linguagem SQL (criação e otimização de queries, views, stored procedures e jobs). Capacidade analítica para realizar testes de consistência e homologação de dados junto a usuários de negócio.\n Detalhes da Oportunidade:\n Regime: CLT\n Carga Horária: 200h mensais (Segunda a Sexta-feira)\n Local: Presencial na Mantenedora CNEC (608 Norte, L",
+   "tipo": "analista",
+   "internacional": false,
+   "salario": {
+    "valor": "R$ 6.000 – R$ 9.000/mês",
+    "origem": "pesquisado",
+    "fonte_nome": "Estimativa de mercado por cargo e nível (JobRise 2026 / Jooble); a empresa não divulga faixa",
+    "fonte_url": "https://jobrise.io/pt/blog/tabela-de-salarios-tech-brasil-2026/"
+   },
+   "curriculo": "curriculos/infojobs-12284686.pdf"
   },
   {
    "id": "gupy-12973335",
