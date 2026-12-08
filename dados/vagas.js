@@ -1921,7 +1921,12 @@ window.VAGAS_DADOS = {
     "fonte_nome": "Mesma faixa usada para a outra vaga de dados da TCS no site (a vaga não divulga salário)",
     "fonte_url": ""
    },
-   "curriculo": "curriculos/linkedin-4483573521.pdf"
+   "curriculo": "curriculos/linkedin-4483573521.pdf",
+   "candidatura": {
+    "status": "enviada",
+    "data": "2026-12-08",
+    "aplicada_em": "2026-12-08T14:44:09-03:00"
+   }
   },
   {
    "id": "linkedin-4493663490",
@@ -2070,7 +2075,12 @@ window.VAGAS_DADOS = {
     "fonte_nome": "Glassdoor: Fullstack Labs, cargo Data Engineer (3 salários informados; faixa típica)",
     "fonte_url": "https://www.glassdoor.com.br/Sal%C3%A1rio/Fullstack-Labs-Data-Engineer-Sal%C3%A1rios-E1296491_D_KO15,28.htm"
    },
-   "curriculo": "curriculos/linkedin-4459393718.pdf"
+   "curriculo": "curriculos/linkedin-4459393718.pdf",
+   "candidatura": {
+    "status": "enviada",
+    "data": "2026-12-08",
+    "aplicada_em": "2026-12-08T14:44:09-03:00"
+   }
   },
   {
    "id": "linkedin-4488892527",
@@ -2157,7 +2167,12 @@ window.VAGAS_DADOS = {
     "fonte_nome": "Glassdoor: VTEX, cargo Analytics Engineer (4 salários informados; faixa típica)",
     "fonte_url": "https://www.glassdoor.com.br/Sal%C3%A1rio/VTEX-Analytics-Engineer-Sal%C3%A1rios-E713645_D_KO5,23.htm"
    },
-   "curriculo": "curriculos/linkedin-4474968083.pdf"
+   "curriculo": "curriculos/linkedin-4474968083.pdf",
+   "candidatura": {
+    "status": "enviada",
+    "data": "2026-12-08",
+    "aplicada_em": "2026-12-08T14:44:09-03:00"
+   }
   },
   {
    "id": "linkedin-4491636019",
