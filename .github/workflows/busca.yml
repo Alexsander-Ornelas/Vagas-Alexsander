@@ -32,6 +32,7 @@ jobs:
     env:
       DESDE: ${{ github.event.inputs.desde }}
       LI_ESTADO_DIR: /tmp/li_estado
+      LI_NO_GITHUB: "1"   # LinkedIn roda só no computador; apague esta linha para voltar
     timeout-minutes: 90
     steps:
       - uses: actions/checkout@v4

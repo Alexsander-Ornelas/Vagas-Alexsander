@@ -376,6 +376,9 @@ def linkedin(ja_no_site):
     return out
 
 
+SEM_LINKEDIN = os.environ.get("LI_NO_GITHUB", "") == "1"
+
+
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--vagas", required=True); ap.add_argument("--saida", required=True); ap.add_argument("--log", default="")
@@ -387,6 +390,8 @@ def main():
     for nome, f in (("gupy", gupy), ("solides", solides), ("trampos", trampos), ("linkedin", lambda: linkedin(ja))):
         if a.so and nome not in a.so.split(","):
             continue
+        if nome == "linkedin" and SEM_LINKEDIN and "linkedin" not in a.so.split(","):
+            continue   # o LinkedIn roda no computador (o IP do GitHub leva 429)
         try:
             todas += f()
         except Exception as e:
@@ -396,7 +401,8 @@ def main():
     json.dump(novas, open(a.saida, "w", encoding="utf-8"), ensure_ascii=False, indent=1)
     LOG["total_aprovadas"] = len(novas)
     ok_pub = all(LOG["plataformas"].get(n, {}).get("ok") for n in ("Gupy", "Sólides", "Trampos"))
-    if ok_pub and LOG["plataformas"].get("LinkedIn", {}).get("completo") and not a.so:
+    li_ok = SEM_LINKEDIN or LOG["plataformas"].get("LinkedIn", {}).get("completo")
+    if ok_pub and li_ok and not a.so:
         LOG["ultima_ok"] = HOJE.isoformat()
     else:   # mantém a data da última coleta completa
         try:
