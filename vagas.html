@@ -7,7 +7,7 @@
 <link rel="icon" type="image/svg+xml" href="assets/favicon.svg">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="assets/estilo.css">
+<link rel="stylesheet" href="assets/estilo.css?v=20261207b">
 </head>
 <body>
 <header><div class="bar"><a class="logo" href="index.html">AO<b>.</b></a>
@@ -51,9 +51,9 @@
   </div>
   <div class="count-linha">
     <div class="count" id="count"></div>
-    <select id="ordem" class="ordem" aria-label="Ordem da lista">
-      <option value="">Mais recentes primeiro</option>
-      <option value="antigas">Mais antigas primeiro</option>
+    <select id="ordem" aria-label="Ordem da lista">
+      <option value="">Ordem: mais recentes</option>
+      <option value="antigas">Ordem: mais antigas</option>
     </select>
   </div>
   <div id="lista"></div>
@@ -76,7 +76,7 @@
 
 <!-- Os dados vêm de dados/vagas.js, que a automação reescreve a cada rodada -->
 <script>document.write('<script src="dados/vagas.js?v='+Date.now()+'"><\/script>')</script>
-<script src="assets/site.js"></script>
+<script src="assets/site.js?v=20261207b"></script>
 <script>
   const DADOS = window.VAGAS_DADOS || { atualizado_em: null, vagas: [] };
   // Vaga com candidatura já enviada sai desta página e passa a aparecer só em Status

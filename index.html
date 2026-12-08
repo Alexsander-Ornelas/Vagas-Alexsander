@@ -6,7 +6,7 @@
 <link rel="icon" type="image/svg+xml" href="assets/favicon.svg">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="assets/estilo.css">
+<link rel="stylesheet" href="assets/estilo.css?v=20261207b">
 <style>
   .home { max-width:1080px; margin:0 auto; padding:64px 28px 40px; display:grid; grid-template-columns:1.25fr .9fr; gap:48px; align-items:center; }
   @media (max-width:820px){ .home { grid-template-columns:1fr; padding:36px 20px 32px; gap:32px; text-align:center; } .retrato { order:-1; width:min(300px,72vw); }
@@ -91,7 +91,7 @@
 </footer>
 <script>document.write('<script src="dados/vagas.js?v='+Date.now()+'"><\/script>')</script>
 <script>document.write('<script src="dados/status.js?v='+Date.now()+'"><\/script>')</script>
-<script src="assets/site.js"></script>
+<script src="assets/site.js?v=20261207b"></script>
 <script>
   const V = (window.VAGAS_DADOS || {vagas:[]}).vagas.filter(v => !(v.candidatura && v.candidatura.status === "enviada") && !/bairesdev/i.test(v.empresa || "")), S = (window.STATUS_DADOS || {candidaturas:[]}).candidaturas;
   const $ = id => document.getElementById(id);
