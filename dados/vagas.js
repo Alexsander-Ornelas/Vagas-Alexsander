@@ -107,7 +107,11 @@ window.VAGAS_DADOS = {
     "fonte_url": "https://jobrise.io/pt/blog/tabela-de-salarios-tech-brasil-2026/"
    },
    "curriculo": "curriculos/linkedin-4496803694.pdf",
-   "li_ap": "simplificada"
+   "li_ap": "simplificada",
+   "candidatura": {
+    "status": "solicitada",
+    "data": "2026-12-07"
+   }
   },
   {
    "id": "linkedin-4496469991",
@@ -134,7 +138,11 @@ window.VAGAS_DADOS = {
     "fonte_url": "https://jobrise.io/pt/blog/tabela-de-salarios-tech-brasil-2026/"
    },
    "curriculo": "curriculos/linkedin-4496469991.pdf",
-   "li_ap": "simplificada"
+   "li_ap": "simplificada",
+   "candidatura": {
+    "status": "solicitada",
+    "data": "2026-12-07"
+   }
   },
   {
    "id": "linkedin-4496820418",
@@ -188,7 +196,11 @@ window.VAGAS_DADOS = {
     "fonte_url": "https://www.linkedin.com/jobs/view/4487945636/"
    },
    "curriculo": "curriculos/linkedin-4496491623.pdf",
-   "li_ap": "simplificada"
+   "li_ap": "simplificada",
+   "candidatura": {
+    "status": "solicitada",
+    "data": "2026-12-07"
+   }
   },
   {
    "id": "linkedin-4496494488",
