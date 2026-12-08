@@ -3335,7 +3335,7 @@ window.VAGAS_DADOS = {
    },
    "curriculo": "curriculos/linkedin-4481638287.pdf",
    "candidatura": {
-    "status": "solicitada",
+    "status": "enviada",
     "data": "2026-12-07"
    }
   },
@@ -3868,8 +3868,9 @@ window.VAGAS_DADOS = {
    },
    "curriculo": "curriculos/whatsapp-dadosbsb-20261113-intel-mercado.pdf",
    "candidatura": {
-    "status": "solicitada",
-    "data": "2026-12-07"
+    "status": "enviada",
+    "data": "2026-12-07",
+    "obs": "Aguardando retorno pelo WhatsApp"
    }
   },
   {
@@ -3928,8 +3929,9 @@ window.VAGAS_DADOS = {
    },
    "curriculo": "curriculos/gupy-12879707.pdf",
    "candidatura": {
-    "status": "solicitada",
-    "data": "2026-12-07"
+    "status": "enviada",
+    "data": "2026-12-07",
+    "aplicada_em": "2026-12-07T23:25:02-03:00"
    }
   },
   {
@@ -4019,8 +4021,9 @@ window.VAGAS_DADOS = {
    },
    "curriculo": "curriculos/whatsapp-dadosbsb-20261110-gcp.pdf",
    "candidatura": {
-    "status": "solicitada",
-    "data": "2026-12-07"
+    "status": "enviada",
+    "data": "2026-12-07",
+    "obs": "Aguardando retorno pelo WhatsApp"
    }
   },
   {
@@ -4049,8 +4052,9 @@ window.VAGAS_DADOS = {
    },
    "curriculo": "curriculos/linkedin-4487947895.pdf",
    "candidatura": {
-    "status": "solicitada",
-    "data": "2026-12-07"
+    "status": "enviada",
+    "data": "2026-12-07",
+    "aplicada_em": "2026-12-07T23:25:02-03:00"
    }
   }
  ]

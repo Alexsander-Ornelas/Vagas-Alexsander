@@ -1,6 +1,6 @@
 // Arquivo reescrito pela automação. Não editar à mão.
 window.STATUS_DADOS = {
- "atualizado_em": "2026-12-02T12:14:37-03:00",
+ "atualizado_em": "2026-12-07T23:25:02-03:00",
  "candidaturas": [
   {
    "titulo": "Engenheiro de Dados SR (Integração SAP)",
@@ -3790,6 +3790,66 @@ window.STATUS_DADOS = {
    "observacao": "O e-mail pede para acessar o link e prosseguir com a candidatura no processo seletivo",
    "link": "https://mail.google.com/mail/u/0/#search/Nerdin",
    "fonte_email": true
+  },
+  {
+   "titulo": "Analista de Dados PL",
+   "empresa": "Hitss Brasil",
+   "local": "Brasil · Remoto",
+   "plataforma": "Gupy",
+   "candidatura": "07/12/2026",
+   "data_aprox": "2026-12-07",
+   "status": "Aguardando retorno",
+   "etapa": "Candidatura enviada pela automação (pedido pelo site)",
+   "etapa_atual": null,
+   "etapas_total": null,
+   "observacao": "",
+   "link": "https://globalhitss.gupy.io/job/eyJqb2JJZCI6MTI4Nzk3MDcsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=",
+   "automatica": true,
+   "aplicada_em": "2026-12-07T23:25:02-03:00"
+  },
+  {
+   "titulo": "Data Engineer | Remote",
+   "empresa": "Crossing Hurdles",
+   "local": "Brasil · Remoto",
+   "plataforma": "LinkedIn",
+   "candidatura": "07/12/2026",
+   "data_aprox": "2026-12-07",
+   "status": "Aguardando retorno",
+   "etapa": "Candidatura enviada pela automação (pedido pelo site)",
+   "etapa_atual": null,
+   "etapas_total": null,
+   "observacao": "",
+   "link": "https://www.linkedin.com/jobs/view/4487947895/",
+   "automatica": true,
+   "aplicada_em": "2026-12-07T23:25:02-03:00"
+  },
+  {
+   "titulo": "Analista de Inteligência de Mercado (BI)",
+   "empresa": "Empresa não informada (indicação no grupo Dados BSB)",
+   "local": "Brasília, DF · Híbrido",
+   "plataforma": "WhatsApp",
+   "candidatura": "07/12/2026",
+   "data_aprox": "2026-12-07",
+   "status": "Aguardando retorno",
+   "etapa": "Currículo enviado por você pelo WhatsApp",
+   "etapa_atual": null,
+   "etapas_total": null,
+   "observacao": "Aguardando retorno pelo WhatsApp",
+   "link": "https://web.whatsapp.com/"
+  },
+  {
+   "titulo": "Data Engineer – GCP",
+   "empresa": "Empresa não informada (subcontratação para projeto com o Google)",
+   "local": "Brasil · Remoto",
+   "plataforma": "WhatsApp",
+   "candidatura": "07/12/2026",
+   "data_aprox": "2026-12-07",
+   "status": "Aguardando retorno",
+   "etapa": "Currículo enviado por você pelo WhatsApp",
+   "etapa_atual": null,
+   "etapas_total": null,
+   "observacao": "Aguardando retorno pelo WhatsApp",
+   "link": "https://web.whatsapp.com/"
   }
  ],
  "plataformas": [
