@@ -1,7 +1,34 @@
 // Arquivo reescrito pela automação a cada rodada. Não editar à mão.
 window.VAGAS_DADOS = {
- "atualizado_em": "2026-12-08T10:01:44-03:00",
+ "atualizado_em": "2026-12-08T13:19:39-03:00",
  "vagas": [
+  {
+   "id": "linkedin-4497415628",
+   "dia": "2026-12-08",
+   "titulo": "Data Engineer",
+   "empresa": "Jobgether",
+   "contrato": "Não informado",
+   "local": "Brasil",
+   "modalidade": "Remoto",
+   "plataformas": [
+    "LinkedIn (Simplificada)"
+   ],
+   "link": "https://www.linkedin.com/jobs/view/4497415628/",
+   "links": {
+    "LinkedIn (Simplificada)": "https://www.linkedin.com/jobs/view/4497415628/"
+   },
+   "descricao": "This position is listed on behalf of a partner company, who manages all applications and next steps. Our partner is looking for a Data Engineer based in Brazil.\n We are looking for a Data Engineer to develop and maintain reliable data pipelines and models supporting a Customer Data Platform (CDP) across Latin America. In this role, you will work with structured and unstructured data, helping transform complex datasets into accurate, accessible, and valuable information. You will leverage AWS, Snowflake, dbt, Python, SQL, and PySpark to build scalable data solutions and strengthen data quality. Working within an Agile/Scrum environment, you will collaborate with a broader engineering team to improve pipeline performance and reliability. This position offers the opportunity to contribute to data warehousing and modeling practices while supporting projects with an international scope.\n Accountabilities\n You will contribute to the development and continuous improvement of data infrastructure, ensuring dependable data flows and high-quality datasets across the platform.\n - Develop, maintain, and optimize ETL/ELT data pipelines using AWS. \n- Transform, structure, and model data using Snowflake and dbt. \n- Process structured and unstructured datasets at scale with Python, SQL, and PySpark. \n- Support data quality initiatives and ensure pipeline stability, accuracy, and performance. \n- Monitor data pipelines, investigate issues, and implement solutions to maintain reliable data flows. \n- Contribute to improvements in data warehousing, storage, and modeling techniques supporting the Customer Data Platform. \n- Collaborate with cross-functional team members within an Agile/Scrum framework. \n- Apply engineering best practices to improve the scalability, maintainability, and efficiency of data solutions. \n Requirements\n The ideal candidate has a solid foundation in data engineering, practical experience building data pipelines, and the ability to work collaboratively in an international environment.\n - At least 2 years of relevant experience in data engineering. \n- Practical experience using PySpark to process large volumes of structured and unstructured data. \n- Strong SQL skills for querying, transforming, and managing datasets. \n- Experience with Snowflake for data warehousing and storage. \n- Proficiency in dbt for data transformation and modeling. \n- Strong programming fundamentals and hands-on experience developing data pipelines. \n- Knowledge of data warehousing ",
+   "tipo": "engenheiro",
+   "li_ap": "simplificada",
+   "internacional": true,
+   "salario": {
+    "valor": "US$ 2.500 – US$ 4.500/mês (vaga internacional, faixa não divulgada)",
+    "origem": "pesquisado",
+    "fonte_nome": "Referência: vaga remota de Data Engineer da Sezzle no Brasil divulga US$ 2.800–4.500/mês",
+    "fonte_url": "https://www.linkedin.com/jobs/view/4487945636/"
+   },
+   "curriculo": "curriculos/linkedin-4497415628.pdf"
+  },
   {
    "id": "linkedin-4498658957",
    "dia": "2026-12-08",
@@ -385,6 +412,33 @@ window.VAGAS_DADOS = {
    "curriculo": "curriculos/indeed-eb9f742ce8605a02.pdf"
   },
   {
+   "id": "linkedin-4498508683",
+   "dia": "2026-12-04",
+   "titulo": "Data Analyst",
+   "empresa": "TurnKey Tech Staffing",
+   "contrato": "Não informado",
+   "local": "Brasil",
+   "modalidade": "Remoto",
+   "plataformas": [
+    "LinkedIn (Simplificada)"
+   ],
+   "link": "https://www.linkedin.com/jobs/view/4498508683/",
+   "links": {
+    "LinkedIn (Simplificada)": "https://www.linkedin.com/jobs/view/4498508683/"
+   },
+   "descricao": "About Us \n YipitData is a market research and analytics firm that helps investment funds and Fortune 500 companies understand company performance, market trends, and competitive dynamics. Our proprietary technology analyzes billions of alternative data points to produce insights that inform important business and investment decisions.\n We operate globally, with offices in the US, APAC, and India. Our people-centered culture—recognized by Inc. as a Best Workplace for three consecutive years—is built around transparency, ownership, and continuous learning.\n What It’s Like to Work Here \n - Ownership is real, not aspirational. Analysts own data products from methodology development through delivery and directly influence products used by leading investment firms.\n- Growth is driven by impact, not tenure. Scope and responsibility expand as fast as you can demonstrate you’re ready.\n- AI is a core working tool. We’re actively rebuilding how analytical work gets done—using AI agents, automation, and new tooling to fundamentally change what’s possible.\n About the Role \n You’ll join one of our sector teams, covering industries such as consumer goods, software, or financial services. These teams build and maintain the analytical data products our clients rely on to understand companies and markets.\n As a Data Analyst, you’ll develop deep expertise in a portfolio of proprietary datasets and methodologies. You’ll be responsible for ensuring the accuracy and reliability of your products, improving the way they are built, and identifying insights and opportunities that create value for clients.\n You’ll initially work closely with a Data Lead to learn our datasets, methodologies, and quality standards. As your expertise grows, you’ll take on greater ownership, tackle more complex products, and help shape how your team works.\n This role is well suited to someone who enjoys solving difficult analytical problems, cares deeply about accuracy, and wants to build data products that people depend on—not simply deliver one-off analyses.\n As a Data Analyst, you will: \n - Own data products end-to-end — driving product success by delivering best-in-class outputs with a focus on accuracy, client value, and efficiency. You’ll ramp into full ownership of your products and workflows with increasing autonomy as you build expertise.\n- Work with massive amounts of data to answer our clients’ key questions about the companies and datasets we analyze. You’ll develop deep expertise in our pro",
+   "tipo": "analista",
+   "li_ap": "simplificada",
+   "internacional": true,
+   "salario": {
+    "valor": "US$ 2.500 – US$ 4.500/mês (vaga internacional, faixa não divulgada)",
+    "origem": "pesquisado",
+    "fonte_nome": "Referência: vaga remota de Data Engineer da Sezzle no Brasil divulga US$ 2.800–4.500/mês",
+    "fonte_url": "https://www.linkedin.com/jobs/view/4487945636/"
+   },
+   "curriculo": "curriculos/linkedin-4498508683.pdf"
+  },
+  {
    "id": "gupy-12865010",
    "dia": "2026-12-04",
    "titulo": "Analista de Dados Pleno",
@@ -411,6 +465,60 @@ window.VAGAS_DADOS = {
     "fonte_url": "https://jobrise.io/pt/blog/tabela-de-salarios-tech-brasil-2026/"
    },
    "curriculo": "curriculos/gupy-12865010.pdf"
+  },
+  {
+   "id": "linkedin-4496136184",
+   "dia": "2026-12-04",
+   "titulo": "Engenheiro de Dados Pleno",
+   "empresa": "FI Group",
+   "contrato": "Não informado",
+   "local": "Brasil",
+   "modalidade": "Remoto",
+   "plataformas": [
+    "LinkedIn (Simplificada)"
+   ],
+   "link": "https://www.linkedin.com/jobs/view/4496136184/",
+   "links": {
+    "LinkedIn (Simplificada)": "https://www.linkedin.com/jobs/view/4496136184/"
+   },
+   "descricao": "Sobre o FI Group by EPSA \n O FI Group by EPSA é uma consultoria multinacional especializada em mecanismos de incentivo à inovação, apoiando organizações na identificação, estruturação e gestão de oportunidades relacionadas a seus projetos em Pesquisa, Desenvolvimento e Inovação (PD&I).\n Com presença internacional e uma equipe multidisciplinar, atuamos em parceria com nossos clientes ao longo de diferentes etapas de seus projetos, desde a avaliação de elegibilidade até a estruturação técnica, financeira e documental necessária para a utilização dos mecanismos de incentivo à inovação, como a Lei do Bem, Lei de TICs, MOVER e linhas de financiamento, entre outros mecanismos voltados ao desenvolvimento tecnológico e à inovação.\n Fazer parte do FI Group by EPSA é integrar um time multidisciplinar, em um ambiente que valoriza a colaboração, o desenvolvimento profissional e a busca contínua por novas soluções. Somos também reconhecidos entre os Melhores Lugares para Trabalhar , reforçando nosso compromisso com uma cultura que valoriza as pessoas, o trabalho em equipe e o crescimento de nossos profissionais.\n Se você busca um ambiente dinâmico , com oportunidades de aprendizado, desenvolvimento profissional e contato com diferentes empresas e projetos, venha construir sua trajetória conosco.\n Sobre a vaga \n Estamos em busca de um(a) Engenheiro(a) de Dados para integrar nossa equipe de Data & IA.\n Esse profissional será responsável pelo desenvolvimento e sustentação de soluções de engenharia de dados, garantindo a disponibilidade, qualidade e confiabilidade das informações utilizadas pelas diferentes áreas da empresa. Atuará em parceria com equipes de tecnologia, ciência de dados e negócio, contribuindo para a construção de uma cultura orientada por dados.\n Principais responsabilidades: \n - Desenvolver e manter processos de ingestão, transformação e disponibilização de dados;\n- Criar e otimizar consultas SQL e rotinas de processamento em Python;\n- Integrar dados provenientes de sistemas internos, bancos de dados, APIs e arquivos;\n- Apoiar a modelagem e organização de dados para análises, relatórios e soluções de ciência de dados;\n- Implementar validações e controles para garantir a qualidade dos dados;\n- Monitorar pipelines e apoiar a investigação e correção de falhas de processamento;\n- Documentar fontes de dados, transformações, regras de negócio e processos;\n- Contribuir com iniciativas de segurança, privacidade e governança de dados;\n- Colaborar com equipes mult",
+   "tipo": "engenheiro",
+   "li_ap": "simplificada",
+   "internacional": false,
+   "salario": {
+    "valor": "R$ 9.000 – R$ 13.000/mês",
+    "origem": "pesquisado",
+    "fonte_nome": "Estimativa de mercado por cargo e nível (JobRise 2026 / Jooble); a empresa não divulga faixa",
+    "fonte_url": "https://jobrise.io/pt/blog/tabela-de-salarios-tech-brasil-2026/"
+   },
+   "curriculo": "curriculos/linkedin-4496136184.pdf"
+  },
+  {
+   "id": "linkedin-4497512827",
+   "dia": "2026-12-04",
+   "titulo": "Engenheiro de Dados e Integração",
+   "empresa": "Auren Growth | Consultoria Executiva",
+   "contrato": "Não informado",
+   "local": "Brasil",
+   "modalidade": "Remoto",
+   "plataformas": [
+    "LinkedIn"
+   ],
+   "link": "https://www.linkedin.com/jobs/view/4497512827/",
+   "links": {
+    "LinkedIn": "https://www.linkedin.com/jobs/view/4497512827/"
+   },
+   "descricao": "Sobre a Empresa\nSomos a Auren Growth, consultoria executiva boutique de estratégia, marketing e crescimento de negócios, que atua como business partner de organizações que buscam ampliar sua competitividade, potencializar investimentos e construir resultados sustentáveis.\nConectamos estratégia de negócios, marketing, gestão de investimentos, inteligência de mercado, dados, inteligência artificial, tecnologia, governança e excelência operacional para transformar desafios complexos em decisões estratégicas, prioridades de negócio e planos executáveis.\nCombinamos profundidade técnica, rigor analítico, visão de negócios e capacidade de execução para identificar oportunidades de crescimento, maximizar a eficiência dos investimentos, aprimorar processos e fortalecer a performance das organizações.\nMais do que entregar diagnósticos e recomendações, conectamos inteligência, estratégia e execução para gerar valor econômico, impulsionar transformações e alcançar resultados mensuráveis e sustentáveis.\nSobre a Posição\nO profissional será responsável por construir e evoluir a infraestrutura de dados necessária às soluções consultivas e analíticas. Atuará na integração de sistemas, desenvolvimento de pipelines e automação de controles de qualidade, colaborando com equipes de tecnologia e ciência de dados para garantir disponibilidade, rastreabilidade, segurança e confiabilidade das informações utilizadas nas decisões.\nPrincipais Responsabilidades\nDesenvolver arquiteturas e pipelines de dados.\nEstruturar processos ETL e ELT.\nIntegrar plataformas de mídia, CRM, e-commerce, ERP e sistemas corporativos.\nDesenvolver conectores e integrações via APIs.\nImplementar processos de ingestão, transformação e armazenamento.\nEstruturar ambientes de Data Warehouse e Data Lake.\nAutomatizar rotinas de atualização e processamento.\nGarantir qualidade, disponibilidade, integridade e segurança dos dados.\nImplementar mecanismos de monitoramento e alertas.\nDesenvolver documentação técnica e rastreabilidade de dados.\nOtimizar performance, armazenamento e custos de infraestrutura.\nApoiar cientistas de dados, profissionais de BI e mensuração.\nIdentificar e solucionar falhas de integração e processamento.\nPerfil Profissional que Buscamos\nExperiência em engenharia de dados e integração de sistemas em ambientes produtivos.\nDomínio de SQL e linguagem de programação como Python, além de APIs e modelagem de dados.\nConhecimento de ETL/ELT, orquestração, data warehouses e controles de qualidade e observa",
+   "tipo": "engenheiro",
+   "li_ap": "externa",
+   "internacional": false,
+   "salario": {
+    "valor": "R$ 9.000 – R$ 13.000/mês",
+    "origem": "pesquisado",
+    "fonte_nome": "Estimativa de mercado por cargo e nível (JobRise 2026 / Jooble); a empresa não divulga faixa",
+    "fonte_url": "https://jobrise.io/pt/blog/tabela-de-salarios-tech-brasil-2026/"
+   },
+   "curriculo": "curriculos/linkedin-4497512827.pdf"
   },
   {
    "id": "linkedin-4497391515",
@@ -596,6 +704,60 @@ window.VAGAS_DADOS = {
     "fonte_url": "https://www.linkedin.com/jobs/view/4487945636/"
    },
    "curriculo": "curriculos/linkedin-4496936585.pdf"
+  },
+  {
+   "id": "linkedin-4497851765",
+   "dia": "2026-12-02",
+   "titulo": "Mid-Level Data Engineer (GCP)",
+   "empresa": "CESAR",
+   "contrato": "Não informado",
+   "local": "Brasil",
+   "modalidade": "Remoto",
+   "plataformas": [
+    "LinkedIn"
+   ],
+   "link": "https://www.linkedin.com/jobs/view/4497851765/",
+   "links": {
+    "LinkedIn": "https://www.linkedin.com/jobs/view/4497851765/"
+   },
+   "descricao": "Olá, nós somos o CESAR!\nSomos um centro de inovação e de educação que há 30 anos forma pessoas e impulsiona organizações, potencializando suas estratégias digitais. Resolvemos problemas complexos e desafiadores em um ambiente de trabalho descontraído, descentralizado e repleto de benefícios para nossos colaboradores, que atuam como protagonistas, interagindo diretamente com clientes de escala global.\nComo Mid-Level Data Engineer(GCP) , sua missão será a de construir e dar suporte a soluções de dados escaláveis para a Plataforma de Telemetria e Observabilidade, transformando dados de manufatura, reparo e atualização de software em produtos confiáveis e úteis. Topa? Vamos nessa!\n Esperamos que você...\n - Desenvolva pipelines de processamento em lote (*batch*) e em tempo real (*streaming*) no Google Cloud;\n- Suporte soluções de análise, IA e aprendizado de máquina, além de auxiliar no monitoramento do desempenho de dados e modelos;\n- Desenvolva produtos analíticos de dados utilizando Airflow, DataProc, PySpark e BigQuery, utilizando padrões de ingestão *streaming* e *batch* no Google Cloud Platform, aplicando princípios sólidos de “data warehouse”;\n- Construa pipelines de dados para monitorar a qualidade dos dados e o desempenho dos modelos analíticos e soluções baseadas em agentes (*agentic solutions*);\n- Mantenha a Infraestrutura da plataforma de dados usando Terraform e desenvolver, avaliar e entregar um código, por meio de CI/CD; \n- Colabore com as partes envolvidas na análise de dados para agilizar o processo de aquisição, processamento e apresentação dos dados; \n- Implemente um modelo de governança de dados empresarial e promover ativamente o conceito de proteção, compartilhamento, reutilização, qualidade e padrões de dados; \n- Otimize e melhore continuamente as soluções de dados existentes (pipelines, produtos, infraestrutura) para obter o melhor desempenho, alta segurança, baixa vulnerabilidade, baixos custos e alta confiabilidade; \n- Trabalhe em uma equipe ágil de produtos com entregas de código frequentes usando Desenvolvimento Orientado a Testes (TDD), integração contínua e implantação contínua (CI/CD); \n- Resolva issues de qualidade de código apontadas pelas ferramentas SonarQube, Checkmarx, Fossa e Cycode ao longo do ciclo de desenvolvimento; \n- Realize quaisquer atividades necessárias de mapeamento de dados, linhagem de dados e documentação dos fluxos de informação; \n- Monitore pipelines em produção e fornecer suporte operacional, resolvendo pro",
+   "tipo": "engenheiro",
+   "li_ap": "externa",
+   "internacional": false,
+   "salario": {
+    "valor": "R$ 9.000 – R$ 13.000/mês",
+    "origem": "pesquisado",
+    "fonte_nome": "Estimativa de mercado por cargo e nível (JobRise 2026 / Jooble); a empresa não divulga faixa",
+    "fonte_url": "https://jobrise.io/pt/blog/tabela-de-salarios-tech-brasil-2026/"
+   },
+   "curriculo": "curriculos/linkedin-4497851765.pdf"
+  },
+  {
+   "id": "linkedin-4497844943",
+   "dia": "2026-12-02",
+   "titulo": "Mid-Level Data Engineer Analyst (GCP)",
+   "empresa": "CESAR",
+   "contrato": "Não informado",
+   "local": "Brasil",
+   "modalidade": "Remoto",
+   "plataformas": [
+    "LinkedIn"
+   ],
+   "link": "https://www.linkedin.com/jobs/view/4497844943/",
+   "links": {
+    "LinkedIn": "https://www.linkedin.com/jobs/view/4497844943/"
+   },
+   "descricao": "Olá, nós somos o CESAR!\nSomos um centro de inovação e de educação que há quase 30 anos forma pessoas e impulsiona organizações, potencializando suas estratégias digitais. Resolvemos problemas complexos e desafiadores em um ambiente de trabalho descontraído, descentralizado e repleto de benefícios para nossos colaboradores, que atuam como protagonistas, interagindo diretamente com clientes de escala global.\nComo Mid-Level Data Engineer Analyst (GCP) , sua missão será a de realizar a exploração de dados, de forma a investigar e compreender a fundo a fonte de dados. É essencial o conhecimento profundo na utilização de SQL para limpar e formatar as informações adequadamente, para orientar o fornecedor sobre como realizar a ingestão no mecanismo de IA. Você repassará as demandas de SQL mais pontuais a engenheiros de dados para implementação em *pipelines*. Topa? Vamos nessa!\n Esperamos que você...\n - Realize a exploração de dados, de forma a investigar e compreender a fundo a fonte de dados;\n- Utilize SQL para limpar e formatar dados adequadamente, atentando-se aos metadados e aos padrões apropriados para nomes de colunas e tabelas, além de compreender os dados a fundo o suficiente para orientar cliente/parceiros sobre como realizar a ingestão no mecanismo de IA (o que envolve trabalhar com proprietários de aplicações e especialistas no assunto);\n- Suporte soluções de análise, IA e aprendizado de máquina, além de auxiliar no monitoramento do desempenho de dados e modelos;\n- Desenvolva produtos analíticos de dados utilizando Airflow, DataProc, PySpark e BigQuery, utilizando padrões de ingestão *streaming* e *batch* no Google Cloud Platform, aplicando princípios sólidos de “data warehouse”; \n- Mantenha a Infraestrutura da plataforma de dados usando Terraform e desenvolver, avaliar e entregar um código, por meio de CI/CD; \n- Colabore com as partes envolvidas na análise de dados para agilizar o processo de aquisição, processamento e apresentação dos dados;\n- Otimize e melhore continuamente as soluções de dados existentes (pipelines, produtos, infraestrutura) para obter o melhor desempenho, alta segurança, baixa vulnerabilidade, baixos custos e alta confiabilidade;\n- Trabalhe em uma equipe ágil de produtos com entregas de código frequentes usando Desenvolvimento Orientado a Testes (TDD), integração contínua e implantação contínua (CI/CD);\n- Realize quaisquer atividades necessárias de mapeamento de dados, linhagem de dados e documentação dos fluxos de informação; \n- ",
+   "tipo": "engenheiro",
+   "li_ap": "externa",
+   "internacional": false,
+   "salario": {
+    "valor": "R$ 9.000 – R$ 13.000/mês",
+    "origem": "pesquisado",
+    "fonte_nome": "Estimativa de mercado por cargo e nível (JobRise 2026 / Jooble); a empresa não divulga faixa",
+    "fonte_url": "https://jobrise.io/pt/blog/tabela-de-salarios-tech-brasil-2026/"
+   },
+   "curriculo": "curriculos/linkedin-4497844943.pdf"
   },
   {
    "id": "linkedin-4496674455",

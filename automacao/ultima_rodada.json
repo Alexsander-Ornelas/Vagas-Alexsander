@@ -1,17 +1,41 @@
 {
- "quando": "2026-12-08T10:01:44-03:00",
+ "quando": "2026-12-08T13:19:39-03:00",
  "novas": [
   {
-   "id": "linkedin-4496936585",
-   "titulo": "Power BI Data Analyst",
-   "empresa": "EPAM Systems",
+   "id": "linkedin-4498508683",
+   "titulo": "Data Analyst",
+   "empresa": "TurnKey Tech Staffing",
+   "plataforma": "LinkedIn (Simplificada)"
+  },
+  {
+   "id": "linkedin-4497415628",
+   "titulo": "Data Engineer",
+   "empresa": "Jobgether",
+   "plataforma": "LinkedIn (Simplificada)"
+  },
+  {
+   "id": "linkedin-4497512827",
+   "titulo": "Engenheiro de Dados e Integração",
+   "empresa": "Auren Growth | Consultoria Executiva",
    "plataforma": "LinkedIn"
   },
   {
-   "id": "linkedin-4496513470",
-   "titulo": "Analista de Inteligência Comercial [Oliva & Souza Advogados]",
-   "empresa": "Jurídico Vagas",
+   "id": "linkedin-4497851765",
+   "titulo": "Mid-Level Data Engineer (GCP)",
+   "empresa": "CESAR",
    "plataforma": "LinkedIn"
+  },
+  {
+   "id": "linkedin-4497844943",
+   "titulo": "Mid-Level Data Engineer Analyst (GCP)",
+   "empresa": "CESAR",
+   "plataforma": "LinkedIn"
+  },
+  {
+   "id": "linkedin-4496136184",
+   "titulo": "Engenheiro de Dados Pleno",
+   "empresa": "FI Group",
+   "plataforma": "LinkedIn (Simplificada)"
   }
  ],
  "buscas": [
