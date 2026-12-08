@@ -54,6 +54,7 @@ jobs:
           for i in 1 2 3; do
             git fetch -q origin && git reset -q --hard origin/main
             python automacao/rodar.py /tmp/busca_publicas.json /tmp/busca_email_ok.json
+            python automacao/linkedin_simplificada.py dados/vagas.js --max 60 || true
             cp /tmp/log_publicas.json automacao/log_publicas.json 2>/dev/null || true
             git add -A dados curriculos automacao/ultima_rodada.json automacao/log_publicas.json
             if git diff --cached --quiet; then echo "nada mudou"; exit 0; fi

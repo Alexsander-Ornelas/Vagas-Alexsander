@@ -78,7 +78,7 @@
   [...new Set(C.map(c => c.plataforma))].forEach(p => $("plat").insertAdjacentHTML("beforeend", `<option>${esc(p)}</option>`));
   // Mesmas cores das etiquetas da aba Vagas
   const COR = { "Brasil": "#b9a6ff", "Brasília, DF": "#ff8a7a", "Remoto": "#5fd3e6", "Híbrido": "#ffa96b", "Presencial": "#ff9fd0",
-    "LinkedIn": "#4d9dff", "Gupy": "#c99bff", "Indeed": "#8fa8ff", "Sólides": "#ffd166", "Catho": "#ff6f91", "InfoJobs": "#8be36b", "Vagas.com.br": "#f7f7f2",
+    "LinkedIn": "#4d9dff", "LinkedIn (Simplificada)": "#2ee6c9", "Gupy": "#c99bff", "Indeed": "#8fa8ff", "Sólides": "#ffd166", "Catho": "#ff6f91", "InfoJobs": "#8be36b", "Vagas.com.br": "#f7f7f2",
     "InHire": "#70f0c6", "Greenhouse": "#5fd3e6", "Workday": "#ffa96b", "Site da empresa": "#d7f510", "E-mail": "#ff9fd0", "Recrut.ai": "#b9a6ff", "Quickin": "#ff8a7a", "Empregare": "#8be36b", "Jobbol": "#ffd166", "Feedz (TOTVS)": "#7cc4ff", "Pandapé": "#ff6f91", "Ashby": "#8fa8ff", "Recrutadora (LinkedIn)": "#4d9dff" };
   const tag = (t, cor) => t ? `<span class="tag cor" style="--c:${cor || COR[t] || "#f7f7f2"}">${esc(t)}</span>` : "";
   const localTags = l => {

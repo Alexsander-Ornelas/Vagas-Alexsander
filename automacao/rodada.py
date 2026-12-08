@@ -104,6 +104,7 @@ novas = []
 for r in json.load(open(A.busca, encoding="utf-8")):
     novas.append({"id":r["id"],"dia":r["dia"],"titulo":r["tit"],"empresa":r["emp"],"contrato":r.get("ct") or "Não informado","local":r["loc"],"modalidade":r["mod"],
       "plataformas":list(r["src"]),"link":r["link"],"links":{r["src"][0]: r["link"]},"descricao":r["desc"],"tipo":r["tipo"],"sal":r.get("sal",""),"sal_obj":r.get("salario")})
+    if r.get("li_ap"): novas[-1]["li_ap"] = r["li_ap"]
 # Vagas exclusivas/afirmativas PcD não entram (pedido do Alexsander, que não é PcD).
 PCD = r"exclusiv\w*[^.\n]{0,30}(pc ?d|defici)|(pc ?d|defici)\w*[^.\n]{0,30}exclusiv|afirmativ\w*[^.\n]{0,30}(pc ?d|defici)"
 fora_pcd = [v for v in novas if re.search(PCD, v["titulo"] + " " + v["descricao"], re.I)]

@@ -59,6 +59,9 @@ def _aceita(titulo, desc, remoto, bsb):
     return True, ""
 
 
+from linkedin_simplificada import classificar_html, PLAT as PLAT_SIMPL
+
+
 def vaga(id_, src, tit, emp, dia, mod, loc, ct, link, desc, sal=""):
     v = {"id": id_, "src": [src], "tit": tit.strip(), "emp": (emp or "").strip(), "dia": dia, "mod": mod, "loc": loc,
          "ct": ct or "Não informado", "tipo": tipo(tit), "link": link, "desc": desc[:2500]}
@@ -237,8 +240,13 @@ def linkedin(ja_no_site):
         time.sleep(1.2)
         if not ok:
             continue
-        out.append(vaga("linkedin-" + j["id"], "LinkedIn", j["t"], j["c"], j["dt"][:10], mod,
-                        "Brasília, DF" if bsb else "Brasil", "", "https://www.linkedin.com/jobs/view/%s/" % j["id"], desc))
+        # Candidatura simplificada (Easy Apply) aparece no site como plataforma própria
+        ap = classificar_html(h)
+        v = vaga("linkedin-" + j["id"], PLAT_SIMPL if ap == "simplificada" else "LinkedIn", j["t"], j["c"], j["dt"][:10], mod,
+                 "Brasília, DF" if bsb else "Brasil", "", "https://www.linkedin.com/jobs/view/%s/" % j["id"], desc)
+        if ap:
+            v["li_ap"] = ap
+        out.append(v)
     registra("LinkedIn", ok=not erros or len(erros) < req / 2, requisicoes=req, encontradas=len(mapa),
              candidatas=len(cand), aprovadas=len(out), erros=erros[:10])
     return out
