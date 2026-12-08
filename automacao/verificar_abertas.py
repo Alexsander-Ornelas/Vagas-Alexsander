@@ -26,6 +26,7 @@ FECHADA = re.compile(r"closed-job|N[ãa]o aceita (mais )?candidaturas|No longer 
                      r"Essa vaga expirou|This job has expired|vaga (foi )?encerrada|Vaga n[ãa]o encontrada|inscri[çc][õo]es encerradas", re.I)
 
 
+PAUSA = {"s": 4}
 BLOQ = {"n": 0}   # 429 seguidos do LinkedIn: depois de 6, para de insistir (fica "não deu para conferir")
 
 
@@ -45,7 +46,7 @@ def linkedin(url):
     m = re.search(r"view/(\d+)", url)
     if not m or BLOQ["n"] >= 6:
         return "?"
-    r = get("https://www.linkedin.com/jobs-guest/jobs/api/jobPosting/" + m.group(1)); time.sleep(3)
+    r = get("https://www.linkedin.com/jobs-guest/jobs/api/jobPosting/" + m.group(1)); time.sleep(PAUSA["s"])
     BLOQ["n"] = BLOQ["n"] + 1 if (r is None or r.status_code == 429) else 0
     if r is None or r.status_code != 200:
         return "fechada" if r is not None and r.status_code in (404, 410) else "?"
@@ -123,8 +124,18 @@ def main():
     vagas = json.loads(t[t.index("{"):t.rindex("}") + 1])["vagas"]
     vis = [v for v in vagas if (v.get("candidatura") or {}).get("status") != "enviada"]
     sair, sem_conferir, resumo = [], [], {"aberta": 0, "fechada": 0, "?": 0}
+    PAUSA["s"] = 4
+    resultados = {v["id"]: checar(v) for v in vis}
+    # 2ª e 3ª passadas, mais devagar, para os links que o LinkedIn bloqueou (429) na primeira
+    for rodada in (1, 2):
+        pend = [v for v in vis if "?" in resultados[v["id"]].values() and "aberta" not in resultados[v["id"]].values()]
+        if not pend:
+            break
+        time.sleep(120); BLOQ["n"] = 0; PAUSA["s"] = 10
+        for v in pend:
+            resultados[v["id"]] = checar(v)
     for v in vis:
-        res = checar(v)
+        res = resultados[v["id"]]
         for s in res.values():
             resumo[s] += 1
         if not res:
