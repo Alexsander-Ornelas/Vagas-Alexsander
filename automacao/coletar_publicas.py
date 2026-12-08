@@ -234,6 +234,10 @@ def linkedin(ja_no_site):
         remoto = (not j["bsb"]) if not wp else wp in ("Remoto", "Remote")
         if bsb and not wp:
             mod = "Não informado"
+        elif not wp and not re.fullmatch(r"\s*(Brasil|Brazil)\s*", j["l"] or ""):
+            # a página pública não mostra a modalidade e a vaga é de uma cidade fora do DF:
+            # o filtro "remoto" do LinkedIn às vezes falha, então não dá para afirmar que é remota
+            mod = "A confirmar"
         else:
             mod = {"Remote": "Remoto", "Hybrid": "Híbrido", "On-site": "Presencial"}.get(wp, wp or "Remoto")
         ok, _ = aceita(j["t"], desc, remoto, bsb)

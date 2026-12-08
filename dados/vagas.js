@@ -3,33 +3,6 @@ window.VAGAS_DADOS = {
  "atualizado_em": "2026-12-07T22:15:27-03:00",
  "vagas": [
   {
-   "id": "linkedin-4498673047",
-   "dia": "2026-12-08",
-   "titulo": "Engenheiro de Dados Pleno - IA Generativa",
-   "empresa": "Webmotors",
-   "contrato": "Não informado",
-   "local": "Brasil",
-   "modalidade": "Remoto",
-   "plataformas": [
-    "LinkedIn"
-   ],
-   "link": "https://www.linkedin.com/jobs/view/4498673047/",
-   "links": {
-    "LinkedIn": "https://www.linkedin.com/jobs/view/4498673047/"
-   },
-   "descricao": "A Webmotors é a principal plataforma digital do segmento automotivo no Brasil, conectando milhões de pessoas à melhor experiência de compra, venda e uso de veículos. Aqui você terá a oportunidade de acelerar e transformar essa experiência por meio de tecnologia, inovação e de um time em busca do mesmo propósito: causar um impacto real na vida automotiva do brasileiro.\nSe você é uma pessoa inquieta, criativa e movida por propósito, este é o lugar para colocar suas ideias em movimento e manter o olhar lá na frente, buscando ser um pouco melhor a cada dia. Valorizamos e impulsionamos cada talento, oferecendo um ambiente seguro e inclusivo, onde o crescimento profissional e pessoal são prioridades.\nSomos CAR Group. Somos Santander. Somos Webmotors! E estamos prontos para pilotar essa transformação com você.\nVem com a gente fazer parte de algo grandioso! 🚗💨\n#SejaParteImportanteDeAlgoGrandioso #BeABigPartOfSomethingBig\n Sobre a Oportunidade\n Buscamos uma pessoa Engenheira de IA Pleno para projetar, construir e levar à produção agentes conversacionais e soluções de IA Generativa na Google Cloud, dentro do time de Produtos Financeiros / Financiamento de Veículos .\nOs agentes ficam no centro da jornada de financiamento: eles captam o desejo do cliente, oferecem veículos aderentes a esse interesse e permitem que, a partir de um veículo escolhido, a pessoa faça a simulação de financiamento — tudo de forma conversacional.\n Responsabilidades e Atribuições\n - Projetar e desenvolver agentes de IA com Gemini, Vertex AI e Google Agent Development Kit (ADK), incluindo orquestração multiagente;\n- Publicar e operar agentes em produção com Vertex AI Agent Engine e Cloud Run, gerenciando sessões e memória;\n- Construir pipelines de RAG: ingestão, chunking, embeddings, busca vetorial ou híbrida (Vertex AI Search, Vector Search, BigQuery) e grounding — para que o agente busque conhecimento interno, consulte catálogo de veículos e regras de financiamento;\n- Integrar os agentes aos sistemas corporativos (APIs, CRM, canais como WhatsApp e site) com uso de ferramentas (function calling e MCP);\n- Montar a avaliação contínua: golden datasets, LLM-as-judge, testes de regressão a cada mudança de prompt ou modelo, e revisão humana quando fizer sentido;\n- Garantir observabilidade (traces, métricas de qualidade, latência e custo por conversa), segurança (guardrails, PII, prompt injection) e eficiência de custo.\n Requisitos e Qualificações\n - Experiência com Python em aplicações de back-end;\n",
-   "tipo": "engenheiro",
-   "li_ap": "externa",
-   "internacional": false,
-   "salario": {
-    "valor": "R$ 9.000 – R$ 13.000/mês",
-    "origem": "pesquisado",
-    "fonte_nome": "Estimativa de mercado por cargo e nível (JobRise 2026 / Jooble); a empresa não divulga faixa",
-    "fonte_url": "https://jobrise.io/pt/blog/tabela-de-salarios-tech-brasil-2026/"
-   },
-   "curriculo": "curriculos/linkedin-4498673047.pdf"
-  },
-  {
    "id": "linkedin-4498658957",
    "dia": "2026-12-08",
    "titulo": "Banco de Talentos - Engenheiro (a) de Dados Pleno",
@@ -81,205 +54,6 @@ window.VAGAS_DADOS = {
     "fonte_url": "https://jobrise.io/pt/blog/tabela-de-salarios-tech-brasil-2026/"
    },
    "curriculo": "curriculos/glassdoor-zallpy-engenheira-bi-jr.pdf"
-  },
-  {
-   "id": "linkedin-4496803694",
-   "dia": "2026-12-07",
-   "titulo": "Marketing Analytics Professional - Analista Pleno",
-   "empresa": "TIM Brasil",
-   "contrato": "Não informado",
-   "local": "Brasil",
-   "modalidade": "Remoto",
-   "plataformas": [
-    "LinkedIn (Simplificada)"
-   ],
-   "link": "https://www.linkedin.com/jobs/view/4496803694/",
-   "links": {
-    "LinkedIn (Simplificada)": "https://www.linkedin.com/jobs/view/4496803694/"
-   },
-   "descricao": "Descrição do perfil \n Responsável por estudar o mercado em termos de atratividade e dinâmica, tanto na esfera local quanto global, utilizando técnicas de pesquisa e investigação.\n Principais atividades \n - Analisar dados de diversas fontes, incluindo dados de vendas, informações obre a concorrência, comportamento do consumidor e tendências do setor;\n- Coordenar o tratamento e organização de informações para que possam ser facilmente analisadas;\n- Realizar pesquisas de mercado, análise de dados demográficos e outras pesquisas específicas para obter informações detalhadas sobre o público-alvo;\n- Identificar novas tendências, nichos de mercado, oportunidades de crescimento, competição crescente e alterações no comportamento do consumidor;\n- Analisar e interpretar os dados para identificar padrões, tendências e insights que possam orientar a tomada de decisões;\n- Preparar relatórios e apresentações detalhadas sobre os resultados da análise, fornecendo informações relevantes para as áreas de marketing, vendas e desenvolvimento de produtos;\n- Recomendar ações estratégicas para a empresa, como o desenvolvimento de produtos, a adaptação da estratégia de marketing ou a revisão do posicionamento do produto;\n- Acompanhar as atividades da concorrência, incluindo seus produtos, preços, estratégias de marketing e desempenho;\n- Identificar as melhores práticas da concorrência e utilizá-las para aprimorar a própria estratégia;\n- Monitorar a eficácia das ações implementadas e avaliar a necessidade de ajustes;\n- Realizar análises estratégicas aplicando métodos analíticos avançados de mineração e cruzamento de dados;\n- Fornecer à empresa informações necessárias para entender seus clientes e determinar se os produtos fornecidos atendem às necessidades dos clientes;\n- Acompanhar periodicamente resultados e performance dos produtos e/ou canais;\n- Identificar novas soluções e oportunidades com base nos desvios de comportamento nas diferentes jornadas;\n- Compreender o problema, executar análises e conclusões, comunicar percepções e recomendações de forma clara e eficiente;\n- Desenvolver relatórios/dashboard automatizados;\n- Criar e monitorar KPIs ou métricas calculadas.\n Conhecimento, Experiência e Formação \n - Conhecimento em ferramentas de visualização de dados (Power BI, Tableau, Qlik etc);\n- Conhecimento em gestão de indicadores (KPI);\n- Conhecimento em Project Management;\n- Conhecimento em Budget Management;\n- Conhecimento em Database management;\n- Conhecimento em Plataforma",
-   "tipo": "analista",
-   "internacional": false,
-   "salario": {
-    "valor": "R$ 6.000 – R$ 9.000/mês",
-    "origem": "pesquisado",
-    "fonte_nome": "Estimativa de mercado por cargo e nível (JobRise 2026 / Jooble); a empresa não divulga faixa",
-    "fonte_url": "https://jobrise.io/pt/blog/tabela-de-salarios-tech-brasil-2026/"
-   },
-   "curriculo": "curriculos/linkedin-4496803694.pdf",
-   "li_ap": "simplificada",
-   "candidatura": {
-    "status": "solicitada",
-    "data": "2026-12-07"
-   }
-  },
-  {
-   "id": "linkedin-4496469991",
-   "dia": "2026-12-07",
-   "titulo": "Analista de Business Intelligence",
-   "empresa": "Synergy Flavors",
-   "contrato": "Não informado",
-   "local": "Brasil",
-   "modalidade": "Remoto",
-   "plataformas": [
-    "LinkedIn (Simplificada)"
-   ],
-   "link": "https://www.linkedin.com/jobs/view/4496469991/",
-   "links": {
-    "LinkedIn (Simplificada)": "https://www.linkedin.com/jobs/view/4496469991/"
-   },
-   "descricao": "Sobre a Synergy \n A Synergy é uma empresa global especializada no desenvolvimento de aromas e ingredientes para a indústria de alimentos e bebidas.\n Fazemos parte do Grupo Carbery, uma organização internacional com mais de 130 anos de tradição, que combina ciência, criatividade e inovação para desenvolver soluções que fazem a diferença no mercado.\n Na Synergy, valorizamos pessoas curiosas, colaborativas e que gostam de transformar desafios em oportunidades.\n Sobre a oportunidade \n 🚀 Você gosta de dados, tecnologia e de transformar informações em decisões estratégicas? \n Estamos buscando um(a) Business Intelligence Analyst para fortalecer nossa área de IT, transformando dados em análises e insights que contribuam para o crescimento e a performance do negócio.\n 🎯 Principais responsabilidades\n - Desenvolver dashboards e relatórios gerenciais utilizando ferramentas de BI, como Power BI.\n- Analisar dados comerciais, financeiros e operacionais, identificando tendências e oportunidades.\n- Apoiar as áreas de Vendas, Marketing e Finanças na tomada de decisões.\n- Desenvolver análises de tendências e projeções comerciais.\n- Identificar oportunidades de melhoria nos processos de coleta, análise e utilização de dados.\n- Transformar informações complexas em recomendações claras e relevantes para o negócio.\n 🔎 O que buscamos\n - Formação superior em Administração, Economia, Ciência de Dados ou áreas relacionadas.\n- Experiência com Business Intelligence, análise de dados e ferramentas de visualização.\n- Conhecimento em Power BI.\n- Perfil analítico, organizado e orientado à solução de problemas.\n- Boa comunicação e capacidade de traduzir dados para diferentes públicos.\n- Inglês fluente. \n- Conhecimento da indústria de alimentos será considerado um diferencial.\n 💙 Por que fazer parte da Synergy? \n Aqui, você terá a oportunidade de atuar em um ambiente global, colaborativo e dinâmico, contribuindo diretamente para decisões estratégicas e para o crescimento do negócio.\n Valorizamos profissionais que gostam de aprender, compartilhar conhecimento e fazer a diferença.\n Na Synergy, valorizamos a diversidade e acreditamos que diferentes experiências, perspectivas e talentos fortalecem nosso time. Nossas oportunidades são abertas a todas as pessoas, independentemente de gênero, idade, raça, etnia, orientação sexual, identidade de gênero, deficiência ou qualquer outra característica individual.",
-   "tipo": "analista",
-   "internacional": false,
-   "salario": {
-    "valor": "R$ 6.000 – R$ 9.000/mês",
-    "origem": "pesquisado",
-    "fonte_nome": "Estimativa de mercado por cargo e nível (JobRise 2026 / Jooble); a empresa não divulga faixa",
-    "fonte_url": "https://jobrise.io/pt/blog/tabela-de-salarios-tech-brasil-2026/"
-   },
-   "curriculo": "curriculos/linkedin-4496469991.pdf",
-   "li_ap": "simplificada",
-   "candidatura": {
-    "status": "solicitada",
-    "data": "2026-12-07"
-   }
-  },
-  {
-   "id": "linkedin-4496820418",
-   "dia": "2026-12-07",
-   "titulo": "Engenheiro de Dados",
-   "empresa": "Sipal | Agronegócio",
-   "contrato": "Não informado",
-   "local": "Brasil",
-   "modalidade": "Remoto",
-   "plataformas": [
-    "LinkedIn"
-   ],
-   "link": "https://www.linkedin.com/jobs/view/4496820418/",
-   "links": {
-    "LinkedIn": "https://www.linkedin.com/jobs/view/4496820418/"
-   },
-   "descricao": "Estamos em busca de um(a) Engenheiro(a) de Dados para ser referência técnica no nosso time de Data Analytics! Se você é um profissional com experiência em arquitetura de dados, pipelines em produção e plataformas Lakehouse, e quer ajudar a construir uma plataforma moderna de dados, essa oportunidade é para você.\nResponsabilidades:\n - Desenhar e evoluir a arquitetura corporativa de dados, contemplando ingestão, processamento, armazenamento e disponibilização;\n- Contribuir para a implantação e evolução da plataforma Lakehouse baseada em Databricks, com padrões para as camadas Bronze, Silver e Gold;\n- Projetar, desenvolver e sustentar integrações com SAP S/4HANA, sistemas satélites, bancos de dados, APIs e fontes externas;\n- Desenvolver pipelines com SQL, Python, Spark e Delta Lake, com cargas incrementais, CDC, orquestração e reprocessamento;\n- Implementar mecanismos de qualidade, reconciliação, observabilidade, catálogo, linhagem e controle de acesso aos dados;\n- Aplicar práticas de DataOps, testes automatizados, versionamento e CI/CD;\n- Garantir dados confiáveis para produtos analíticos, sistemas corporativos e aplicações de Inteligência Artificial;\n- Atuar como referência técnica, orientando profissionais e realizando revisões de código e arquitetura.\n Requisitos:\n - Ensino superior completo em Ciência da Computação, Sistemas de Informação, Engenharia de Software ou áreas correlatas;\n- Experiência em engenharia de dados, incluindo desenho de arquitetura ou plataforma de dados;\n- Experiência com ERP e múltiplos sistemas de origem;\n- SQL avançado, Python e PySpark;\n- Experiência prática com Databricks, Apache Spark e Delta Lake (ou plataformas equivalentes);\n- Desenvolvimento de pipelines ETL/ELT e orquestração em produção;\n- Modelagem de dados relacional e dimensional;\n- Experiência com nuvem (Azure, AWS ou GCP), Git, CI/CD e testes automatizados;\n- Conhecimento em qualidade, observabilidade, governança e segurança de dados.\n Requisitos desejáveis:\n - Experiência com SAP S/4HANA, HANA, Datasphere ou BW e extração SAP (CDS Views, ODP, OData, SLT);\n- Experiência com Unity Catalog, dbt, streaming, CDC ou Kafka;\n- Infraestrutura como código (Terraform ou equivalente);\n- Preparação de dados para aplicações de IA, agentes e RAG;\n- Certificações Databricks, Microsoft Fabric, AWS ou Google Cloud em engenharia de dados.\n Local de trabalho: Av. Mal. Humberto de Alencar Castelo Branco, 800 - Cristo Rei, Curitiba/PR (modelo híbrido).\nInformações adicionais: Essa vaga ",
-   "tipo": "engenheiro",
-   "li_ap": "externa",
-   "internacional": false,
-   "salario": {
-    "valor": "R$ 9.000 – R$ 13.000/mês",
-    "origem": "pesquisado",
-    "fonte_nome": "Estimativa de mercado por cargo e nível (JobRise 2026 / Jooble); a empresa não divulga faixa",
-    "fonte_url": "https://jobrise.io/pt/blog/tabela-de-salarios-tech-brasil-2026/"
-   },
-   "curriculo": "curriculos/linkedin-4496820418.pdf"
-  },
-  {
-   "id": "linkedin-4496491623",
-   "dia": "2026-12-07",
-   "titulo": "Data Developer",
-   "empresa": "Pixida do Brasil",
-   "contrato": "Não informado",
-   "local": "Brasil",
-   "modalidade": "Remoto",
-   "plataformas": [
-    "LinkedIn (Simplificada)"
-   ],
-   "link": "https://www.linkedin.com/jobs/view/4496491623/",
-   "links": {
-    "LinkedIn (Simplificada)": "https://www.linkedin.com/jobs/view/4496491623/"
-   },
-   "descricao": "",
-   "tipo": "analista",
-   "internacional": true,
-   "salario": {
-    "valor": "US$ 2.500 – US$ 4.500/mês (vaga internacional, faixa não divulgada)",
-    "origem": "pesquisado",
-    "fonte_nome": "Referência: vaga remota de Data Engineer da Sezzle no Brasil divulga US$ 2.800–4.500/mês",
-    "fonte_url": "https://www.linkedin.com/jobs/view/4487945636/"
-   },
-   "curriculo": "curriculos/linkedin-4496491623.pdf",
-   "li_ap": "simplificada",
-   "candidatura": {
-    "status": "solicitada",
-    "data": "2026-12-07"
-   }
-  },
-  {
-   "id": "linkedin-4496494488",
-   "dia": "2026-12-07",
-   "titulo": "Analista de Dados de TI Pleno",
-   "empresa": "MedSênior",
-   "contrato": "Não informado",
-   "local": "Brasil",
-   "modalidade": "Remoto",
-   "plataformas": [
-    "LinkedIn"
-   ],
-   "link": "https://www.linkedin.com/jobs/view/4496494488/",
-   "links": {
-    "LinkedIn": "https://www.linkedin.com/jobs/view/4496494488/"
-   },
-   "descricao": "Trabalhar na MedSênior é sentir-se cuidado.\nÉ viver o propósito do bem envelhecer, construindo uma cultura inspiradora junto aos valores que acreditamos.\nSomos uma empresa em movimento e, a nossa expansão, é oportunidade constante para todos. Juntos, somos Bem+.\nEstamos em 8 estados e com planos de expansão, quer juntar-se a esse nosso propósito?\n💡 Conheça mais sobre os cargos e candidate-se. Nossas vagas também são validas ao público PCD.\n#MedSênior #vagas #hiring #oportunidades #tecnologia #saúde #contratando\n 📌 Importante: não efetuamos cobranças de taxas em nossos processos seletivos.\n Responsabilidades e atribuições\n - Coletar, processar e analisar grandes volumes de dados para gerar insights estratégicos;\n- Desenvolver relatórios e dashboards que suportem a tomada de decisão da organização;\n- Realizar análises exploratórias e estatísticas de bases de dados complexas;\n- Criar e manter pipelines de dados, garantindo qualidade e integridade das informações;\n- Documentar metodologias, processos e resultados das análises realizadas;\n- Colaborar com equipes multidisciplinares para identificar oportunidades de otimização;\n- Apresentar resultados e recomendações para stakeholders técnicos e não técnicos;\n- Participar na definição de arquitetura e ferramentas de análise de dados de produto, melhoria contínua e escalabilidade.\n Requisitos e qualificações\n - Graduação em Sistemas de Informação, Ciência de Dados, Estatística ou áreas relacionadas;\n- Experiência em análise de dados ou função similar;\n- Experiência comprovada com ferramentas de BI (Power BI, Tableau ou similares);\n- Conhecimento prático em SQL e manipulação de bases de dados;\n- Domínio de linguagens de programação (Python, R ou similar);\n- Conhecimento em modelagem de dados e data warehousing;\n- Experiência com ferramentas de visualização de dados;\n- Compreensão de conceitos estatísticos e análise preditiva.\n Diferenciais:\n - Certificações em análise de dados ou ferramentas específicas (Microsoft Certified, Google Analytics, etc.);\n- Experiência com Databricks;\n- Experiência com cloud computing (AWS, Azure, Google Cloud);\n- Conhecimento em machine learning e modelos preditivos;\n- Experiência com big data e ferramentas como Spark ou Hadoop;\n- Familiaridade com metodologias ágeis;\n- Domínio de mais de uma linguagem de programação;\n- Experiência em projetos de transformação digital.\n Informações adicionais\n - Benefícios: Ticket, Plano de Saúde e Odontológico, Gympass, folga aniversário, acolhimento p",
-   "tipo": "analista",
-   "internacional": false,
-   "salario": {
-    "valor": "R$ 6.000 – R$ 9.000/mês",
-    "origem": "pesquisado",
-    "fonte_nome": "Estimativa de mercado por cargo e nível (JobRise 2026 / Jooble); a empresa não divulga faixa",
-    "fonte_url": "https://jobrise.io/pt/blog/tabela-de-salarios-tech-brasil-2026/"
-   },
-   "curriculo": "curriculos/linkedin-4496494488.pdf",
-   "li_ap": "externa"
-  },
-  {
-   "id": "linkedin-4498665537",
-   "dia": "2026-12-07",
-   "titulo": "Analytics Engineering",
-   "empresa": "MATH Group",
-   "contrato": "Não informado",
-   "local": "Brasil",
-   "modalidade": "Remoto",
-   "plataformas": [
-    "LinkedIn"
-   ],
-   "link": "https://www.linkedin.com/jobs/view/4498665537/",
-   "links": {
-    "LinkedIn": "https://www.linkedin.com/jobs/view/4498665537/"
-   },
-   "descricao": "",
-   "tipo": "engenheiro",
-   "internacional": false,
-   "salario": {
-    "valor": "R$ 9.000 – R$ 13.000/mês",
-    "origem": "pesquisado",
-    "fonte_nome": "Estimativa de mercado por cargo e nível (JobRise 2026 / Jooble); a empresa não divulga faixa",
-    "fonte_url": "https://jobrise.io/pt/blog/tabela-de-salarios-tech-brasil-2026/"
-   },
-   "curriculo": "curriculos/linkedin-4498665537.pdf"
-  },
-  {
-   "id": "linkedin-4499400457",
-   "dia": "2026-12-07",
-   "titulo": "Analista de People Analytics",
-   "empresa": "J&T Express Brasil",
-   "contrato": "Não informado",
-   "local": "Brasil",
-   "modalidade": "Remoto",
-   "plataformas": [
-    "LinkedIn"
-   ],
-   "link": "https://www.linkedin.com/jobs/view/4499400457/",
-   "links": {
-    "LinkedIn": "https://www.linkedin.com/jobs/view/4499400457/"
-   },
-   "descricao": "",
-   "tipo": "analista",
-   "internacional": false,
-   "salario": {
-    "valor": "R$ 6.000 – R$ 9.000/mês",
-    "origem": "pesquisado",
-    "fonte_nome": "Estimativa de mercado por cargo e nível (JobRise 2026 / Jooble); a empresa não divulga faixa",
-    "fonte_url": "https://jobrise.io/pt/blog/tabela-de-salarios-tech-brasil-2026/"
-   },
-   "curriculo": "curriculos/linkedin-4499400457.pdf"
   },
   {
    "id": "gupy-12973335",
@@ -336,33 +110,6 @@ window.VAGAS_DADOS = {
     "fonte_url": "https://jobrise.io/pt/blog/tabela-de-salarios-tech-brasil-2026/"
    },
    "curriculo": "curriculos/gupy-12973334.pdf"
-  },
-  {
-   "id": "linkedin-4499428873",
-   "dia": "2026-12-07",
-   "titulo": "Data Engineer",
-   "empresa": "Global Payments Inc.",
-   "contrato": "Não informado",
-   "local": "Brasil",
-   "modalidade": "Remoto",
-   "plataformas": [
-    "LinkedIn"
-   ],
-   "link": "https://www.linkedin.com/jobs/view/4499428873/",
-   "links": {
-    "LinkedIn": "https://www.linkedin.com/jobs/view/4499428873/"
-   },
-   "descricao": "Ready to take your career global?\n Make your mark at one of the biggest names in payments. We’re looking for a Data Engineer to join our technology team in São Paulo - Brazil (hybrid) and help us unleash the potential of every business.\nOur Information Technology team keeps our Global Payments infrastructure up, running, and performing worldwide. From hardware to software and knowledge management to support services – they make it happen.\n What You’ll Own\n We are seeking a talented and motivated Data Engineer to join our dynamic team. The ideal candidate will have a strong background in data engineering, with experience in various technologies and tools. This role involves designing, developing, and maintaining data pipelines, ensuring data quality and integrity, and supporting data-driven decision-making processes.\n - Design, develop, and maintain scalable data pipelines and ETL processes.\n- Collaborate with data scientists, analysts, and other stakeholders to understand data requirements.\n- Use AI Agents to deliver, maintain, and improve data pipelines and ETL processes.\n- Implement data architecture and data modeling solutions.\n- Ensure data security and compliance with industry standards.\n- Optimize and troubleshoot data workflows and processes.\n- Develop and maintain documentation for data processes and systems.\n What You’ll Bring\n - 3-5 years of experience in software or data engineering.\n- Bachelor’s degree in information systems (or a related field).\n- Proficiency in SQL for querying and managing relational databases.\n- Knowledge of Python, Apache Spark, and Pyspark for big data processing and analytics.\n- Ability to automate data workflows (Data Pipelines).\n- Knowledge of AWS services (Glue, Lake Formation, S3, Lambda, IAM) for data storage, processing, and security.\n- Advanced/Fluent English\n It’s a bonus if you have\n - Ability to design and document process flows.\n- Knowledge of Terraform for infrastructure as code.\n- Knowledge of data sharing techniques.\n- Knowledge of Apache Hudi\n- Basic understanding of machine learning algorithms.\n- Expertise in Snowflake for data warehousing and analytics.\n About The Team\n Our inclusive and global teams win together every day. We’re proud to have the best minds in the industry, who you can learn from as you grow your career. The people, the energy, the connections\n– it’s unmatched. Come and be part of an ever-evolving company and get dynamic opportunities that go beyond borders.\n What makes a Globalpayer?\n ",
-   "tipo": "engenheiro",
-   "li_ap": "externa",
-   "internacional": true,
-   "salario": {
-    "valor": "US$ 2.500 – US$ 4.500/mês (vaga internacional, faixa não divulgada)",
-    "origem": "pesquisado",
-    "fonte_nome": "Referência: vaga remota de Data Engineer da Sezzle no Brasil divulga US$ 2.800–4.500/mês",
-    "fonte_url": "https://www.linkedin.com/jobs/view/4487945636/"
-   },
-   "curriculo": "curriculos/linkedin-4499428873.pdf"
   },
   {
    "id": "linkedin-4499455847",
@@ -441,32 +188,6 @@ window.VAGAS_DADOS = {
     "fonte_url": "https://jobrise.io/pt/blog/tabela-de-salarios-tech-brasil-2026/"
    },
    "curriculo": "curriculos/linkedin-4388869393.pdf"
-  },
-  {
-   "id": "linkedin-4401831058",
-   "dia": "2026-12-07",
-   "titulo": "Banco de Talentos - Engenheiro (a) de Dados Pleno 1",
-   "empresa": "EY",
-   "contrato": "Não informado",
-   "local": "Brasil",
-   "modalidade": "Remoto",
-   "plataformas": [
-    "LinkedIn"
-   ],
-   "link": "https://www.linkedin.com/jobs/view/4401831058/",
-   "links": {
-    "LinkedIn": "https://www.linkedin.com/jobs/view/4401831058/"
-   },
-   "descricao": "",
-   "tipo": "engenheiro",
-   "internacional": false,
-   "salario": {
-    "valor": "R$ 9.000 – R$ 13.000/mês",
-    "origem": "pesquisado",
-    "fonte_nome": "Estimativa de mercado por cargo e nível (JobRise 2026 / Jooble); a empresa não divulga faixa",
-    "fonte_url": "https://jobrise.io/pt/blog/tabela-de-salarios-tech-brasil-2026/"
-   },
-   "curriculo": "curriculos/linkedin-4401831058.pdf"
   },
   {
    "id": "catho-39588259",
@@ -549,32 +270,6 @@ window.VAGAS_DADOS = {
    "curriculo": "curriculos/gupy-12936744.pdf"
   },
   {
-   "id": "linkedin-4479332013",
-   "dia": "2026-12-07",
-   "titulo": "Analista de Engenharia de Analytics",
-   "empresa": "Accenture Brasil",
-   "contrato": "Não informado",
-   "local": "Brasil",
-   "modalidade": "Remoto",
-   "plataformas": [
-    "LinkedIn"
-   ],
-   "link": "https://www.linkedin.com/jobs/view/4479332013/",
-   "links": {
-    "LinkedIn": "https://www.linkedin.com/jobs/view/4479332013/"
-   },
-   "descricao": "Sobre a Accenture\n A Accenture ajuda as principais empresas do mundo a se reinventarem, construindo seu núcleo digital e liberando o poder da IA para gerar valor com rapidez em organizações de todos os setores. Nossa estratégia é ser o parceiro de reinvenção preferido de nossos clientes, liderar a adoção da IA de maneira segura e em escala, ser a empresa impulsionada por IA mais centrada no cliente, além de ser o melhor lugar para se trabalhar. Reunimos o talento de aproximadamente 786 mil pessoas com ativos e plataformas proprietárias, profundo conhecimento em processos e indústrias e relações líderes no ecossistema para oferecer soluções integradas e resultados mensuráveis em escala. Por meio de nossos Reinvention Services oferecemos ampla expertise em Cibersegurança, Núcleo Digital, Finanças, Indústria e Empresa, Song, Cadeia de Suprimentos & Engenharia e Talento, com capacidades avançadas em IA e Dados, Indústria & Processos e Tecnologia. Atendemos aproximadamente 9 mil clientes e geramos cerca de US$ 70 bilhões em receita no ano fiscal de 2025.\nVisite a Accenture em accenture.com.\n A oportunidade:\n Você trabalhará diretamente com algumas das maiores empresas do mundo, transformando dados em insights que orientam decisões de negócio. Terá autonomia para liderar análises e desafiar as equipes de negócio dos clientes com novas perguntas e hipóteses. Esta é uma posição estratégica e de ponta a ponta, na qual você poderá enxergar diretamente o impacto do seu trabalho nos resultados do cliente.\nEstamos procurando uma pessoa com sólida base técnica para ser a principal responsável por análises e modelagem de grandes volumes de dados. Você atuará na extração e processamento de dados de bases corporativas, construção de pipelines e modelos analíticos, além da configuração dos ambientes em nuvem necessários para a operação dessas soluções .\n O que você vai fazer no seu dia a dia:\n - Extrair, processar e modelar dados de bases corporativas de grande volume utilizando SQL, garantindo a qualidade dos dados e a rastreabilidade das fontes.\n- Desenvolver análises descritivas, diagnósticas e preditivas em Python, incluindo correlação, testes de hipótese, regressão, árvores de decisão e segmentação.\n- Construir e manter pipelines de dados e processos ETL na Azure (Data Factory e/ou Databricks Workflows), incluindo agendamento e tratamento de falhas.\n- Criar e configurar ambientes analíticos na Azure, como máquinas virtuais, armazenamentos (Data Lake/Blob Storage) e wor",
-   "tipo": "engenheiro",
-   "internacional": false,
-   "salario": {
-    "valor": "R$ 9.000 – R$ 13.000/mês",
-    "origem": "pesquisado",
-    "fonte_nome": "Estimativa de mercado por cargo e nível (JobRise 2026 / Jooble); a empresa não divulga faixa",
-    "fonte_url": "https://jobrise.io/pt/blog/tabela-de-salarios-tech-brasil-2026/"
-   },
-   "curriculo": "curriculos/linkedin-4479332013.pdf"
-  },
-  {
    "id": "linkedin-4498456118",
    "dia": "2026-12-07",
    "titulo": "Pessoa Analista de Dados Júnior",
@@ -627,58 +322,6 @@ window.VAGAS_DADOS = {
    "curriculo": "curriculos/solides-hjK4QTM5OU.pdf"
   },
   {
-   "id": "linkedin-4482723001",
-   "dia": "2026-12-05",
-   "titulo": "Data Engineer",
-   "empresa": "YouGov",
-   "contrato": "Não informado",
-   "local": "Brasil",
-   "modalidade": "Remoto",
-   "plataformas": [
-    "LinkedIn"
-   ],
-   "link": "https://www.linkedin.com/jobs/view/4482723001/",
-   "links": {
-    "LinkedIn": "https://www.linkedin.com/jobs/view/4482723001/"
-   },
-   "descricao": "Here’s a Summary Of The Role\n The Data Enablement Team is responsible for building and maintaining the foundational data infrastructure that powers decision-making across the company. We focus on the ingestion, transformation, and modeling of data. Our goal is to ensure that our data is clean, reliable, and accessible through our centralized data warehouse.\nBy delivering well-structured and trusted datasets, we enable downstream teams such as product, finance, and marketing to own their analytics and reporting independently. We use modern tools like Snowflake, dbt, and Python to ensure our data platform is scalable, efficient, and aligned with business needs.\nThose in the Data Engineer role are expected to be experienced software engineers with a specialization in data centric programming and tools. The Data Engineer should be comfortable working with a wide variety of data systems, and be able to transform raw datasets into something useful for analysts and data scientists.\nA successful member of the data engineering team should stay up to date and knowledgeable about the industry’s newest tools and best practices.\n Here’s a breakdown of what you’ll do (not all of it, just the important stuff):\n - Design, develop, and maintain robust, scalable data pipelines using Python and Airflow.\n- Collaborate with Analytics Engineers and other team members to deliver clean, well-modeled data to downstream users.\n- Implement monitoring, logging, and alerting to ensure data pipeline reliability and performance.\n- Ensure data quality and integrity through validation frameworks and testing.\n- Optimize performance and cost-efficiency of cloud-based data systems.\n- Contribute to architectural decisions around data storage, workflow orchestration, and infrastructure as code.\n- Document data pipelines and processes\n These are the essentials you’ll need to get an interview:\n - Bachelor’s degree in computer science or related field\n- Proven years of experience in a Data Engineering or Software Engineering role\n- Very good knowledge of Python and experience with SQL\n- Experience with Kubernetes and containerization\n- Experience with Airflow or similar process orchestration tool\n- Familiarity with modern data file formats (Parquet, ORC, JSON)\n- Experience with data architecture, modelling, and pipelines in an enterprise data warehouse (Snowflake, Redshift, BigQuery)\n- Experience with AWS products (S3, Lambda, Athena)\n- Ability to work both independently and in a team-oriented en",
-   "tipo": "engenheiro",
-   "internacional": true,
-   "salario": {
-    "valor": "US$ 2.500 – US$ 4.500/mês (vaga internacional, faixa não divulgada)",
-    "origem": "pesquisado",
-    "fonte_nome": "Referência: vaga remota de Data Engineer da Sezzle no Brasil divulga US$ 2.800–4.500/mês",
-    "fonte_url": "https://www.linkedin.com/jobs/view/4487945636/"
-   },
-   "curriculo": "curriculos/linkedin-4482723001.pdf"
-  },
-  {
-   "id": "linkedin-4480602262",
-   "dia": "2026-12-05",
-   "titulo": "Data Engineer",
-   "empresa": "UL Solutions",
-   "contrato": "Não informado",
-   "local": "Brasil",
-   "modalidade": "Remoto",
-   "plataformas": [
-    "LinkedIn"
-   ],
-   "link": "https://www.linkedin.com/jobs/view/4480602262/",
-   "links": {
-    "LinkedIn": "https://www.linkedin.com/jobs/view/4480602262/"
-   },
-   "descricao": "",
-   "tipo": "engenheiro",
-   "internacional": true,
-   "salario": {
-    "valor": "US$ 2.500 – US$ 4.500/mês (vaga internacional, faixa não divulgada)",
-    "origem": "pesquisado",
-    "fonte_nome": "Referência: vaga remota de Data Engineer da Sezzle no Brasil divulga US$ 2.800–4.500/mês",
-    "fonte_url": "https://www.linkedin.com/jobs/view/4487945636/"
-   },
-   "curriculo": "curriculos/linkedin-4480602262.pdf"
-  },
-  {
    "id": "linkedin-4437192687",
    "dia": "2026-12-05",
    "titulo": "Analista de Dados Pleno - CRM PME",
@@ -703,84 +346,6 @@ window.VAGAS_DADOS = {
     "fonte_url": "https://jobrise.io/pt/blog/tabela-de-salarios-tech-brasil-2026/"
    },
    "curriculo": "curriculos/linkedin-4437192687.pdf"
-  },
-  {
-   "id": "linkedin-4490735956",
-   "dia": "2026-12-05",
-   "titulo": "Analista de Dados Pleno",
-   "empresa": "Serasa Experian",
-   "contrato": "Não informado",
-   "local": "Brasil",
-   "modalidade": "Remoto",
-   "plataformas": [
-    "LinkedIn"
-   ],
-   "link": "https://www.linkedin.com/jobs/view/4490735956/",
-   "links": {
-    "LinkedIn": "https://www.linkedin.com/jobs/view/4490735956/"
-   },
-   "descricao": "Company Description\n A Experian é uma empresa global de dados e tecnologia que impulsiona oportunidades para pessoas e empresas ao redor do mundo. Atuamos em diversos mercados, como serviços financeiros, saúde, automotivo, agronegócio, seguros, entre outros. A Experian investe em pessoas e em novas tecnologias avançadas para liberar o poder dos dados. Contamos com uma equipe incrível de 25.200 colaboradores em 32 países.\nNossa singularidade é valorizar a sua. A cultura da Experian, centrada nas pessoas, inclusiva e orientada por propósito, é reconhecida por diversos prêmios — incluindo World’s Best Workplaces™ 2025 (Top 25 global da Fortune) e Great Place To Work™ em 26 países, entre outros. Confira o Experian Life nas redes sociais ou explore nosso site de carreiras para entender o porquê. A Experian também se orgulha de ser uma empregadora que promove igualdade de oportunidades e ação afirmativa.\n Job Description\n - Identificar oportunidades de crescimento ao longo de toda a jornada do cliente, atuando nas etapas de aquisição, ativação, retenção e monetização.\n- Planejar, executar e analisar testes A/B com rigor analítico e estatístico, garantindo tomadas de decisão orientadas por dados.\n- Desenvolver e validar hipóteses com base em análises de dados, comportamento dos usuários e oportunidades de negócio.\n- Trabalhar de forma integrada com os times de Produto, Tecnologia e Marketing para impulsionar resultados e acelerar o crescimento.\n- Monitorar indicadores-chave de desempenho (KPIs), gerando insights acionáveis para otimização contínua da performance.\n- Construir dashboards, relatórios e análises que suportem a tomada de decisão estratégica.\n- Priorizar iniciativas e experimentos considerando potencial de impacto, viabilidade e esforço de implementação.\n- Promover uma cultura de experimentação, aprendizado contínuo e melhoria baseada em evidências.\n Qualifications\n - Experiência em Growth, Produto ou áreas analíticas orientadas por dados.\n- Forte capacidade analítica e habilidade para tomar decisões baseadas em evidências.\n- Conhecimento em SQL para extração, tratamento e manipulação de dados.\n- Experiência com ferramentas de visualização e análise de dados, como Power BI ou similares.\n- Vivência na condução, acompanhamento e interpretação de testes A/B e iniciativas de experimentação.\n- Conhecimento de métricas de negócio, indicadores de performance e funis de conversão.\n- Perfil proativo, com forte orientação para resultados e geração de insights ac",
-   "tipo": "analista",
-   "internacional": false,
-   "salario": {
-    "valor": "R$ 6.000 – R$ 9.000/mês",
-    "origem": "pesquisado",
-    "fonte_nome": "Estimativa de mercado por cargo e nível (JobRise 2026 / Jooble); a empresa não divulga faixa",
-    "fonte_url": "https://jobrise.io/pt/blog/tabela-de-salarios-tech-brasil-2026/"
-   },
-   "curriculo": "curriculos/linkedin-4490735956.pdf"
-  },
-  {
-   "id": "linkedin-4481624786",
-   "dia": "2026-12-05",
-   "titulo": "Analista de Dados Comerciais Pleno",
-   "empresa": "Grupo EMS",
-   "contrato": "Não informado",
-   "local": "Brasil",
-   "modalidade": "Remoto",
-   "plataformas": [
-    "LinkedIn"
-   ],
-   "link": "https://www.linkedin.com/jobs/view/4481624786/",
-   "links": {
-    "LinkedIn": "https://www.linkedin.com/jobs/view/4481624786/"
-   },
-   "descricao": "",
-   "tipo": "analista",
-   "internacional": false,
-   "salario": {
-    "valor": "R$ 6.000 – R$ 9.000/mês",
-    "origem": "pesquisado",
-    "fonte_nome": "Estimativa de mercado por cargo e nível (JobRise 2026 / Jooble); a empresa não divulga faixa",
-    "fonte_url": "https://jobrise.io/pt/blog/tabela-de-salarios-tech-brasil-2026/"
-   },
-   "curriculo": "curriculos/linkedin-4481624786.pdf"
-  },
-  {
-   "id": "linkedin-4497587704",
-   "dia": "2026-12-05",
-   "titulo": "Analista de Dados",
-   "empresa": "Gradus",
-   "contrato": "Não informado",
-   "local": "Brasil",
-   "modalidade": "Remoto",
-   "plataformas": [
-    "LinkedIn"
-   ],
-   "link": "https://www.linkedin.com/jobs/view/4497587704/",
-   "links": {
-    "LinkedIn": "https://www.linkedin.com/jobs/view/4497587704/"
-   },
-   "descricao": "A Gradus é uma consultoria de gestão brasileira de grande prestígio nacional e internacional, com 30 anos de história, reconhecida pela qualidade de seus profissionais e pelo alto impacto que gera em seus clientes através das soluções analíticas que desenvolve. Como exemplo, nos últimos anos, recebemos 3 prêmios internacionais por soluções desenvolvidas por nosso time. Além disso, temos um plano de carreira acelerado e com foco na formação e capacitação de nossos colaboradores, oferecendo acesso a plataformas de aprendizado online, treinamentos presenciais e cursos de MBA patrocinados.\nComo analista de dados, você terá a oportunidade de desenvolver soluções de machine learning , otimização e simulação para grandes empresas do cenário nacional e internacional.\n Responsabilidades e atribuições\n Competências desejadas:\n - Interesse em aprender com empresas de vários setores, em projetos de consultoria\n- Capacidade de traduzir problemas de negócio em problemas matemáticos\n- Trabalho em equipe e bom relacionamento interpessoal\n- Raciocínio lógico e capacidade analítica\n Requisitos e qualificações\n Habilidades desejadas:\n - Conhecimento em ferramentas e de modelagem de dados (Python, R, Alteryx, AMPL, AnyLogic, Arena, etc)\n- Conhecimento em ferramentas de ETL e DataViz (Excel, SQL, Tibco, Power BI, etc)\n- Experiência com gestão de indicadores de negócios\n- Experiência na área de análise/ciência de dados\n- Consistente habilidade analítica e de resolução de problemas\n Informações adicionais\n Remuneração e benefícios:\n - Salário competitivo, pareado com os de consultoria de gestão\n- Vale refeição\n- Bônus anuais por performance\n- Plano de Saúde e Odontológico\n- Treinamentos e eventos",
-   "tipo": "analista",
-   "internacional": false,
-   "salario": {
-    "valor": "R$ 6.000 – R$ 9.000/mês",
-    "origem": "pesquisado",
-    "fonte_nome": "Estimativa de mercado por cargo e nível (JobRise 2026 / Jooble); a empresa não divulga faixa",
-    "fonte_url": "https://jobrise.io/pt/blog/tabela-de-salarios-tech-brasil-2026/"
-   },
-   "curriculo": "curriculos/linkedin-4497587704.pdf"
   },
   {
    "id": "linkedin-4483301812",
@@ -835,32 +400,6 @@ window.VAGAS_DADOS = {
    "curriculo": "curriculos/gupy-12865010.pdf"
   },
   {
-   "id": "linkedin-4497347916",
-   "dia": "2026-12-04",
-   "titulo": "Analista de BI Pleno",
-   "empresa": "Grupo Padrão",
-   "contrato": "Não informado",
-   "local": "Brasil",
-   "modalidade": "Remoto",
-   "plataformas": [
-    "LinkedIn"
-   ],
-   "link": "https://www.linkedin.com/jobs/view/4497347916/",
-   "links": {
-    "LinkedIn": "https://www.linkedin.com/jobs/view/4497347916/"
-   },
-   "descricao": "Descrição\nBuscamos uma pessoa Analista de BI Pleno, com domínio de SQL, bancos de dados e ferramentas de BI, para apoiar o time de Marketing do Mercado Livre.\nSua missão será transformar grandes volumes de dados brutos em bases confiáveis, dashboards e relatórios gerenciais que mostrem o que aconteceu, por quê e qual ação tomar.\nÉ uma posição hands-on, que une análise de dados, automação e construção de dashboards e relatórios, com uso intensivo de IA para ganhar eficiência e escala.\nVocê vai cuidar do ciclo completo de BI: da extração e modelagem dos dados até a entrega dos painéis e a leitura dos resultados com as lideranças.\n Principais Atividades\n - Desenvolver e manter dashboards gerenciais e operacionais (Power BI, Looker Studio ou similares), com os KPIs certos para cada público, atualização automatizada e foco em autonomia das áreas (self-service);\n- Escrever e otimizar queries SQL complexas (joins, CTEs, window functions, agregações) sobre grandes volumes de dados;\n- Construir e manter pipelines de dados (ETL/ELT), tabelas, views e data marts que alimentam os painéis e relatórios;\n- Modelar dados para BI (modelo dimensional, tabelas fato e dimensão), documentando regras de negócio e a definição oficial de cada métrica;\n- Extrair, cruzar e consolidar dados de diferentes fontes: mídia paga, CRM, vendas, e-commerce e ferramentas de marketing;\n- Garantir a qualidade, a consistência e a governança dos dados, investigando divergências entre fontes e corrigindo a origem dos problemas;\n- Construir segmentações de clientes em SQL para o disparo de campanhas de marketing (e-mail, push, SMS, WhatsApp e públicos de mídia);\n- Acompanhar e analisar a performance das campanhas e ações de marketing (entrega, cliques, conversão, receita), recomendando ajustes;\n- Elaborar relatórios e apresentações recorrentes (semanais, mensais, pós-campanha) para gerência e diretoria, com leitura dos números, contexto e recomendações de ação;\n- Monitorar os indicadores e investigar variações (quedas, picos, anomalias), sinalizando-as proativamente às lideranças;\n- Automatizar extrações, rotinas de segmentação, atualizações de bases e envio de relatórios, eliminando trabalho manual e repetitivo;\n- Usar IA generativa e ferramentas com IA para acelerar e otimizar o trabalho: escrita e revisão de queries, automação de fluxos, documentação, geração de insights e resumos executivos.\n Requisitos\n - Domínio de SQL para consultas e manipulação de dados;\n- Vivência na criação de dashboards",
-   "tipo": "analista",
-   "internacional": false,
-   "salario": {
-    "valor": "R$ 6.000 – R$ 9.000/mês",
-    "origem": "pesquisado",
-    "fonte_nome": "Estimativa de mercado por cargo e nível (JobRise 2026 / Jooble); a empresa não divulga faixa",
-    "fonte_url": "https://jobrise.io/pt/blog/tabela-de-salarios-tech-brasil-2026/"
-   },
-   "curriculo": "curriculos/linkedin-4497347916.pdf"
-  },
-  {
    "id": "linkedin-4498812638",
    "dia": "2026-12-04",
    "titulo": "Analista de Dados",
@@ -911,32 +450,6 @@ window.VAGAS_DADOS = {
     "fonte_url": "https://jobrise.io/pt/blog/tabela-de-salarios-tech-brasil-2026/"
    },
    "curriculo": "curriculos/linkedin-4497391515.pdf"
-  },
-  {
-   "id": "linkedin-4494418176",
-   "dia": "2026-12-03",
-   "titulo": "Engenheiro de dados (Snowflake + AWS)",
-   "empresa": "Tata Consultancy Services",
-   "contrato": "Não informado",
-   "local": "Brasil",
-   "modalidade": "Remoto",
-   "plataformas": [
-    "LinkedIn"
-   ],
-   "link": "https://www.linkedin.com/jobs/view/4494418176/",
-   "links": {
-    "LinkedIn": "https://www.linkedin.com/jobs/view/4494418176/"
-   },
-   "descricao": "Come to one of the biggest IT Services companies in the world!! Here you can transform your career!\n Why to join TCS? Here at TCS we believe that people make the difference, that's why we live a culture of unlimited learning full of opportunities for improvement and mutual development. The ideal scenario to expand ideas through the right tools, contributing to our success in a collaborative environment.\n We are looking for Data Engineer who wants to learn and transform his career.\n Key Responsibilities \n dbt Development & Modernization: Develop and maintain dbt transformation models, migrating existing Snowflake SQL transformation logic into modular, reusable and scalable dbt models.\n Pipeline Performance Optimization: Analyze and optimize existing data pipelines, improving execution time, resource utilization, reliability and cost efficiency.\n Semantic Layer Development: Design, implement and maintain semantic layers to standardize business definitions, metrics and data consumption across analytics platforms.\n Data Engineering & Integration: Build and enhance scalable ETL/ELT pipelines, integrating multiple data sources into Snowflake.\n Data Quality & Monitoring: Implement automated testing, data validation, monitoring and troubleshooting processes to ensure data accuracy and pipeline stability.\n Data Modeling: Develop dimensional and analytical data models that support reporting, business intelligence and advanced analytics.\n Self-Service Analytics Enablement: Deliver curated and business-ready datasets to support non-technical users through BI and self-service analytics tools.\n Mandatory Skills \n dbt (Data Build Tool): Strong hands-on experience developing, optimizing and maintaining dbt models, including incremental models, testing, documentation and dependencies.\n Snowflake & Advanced SQL: Advanced knowledge of Snowflake, SQL optimization, query performance tuning and data warehouse architecture.\n ETL/ELT & Pipeline Optimization: Proven experience designing, troubleshooting and optimizing data pipelines, improving execution performance, reliability and processing efficiency.\n Data Modeling & Semantic Layer: Experience designing dimensional data models and building semantic layers to enable consistent business metrics and self-service analytics.\n Advanced English: Strong written and verbal communication skills to collaborate with international stakeholders and technical teams\n What can you expect from us? \n • Professional development and constant evolu",
-   "tipo": "engenheiro",
-   "internacional": true,
-   "salario": {
-    "valor": "US$ 2.500 – US$ 4.500/mês (vaga internacional, faixa não divulgada)",
-    "origem": "pesquisado",
-    "fonte_nome": "Referência: vaga remota de Data Engineer da Sezzle no Brasil divulga US$ 2.800–4.500/mês",
-    "fonte_url": "https://www.linkedin.com/jobs/view/4487945636/"
-   },
-   "curriculo": "curriculos/linkedin-4494418176.pdf"
   },
   {
    "id": "gupy-12980393",
@@ -991,84 +504,6 @@ window.VAGAS_DADOS = {
     "fonte_url": "https://jobrise.io/pt/blog/tabela-de-salarios-tech-brasil-2026/"
    },
    "curriculo": "curriculos/gupy-12983657.pdf"
-  },
-  {
-   "id": "linkedin-4497344121",
-   "dia": "2026-12-03",
-   "titulo": "Business Intelligence Analyst",
-   "empresa": "NTT DATA Business Solutions",
-   "contrato": "Não informado",
-   "local": "Brasil",
-   "modalidade": "Remoto",
-   "plataformas": [
-    "LinkedIn"
-   ],
-   "link": "https://www.linkedin.com/jobs/view/4497344121/",
-   "links": {
-    "LinkedIn": "https://www.linkedin.com/jobs/view/4497344121/"
-   },
-   "descricao": "",
-   "tipo": "analista",
-   "internacional": true,
-   "salario": {
-    "valor": "US$ 2.500 – US$ 4.500/mês (vaga internacional, faixa não divulgada)",
-    "origem": "pesquisado",
-    "fonte_nome": "Referência: vaga remota de Data Engineer da Sezzle no Brasil divulga US$ 2.800–4.500/mês",
-    "fonte_url": "https://www.linkedin.com/jobs/view/4487945636/"
-   },
-   "curriculo": "curriculos/linkedin-4497344121.pdf"
-  },
-  {
-   "id": "linkedin-4495738742",
-   "dia": "2026-12-03",
-   "titulo": "Engenheiro de Dados",
-   "empresa": "Hitss Brasil",
-   "contrato": "Não informado",
-   "local": "Brasil",
-   "modalidade": "Remoto",
-   "plataformas": [
-    "LinkedIn"
-   ],
-   "link": "https://www.linkedin.com/jobs/view/4495738742/",
-   "links": {
-    "LinkedIn": "https://www.linkedin.com/jobs/view/4495738742/"
-   },
-   "descricao": "Na Hitss, a inovação é o nosso combustível, a curiosidade é o nosso motor e o respeito pelo cliente é o nosso guia. Se você é movido pela paixão em criar soluções tecnológicas disruptivas, se busca constantemente desafios que ampliem os limites do possível e se acredita que colocar o cliente em primeiro lugar é a chave para o sucesso, então você está no lugar certo.\nQueremos pessoas que se destaquem, que pensem fora da caixa e estejam dispostas a desbravar novos horizontes. Aqui, cada ideia é valorizada, cada pergunta é incentivada e cada desafio é encarado como uma oportunidade de aprendizado e crescimento.\nJunte-se a nós e faça parte de uma cultura vibrante, onde a inovação é alimentada pela curiosidade incessante e onde o respeito pelo cliente permeia todas as nossas ações. Aqui, você terá a liberdade de explorar suas habilidades, colaborar com mentes brilhantes e transformar o futuro da tecnologia.\nSe você está pronto para fazer parte de uma empresa que acredita que o talento é a chave para o sucesso, envie seu currículo e junte-se à nossa equipe.\nEstamos ansiosos para conhecer você e impulsionar juntos a próxima geração de soluções tecnológicas.\n Venha ser um Hit!\n Responsabilidades e atribuições\n - Projetar, implementar e manter pipelines de dados (ETL/ELT) para integração de múltiplas fontes.\n- Desenvolver e otimizar Data Warehouses, Data Lakes e bancos de dados corporativos.\n- Garantir qualidade, consistência e confiabilidade dos dados em todos os processos.\n- Automatizar processos de ingestão, transformação e disponibilização de dados.\n- Trabalhar com arquiteturas on-premise, híbridas e cloud (AWS, Azure, GCP).\n- Monitorar performance, tuning e otimização de pipelines e bases de dados.\n- Implementar práticas de segurança e governança de dados.\n- Colaborar com times de BI, Analytics e Cientistas de Dados para garantir disponibilização adequada dos dados.\n- Documentar processos, pipelines e soluções implementadas. \n Requisitos e qualificações\n Requisitos necessários:\n - Graduação em TI, Engenharia da Computação, Ciência da Computação ou áreas correlatas. \n- Vivência prática em desenvolvimento e sustentação de pipelines de dados, integração de sistemas e otimização de bases de dados.\n- Experiência com projetos em ambientes de Big Data, Cloud e alta escala.\n- Implementação de políticas de governança, qualidade e segurança de dados.\n- Conhecimento em Data Governance / Qualidade de Dados: DAMA, CDMP.\n Requisitos desejáveis:\n - Pós-graduação, MBA ou espe",
-   "tipo": "engenheiro",
-   "internacional": false,
-   "salario": {
-    "valor": "R$ 9.000 – R$ 13.000/mês",
-    "origem": "pesquisado",
-    "fonte_nome": "Estimativa de mercado por cargo e nível (JobRise 2026 / Jooble); a empresa não divulga faixa",
-    "fonte_url": "https://jobrise.io/pt/blog/tabela-de-salarios-tech-brasil-2026/"
-   },
-   "curriculo": "curriculos/linkedin-4495738742.pdf"
-  },
-  {
-   "id": "linkedin-4495433740",
-   "dia": "2026-12-02",
-   "titulo": "ANALISTA BUSINESS INTELLIGENCE JR",
-   "empresa": "Simpress",
-   "contrato": "Não informado",
-   "local": "Brasil",
-   "modalidade": "Remoto",
-   "plataformas": [
-    "LinkedIn"
-   ],
-   "link": "https://www.linkedin.com/jobs/view/4495433740/",
-   "links": {
-    "LinkedIn": "https://www.linkedin.com/jobs/view/4495433740/"
-   },
-   "descricao": "Venha fazer parte da Simpress, líder em outsourcing de TI no Brasil! O que nos move é a nossa missão: tornar a vida do cliente mais fácil. Temos um ambiente inovador, que exige movimento e entrega. Valorizamos o aprendizado contínuo e oferecemos oportunidades para que todo profissional se desenvolva, assuma o protagonismo da sua jornada e impulsione sua carreira. Se você se conecta com o nosso jeito de ser, junte-se ao nosso time de #Simlovers!\n Responsabilidades e atribuições\n Você vai atuar conectando dados de diferentes áreas — logística reversa, estoque e produção — para dar à área de planejamento uma visão completa e confiável do que está previsto, do que precisa ser produzido e do que já retornou. No dia a dia, suas principais entregas serão:\n - Estruturar, tratar e modelar dados brutos em SQL, construindo bases sólidas que sustentem as análises de planejamento.\n- Automatizar a atualização de relatórios e indicadores, criando rotinas frequentes que eliminem atualizações manuais.\n- Conectar e integrar diferentes bases de dados (reversa, estoque, produção) para consolidar uma visão única do fluxo de devolução de equipamentos e peças.\n- Apoiar a área de planejamento com análises de custo e retorno de equipamentos, cruzando o que está em processo logístico reverso com o que já está disponível em estoque.\n- Desenvolver modelagens de dados e dashboards que apoiem decisões sobre necessidade de produção e previsão de chegada de produtos.\n- Construir indicadores de negócio que deem visibilidade ao planejamento de produção e insumos.\n Requisitos e qualificações\n Requisitos e qualificações\n - Ensino superior completo.\n- Experiência com SQL e Power BI.\n- Conhecimento em Python — fundamental para ampliar as formas de conexão e automação entre bases de dados.\n- Vivência em modelagem de dados.\n- Experiência na construção de indicadores de negócio.\n- Conhecimento em integração e conexão entre diferentes bases de dados.\n Diferenciais\n - Experiência prévia com Python (não só conhecimento teórico).\n- Experiência com Power Automate.\n- Vivência em planejamento logístico, planejamento de insumos ou produção.\n Informações adicionais\n Simpress para todos: acreditamos que o sucesso do nosso negócio está na diversidade das nossas pessoas, em suas experiências, conhecimentos, culturas, gêneros, etnias, religiões, pessoas com deficiência e todo tipo de pluralidade. Todas as nossas vagas são abertas a todos e todas. Você se conecta com nossa cultura? Então, vem fazer parte do no",
-   "tipo": "analista",
-   "internacional": false,
-   "salario": {
-    "valor": "R$ 4.000 – R$ 6.000/mês",
-    "origem": "pesquisado",
-    "fonte_nome": "Estimativa de mercado por cargo e nível (JobRise 2026 / Jooble); a empresa não divulga faixa",
-    "fonte_url": "https://jobrise.io/pt/blog/tabela-de-salarios-tech-brasil-2026/"
-   },
-   "curriculo": "curriculos/linkedin-4495433740.pdf"
   },
   {
    "id": "linkedin-4488399599",
@@ -1305,58 +740,6 @@ window.VAGAS_DADOS = {
    "curriculo": "curriculos/linkedin-4495101733.pdf"
   },
   {
-   "id": "linkedin-4495181174",
-   "dia": "2026-12-01",
-   "titulo": "Data Engineer (Remote)",
-   "empresa": "Libertex Group",
-   "contrato": "Não informado",
-   "local": "Brasil",
-   "modalidade": "Remoto",
-   "plataformas": [
-    "LinkedIn"
-   ],
-   "link": "https://www.linkedin.com/jobs/view/4495181174/",
-   "links": {
-    "LinkedIn": "https://www.linkedin.com/jobs/view/4495181174/"
-   },
-   "descricao": "Libertex Group Overview\n Established in 1997, the Libertex Group has helped shape the online trading industry by merging innovative technology, market movements and digital trends.\nThe multi-awarded online trading platform, Libertex, enables traders to access the market and invest in stocks or trade CFDs with underlying assets being commodities, Forex, ETFs, cryptocurrencies, and others.\nA firm believer in the power of sports to inspire, empower and push for success, Libertex is the Official Online Trading Partner of Audi Revolut F1® Team.\nWe build innovative fintech so people can #TradeForMore with Libertex.\n Job Overview\n We are looking for a Data Engineer to join our BI & Data Platform team. You will build and run the pipelines that bring data from our operational systems into Data Platform and turn it into reliable models for analytics and reporting. The focus is on data that is reliable, fresh and well documented. You will do well here if you take ownership of pipelines from start to finish, care about data quality, and like making a platform simpler and more robust over time.\n Responsibilities\n Design, build and maintain batch and near-real-time data pipelines on Google Cloud\n Build CDC (Change Data Capture) ingestion from operational databases into the data warehouse\n Develop and maintain dbt models (staging, intermediate and marts), with tests, documentation and clear naming conventions\n Orchestrate and monitor workflows in Airflow\n Make sure data is high quality and fresh, and fix failures in the pipelines and models\n Improve performance and cost in BigQuery through partitioning, clustering and incremental models\n Work with analysts and business stakeholders to turn requirements into data models\n Contribute to engineering practices: code review, CI/CD, version control and documentation\n Requirements\n 3+ years of experience as a Data Engineer or in a similar role\n Strong SQL and solid Python\n Hands-on experience with dbt (models, tests, macros, incremental strategies)\n Experience with Apache Airflow: writing DAGs, operators and handling dependencies\n Practical experience with Google Cloud Platform\n Understanding of CDC concepts and tools (e.g. Debezium, Datastream, Fivetran) and of append-only and history data patterns\n Knowledge of data modelling (dimensional modelling, SCD) and data warehouse best practices\n Experience with Git and CI/CD workflows\n Good English communication skills\n Additional Skills preferred:\n Experience in fintech, trading or \nBenefits: 24 working days of annual leave; work remotely whilst being part of a global team; Udemy Business unlimited membership.\nLocal informado pelo LinkedIn: Montenegro, RS (vaga remota).",
-   "tipo": "engenheiro",
-   "internacional": true,
-   "salario": {
-    "valor": "US$ 2.500 – US$ 4.500/mês (vaga internacional, faixa não divulgada)",
-    "origem": "pesquisado",
-    "fonte_nome": "Referência: vaga remota de Data Engineer da Sezzle no Brasil divulga US$ 2.800–4.500/mês",
-    "fonte_url": "https://www.linkedin.com/jobs/view/4487945636/"
-   },
-   "curriculo": "curriculos/linkedin-4495181174.pdf"
-  },
-  {
-   "id": "linkedin-4491833833",
-   "dia": "2026-12-01",
-   "titulo": "Mid Level Data Analyst",
-   "empresa": "Blip",
-   "contrato": "Não informado",
-   "local": "Brasil",
-   "modalidade": "Remoto",
-   "plataformas": [
-    "LinkedIn"
-   ],
-   "link": "https://www.linkedin.com/jobs/view/4491833833/",
-   "links": {
-    "LinkedIn": "https://www.linkedin.com/jobs/view/4491833833/"
-   },
-   "descricao": "Sobre a Blip\nA Blip é a maior empresa de inteligência conversacional e mensageria do Brasil, com hubs de inovação e operação no Brasil, México e Espanha, impulsionando a operação de mais de 4.000 clientes em escala global. Com foco em soluções escaláveis, nós integramos dados, IA e contexto de ponta a ponta para orquestrar jornadas conversacionais completas.\nSobre o time\nO Data Analyst Pleno integra o time de Professional Services, atuando diretamente na ponte entre as necessidades complexas dos nossos clientes e as soluções de dados que impulsionam conversas inteligentes.\nResponsabilidades\nAnalisar grandes volumes de dados conversacionais para identificar padrões que otimizem a jornada do usuário final.\nConstruir dashboards e relatórios dinâmicos que traduzam métricas complexas em direcionamentos claros de negócio.\nEstruturar consultas avançadas em bancos de dados relacionais e não relacionais para garantir a extração ágil.\nDesenvolver modelos diagnósticos para antecipar cenários e melhorar o desempenho das soluções entregues aos clientes.\nColaborar com stakeholders técnicos e de negócio para alinhar requisitos analíticos aos objetivos dos projetos.\nQualificações\nExperiência prática operando em análise de dados aplicados a negócios digitais e produtos de tecnologia.\nDomínio na construção de queries avançadas em SQL e manipulação de bancos de dados relacionais e não relacionais.\nFluência na criação de visualizações de dados e dashboards interativos utilizando ferramentas de BI modernas.\nCapacidade de traduzir necessidades de stakeholders em requisitos analíticos claros e métricas de acompanhamento precisas.\nExperiência com linguagens de programação orientadas a dados para automação e manipulação de bases complexas.\nFluência no uso de inteligência artificial generativa e assistentes de código para otimização de rotinas e produtividade.",
-   "tipo": "analista",
-   "internacional": false,
-   "salario": {
-    "valor": "R$ 6.000 – R$ 7.000/mês",
-    "origem": "pesquisado",
-    "fonte_nome": "Glassdoor: Blip, Analista de Dados (45 salários enviados), média R$ 6 mil – R$ 7 mil/mês",
-    "fonte_url": "https://www.glassdoor.com.br/Sal%C3%A1rio/Blip-Analista-De-Dados-Sal%C3%A1rios-E754538_D_KO5,22.htm"
-   },
-   "curriculo": "curriculos/linkedin-4491833833.pdf"
-  },
-  {
    "id": "linkedin-4497013529",
    "dia": "2026-12-01",
    "titulo": "Data Analyst (Python) - Remote Work | REF#311473",
@@ -1381,58 +764,6 @@ window.VAGAS_DADOS = {
     "fonte_url": "https://www.glassdoor.com.br/Sal%C3%A1rio/BairesDev-Data-Analyst-Sal%C3%A1rios-E864485_D_KO10,22.htm"
    },
    "curriculo": "curriculos/linkedin-4497013529.pdf"
-  },
-  {
-   "id": "linkedin-4496627394",
-   "dia": "2026-12-01",
-   "titulo": "Data Analyst - Remote Work",
-   "empresa": "BairesDev",
-   "contrato": "Não informado",
-   "local": "Brasil",
-   "modalidade": "Remoto",
-   "plataformas": [
-    "LinkedIn"
-   ],
-   "link": "https://www.linkedin.com/jobs/view/4496627394/",
-   "links": {
-    "LinkedIn": "https://www.linkedin.com/jobs/view/4496627394/"
-   },
-   "descricao": "At BairesDev, we've been leading the way in technology projects for over 15 years. 100% remote work (from anywhere). Excellent compensation in USD or your local currency if preferred.\nData Analyst at BairesDev: use data to help the business meet its objectives, developing BI dashboards, generating hypotheses and validating them with data, within the Analytics team that manages Data Warehouse pipelines.\nWhat You'll Do: interpret data and analyze results using statistical techniques, providing reports and dashboards; identify trends in complex datasets; build data products with managers; propose process improvements.\nWhat we are looking for: 5+ years of experience in analytics, BI, statistics, or a related field; strong SQL; extensive experience with data visualization and storytelling; advanced English. Nice to have: sales and HR analytics; Python or R; Databricks.",
-   "tipo": "analista",
-   "internacional": true,
-   "salario": {
-    "valor": "R$ 8.000 – R$ 10.000/mês",
-    "origem": "pesquisado",
-    "fonte_nome": "Glassdoor: BairesDev, cargo Data Analyst (21 salários enviados; média R$ 9 mil, faixa R$ 8–10 mil)",
-    "fonte_url": "https://www.glassdoor.com.br/Sal%C3%A1rio/BairesDev-Data-Analyst-Sal%C3%A1rios-E864485_D_KO10,22.htm"
-   },
-   "curriculo": "curriculos/linkedin-4496627394.pdf"
-  },
-  {
-   "id": "linkedin-4496613922",
-   "dia": "2026-12-01",
-   "titulo": "Data Analyst (Azure Data Platform & Power BI) - Remote Work",
-   "empresa": "BairesDev",
-   "contrato": "Não informado",
-   "local": "Brasil",
-   "modalidade": "Remoto",
-   "plataformas": [
-    "LinkedIn"
-   ],
-   "link": "https://www.linkedin.com/jobs/view/4496613922/",
-   "links": {
-    "LinkedIn": "https://www.linkedin.com/jobs/view/4496613922/"
-   },
-   "descricao": "At BairesDev, we've been leading the way in technology projects for over 15 years. 100% remote work (from anywhere). Excellent compensation in USD or your local currency if preferred.\nData Analyst (Azure Data Platform & Power BI) at BairesDev: bridge cloud data services and business reporting, delivering dashboards and analyses that decision makers use every day.\nWhat You'll Do: query and prepare data from cloud-based analytics services; design interactive reports with KPIs; develop reusable data models for self-service analytics; gather reporting requirements; test report accuracy and monitor data refresh reliability; guide business users.\nWhat we are looking for: 4+ years of experience in data analysis; proven expertise with the Azure Data Platform; hands-on experience building reports and semantic models with Power BI; solid knowledge of SQL, DAX and data visualization best practices; advanced English.",
-   "tipo": "analista",
-   "internacional": true,
-   "salario": {
-    "valor": "R$ 8.000 – R$ 10.000/mês",
-    "origem": "pesquisado",
-    "fonte_nome": "Glassdoor: BairesDev, cargo Data Analyst (21 salários enviados; média R$ 9 mil, faixa R$ 8–10 mil)",
-    "fonte_url": "https://www.glassdoor.com.br/Sal%C3%A1rio/BairesDev-Data-Analyst-Sal%C3%A1rios-E864485_D_KO10,22.htm"
-   },
-   "curriculo": "curriculos/linkedin-4496613922.pdf"
   },
   {
    "id": "linkedin-4497027750",
@@ -1485,32 +816,6 @@ window.VAGAS_DADOS = {
     "fonte_url": "https://www.glassdoor.com.br/Sal%C3%A1rio/BairesDev-Data-Engineer-Sal%C3%A1rios-E864485_D_KO10,23.htm"
    },
    "curriculo": "curriculos/linkedin-4489669496.pdf"
-  },
-  {
-   "id": "linkedin-4496621705",
-   "dia": "2026-12-01",
-   "titulo": "Analista de Dados - Trabalho Remoto",
-   "empresa": "BairesDev",
-   "contrato": "Não informado",
-   "local": "Brasil",
-   "modalidade": "Remoto",
-   "plataformas": [
-    "LinkedIn"
-   ],
-   "link": "https://www.linkedin.com/jobs/view/4496621705/",
-   "links": {
-    "LinkedIn": "https://www.linkedin.com/jobs/view/4496621705/"
-   },
-   "descricao": "Há mais de 15 anos, a BairesDev® é líder em projetos tecnológicos. Entregamos soluções inovadoras para gigantes como Google e Rolls-Royce e as startups mais inovadoras do Vale do Silício. Temos uma equipe diversa de mais de 4.000 profissionais trabalhando remotamente em cargos de impacto global.\n Analista de Dados na BairesDev\n Como Analista de Dados na BairesDev, você transformará dados complexos em insights acionáveis que impulsionam decisões de negócios. Você coletará, processará e analisará dados de várias fontes, criará relatórios e visualizações abrangentes, e colaborará com equipes multifuncionais para identificar tendências e oportunidades que apoiam iniciativas estratégicas e melhorias operacionais.\n O que você fará:\n - Coletar, limpar e processar dados de múltiplas fontes para garantir precisão e confiabilidade.\n - Desenvolver e manter dashboards, relatórios e visualizações que comuniquem efetivamente insights de dados.\n - Analisar dados para identificar padrões, tendências e correlações que respondam a questões de negócios.\n - Colaborar com stakeholders para entender suas necessidades de dados e fornecer suporte analítico.\n Requisitos: 3+ anos de experiência em análise de dados ou campo relacionado.\n(Descrição completa no link da vaga.)",
-   "tipo": "analista",
-   "internacional": false,
-   "salario": {
-    "valor": "R$ 8.000 – R$ 10.000/mês",
-    "origem": "pesquisado",
-    "fonte_nome": "Glassdoor: BairesDev, cargo Data Analyst (21 salários enviados; média R$ 9 mil, faixa R$ 8–10 mil)",
-    "fonte_url": "https://www.glassdoor.com.br/Sal%C3%A1rio/BairesDev-Data-Analyst-Sal%C3%A1rios-E864485_D_KO10,22.htm"
-   },
-   "curriculo": "curriculos/linkedin-4496621705.pdf"
   },
   {
    "id": "catho-39501677",
@@ -1694,58 +999,6 @@ window.VAGAS_DADOS = {
    }
   },
   {
-   "id": "linkedin-4496361254",
-   "dia": "2026-11-30",
-   "titulo": "[Full Remote] Data Engineer",
-   "empresa": "Joinrs",
-   "contrato": "Não informado",
-   "local": "Brasil",
-   "modalidade": "Remoto",
-   "plataformas": [
-    "LinkedIn"
-   ],
-   "link": "https://www.linkedin.com/jobs/view/4496361254/",
-   "links": {
-    "LinkedIn": "https://www.linkedin.com/jobs/view/4496361254/"
-   },
-   "descricao": "Vaga do time da Kraken (cripto), divulgada pela Joinrs; remoto no Brasil. O processo seletivo é conduzido pela Kraken. Description in English.\n\nThe role: Data Engineer on Kraken's Data Platform team. Build scalable and reliable data pipelines that collect, transform, load and curate data from internal systems; add pipelines from external systems; ensure high data quality and auditability; drive data systems towards near real-time; support design of a distributed data store as the central source of truth; build connections to internal IT systems; develop self-service tools for data consumers; evaluate new technologies and build prototypes.\n\nRequirements: 5+ years of work experience in a relevant field (Data Engineer, DWH Engineer, Software Engineer, etc.); data lake and data warehousing technologies and data modeling (Presto, Athena, Glue); Python or Scala; pipelines/ETL in Airflow; excellent SQL and Spark/PySpark; big data processing; business requirements gathering. Bonus: Kafka, Flink.\n\nCompensation range: US$ 110K – 176K per year. Fully remote company.",
-   "tipo": "engenheiro",
-   "internacional": true,
-   "salario": {
-    "valor": "US$ 110K – US$ 176K/ano",
-    "origem": "divulgado",
-    "fonte_nome": "Descrição da vaga",
-    "fonte_url": ""
-   },
-   "curriculo": "curriculos/linkedin-4496361254.pdf"
-  },
-  {
-   "id": "linkedin-4496351812",
-   "dia": "2026-11-30",
-   "titulo": "Data Analyst",
-   "empresa": "Gini Talent",
-   "contrato": "Não informado",
-   "local": "Brasil",
-   "modalidade": "Remoto",
-   "plataformas": [
-    "LinkedIn"
-   ],
-   "link": "https://www.linkedin.com/jobs/view/4496351812/",
-   "links": {
-    "LinkedIn": "https://www.linkedin.com/jobs/view/4496351812/"
-   },
-   "descricao": "Data Analyst – Future Opportunities (talent pool). Location: Brazil (remote). Experience Level: Junior / Mid-Level.\nGini Talent is expanding its global talent network and looking to connect with Data Analysts for future opportunities with international clients. This is a talent pool announcement, not an immediate opening; candidates are contacted when relevant opportunities come up.\n\nResponsibilities: collect, analyze and interpret data from various sources; develop dashboards, reports and data visualizations; identify trends and opportunities; ensure data accuracy, consistency and quality; collaborate with cross-functional teams; present findings to stakeholders.\n\nRequirements: degree in Data Science, Statistics, Mathematics, Computer Science, Business or related; SQL and Microsoft Excel; Power BI, Tableau or similar; analytical and problem-solving skills; good communication; working proficiency in English. Nice to have: Python or R, data cleaning and transformation, statistics.",
-   "tipo": "analista",
-   "internacional": true,
-   "salario": {
-    "valor": "US$ 2.500 – US$ 4.500/mês (vaga internacional, faixa não divulgada)",
-    "origem": "pesquisado",
-    "fonte_nome": "Referência: vaga remota de Data Engineer da Sezzle no Brasil divulga US$ 2.800–4.500/mês",
-    "fonte_url": "https://www.linkedin.com/jobs/view/4487945636/"
-   },
-   "curriculo": "curriculos/linkedin-4496351812.pdf"
-  },
-  {
    "id": "linkedin-4496223028",
    "dia": "2026-11-30",
    "titulo": "Engenheiro de Dados Pleno",
@@ -1839,110 +1092,6 @@ window.VAGAS_DADOS = {
    "curriculo": "curriculos/indeed-f6f525710b368ca8.pdf"
   },
   {
-   "id": "linkedin-4495979308",
-   "dia": "2026-11-30",
-   "titulo": "Business Analyst (Azure Data Platform & Power BI) - Remote Work",
-   "empresa": "BairesDev",
-   "contrato": "Não informado",
-   "local": "Brasil",
-   "modalidade": "Remoto",
-   "plataformas": [
-    "LinkedIn"
-   ],
-   "link": "https://www.linkedin.com/jobs/view/4495979308/",
-   "links": {
-    "LinkedIn": "https://www.linkedin.com/jobs/view/4495979308/"
-   },
-   "descricao": "Remote (Brazil). Vaga em inglês.\nAt BairesDev®, we've been leading the way in technology projects for over 15 years. We deliver cutting-edge solutions to giants like Google and the most innovative startups in Silicon Valley.\n Business Analyst (Azure Data Platform & Power BI) at BairesDev\n Join BairesDev as a Business Analyst and turn raw data into decisions that move the business. You will define what the data must answer and make sure reports deliver it.\n What You'll Do:\n - Gather reporting and analytics requirements from business stakeholders.\n - Define KPIs, data definitions, and metrics that reflect business goals.\n - Map data sources and flows to support reliable, well-governed reporting.\n - Partner with data engineers and report developers to deliver dashboards that drive action.\n - Validate data quality and accuracy before insights reach decision makers.\n - Present findings and recommendations to technical and non-technical audiences.\n What we are looking for:\n - 4+ years of experience as a Business Analyst in data and analytics initiatives.\n - Hands-on experience working with the Azure Data Platform, including its storage and integration services.\n - Proven expertise designing reports and dashboards with Power BI.\n - Solid understanding of data modeling and analytical thinking.\n - Advanced proficiency in English.\n How we do make your work (and your life) easier:\n - 100% remote work (from anywhere).\n - Excellent compensation in USD or your local currency if preferred.\n - Flexible hours, paid parental leaves, vacations, and holidays.",
-   "tipo": "analista",
-   "internacional": true,
-   "salario": {
-    "valor": "US$ 2.500 – US$ 4.500/mês (vaga internacional, faixa não divulgada)",
-    "origem": "pesquisado",
-    "fonte_nome": "Referência: vaga remota de Data Engineer da Sezzle no Brasil divulga US$ 2.800–4.500/mês",
-    "fonte_url": "https://www.linkedin.com/jobs/view/4487945636/"
-   },
-   "curriculo": "curriculos/linkedin-4495979308.pdf"
-  },
-  {
-   "id": "linkedin-4496208827",
-   "dia": "2026-11-30",
-   "titulo": "Analytics Engineer (Athena) - Remote Work",
-   "empresa": "BairesDev",
-   "contrato": "Não informado",
-   "local": "Brasil",
-   "modalidade": "Remoto",
-   "plataformas": [
-    "LinkedIn"
-   ],
-   "link": "https://www.linkedin.com/jobs/view/4496208827/",
-   "links": {
-    "LinkedIn": "https://www.linkedin.com/jobs/view/4496208827/"
-   },
-   "descricao": "At BairesDev, we've been leading the way in technology projects for over 15 years. We deliver cutting-edge solutions to giants like Google and the most innovative startups in Silicon Valley.\nOur diverse 4,000+ team, composed of the world's Top 1% of tech talent, works remotely on roles that drive significant impact worldwide.\nAnalytics Engineer (Athena) at BairesDev\nJoin BairesDev as an Analytics Engineer and make large volumes of data fast and affordable to query. You will shape the warehouse layer that supports analysis and reporting.\nWhat You'll Do:\n - Build curated datasets and views that serve analysts and dashboards.\n - Model data for a warehouse using consistent, well-documented conventions.\n - Tune queries, partitioning, and storage formats to reduce time and cost.\n - Validate data accuracy and monitor the health of analytical pipelines.\n - Collaborate with data engineers on ingestion and transformation flows.\n - Communicate definitions and usage guidance to business users.\nWhat we are looking for:\n - 4+ years of experience in analytics or data engineering.\n - Proven expertise querying and optimizing data with Amazon Athena.\n - Hands-on experience designing and maintaining a Data Warehouse.\n - Solid knowledge of SQL, data lake concepts, and cloud data services.\n - Advanced proficiency in English.\nHow we do make your work (and your life) easier:\n - 100% remote work (from anywhere).\n - Excellent compensation in USD or your local currency if preferred\n - Hardware and software setup for you to work from home.\n - Flexible hours: create your own schedule.\n - Paid parental leaves, vacations, and holidays.",
-   "tipo": "engenheiro",
-   "internacional": true,
-   "salario": {
-    "valor": "US$ 2.500 – US$ 4.500/mês (vaga internacional, faixa não divulgada)",
-    "origem": "pesquisado",
-    "fonte_nome": "Referência: vaga remota de Data Engineer da Sezzle no Brasil divulga US$ 2.800–4.500/mês",
-    "fonte_url": "https://www.linkedin.com/jobs/view/4487945636/"
-   },
-   "curriculo": "curriculos/linkedin-4496208827.pdf"
-  },
-  {
-   "id": "linkedin-4496227046",
-   "dia": "2026-11-30",
-   "titulo": "Analytics Engineer (Power BI & Microsoft Fabric) - Remote Work",
-   "empresa": "BairesDev",
-   "contrato": "Não informado",
-   "local": "Brasil",
-   "modalidade": "Remoto",
-   "plataformas": [
-    "LinkedIn"
-   ],
-   "link": "https://www.linkedin.com/jobs/view/4496227046/",
-   "links": {
-    "LinkedIn": "https://www.linkedin.com/jobs/view/4496227046/"
-   },
-   "descricao": "At BairesDev, we've been leading the way in technology projects for over 15 years. We deliver cutting-edge solutions to giants like Google and the most innovative startups in Silicon Valley.\nOur diverse 4,000+ team, composed of the world's Top 1% of tech talent, works remotely on roles that drive significant impact worldwide.\nAnalytics Engineer (Power BI & Microsoft Fabric) at BairesDev\nTake on the role of Analytics Engineer and power business reporting with well-structured data and clear visuals. You will manage the path from data platform to dashboard.\nWhat You'll Do:\n - Model and prepare data in a unified platform for reporting needs.\n - Create semantic models that define measures and relationships consistently.\n - Design interactive dashboards that highlight key business insights.\n - Optimize refresh schedules and report performance for a smooth experience.\n - Apply governance and access controls to protect sensitive information.\n - Gather requirements from stakeholders and iterate on reports with them.\nWhat we are looking for:\n - 4+ years of experience in analytics engineering or business intelligence.\n - Proven expertise building reports and semantic models with Power BI.\n - Hands-on experience with Microsoft Fabric, including data pipelines and lakehouse features.\n - Strong SQL and DAX skills, with a solid understanding of data modeling.\n - Advanced proficiency in English.\nHow we do make your work (and your life) easier:\n - 100% remote work (from anywhere).\n - Excellent compensation in USD or your local currency if preferred\n - Hardware and software setup for you to work from home.\n - Flexible hours: create your own schedule.\n - Paid parental leaves, vacations, and holidays.",
-   "tipo": "engenheiro",
-   "internacional": true,
-   "salario": {
-    "valor": "US$ 2.500 – US$ 4.500/mês (vaga internacional, faixa não divulgada)",
-    "origem": "pesquisado",
-    "fonte_nome": "Referência: vaga remota de Data Engineer da Sezzle no Brasil divulga US$ 2.800–4.500/mês",
-    "fonte_url": "https://www.linkedin.com/jobs/view/4487945636/"
-   },
-   "curriculo": "curriculos/linkedin-4496227046.pdf"
-  },
-  {
-   "id": "linkedin-4496206946",
-   "dia": "2026-11-30",
-   "titulo": "Data Analyst (Spark & SQL) - Remote Work",
-   "empresa": "BairesDev",
-   "contrato": "Não informado",
-   "local": "Brasil",
-   "modalidade": "Remoto",
-   "plataformas": [
-    "LinkedIn"
-   ],
-   "link": "https://www.linkedin.com/jobs/view/4496206946/",
-   "links": {
-    "LinkedIn": "https://www.linkedin.com/jobs/view/4496206946/"
-   },
-   "descricao": "As a Data Analyst (Spark & SQL) at BairesDev, you will transform raw data into actionable intelligence to drive business decisions, connecting complex distributed data sets to clear strategic insights.\n\nWhat You'll Do: mine and analyze complex datasets to uncover patterns and trends; develop and optimize scalable data processing and analytics workflows; create clear reporting for stakeholders; maintain a high standard of data quality, testing and documentation.\n\nWhat we are looking for: 5+ years of experience in Data Analysis or related fields; strong proficiency writing and optimizing complex SQL queries; proven expertise with Apache Spark; advanced English.\n\nBenefits: 100% remote work (from anywhere); compensation in USD or local currency; hardware and software setup; flexible hours; paid parental leave, vacations and holidays.",
-   "tipo": "analista",
-   "internacional": true,
-   "salario": {
-    "valor": "R$ 9.000/mês",
-    "origem": "pesquisado",
-    "fonte_nome": "Glassdoor: BairesDev, cargo Data Analyst (21 salários enviados; média R$ 9 mil, faixa R$ 8–10 mil)",
-    "fonte_url": "https://www.glassdoor.com.br/Sal%C3%A1rio/BairesDev-Data-Analyst-Sal%C3%A1rios-E864485_D_KO10,22.htm"
-   },
-   "curriculo": "curriculos/linkedin-4496206946.pdf"
-  },
-  {
    "id": "linkedin-4494565402",
    "dia": "2026-11-30",
    "titulo": "[Banco de Talentos] Analista de Governança de Dados (Remoto) PJ",
@@ -1972,32 +1121,6 @@ window.VAGAS_DADOS = {
     "data": "2026-12-01",
     "obs": "Vaga encerrada no LinkedIn (não aceita candidaturas)"
    }
-  },
-  {
-   "id": "linkedin-4496502771",
-   "dia": "2026-11-30",
-   "titulo": "Automation Engineer, Data",
-   "empresa": "Adoreal",
-   "contrato": "Não informado",
-   "local": "Brasil",
-   "modalidade": "Remoto",
-   "plataformas": [
-    "LinkedIn"
-   ],
-   "link": "https://www.linkedin.com/jobs/view/4496502771/",
-   "links": {
-    "LinkedIn": "https://www.linkedin.com/jobs/view/4496502771/"
-   },
-   "descricao": "Who We Are\nWe are a fast-growing vertical SaaS company that leverages innovation and disruptive technologies to improve consumer experiences, outcomes, and predictability in elective medicine.\nThis is a remote based position but candidates should be living and working in LATAM.\nWho We're Looking For\nWe're looking for a self-motivated Data & Automation Engineer who builds the pipelines, models, and integrations that turn scattered clinic, marketing, and partner data into something the whole business can trust and act on. You treat AI tools like Claude as a core part of how you engineer.\nResponsibilities\nUse Claude (Projects, Agents, API/MCP) and other AI tools to accelerate data work: generating and reviewing SQL, documenting models, classifying and enriching unstructured data, and building data-quality agents\nBuild data-driven automations on top of the warehouse, such as clinic onboarding data setup, automated performance reports for partners, and triggered workflows when key metrics change\nUse automation platforms (n8n, Zapier, Make, or custom scripts) where they are the fastest path, and know when a proper pipeline is the better choice\nHandle patient and clinic data responsibly, following HIPAA-aware practices for access control, de-identification, and data retention\nMaintain clear documentation of data sources, lineage, and definitions\nDeliver the datasets and dashboards leadership, clinic success, and marketing teams rely on to make decisions\nReplace manual exports and spreadsheet reporting with automated, self-serve reporting\nRequirements\n3+ years of hands-on experience in data engineering, analytics engineering, or a closely related role\nStrong SQL skills and production experience with Python for data work\nExperience building and maintaining data pipelines and integrating third-party APIs\nExperience with a cloud data warehouse (Redshift, Snowflake, BigQuery, or similar) and data modeling. dbt experience is a strong plus\nHands-on expert with AI tools like Claude (Projects, Agents, API/MCP) or comparable LLM platforms.\nOutstanding written and verbal communication skills; fluent in English (C1).",
-   "tipo": "engenheiro",
-   "internacional": true,
-   "salario": {
-    "valor": "US$ 2.500 – US$ 4.500/mês (vaga internacional, faixa não divulgada)",
-    "origem": "pesquisado",
-    "fonte_nome": "Referência: vaga remota de Data Engineer da Sezzle no Brasil divulga US$ 2.800–4.500/mês",
-    "fonte_url": "https://www.linkedin.com/jobs/view/4487945636/"
-   },
-   "curriculo": "curriculos/linkedin-4496502771.pdf"
   },
   {
    "id": "linkedin-4415699380",
@@ -3719,32 +2842,6 @@ window.VAGAS_DADOS = {
    "curriculo": "curriculos/linkedin-4483695806.pdf"
   },
   {
-   "id": "linkedin-4491865299",
-   "dia": "2026-11-19",
-   "titulo": "Data Engineer (Snowflake & Databricks)",
-   "empresa": "HCLTech",
-   "contrato": "Não informado",
-   "local": "Brasil",
-   "modalidade": "Remoto",
-   "plataformas": [
-    "LinkedIn"
-   ],
-   "link": "https://www.linkedin.com/jobs/view/4491865299/",
-   "descricao": "Snowflake e Databricks. Em inglês.\n\nDescrição completa no link da vaga (LinkedIn).",
-   "tipo": "engenheiro",
-   "links": {
-    "LinkedIn": "https://www.linkedin.com/jobs/view/4491865299/"
-   },
-   "internacional": true,
-   "salario": {
-    "valor": "US$ 2.500 – US$ 4.500/mês (vaga internacional, faixa não divulgada)",
-    "origem": "pesquisado",
-    "fonte_nome": "Referência: vaga remota de Data Engineer da Sezzle no Brasil divulga US$ 2.800–4.500/mês",
-    "fonte_url": "https://www.linkedin.com/jobs/view/4487945636/"
-   },
-   "curriculo": "curriculos/linkedin-4491865299.pdf"
-  },
-  {
    "id": "linkedin-4491846208",
    "dia": "2026-11-19",
    "titulo": "Data Engineer ($2,000 signing bonus)",
@@ -3821,32 +2918,6 @@ window.VAGAS_DADOS = {
     "fonte_url": "https://jobrise.io/pt/blog/tabela-de-salarios-tech-brasil-2026/"
    },
    "curriculo": "curriculos/whatsapp-dadosbsb-20261118-nexmuv.pdf"
-  },
-  {
-   "id": "linkedin-4491154567",
-   "dia": "2026-11-18",
-   "titulo": "Desenvolvedor BI Pleno",
-   "empresa": "Foursys",
-   "contrato": "Não informado",
-   "local": "Brasil",
-   "modalidade": "Remoto",
-   "plataformas": [
-    "LinkedIn"
-   ],
-   "link": "https://www.linkedin.com/jobs/view/4491154567/",
-   "descricao": "Salesforce Marketing Cloud/CRM; automação de marketing; segmentação de bases e análise de dados; SQL; integrações via APIs.\n\nDescrição completa no link da vaga (LinkedIn).",
-   "tipo": "analista",
-   "links": {
-    "LinkedIn": "https://www.linkedin.com/jobs/view/4491154567/"
-   },
-   "internacional": false,
-   "salario": {
-    "valor": "R$ 11.000 – R$ 12.000/mês",
-    "origem": "pesquisado",
-    "fonte_nome": "Glassdoor: Foursys, cargo Desenvolvedor BI (4 salários informados; faixa típica)",
-    "fonte_url": "https://www.glassdoor.com.br/Sal%C3%A1rio/Foursys-Brasil-Desenvolvedor-BI-Sal%C3%A1rios-E2609019_D_KO15,31.htm"
-   },
-   "curriculo": "curriculos/linkedin-4491154567.pdf"
   },
   {
    "id": "linkedin-4489656682",
@@ -4211,32 +3282,6 @@ window.VAGAS_DADOS = {
     "fonte_url": "https://www.glassdoor.com.br/Sal%C3%A1rio/BairesDev-Data-Engineer-Sal%C3%A1rios-E864485_D_KO10,23.htm"
    },
    "curriculo": "curriculos/linkedin-4487011918.pdf"
-  },
-  {
-   "id": "linkedin-4491534914",
-   "dia": "2026-11-17",
-   "titulo": "Analista de Business Intelligence (BI) – Pleno",
-   "empresa": "abler Vagas",
-   "contrato": "PJ",
-   "local": "Brasil",
-   "modalidade": "Remoto",
-   "plataformas": [
-    "LinkedIn"
-   ],
-   "link": "https://www.linkedin.com/jobs/view/4491534914/",
-   "descricao": "Pleno, PJ. Superior em TI, Engenharia, Estatística ou correlatos; Power BI (dashboards, relatórios, indicadores); DAX; modelagem; documentação de processos e modelos.\n\nDescrição completa no link da vaga (LinkedIn).",
-   "tipo": "analista",
-   "links": {
-    "LinkedIn": "https://www.linkedin.com/jobs/view/4491534914/"
-   },
-   "internacional": false,
-   "salario": {
-    "valor": "R$ 6.000 – R$ 9.000/mês",
-    "origem": "pesquisado",
-    "fonte_nome": "Estimativa de mercado por cargo e nível (JobRise 2026 / Jooble); a empresa não divulga faixa",
-    "fonte_url": "https://jobrise.io/pt/blog/tabela-de-salarios-tech-brasil-2026/"
-   },
-   "curriculo": "curriculos/linkedin-4491534914.pdf"
   },
   {
    "id": "linkedin-4489484445",

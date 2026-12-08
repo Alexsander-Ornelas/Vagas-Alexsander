@@ -16,5 +16,221 @@
   "chave": "bip brasil|pessoa engenheira de dados foco em automacao sap",
   "motivo": "Duplicada: mesma vaga da BIP (Foco em Power Platform), só muda o título e o foco SAP",
   "em": "2026-12-07"
+ },
+ {
+  "id": "linkedin-4496469991",
+  "chave": "synergy flavors|analista de business intelligence",
+  "motivo": "Não é remota: Híbrido em Vinhedo/SP (conferido no LinkedIn)",
+  "em": "2026-12-07"
+ },
+ {
+  "id": "linkedin-4496803694",
+  "chave": "tim brasil|marketing analytics professional analista pleno",
+  "motivo": "Não é remota: Híbrido no Rio de Janeiro/RJ (conferido no LinkedIn)",
+  "em": "2026-12-07"
+ },
+ {
+  "id": "linkedin-4496491623",
+  "chave": "pixida do brasil|data developer",
+  "motivo": "Não é remota: Presencial em São Paulo/SP (conferido no LinkedIn)",
+  "em": "2026-12-07"
+ },
+ {
+  "id": "linkedin-4498673047",
+  "chave": "webmotors|engenheiro de dados pleno ia generativa",
+  "motivo": "Não é remota: híbrida fora de Brasília (conferido no LinkedIn)",
+  "em": "2026-12-07"
+ },
+ {
+  "id": "linkedin-4496494488",
+  "chave": "medsenior|analista de dados de ti pleno",
+  "motivo": "Não é remota: híbrida fora de Brasília (conferido no LinkedIn)",
+  "em": "2026-12-07"
+ },
+ {
+  "id": "linkedin-4498665537",
+  "chave": "math group|analytics engineering",
+  "motivo": "Não é remota: híbrida fora de Brasília (conferido no LinkedIn)",
+  "em": "2026-12-07"
+ },
+ {
+  "id": "linkedin-4499428873",
+  "chave": "global payments inc|data engineer",
+  "motivo": "Não é remota: híbrida fora de Brasília (conferido no LinkedIn)",
+  "em": "2026-12-07"
+ },
+ {
+  "id": "linkedin-4479332013",
+  "chave": "accenture brasil|analista de engenharia de analytics",
+  "motivo": "Não é remota: híbrida fora de Brasília (conferido no LinkedIn)",
+  "em": "2026-12-07"
+ },
+ {
+  "id": "linkedin-4480602262",
+  "chave": "ul solutions|data engineer",
+  "motivo": "Não é remota: híbrida fora de Brasília (conferido no LinkedIn)",
+  "em": "2026-12-07"
+ },
+ {
+  "id": "linkedin-4490735956",
+  "chave": "serasa experian|analista de dados pleno",
+  "motivo": "Não é remota: híbrida fora de Brasília (conferido no LinkedIn)",
+  "em": "2026-12-07"
+ },
+ {
+  "id": "linkedin-4497344121",
+  "chave": "ntt data business solutions|business intelligence analyst",
+  "motivo": "Não é remota: híbrida fora de Brasília (conferido no LinkedIn)",
+  "em": "2026-12-07"
+ },
+ {
+  "id": "linkedin-4495738742",
+  "chave": "hitss brasil|engenheiro de dados",
+  "motivo": "Não é remota: híbrida fora de Brasília (conferido no LinkedIn)",
+  "em": "2026-12-07"
+ },
+ {
+  "id": "linkedin-4496820418",
+  "chave": "sipal agronegocio|engenheiro de dados",
+  "motivo": "Não é remota: presencial fora de Brasília (conferido no LinkedIn)",
+  "em": "2026-12-07"
+ },
+ {
+  "id": "linkedin-4499400457",
+  "chave": "j t express brasil|analista de people analytics",
+  "motivo": "Não é remota: presencial fora de Brasília (conferido no LinkedIn)",
+  "em": "2026-12-07"
+ },
+ {
+  "id": "linkedin-4401831058",
+  "chave": "ey|banco de talentos engenheiro a de dados pleno 1",
+  "motivo": "Não é remota: presencial fora de Brasília (conferido no LinkedIn)",
+  "em": "2026-12-07"
+ },
+ {
+  "id": "linkedin-4482723001",
+  "chave": "yougov|data engineer",
+  "motivo": "Não é remota: presencial fora de Brasília (conferido no LinkedIn)",
+  "em": "2026-12-07"
+ },
+ {
+  "id": "linkedin-4481624786",
+  "chave": "grupo ems|analista de dados comerciais pleno",
+  "motivo": "Não é remota: presencial fora de Brasília (conferido no LinkedIn)",
+  "em": "2026-12-07"
+ },
+ {
+  "id": "linkedin-4497587704",
+  "chave": "gradus|analista de dados",
+  "motivo": "Não é remota: presencial fora de Brasília (conferido no LinkedIn)",
+  "em": "2026-12-07"
+ },
+ {
+  "id": "linkedin-4497347916",
+  "chave": "grupo padrao|analista de bi pleno",
+  "motivo": "Não é remota: presencial fora de Brasília (conferido no LinkedIn)",
+  "em": "2026-12-07"
+ },
+ {
+  "id": "linkedin-4494418176",
+  "chave": "tata consultancy services|engenheiro de dados snowflake aws",
+  "motivo": "Não é remota: presencial fora de Brasília (conferido no LinkedIn)",
+  "em": "2026-12-07"
+ },
+ {
+  "id": "linkedin-4495433740",
+  "chave": "simpress|analista business intelligence jr",
+  "motivo": "Não é remota: presencial fora de Brasília (conferido no LinkedIn)",
+  "em": "2026-12-07"
+ },
+ {
+  "id": "linkedin-4495181174",
+  "chave": "libertex group|data engineer remote",
+  "motivo": "Vaga encerrada no LinkedIn (não aceita mais candidaturas)",
+  "em": "2026-12-07"
+ },
+ {
+  "id": "linkedin-4491833833",
+  "chave": "blip|mid level data analyst",
+  "motivo": "Vaga encerrada no LinkedIn (não aceita mais candidaturas)",
+  "em": "2026-12-07"
+ },
+ {
+  "id": "linkedin-4496627394",
+  "chave": "bairesdev|data analyst remote work",
+  "motivo": "Vaga encerrada no LinkedIn (não aceita mais candidaturas)",
+  "em": "2026-12-07"
+ },
+ {
+  "id": "linkedin-4496613922",
+  "chave": "bairesdev|data analyst azure data platform power bi remote work",
+  "motivo": "Vaga encerrada no LinkedIn (não aceita mais candidaturas)",
+  "em": "2026-12-07"
+ },
+ {
+  "id": "linkedin-4496621705",
+  "chave": "bairesdev|analista de dados trabalho remoto",
+  "motivo": "Vaga encerrada no LinkedIn (não aceita mais candidaturas)",
+  "em": "2026-12-07"
+ },
+ {
+  "id": "linkedin-4496361254",
+  "chave": "joinrs|full remote data engineer",
+  "motivo": "Vaga encerrada no LinkedIn (não aceita mais candidaturas)",
+  "em": "2026-12-07"
+ },
+ {
+  "id": "linkedin-4496351812",
+  "chave": "gini talent|data analyst",
+  "motivo": "Vaga encerrada no LinkedIn (não aceita mais candidaturas)",
+  "em": "2026-12-07"
+ },
+ {
+  "id": "linkedin-4495979308",
+  "chave": "bairesdev|business analyst azure data platform power bi remote work",
+  "motivo": "Vaga encerrada no LinkedIn (não aceita mais candidaturas)",
+  "em": "2026-12-07"
+ },
+ {
+  "id": "linkedin-4496208827",
+  "chave": "bairesdev|analytics engineer athena remote work",
+  "motivo": "Vaga encerrada no LinkedIn (não aceita mais candidaturas)",
+  "em": "2026-12-07"
+ },
+ {
+  "id": "linkedin-4496227046",
+  "chave": "bairesdev|analytics engineer power bi microsoft fabric remote work",
+  "motivo": "Vaga encerrada no LinkedIn (não aceita mais candidaturas)",
+  "em": "2026-12-07"
+ },
+ {
+  "id": "linkedin-4496206946",
+  "chave": "bairesdev|data analyst spark sql remote work",
+  "motivo": "Vaga encerrada no LinkedIn (não aceita mais candidaturas)",
+  "em": "2026-12-07"
+ },
+ {
+  "id": "linkedin-4496502771",
+  "chave": "adoreal|automation engineer data",
+  "motivo": "Vaga encerrada no LinkedIn (não aceita mais candidaturas)",
+  "em": "2026-12-07"
+ },
+ {
+  "id": "linkedin-4491865299",
+  "chave": "hcltech|data engineer snowflake databricks",
+  "motivo": "Vaga encerrada no LinkedIn (não aceita mais candidaturas)",
+  "em": "2026-12-07"
+ },
+ {
+  "id": "linkedin-4491154567",
+  "chave": "foursys|desenvolvedor bi pleno",
+  "motivo": "Vaga encerrada no LinkedIn (não aceita mais candidaturas)",
+  "em": "2026-12-07"
+ },
+ {
+  "id": "linkedin-4491534914",
+  "chave": "abler vagas|analista de business intelligence bi pleno",
+  "motivo": "Vaga encerrada no LinkedIn (não aceita mais candidaturas)",
+  "em": "2026-12-07"
  }
 ]
