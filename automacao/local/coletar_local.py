@@ -38,7 +38,10 @@ def _desde_padrao():
 
 DESDE = os.environ.get("DESDE") or _desde_padrao()   # DESDE=AAAA-MM-DD para recuperar dias parados
 MESES = {m: i for i, m in enumerate("jan fev mar abr mai jun jul ago set out nov dez".split(), 1)}
-TERMOS = ["analista de dados", "engenheiro de dados", "analista de bi", "business intelligence", "data engineer", "power bi"]
+TERMOS = ["analista de dados", "engenheiro de dados", "analista de bi", "business intelligence", "data engineer", "power bi",
+          # nomes parecidos (sem acento, porque entram na URL dos sites)
+          "inteligencia de negocios", "analista de indicadores", "analista de informacoes gerenciais",
+          "analista de insights", "analista de reporting", "especialista em dados"]
 RES = {}
 
 
