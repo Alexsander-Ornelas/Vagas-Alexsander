@@ -1,6 +1,6 @@
 // Arquivo reescrito pela automação a cada rodada. Não editar à mão.
 window.VAGAS_DADOS = {
- "atualizado_em": "2026-12-09T05:25:08-03:00",
+ "atualizado_em": "2026-12-09T20:16:53-03:00",
  "vagas": [
   {
    "id": "linkedin-post-6b2936eafb2c",
@@ -27,6 +27,32 @@ window.VAGAS_DADOS = {
     "fonte_url": "https://jobrise.io/pt/blog/tabela-de-salarios-tech-brasil-2026/"
    },
    "curriculo": "curriculos/linkedin-post-6b2936eafb2c.pdf"
+  },
+  {
+   "id": "indeed-2cdae8fe394a3128",
+   "dia": "2026-12-09",
+   "titulo": "Data Science Analyst (Analista Ciências I)",
+   "empresa": "The Nature Conservancy",
+   "contrato": "Não informado",
+   "local": "Brasil",
+   "modalidade": "Remoto",
+   "plataformas": [
+    "Indeed"
+   ],
+   "link": "https://br.indeed.com/viewjob?jk=2cdae8fe394a3128",
+   "links": {
+    "Indeed": "https://br.indeed.com/viewjob?jk=2cdae8fe394a3128"
+   },
+   "descricao": "&lt;ul style=\"list-style-type:circle;Margin-top: 0px;Margin-bottom: 0px;padding-left:20px;\"&gt; &lt;li style=\"Margin-bottom:0px;\"&gt;Experiência básica no uso de softwares GIS e ferramentas de análise de dados para criação de mapas.&lt;/li&gt;&lt;li&gt;Executar atividades de coleta, organização e processamento…&lt;/li&gt;&lt;/ul&gt;\n\nDescrição completa no link da vaga (Indeed).",
+   "tipo": "analista",
+   "internacional": false,
+   "salario": {
+    "valor": "R$ 4.000 – R$ 6.000/mês",
+    "origem": "pesquisado",
+    "fonte_nome": "Estimativa de mercado por cargo e nível (JobRise 2026 / Jooble); a empresa não divulga faixa",
+    "fonte_url": "https://jobrise.io/pt/blog/tabela-de-salarios-tech-brasil-2026/"
+   },
+   "curriculo": "curriculos/indeed-2cdae8fe394a3128.pdf"
   },
   {
    "id": "linkedin-post-a1b1ff004efa",
@@ -396,11 +422,13 @@ window.VAGAS_DADOS = {
    "local": "Brasil",
    "modalidade": "Remoto",
    "plataformas": [
-    "Gupy"
+    "Gupy",
+    "Indeed"
    ],
    "link": "https://compass.gupy.io/job/eyJqb2JJZCI6MTI5ODk2NzMsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=",
    "links": {
-    "Gupy": "https://compass.gupy.io/job/eyJqb2JJZCI6MTI5ODk2NzMsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0="
+    "Gupy": "https://compass.gupy.io/job/eyJqb2JJZCI6MTI5ODk2NzMsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=",
+    "Indeed": "https://br.indeed.com/viewjob?jk=92091066d2003276"
    },
    "descricao": "A AI/R Company é um ecossistema global de tecnologia que reúne empresas especializadas em transformação digital, desenvolvimento de software, dados, inteligência artificial, cloud e plataformas de negócios. Atuamos com clientes de diferentes segmentos e portes, desenvolvendo soluções inovadoras que geram impacto real nos negócios.\nResponsabilidades e atribuiçõesConstruir dashboards e relatórios analíticos;Realizar análises exploratórias e diagnósticas;Apoiar áreas de negócio com insights;Automatizar rotinas de análise de dados;Garantir consistência e qualidade das informações.Diferenciais:Python básico para análise;Experiência com modelagem de dados.Requisitos e qualificaçõesSQL intermediário;Experiência com ferramentas de BI;Experiência com análise de dados.Informações adicionaisBenefícios:Vale-alimentação e/ou vale-refeição;Plano de saúde e plano odontológico;Plano de saúde para o seu pet;Auxílio home office (para vagas remotas);Kit de boas-vindas no onboarding;Seguro de vida;Zenklub, com acompanhamento psicológico e nutricional;TotalPass;Programa de Certificações e Capacitação Contínua com parceiros (Adobe, Anthropic, AWS, Google, Microsoft, Salesforce);Parcerias e descontos para o seu desenvolvimento;Acesso ao conteúdo UOL;Kit Maternidade;Licença maternidade e paternidade estendidas;Programa de indicações.",
    "tipo": "analista",
@@ -555,7 +583,8 @@ window.VAGAS_DADOS = {
     "status": "enviada",
     "data": "2026-12-09",
     "aplicada_em": "2026-12-09T13:25:16-03:00"
-   }
+   },
+   "li_ap": "externa"
   },
   {
    "id": "gupy-12973335",
@@ -1001,7 +1030,8 @@ window.VAGAS_DADOS = {
     "status": "enviada",
     "data": "2026-12-09",
     "aplicada_em": "2026-12-09T18:19:40-03:00"
-   }
+   },
+   "li_ap": "externa"
   },
   {
    "id": "gupy-12983657",
