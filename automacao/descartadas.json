@@ -682,5 +682,17 @@
   "chave": "escolas cnec|analista de dados",
   "motivo": "Repetida: mesma vaga da CNEC já no site (InfoJobs/Indeed)",
   "em": "2026-12-08"
+ },
+ {
+  "id": "linkedin-4497651713",
+  "chave": "indi staffing services|analytics engineer databricks looker remote work",
+  "motivo": "Vaga encerrada (LinkedIn): não aceita mais candidaturas",
+  "em": "2026-12-09"
+ },
+ {
+  "id": "linkedin-4497660424",
+  "chave": "indi staffing services|analytics engineer snowflake data governance remote work",
+  "motivo": "Vaga encerrada (LinkedIn): não aceita mais candidaturas",
+  "em": "2026-12-09"
  }
 ]

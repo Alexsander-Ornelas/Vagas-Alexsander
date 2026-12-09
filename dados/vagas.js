@@ -1035,66 +1035,6 @@ window.VAGAS_DADOS = {
    }
   },
   {
-   "id": "linkedin-4497651713",
-   "dia": "2026-12-02",
-   "titulo": "Analytics Engineer (Databricks & Looker) - Remote Work",
-   "empresa": "INDI Staffing Services",
-   "contrato": "Não informado",
-   "local": "Brasil",
-   "modalidade": "Remoto",
-   "plataformas": [
-    "LinkedIn"
-   ],
-   "link": "https://www.linkedin.com/jobs/view/4497651713/",
-   "links": {
-    "LinkedIn": "https://www.linkedin.com/jobs/view/4497651713/"
-   },
-   "descricao": "At INDI, we're passionate about empowering individuals and businesses worldwide. Our cutting-edge recruiters connect leading companies with top talent, fostering a dynamic environment where innovation thrives.\n Overview of the role\n The Analytics Engineer will connect a powerful processing platform with a governed business intelligence layer, making complex data easy for everyone to explore. This role defines a shared semantic layer and builds dashboards that communicate insights clearly.\n Key responsibilities\n - Preparing and modeling large datasets so they are ready for interactive analysis.\n - Defining a shared semantic layer with consistent business metrics.\n - Building dashboards and reports that communicate insights clearly.\n - Optimizing queries and data structures to keep visualizations responsive.\n - Establishing quality checks and documentation that build trust in the data.\n - Collaborating with business teams to translate needs into analytics products.\n Requirements\n - Experience: 4+ years in analytics engineering or business intelligence.\n - Databricks: Proven expertise transforming and modeling data.\n - Looker: Hands-on experience building governed models and dashboards.\n - SQL: Strong skills.\n - Data Modeling: Solid understanding of its principles.\n - Language Proficiency: Advanced level of English.\n Benefits: flexibility (choose where and how you work), tailored compensation, autonomous workflow, generous leave policies, mentorship and growth opportunities.",
-   "tipo": "engenheiro",
-   "internacional": true,
-   "salario": {
-    "valor": "US$ 2.500 – US$ 4.500/mês (vaga internacional, faixa não divulgada)",
-    "origem": "pesquisado",
-    "fonte_nome": "Referência: vaga remota de Data Engineer da Sezzle no Brasil divulga US$ 2.800–4.500/mês",
-    "fonte_url": "https://www.linkedin.com/jobs/view/4487945636/"
-   },
-   "curriculo": "curriculos/linkedin-4497651713.pdf",
-   "candidatura": {
-    "status": "solicitada",
-    "data": "2026-12-09"
-   }
-  },
-  {
-   "id": "linkedin-4497660424",
-   "dia": "2026-12-02",
-   "titulo": "Analytics Engineer (Snowflake & Data Governance) - Remote Work",
-   "empresa": "INDI Staffing Services",
-   "contrato": "Não informado",
-   "local": "Brasil",
-   "modalidade": "Remoto",
-   "plataformas": [
-    "LinkedIn"
-   ],
-   "link": "https://www.linkedin.com/jobs/view/4497660424/",
-   "links": {
-    "LinkedIn": "https://www.linkedin.com/jobs/view/4497660424/"
-   },
-   "descricao": "At INDI, we're passionate about empowering individuals and businesses worldwide. Our cutting-edge recruiters connect leading companies with top talent, fostering a dynamic environment where innovation thrives.\n Overview of the role\n The Analytics Engineer will make governed, trustworthy data the foundation of every decision, balancing accessibility with strong stewardship. This role covers warehouse modeling, consistent metrics, and alignment with business needs.\n Key responsibilities\n - Modeling warehouse data into clean, documented layers designed for analytics.\n - Implementing data governance practices such as ownership, classification, and access policies.\n - Creating and maintaining metrics that are consistent, discoverable, and well defined.\n - Monitoring data quality and resolving inconsistencies at the source.\n - Optimizing compute usage and query performance to keep costs predictable.\n - Working with stakeholders to align data definitions with business needs.\n Requirements\n - Experience: 4+ years in analytics engineering or data warehousing.\n - Snowflake: Proven expertise building and optimizing analytics workloads.\n - Data Governance: Hands-on experience applying cataloging and access-control practices.\n - SQL: Strong skills.\n - Dimensional Modeling: Solid knowledge.\n - Language Proficiency: Advanced level of English.\n Benefits: flexibility (choose where and how you work), tailored compensation, autonomous workflow, generous leave policies, mentorship and growth opportunities.",
-   "tipo": "engenheiro",
-   "internacional": true,
-   "salario": {
-    "valor": "US$ 2.500 – US$ 4.500/mês (vaga internacional, faixa não divulgada)",
-    "origem": "pesquisado",
-    "fonte_nome": "Referência: vaga remota de Data Engineer da Sezzle no Brasil divulga US$ 2.800–4.500/mês",
-    "fonte_url": "https://www.linkedin.com/jobs/view/4487945636/"
-   },
-   "curriculo": "curriculos/linkedin-4497660424.pdf",
-   "candidatura": {
-    "status": "solicitada",
-    "data": "2026-12-09"
-   }
-  },
-  {
    "id": "linkedin-4496936585",
    "dia": "2026-12-02",
    "titulo": "Power BI Data Analyst",
