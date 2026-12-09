@@ -79,7 +79,12 @@ window.VAGAS_DADOS = {
     "fonte_nome": "Referência: vaga remota de Data Engineer da Sezzle no Brasil divulga US$ 2.800–4.500/mês",
     "fonte_url": "https://www.linkedin.com/jobs/view/4487945636/"
    },
-   "curriculo": "curriculos/linkedin-4499074599.pdf"
+   "curriculo": "curriculos/linkedin-4499074599.pdf",
+   "candidatura": {
+    "status": "enviada",
+    "data": "2026-12-09",
+    "aplicada_em": "2026-12-09T18:32:31-03:00"
+   }
   },
   {
    "id": "linkedin-4499087367",
@@ -106,7 +111,12 @@ window.VAGAS_DADOS = {
     "fonte_nome": "Referência: vaga remota de Data Engineer da Sezzle no Brasil divulga US$ 2.800–4.500/mês",
     "fonte_url": "https://www.linkedin.com/jobs/view/4487945636/"
    },
-   "curriculo": "curriculos/linkedin-4499087367.pdf"
+   "curriculo": "curriculos/linkedin-4499087367.pdf",
+   "candidatura": {
+    "status": "enviada",
+    "data": "2026-12-09",
+    "aplicada_em": "2026-12-09T18:32:31-03:00"
+   }
   },
   {
    "id": "linkedin-post-5546bb9f07da",
@@ -343,7 +353,12 @@ window.VAGAS_DADOS = {
     "fonte_nome": "Referência: vaga remota de Data Engineer da Sezzle no Brasil divulga US$ 2.800–4.500/mês",
     "fonte_url": "https://www.linkedin.com/jobs/view/4487945636/"
    },
-   "curriculo": "curriculos/linkedin-4497415628.pdf"
+   "curriculo": "curriculos/linkedin-4497415628.pdf",
+   "candidatura": {
+    "status": "enviada",
+    "data": "2026-12-09",
+    "aplicada_em": "2026-12-09T18:32:31-03:00"
+   }
   },
   {
    "id": "linkedin-4498658957",
@@ -819,7 +834,12 @@ window.VAGAS_DADOS = {
     "fonte_nome": "Referência: vaga remota de Data Engineer da Sezzle no Brasil divulga US$ 2.800–4.500/mês",
     "fonte_url": "https://www.linkedin.com/jobs/view/4487945636/"
    },
-   "curriculo": "curriculos/linkedin-4498508683.pdf"
+   "curriculo": "curriculos/linkedin-4498508683.pdf",
+   "candidatura": {
+    "status": "enviada",
+    "data": "2026-12-09",
+    "aplicada_em": "2026-12-09T18:32:31-03:00"
+   }
   },
   {
    "id": "gupy-12865010",
@@ -879,7 +899,12 @@ window.VAGAS_DADOS = {
     "fonte_nome": "Estimativa de mercado por cargo e nível (JobRise 2026 / Jooble); a empresa não divulga faixa",
     "fonte_url": "https://jobrise.io/pt/blog/tabela-de-salarios-tech-brasil-2026/"
    },
-   "curriculo": "curriculos/linkedin-4496136184.pdf"
+   "curriculo": "curriculos/linkedin-4496136184.pdf",
+   "candidatura": {
+    "status": "enviada",
+    "data": "2026-12-09",
+    "aplicada_em": "2026-12-09T18:32:31-03:00"
+   }
   },
   {
    "id": "linkedin-4497512827",
