@@ -535,7 +535,11 @@ window.VAGAS_DADOS = {
     "fonte_nome": "Estimativa de mercado por cargo e nível (JobRise 2026 / Jooble); a empresa não divulga faixa",
     "fonte_url": "https://jobrise.io/pt/blog/tabela-de-salarios-tech-brasil-2026/"
    },
-   "curriculo": "curriculos/solides-964084.pdf"
+   "curriculo": "curriculos/solides-964084.pdf",
+   "candidatura": {
+    "status": "solicitada",
+    "data": "2026-12-09"
+   }
   },
   {
    "id": "gupy-12973335",
@@ -1164,7 +1168,11 @@ window.VAGAS_DADOS = {
     "fonte_nome": "Glassdoor — Zallpy Digital, Engenheiro de Dados (27 salários enviados; média R$ 13 mil/mês)",
     "fonte_url": "https://www.glassdoor.com.br/Sal%C3%A1rio/Zallpy-Digital-Engenheiro-De-Dados-Sal%C3%A1rios-E2417142_D_KO15,34.htm"
    },
-   "curriculo": "curriculos/linkedin-4496674455.pdf"
+   "curriculo": "curriculos/linkedin-4496674455.pdf",
+   "candidatura": {
+    "status": "solicitada",
+    "data": "2026-12-09"
+   }
   },
   {
    "id": "linkedin-4496787612",
