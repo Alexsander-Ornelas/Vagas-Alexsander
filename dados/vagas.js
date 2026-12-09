@@ -1098,7 +1098,7 @@ window.VAGAS_DADOS = {
    "candidatura": {
     "status": "enviada",
     "data": "2026-12-09",
-    "obs": "Candidatura feita por você (confirmação por e-mail em 09/12/2026)"
+    "aplicada_em": "2026-12-09T18:16:46-03:00"
    }
   },
   {
