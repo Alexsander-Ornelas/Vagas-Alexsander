@@ -1,6 +1,6 @@
 // Arquivo reescrito pela automação a cada rodada. Não editar à mão.
 window.VAGAS_DADOS = {
- "atualizado_em": "2026-12-09T02:15:28-03:00",
+ "atualizado_em": "2026-12-09T04:38:03-03:00",
  "vagas": [
   {
    "id": "linkedin-post-6b2936eafb2c",
@@ -625,7 +625,8 @@ window.VAGAS_DADOS = {
     "fonte_nome": "Estimativa de mercado por cargo e nível (JobRise 2026 / Jooble); a empresa não divulga faixa",
     "fonte_url": "https://jobrise.io/pt/blog/tabela-de-salarios-tech-brasil-2026/"
    },
-   "curriculo": "curriculos/linkedin-4498456118.pdf"
+   "curriculo": "curriculos/linkedin-4498456118.pdf",
+   "li_ap": "externa"
   },
   {
    "id": "linkedin-4437192687",
@@ -651,7 +652,8 @@ window.VAGAS_DADOS = {
     "fonte_nome": "Estimativa de mercado por cargo e nível (JobRise 2026 / Jooble); a empresa não divulga faixa",
     "fonte_url": "https://jobrise.io/pt/blog/tabela-de-salarios-tech-brasil-2026/"
    },
-   "curriculo": "curriculos/linkedin-4437192687.pdf"
+   "curriculo": "curriculos/linkedin-4437192687.pdf",
+   "li_ap": "externa"
   },
   {
    "id": "indeed-c154690214c9aaed",
@@ -838,7 +840,8 @@ window.VAGAS_DADOS = {
     "fonte_nome": "Estimativa de mercado por cargo e nível (JobRise 2026 / Jooble); a empresa não divulga faixa",
     "fonte_url": "https://jobrise.io/pt/blog/tabela-de-salarios-tech-brasil-2026/"
    },
-   "curriculo": "curriculos/linkedin-4497391515.pdf"
+   "curriculo": "curriculos/linkedin-4497391515.pdf",
+   "li_ap": "externa"
   },
   {
    "id": "gupy-12980393",

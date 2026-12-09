@@ -1,15 +1,15 @@
 {
- "desde": "2026-11-29",
+ "desde": "2026-12-07",
  "plataformas": {
   "Gupy": {
    "ok": true,
    "requisicoes": 32,
-   "aprovadas": 10
+   "aprovadas": 7
   },
   "Sólides": {
    "ok": true,
-   "requisicoes": 46,
-   "aprovadas": 2
+   "requisicoes": 21,
+   "aprovadas": 1
   },
   "Trampos": {
    "ok": true,
@@ -19,37 +19,31 @@
  },
  "brutas": {
   "Gupy": {
-   "n": 304,
+   "n": 303,
    "mais_recente": "2026-12-08"
   }
  },
- "total_aprovadas": 5,
- "ultima_ok": "2026-12-08",
+ "total_aprovadas": 1,
+ "ultima_ok": "2026-12-09",
  "descartes": {
   "cargo/nível": {
-   "n": 378,
+   "n": 57,
    "ex": [
     "Analista Sênior de Dados & Performance ",
     "Power BI Analista de Dados | Senior (Remoto)",
     "Analista III de Dados e Transformação Digital - FP&A",
     "Analista de Dados Sr (BI)",
-    "Analista de Banco de Dados Pleno (DBA Cloud & Infraestrutura"
+    "Engenheiro de Dados SR - Líder Técnico"
    ]
   },
   "local": {
-   "n": 33,
+   "n": 6,
    "ex": [
     "Analista de Dados de TI Pleno",
     "Analista de Dados",
     "Analista de Dados Pleno | Caieiras/SP",
-    "Analista de Dados    ",
-    "Analista de RH | Dados e Automação"
-   ]
-  },
-  "exige morar": {
-   "n": 1,
-   "ex": [
-    "Engenheiro(a) de Integração de Dados Pl. - Brasil"
+    "ANALISTA BUSINESS INTELLIGENCE JR",
+    "ANALISTA DE BI "
    ]
   }
  }
