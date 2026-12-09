@@ -1,8 +1,26 @@
 {
- "quando": "2026-12-09T04:38:03-03:00",
- "novas": [],
+ "quando": "2026-12-09T05:25:08-03:00",
+ "novas": [
+  {
+   "id": "linkedin-4500209105",
+   "titulo": "Engenheiro(a) de Dados & IA",
+   "empresa": "FMX Soluções",
+   "plataforma": "LinkedIn"
+  },
+  {
+   "id": "linkedin-4499087367",
+   "titulo": "Analista BI PL",
+   "empresa": "Jobgether",
+   "plataforma": "LinkedIn (Simplificada)"
+  },
+  {
+   "id": "linkedin-post-6fcbc6462f4b",
+   "titulo": "Air Company contrata Power BI Analista de Dados em home office",
+   "empresa": "EmpregosTec",
+   "plataforma": "LinkedIn (post)"
+  }
+ ],
  "buscas": [
-  "busca_publicas.json",
-  "busca_email_ok.json"
+  "busca_local.json"
  ]
 }

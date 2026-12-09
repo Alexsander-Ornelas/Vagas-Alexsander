@@ -1,6 +1,6 @@
 // Arquivo reescrito pela automação a cada rodada. Não editar à mão.
 window.VAGAS_DADOS = {
- "atualizado_em": "2026-12-09T04:38:03-03:00",
+ "atualizado_em": "2026-12-09T05:25:08-03:00",
  "vagas": [
   {
    "id": "linkedin-post-6b2936eafb2c",
@@ -82,6 +82,33 @@ window.VAGAS_DADOS = {
    "curriculo": "curriculos/linkedin-4499074599.pdf"
   },
   {
+   "id": "linkedin-4499087367",
+   "dia": "2026-12-09",
+   "titulo": "Analista BI PL",
+   "empresa": "Jobgether",
+   "contrato": "Não informado",
+   "local": "Brasil",
+   "modalidade": "Remoto",
+   "plataformas": [
+    "LinkedIn (Simplificada)"
+   ],
+   "link": "https://www.linkedin.com/jobs/view/4499087367/",
+   "links": {
+    "LinkedIn (Simplificada)": "https://www.linkedin.com/jobs/view/4499087367/"
+   },
+   "descricao": "This position is listed on behalf of a partner company, who manages all applications and next steps. Our partner is looking for an Analista BI PL based in Brazil.\n We are looking for a skilled Business Intelligence Analyst to transform complex data into meaningful insights that support strategic and operational decision-making. In this role, you will work with databases, reporting tools, and business intelligence solutions to analyze information and develop reliable data-driven reports. You will contribute to improving data visibility, optimizing business processes, and identifying opportunities for better performance. Working in a collaborative and technology-driven environment, you will leverage tools such as Power BI, Spotfire, VBA, and SQL to deliver actionable insights. This is a fully remote opportunity for a professional who values analytical thinking, accuracy, and continuous improvement.\n Accountabilities\n The selected candidate will be responsible for analyzing business data, developing reporting solutions, and supporting data-driven decisions across different business areas. Key responsibilities include:\n - Analyze databases and extract relevant information to support business intelligence initiatives. \n- Develop, maintain, and optimize dashboards, reports, and data visualizations using Power BI and Spotfire. \n- Use SQL to query, manipulate, and analyze structured data. \n- Apply VBA and Office 365 tools to improve reporting processes and automate recurring tasks. \n- Transform complex datasets into clear, actionable insights for stakeholders. \n- Ensure data accuracy, consistency, and reliability across reports and analytical deliverables. \n- Collaborate with information systems and business teams to understand data requirements and deliver effective solutions. \n- Prepare technical documentation and communicate analytical findings clearly. \n Requirements\n The ideal candidate will have a solid background in information systems and data analysis, combined with strong technical and communication skills. The following qualifications are expected:\n - At least 3 years of experience working with information systems and data processing. \n- Completed bachelor's degree or equivalent higher education qualification. \n- Strong knowledge of database analysis and SQL. \n- Proficiency in Power BI, Spotfire, and VBA. \n- Good command of Portuguese and strong technical writing skills. \n- Knowledge of Microsoft Office 365. \n- Strong analytical thinking, attention to d",
+   "tipo": "analista",
+   "li_ap": "simplificada",
+   "internacional": true,
+   "salario": {
+    "valor": "US$ 2.500 – US$ 4.500/mês (vaga internacional, faixa não divulgada)",
+    "origem": "pesquisado",
+    "fonte_nome": "Referência: vaga remota de Data Engineer da Sezzle no Brasil divulga US$ 2.800–4.500/mês",
+    "fonte_url": "https://www.linkedin.com/jobs/view/4487945636/"
+   },
+   "curriculo": "curriculos/linkedin-4499087367.pdf"
+  },
+  {
    "id": "linkedin-post-5546bb9f07da",
    "dia": "2026-12-09",
    "titulo": "Vaga home office de Analista BI Pl na Grupo Stefanini",
@@ -106,6 +133,59 @@ window.VAGAS_DADOS = {
     "fonte_url": "https://jobrise.io/pt/blog/tabela-de-salarios-tech-brasil-2026/"
    },
    "curriculo": "curriculos/linkedin-post-5546bb9f07da.pdf"
+  },
+  {
+   "id": "linkedin-4500209105",
+   "dia": "2026-12-09",
+   "titulo": "Engenheiro(a) de Dados & IA",
+   "empresa": "FMX Soluções",
+   "contrato": "Não informado",
+   "local": "Brasil",
+   "modalidade": "Remoto",
+   "plataformas": [
+    "LinkedIn"
+   ],
+   "link": "https://www.linkedin.com/jobs/view/4500209105/",
+   "links": {
+    "LinkedIn": "https://www.linkedin.com/jobs/view/4500209105/"
+   },
+   "descricao": "Engenheiro(a) de Dados IA Sênior\n PJ | Remoto | Atuação em pipelines, integrações, arquitetura de dados e suporte a Analytics e IA\n Estamos em busca de uma pessoa Engenheira de Dados Sênior para atuar na construção e evolução de soluções de dados de alta relevância, contribuindo diretamente para a arquitetura, confiabilidade e escalabilidade da plataforma.\nA posição terá forte interface com Engenharia, Arquitetura, Analytics, Inteligência Artificial e áreas de negócio, assumindo maior autonomia nas decisões técnicas e apoiando a definição de padrões para disponibilização de dados confiáveis, governados e preparados para diferentes contextos de uso.\n O que você vai encontrar no desafio:\n - Projetar, desenvolver e evoluir pipelines de dados ETL/ELT\n- Integrar dados provenientes de bancos, APIs, arquivos e sistemas corporativos\n- Evoluir arquiteturas de Data Lake, Data Warehouse e Lakehouse\n- Definir modelos de dados para consumo por Analytics, BI e aplicações de IA\n- Estruturar processos de tratamento, transformação e qualidade de dados\n- Implementar monitoramento, observabilidade e tratamento de falhas nos pipelines\n- Apoiar decisões arquiteturais e definição de padrões técnicos\n- Garantir documentação, versionamento e rastreabilidade das soluções\n- Evoluir práticas de CI/CD, segurança, governança e DataOps\n- Atuar como referência técnica na análise e resolução de problemas complexos\n- Apoiar tecnicamente profissionais de menor senioridade\n Requisitos técnicos:\n Banco de Dados e Programação\n - SQL avançado\n- Python aplicado à Engenharia de Dados\n- PostgreSQL, SQL Server, Oracle ou MySQL\n- Modelagem de dados relacional e dimensional\n- Otimização e análise de consultas e processamento de dados\n Engenharia e Arquitetura de Dados\n - Experiência sólida com pipelines ETL/ELT\n- Integração via APIs REST\n- Manipulação de JSON, CSV e Parquet\n- Data Lake e Data Warehouse\n- Arquiteturas Lakehouse\n- Tratamento, transformação e qualidade de dados\n- Capacidade de definir soluções escaláveis e sustentáveis\n Cloud e Engenharia\n - Experiência com AWS, Azure, GCP ou Oracle Cloud\n- Git e controle de versão\n- CI/CD\n- Segurança e governança de dados\n- Experiência em ambientes ágeis\n Diferenciais:\n - Apache Spark / PySpark\n- Databricks\n- Airflow ou outras ferramentas de orquestração\n- dbt\n- Kafka ou tecnologias de streaming e mensageria\n- Delta Lake, Iceberg ou Hudi\n- Docker\n- DataOps\n- Terraform ou Infrastructure as Code\n- Ferramentas de catálogo e governança de dados\n- Power BI",
+   "tipo": "engenheiro",
+   "li_ap": "externa",
+   "internacional": false,
+   "salario": {
+    "valor": "R$ 9.000 – R$ 13.000/mês",
+    "origem": "pesquisado",
+    "fonte_nome": "Estimativa de mercado por cargo e nível (JobRise 2026 / Jooble); a empresa não divulga faixa",
+    "fonte_url": "https://jobrise.io/pt/blog/tabela-de-salarios-tech-brasil-2026/"
+   },
+   "curriculo": "curriculos/linkedin-4500209105.pdf"
+  },
+  {
+   "id": "linkedin-post-6fcbc6462f4b",
+   "dia": "2026-12-09",
+   "titulo": "Air Company contrata Power BI Analista de Dados em home office",
+   "empresa": "EmpregosTec",
+   "contrato": "CLT",
+   "local": "Brasil",
+   "modalidade": "Remoto",
+   "plataformas": [
+    "LinkedIn (post)"
+   ],
+   "link": "https://www.linkedin.com/feed/",
+   "links": {
+    "LinkedIn (post)": "https://www.linkedin.com/feed/"
+   },
+   "descricao": "EmpregosTec\n8 h • \nSeguir\n🏠✅ Nova Vaga Remota Encontrada!\nPower BI Analista de Dados na Air Company: trabalho 100% remoto, CLT \\(efetivo\\). Veja atividades, requisitos e como se candidatar.\n👉🏻 https://lnkd.in/d6HvXQhz\n#homeoffice #vagaremota\n… mais\nAir Company contrata Power BI Analista de Dados em home office\nAir Company contrata Power BI Analista de Dados em home office\nquerohome.com.br\n​\n​\n​\n​",
+   "tipo": "analista",
+   "internacional": false,
+   "salario": {
+    "valor": "R$ 6.000 – R$ 9.000/mês",
+    "origem": "pesquisado",
+    "fonte_nome": "Estimativa de mercado por cargo e nível (JobRise 2026 / Jooble); a empresa não divulga faixa",
+    "fonte_url": "https://jobrise.io/pt/blog/tabela-de-salarios-tech-brasil-2026/"
+   },
+   "curriculo": "curriculos/linkedin-post-6fcbc6462f4b.pdf"
   },
   {
    "id": "linkedin-post-16c7b1d149c6",
@@ -438,11 +518,13 @@ window.VAGAS_DADOS = {
    "local": "Brasil",
    "modalidade": "Remoto",
    "plataformas": [
-    "Sólides"
+    "Sólides",
+    "LinkedIn"
    ],
    "link": "https://portaltelemedicina.vagas.solides.com.br/vaga/215914",
    "links": {
-    "Sólides": "https://portaltelemedicina.vagas.solides.com.br/vaga/215914"
+    "Sólides": "https://portaltelemedicina.vagas.solides.com.br/vaga/215914",
+    "LinkedIn": "https://www.linkedin.com/jobs/view/4500206300/"
    },
    "descricao": "Engenheiro(a) de Analytics Pleno \n O que você vai faze r \n- Modelar dados no DBT (arquitetura Medalhão) sobre o BigQuery, a partir de especificações de negócio.\n- Escrever regras de negócio em SQL, com testes e documentação.\n- Manter o catálogo de métricas e garantir que cada indicador tenha uma única definição.\n- Construir e manter painéis no Superset e reports automáticos com os números do catálogo.\n- Garantir a qualidade e a integridade dos dados que alimentam painéis, reports e integrações.\n- Conversar com as áreas de negócio para entender pedidos e validar resultados.\n- Desenvolver, manter e evoluir modelos de dados, transformando dados brutos em estruturas organizadas e prontas para consumo analítico. \n- Realizar processos de limpeza, transformação, tratamento e padronização de dados. \n- Desenvolver consultas e transformações utilizando SQL e, quando necessário, Python. \n- Trabalhar na organização e estruturação de bases de dados para atender às necessidades analíticas e de negócio. \n- Colaborar com analistas, engenheiros de dados e demais áreas na construção de soluções de Analytics. \n- Apoiar a disponibilização de dados estruturados para diferentes necessidades analíticas e ferramentas de visualização. \n Requisitos \n- Formação superior na área da tecnologia (Engenharia de Software, Ciência da Computação, Engenharia de Computação etc.).\n- Experiência sólida com SQL.\n- Experiência com data warehouse em nuvem (BigQuery, Athena, Snowflake etc.).\n- Experiência com ferramenta de BI (Superset, QuickSight, Looker, Power BI ou similar).\n- Experiência com modelagem de dados em arquitetura Medalhão utilizando DBT.\n- Uso de Git no dia a dia.\n- Capacidade de transformar necessidades dos times de negócio em soluções de dados.\n- Ótima comunicação e capacidade de trabalhar em equipe.\n- Experiência profissional em Engenharia de Analytics, Analytics Engineering ou áreas correlatas. \n- Conhecimento em Python para manipulação e tratamento de dados. \n- Conhecimento em boas práticas de modelagem de dados, garantindo a qualidade, consistência e confiabilidade das informações. \n- Organização e capacidade de gerenciar demandas e prioridades. \n- Perfil colaborativo, com facilidade para compartilhar conhecimentos e construir soluções em conjunto. \n- Proatividade e autonomia na identificação e resolução de problemas. \n- Pensamento analítico e atenção aos detalhes. \n Diferenciais \n- Uso de IA no desenvolvimento (Claude Code, Cursor ou similares).\n- Perfil proativo para automaç",
    "tipo": "engenheiro",
