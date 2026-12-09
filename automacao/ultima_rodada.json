@@ -1,50 +1,8 @@
 {
- "quando": "2026-12-09T01:06:29-03:00",
- "novas": [
-  {
-   "id": "linkedin-4499074599",
-   "titulo": "Analista de Dados Pleno",
-   "empresa": "Jobgether",
-   "plataforma": "LinkedIn (Simplificada)"
-  },
-  {
-   "id": "linkedin-post-240b56518de9",
-   "titulo": "Jusfy — Data Engineer (PJ, remoto)",
-   "empresa": "Elton Jonhn Rodrigues Cavalcante",
-   "plataforma": "LinkedIn (post)"
-  },
-  {
-   "id": "linkedin-post-a1b1ff004efa",
-   "titulo": "Engenheiro de Dados",
-   "empresa": "Marcio Ricardo dos Santos Costa",
-   "plataforma": "LinkedIn (post)"
-  },
-  {
-   "id": "linkedin-post-5546bb9f07da",
-   "titulo": "Vaga home office de Analista BI Pl na Grupo Stefanini",
-   "empresa": "Go Jobs Brasil",
-   "plataforma": "LinkedIn (post)"
-  },
-  {
-   "id": "linkedin-post-16c7b1d149c6",
-   "titulo": "Air Company contrata Power BI Analista de Dados em home office",
-   "empresa": "Empregando BR",
-   "plataforma": "LinkedIn (post)"
-  },
-  {
-   "id": "linkedin-post-6b2936eafb2c",
-   "titulo": "ANALISTA BI PL",
-   "empresa": "Todas as Vagas",
-   "plataforma": "LinkedIn (post)"
-  },
-  {
-   "id": "linkedin-post-b5c00dc1ca22",
-   "titulo": "Data Engineer",
-   "empresa": "Bianca Fernandes",
-   "plataforma": "LinkedIn (post)"
-  }
- ],
+ "quando": "2026-12-09T02:15:29-03:00",
+ "novas": [],
  "buscas": [
-  "busca_local.json"
+  "busca_publicas.json",
+  "busca_email_ok.json"
  ]
 }

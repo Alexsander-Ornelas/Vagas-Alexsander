@@ -1,6 +1,6 @@
 // Arquivo reescrito pela automação a cada rodada. Não editar à mão.
 window.VAGAS_DADOS = {
- "atualizado_em": "2026-12-09T01:06:29-03:00",
+ "atualizado_em": "2026-12-09T02:15:28-03:00",
  "vagas": [
   {
    "id": "linkedin-post-6b2936eafb2c",
@@ -568,7 +568,8 @@ window.VAGAS_DADOS = {
     "fonte_nome": "Estimativa de mercado por cargo e nível (JobRise 2026 / Jooble); a empresa não divulga faixa",
     "fonte_url": "https://jobrise.io/pt/blog/tabela-de-salarios-tech-brasil-2026/"
    },
-   "curriculo": "curriculos/linkedin-4498628346.pdf"
+   "curriculo": "curriculos/linkedin-4498628346.pdf",
+   "li_ap": "externa"
   },
   {
    "id": "gupy-12936744",
