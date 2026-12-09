@@ -1,7 +1,33 @@
 // Arquivo reescrito pela automação a cada rodada. Não editar à mão.
 window.VAGAS_DADOS = {
- "atualizado_em": "2026-12-08T21:50:38-03:00",
+ "atualizado_em": "2026-12-08T22:15:27-03:00",
  "vagas": [
+  {
+   "id": "gupy-12999644",
+   "dia": "2026-12-08",
+   "titulo": "ANALISTA BI PL",
+   "empresa": "Stefanini",
+   "contrato": "CLT",
+   "local": "Brasil",
+   "modalidade": "Remoto",
+   "plataformas": [
+    "Gupy"
+   ],
+   "link": "https://vagasstefanini.gupy.io/job/eyJqb2JJZCI6MTI5OTk2NDQsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=",
+   "links": {
+    "Gupy": "https://vagasstefanini.gupy.io/job/eyJqb2JJZCI6MTI5OTk2NDQsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0="
+   },
+   "descricao": "No Grupo Stefanini, acreditamos no poder da colaboração. Co-criamos soluções inovadoras em parceria com nossos clientes, combinando tecnologia de ponta, inteligência artificial e a criatividade humana. Estamos na vanguarda da resolução de problemas de negócios, proporcionando impacto real em escala global.Ao se juntar à Stefanini, você se torna parte de uma jornada global de transformação. Estamos empenhados em criar impacto positivo não apenas nos negócios, mas também na vida de nossos colaboradores. Se você procura uma oportunidade de crescimento profissional em uma empresa que valoriza inovação, respeito, autonomia e parceria, você encontra aqui!Junte-se a nós e seja parte da mudança!(Homeoffice)Requisitos e qualificaçõesContato com a área de sistema da informação e tratamento de dados há no mínimo 3 anos;Domínio da língua vernacula e habilidade de redação técnica;Conhecimento do pacote office 365;Experiencia em analises de banco de dados e linguagem SQL;Domínio de Power BI; Spotfire; VBA;Graduação concluída.Conhecimentos Desejáveis:- SAP BW;- SAP FI, MM, SD;- Salesforce;- Web design.Informações adicionais🍛 Vale-alimentação ou vale-refeição;👨🏼‍🎓 Desconto em cursos, universidades e instituições de idiomas;📚 Academia Stefanini — plataforma com cursos on-line, gratuitos, atualizados e com certificado;🗣 Mentoring;💉 Clube de vantagens para consultas e exames;🏥 Assistência médica;🦷 Assistência odontológica;💰 Clube de vantagens e descontos nos melhores estabelecimentos;🛫 Clube de viagens;🐶 Convênio para pets.",
+   "tipo": "analista",
+   "internacional": false,
+   "salario": {
+    "valor": "R$ 6.000 – R$ 9.000/mês",
+    "origem": "pesquisado",
+    "fonte_nome": "Estimativa de mercado por cargo e nível (JobRise 2026 / Jooble); a empresa não divulga faixa",
+    "fonte_url": "https://jobrise.io/pt/blog/tabela-de-salarios-tech-brasil-2026/"
+   },
+   "curriculo": "curriculos/gupy-12999644.pdf"
+  },
   {
    "id": "linkedin-4497459820",
    "dia": "2026-12-08",
@@ -108,32 +134,6 @@ window.VAGAS_DADOS = {
     "fonte_url": "https://jobrise.io/pt/blog/tabela-de-salarios-tech-brasil-2026/"
    },
    "curriculo": "curriculos/gupy-12989673.pdf"
-  },
-  {
-   "id": "gupy-12999644",
-   "dia": "2026-12-08",
-   "titulo": "ANALISTA BI PL",
-   "empresa": "Stefanini",
-   "contrato": "CLT",
-   "local": "Brasil",
-   "modalidade": "Remoto",
-   "plataformas": [
-    "Gupy"
-   ],
-   "link": "https://vagasstefanini.gupy.io/job/eyJqb2JJZCI6MTI5OTk2NDQsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=",
-   "links": {
-    "Gupy": "https://vagasstefanini.gupy.io/job/eyJqb2JJZCI6MTI5OTk2NDQsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0="
-   },
-   "descricao": "No Grupo Stefanini, acreditamos no poder da colaboração. Co-criamos soluções inovadoras em parceria com nossos clientes, combinando tecnologia de ponta, inteligência artificial e a criatividade humana. Estamos na vanguarda da resolução de problemas de negócios, proporcionando impacto real em escala global.Ao se juntar à Stefanini, você se torna parte de uma jornada global de transformação. Estamos empenhados em criar impacto positivo não apenas nos negócios, mas também na vida de nossos colaboradores. Se você procura uma oportunidade de crescimento profissional em uma empresa que valoriza inovação, respeito, autonomia e parceria, você encontra aqui!Junte-se a nós e seja parte da mudança!(Homeoffice)Requisitos e qualificaçõesContato com a área de sistema da informação e tratamento de dados há no mínimo 3 anos;Domínio da língua vernacula e habilidade de redação técnica;Conhecimento do pacote office 365;Experiencia em analises de banco de dados e linguagem SQL;Domínio de Power BI; Spotfire; VBA;Graduação concluída.Conhecimentos Desejáveis:- SAP BW;- SAP FI, MM, SD;- Salesforce;- Web design.Informações adicionais🍛 Vale-alimentação ou vale-refeição;👨🏼‍🎓 Desconto em cursos, universidades e instituições de idiomas;📚 Academia Stefanini — plataforma com cursos on-line, gratuitos, atualizados e com certificado;🗣 Mentoring;💉 Clube de vantagens para consultas e exames;🏥 Assistência médica;🦷 Assistência odontológica;💰 Clube de vantagens e descontos nos melhores estabelecimentos;🛫 Clube de viagens;🐶 Convênio para pets.",
-   "tipo": "analista",
-   "internacional": false,
-   "salario": {
-    "valor": "R$ 6.000 – R$ 9.000/mês",
-    "origem": "pesquisado",
-    "fonte_nome": "Estimativa de mercado por cargo e nível (JobRise 2026 / Jooble); a empresa não divulga faixa",
-    "fonte_url": "https://jobrise.io/pt/blog/tabela-de-salarios-tech-brasil-2026/"
-   },
-   "curriculo": "curriculos/gupy-12999644.pdf"
   },
   {
    "id": "gupy-13003325",
@@ -358,7 +358,8 @@ window.VAGAS_DADOS = {
     "fonte_nome": "Referência: vaga remota de Data Engineer da Sezzle no Brasil divulga US$ 2.800–4.500/mês",
     "fonte_url": "https://www.linkedin.com/jobs/view/4487945636/"
    },
-   "curriculo": "curriculos/linkedin-4499455847.pdf"
+   "curriculo": "curriculos/linkedin-4499455847.pdf",
+   "li_ap": "externa"
   },
   {
    "id": "linkedin-4498628346",

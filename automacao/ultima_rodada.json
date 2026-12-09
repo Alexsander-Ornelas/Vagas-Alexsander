@@ -1,14 +1,8 @@
 {
- "quando": "2026-12-08T21:50:38-03:00",
- "novas": [
-  {
-   "id": "linkedin-4497488601",
-   "titulo": "Analista de Dados Pleno",
-   "empresa": "AI/R",
-   "plataforma": "LinkedIn"
-  }
- ],
+ "quando": "2026-12-08T22:15:27-03:00",
+ "novas": [],
  "buscas": [
-  "busca_local.json"
+  "busca_publicas.json",
+  "busca_email_ok.json"
  ]
 }
