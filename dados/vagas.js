@@ -938,8 +938,9 @@ window.VAGAS_DADOS = {
    "curriculo": "curriculos/linkedin-4497391515.pdf",
    "li_ap": "externa",
    "candidatura": {
-    "status": "solicitada",
-    "data": "2026-12-09"
+    "status": "enviada",
+    "data": "2026-12-09",
+    "aplicada_em": "2026-12-09T18:09:32-03:00"
    }
   },
   {
@@ -1030,8 +1031,9 @@ window.VAGAS_DADOS = {
    },
    "curriculo": "curriculos/linkedin-4488399599.pdf",
    "candidatura": {
-    "status": "solicitada",
-    "data": "2026-12-09"
+    "status": "enviada",
+    "data": "2026-12-09",
+    "aplicada_em": "2026-12-09T18:09:32-03:00"
    }
   },
   {
@@ -1061,8 +1063,9 @@ window.VAGAS_DADOS = {
    },
    "curriculo": "curriculos/linkedin-4496936585.pdf",
    "candidatura": {
-    "status": "solicitada",
-    "data": "2026-12-09"
+    "status": "enviada",
+    "data": "2026-12-09",
+    "aplicada_em": "2026-12-09T18:09:32-03:00"
    }
   },
   {

@@ -1,6 +1,6 @@
 // Arquivo reescrito pela automação. Não editar à mão.
 window.STATUS_DADOS = {
- "atualizado_em": "2026-12-09T17:53:23-03:00",
+ "atualizado_em": "2026-12-09T18:09:32-03:00",
  "candidaturas": [
   {
    "titulo": "Engenheiro de Dados SR (Integração SAP)",
@@ -4272,6 +4272,54 @@ window.STATUS_DADOS = {
    "link": "https://www.linkedin.com/jobs/view/4496787612/",
    "automatica": true,
    "aplicada_em": "2026-12-09T17:53:23-03:00"
+  },
+  {
+   "titulo": "Analista Pleno de BI | Cybersecurity e Dados",
+   "empresa": "Accenture Brasil",
+   "local": "Brasil · Remoto",
+   "plataforma": "LinkedIn",
+   "candidatura": "09/12/2026",
+   "data_aprox": "2026-12-09",
+   "status": "Aguardando retorno",
+   "etapa": "Candidatura enviada pela automação (pedido pelo site)",
+   "etapa_atual": null,
+   "etapas_total": null,
+   "observacao": "",
+   "link": "https://www.linkedin.com/jobs/view/4497391515/",
+   "automatica": true,
+   "aplicada_em": "2026-12-09T18:09:32-03:00"
+  },
+  {
+   "titulo": "Analytics Data Engineer - Campinas/SP",
+   "empresa": "John Deere",
+   "local": "Brasil · Remoto",
+   "plataforma": "LinkedIn",
+   "candidatura": "09/12/2026",
+   "data_aprox": "2026-12-09",
+   "status": "Aguardando retorno",
+   "etapa": "Candidatura enviada pela automação (pedido pelo site)",
+   "etapa_atual": null,
+   "etapas_total": null,
+   "observacao": "",
+   "link": "https://www.linkedin.com/jobs/view/4488399599/",
+   "automatica": true,
+   "aplicada_em": "2026-12-09T18:09:32-03:00"
+  },
+  {
+   "titulo": "Power BI Data Analyst",
+   "empresa": "EPAM Systems",
+   "local": "Brasil · Remoto",
+   "plataforma": "LinkedIn",
+   "candidatura": "09/12/2026",
+   "data_aprox": "2026-12-09",
+   "status": "Aguardando retorno",
+   "etapa": "Candidatura enviada pela automação (pedido pelo site)",
+   "etapa_atual": null,
+   "etapas_total": null,
+   "observacao": "",
+   "link": "https://www.linkedin.com/jobs/view/4496936585/",
+   "automatica": true,
+   "aplicada_em": "2026-12-09T18:09:32-03:00"
   }
  ],
  "plataformas": [
