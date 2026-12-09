@@ -907,8 +907,9 @@ window.VAGAS_DADOS = {
    },
    "curriculo": "curriculos/linkedin-4497512827.pdf",
    "candidatura": {
-    "status": "solicitada",
-    "data": "2026-12-09"
+    "status": "enviada",
+    "data": "2026-12-09",
+    "obs": "Candidatura feita por você (confirmação por e-mail em 09/12/2026)"
    }
   },
   {
@@ -1095,8 +1096,9 @@ window.VAGAS_DADOS = {
    },
    "curriculo": "curriculos/linkedin-4497851765.pdf",
    "candidatura": {
-    "status": "solicitada",
-    "data": "2026-12-09"
+    "status": "enviada",
+    "data": "2026-12-09",
+    "obs": "Candidatura feita por você (confirmação por e-mail em 09/12/2026)"
    }
   },
   {
