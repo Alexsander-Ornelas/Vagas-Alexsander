@@ -694,5 +694,17 @@
   "chave": "indi staffing services|analytics engineer snowflake data governance remote work",
   "motivo": "Vaga encerrada (LinkedIn): não aceita mais candidaturas",
   "em": "2026-12-09"
+ },
+ {
+  "id": "linkedin-4494881107",
+  "chave": "sigma software|junior data engineer",
+  "motivo": "Removida a pedido do usuário",
+  "em": "2026-12-09"
+ },
+ {
+  "id": "linkedin-4495101733",
+  "chave": "orangedoor|pessoa engenheira de dados pleno",
+  "motivo": "Removida a pedido do usuário",
+  "em": "2026-12-09"
  }
 ]
