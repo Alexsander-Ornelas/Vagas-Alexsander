@@ -319,9 +319,15 @@ def linkedin_feed(page, ja):
             if not re.search(r"(?i)vaga|contrat|hiring|oportunidade|estamos buscando|candidat", tx):
                 continue
             linhas = [l.strip() for l in tx.split("\n") if l.strip()]
-            tit = next((l for l in linhas if cargo_ok(l)), "")
+            tit = next((re.sub(r"^[^\\w]+|^\\d+[.)]\\s*[^\\w]*", "", l).strip() for l in linhas
+                        if 8 < len(l) < 95 and not l.startswith(("#", "•")) and not re.search(r"(?i)certified|certifica|curso|webinar|aula|dica", l)
+                        and re.search(r"(?i)\\b(dados|data|bi|business intelligence|power ?bi|analytics)\\b", l) and cargo_ok(l)), "")
             if not tit:
                 continue
+            chave = re.sub(r"\\W+", "", tx[:140].lower())
+            if chave in vistos:
+                continue
+            vistos.add(chave)
             remoto = bool(re.search(r"(?i)remot|home ?office|100% online", tx))
             bsb = bool(BSB.search(tx))
             desc = re.sub(r"\+?\d[\d ()-]{8,}\d", "(contato no post)", tx)
