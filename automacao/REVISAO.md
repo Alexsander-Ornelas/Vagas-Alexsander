@@ -47,3 +47,6 @@ Na última busca de 4 em 4 h (20h, rodando no computador dele com Claude in Chro
 3. Ordem exibida na aba Status (já aplicada em `status.html`): 1) etapas mais longes; 2) precisam de atenção; 3) aguardando retorno;
    4) não avançou; 5) vaga cancelada; 6) encerrada sem retorno.
 4. Publicar (commit + push) e incluir no resumo o que mudou. Nunca responder/apagar e-mails, nunca digitar senha/código; fechar as abas que abrir.
+5. **Site sem login (pedido do Alexsander, 08/12/2026):** usar a opção "Entrar com Google" e escolher a conta ornelasalexsander@gmail.com,
+   já logada no Chrome (vale para Gupy, Sólides e os demais sites). Não digitar senha, código, CPF ou RG e não criar conta nova;
+   se o site pedir algum desses, ou o Google pedir mais que nome e e-mail, parar nesse site e avisar no resumo.
