@@ -3371,10 +3371,10 @@ window.STATUS_DADOS = {
    "candidatura": "25/11/2026",
    "data_aprox": "2026-11-25",
    "status": "Em andamento",
-   "etapa": "Etapa 3 de 6 · Bate-papo com RH (marcado para 04/12 às 11h)",
+   "etapa": "Etapa 3 de 6 · Próxima etapa solicitado(a) (09/12/2026)",
    "etapa_atual": 3,
    "etapas_total": 6,
-   "observacao": "Gupy em 08/12: Currículo e Case concluídos; ainda na etapa do bate-papo com o RH",
+   "observacao": "E-mail de Wiz Co em 09/12/2026",
    "link": "https://www.linkedin.com/jobs/view/4494085506/",
    "automatica": true,
    "aplicada_em": "2026-11-25T13:24:13-03:00",
@@ -4313,13 +4313,44 @@ window.STATUS_DADOS = {
    "candidatura": "09/12/2026",
    "data_aprox": "2026-12-09",
    "status": "Aguardando retorno",
-   "etapa": "Candidatura enviada pela automação (pedido pelo site)",
+   "etapa": "Candidatura confirmada",
    "etapa_atual": null,
    "etapas_total": null,
-   "observacao": "",
+   "observacao": "E-mail de EPAM Hiring Team em 09/12/2026",
    "link": "https://www.linkedin.com/jobs/view/4496936585/",
    "automatica": true,
-   "aplicada_em": "2026-12-09T18:09:32-03:00"
+   "aplicada_em": "2026-12-09T18:09:32-03:00",
+   "fonte_email": true
+  },
+  {
+   "titulo": "Engenheiro de Dados e Integração",
+   "empresa": "Auren Growth | Consultoria Executiva",
+   "local": "Brasil · Remoto",
+   "plataforma": "LinkedIn",
+   "candidatura": "09/12/2026",
+   "data_aprox": "2026-12-09",
+   "status": "Em andamento",
+   "etapa": "Teste/avaliação solicitado(a)",
+   "etapa_atual": null,
+   "etapas_total": null,
+   "observacao": "E-mail de ses-mail.inhire.app em 09/12/2026",
+   "link": "https://www.linkedin.com/jobs/view/4497512827/",
+   "fonte_email": true
+  },
+  {
+   "titulo": "Mid-Level Data Engineer (GCP)",
+   "empresa": "CESAR",
+   "local": "Brasil · Remoto",
+   "plataforma": "LinkedIn",
+   "candidatura": "09/12/2026",
+   "data_aprox": "2026-12-09",
+   "status": "Em andamento",
+   "etapa": "Teste/avaliação solicitado(a)",
+   "etapa_atual": null,
+   "etapas_total": null,
+   "observacao": "E-mail de CESAR em 09/12/2026",
+   "link": "https://www.linkedin.com/jobs/view/4497851765/",
+   "fonte_email": true
   }
  ],
  "plataformas": [
@@ -4356,5 +4387,5 @@ window.STATUS_DADOS = {
    "conectada": true
   }
  ],
- "email_lido_em": "Gmail, lido em 08/12/2026 às 16:15"
+ "email_lido_em": "Gmail, lido em 09/12/2026 às 18:15"
 };
