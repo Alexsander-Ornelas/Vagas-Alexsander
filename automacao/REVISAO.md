@@ -50,3 +50,7 @@ Na última busca de 4 em 4 h (20h, rodando no computador dele com Claude in Chro
 5. **Site sem login (pedido do Alexsander, 08/12/2026):** usar a opção "Entrar com Google" e escolher a conta ornelasalexsander@gmail.com,
    já logada no Chrome (vale para Gupy, Sólides e os demais sites). Não digitar senha, código, CPF ou RG e não criar conta nova;
    se o site pedir algum desses, ou o Google pedir mais que nome e e-mail, parar nesse site e avisar no resumo.
+
+   Quando a tela pedir cadastro mas oferecer "Entrar com Google" (ou Gmail), usar essa opção para entrar na conta que ele já tem,
+   com ornelasalexsander@gmail.com. Se ela for criar uma conta nova (pedir para completar cadastro ou aceitar termos de novo usuário),
+   não concluir: avisar no resumo qual site é, para o Alexsander criar a conta; depois disso, entrar normalmente.
