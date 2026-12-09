@@ -1,6 +1,6 @@
 // Arquivo reescrito pela automação. Não editar à mão.
 window.STATUS_DADOS = {
- "atualizado_em": "2026-12-09T18:32:31-03:00",
+ "atualizado_em": "2026-12-09T18:33:39-03:00",
  "candidaturas": [
   {
    "titulo": "Engenheiro de Dados SR (Integração SAP)",
@@ -4445,6 +4445,22 @@ window.STATUS_DADOS = {
    "etapas_total": null,
    "observacao": "",
    "link": "https://www.linkedin.com/jobs/view/4497415628/",
+   "automatica": true,
+   "aplicada_em": "2026-12-09T18:32:31-03:00"
+  },
+  {
+   "titulo": "Analista de Dados Pleno",
+   "empresa": "Jobgether",
+   "local": "Brasil · Remoto",
+   "plataforma": "LinkedIn (Simplificada)",
+   "candidatura": "09/12/2026",
+   "data_aprox": "2026-12-09",
+   "status": "Aguardando retorno",
+   "etapa": "Candidatura enviada pela automação (pedido pelo site)",
+   "etapa_atual": null,
+   "etapas_total": null,
+   "observacao": "",
+   "link": "https://www.linkedin.com/jobs/view/4499074599/",
    "automatica": true,
    "aplicada_em": "2026-12-09T18:32:31-03:00"
   },

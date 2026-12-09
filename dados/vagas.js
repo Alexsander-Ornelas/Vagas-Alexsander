@@ -83,7 +83,7 @@ window.VAGAS_DADOS = {
    "candidatura": {
     "status": "enviada",
     "data": "2026-12-09",
-    "aplicada_em": "2026-12-09T18:32:31-03:00"
+    "aplicada_em": "2026-12-09T18:33:39-03:00"
    }
   },
   {
