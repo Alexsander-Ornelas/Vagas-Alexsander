@@ -1,6 +1,6 @@
 // Arquivo reescrito pela automação a cada rodada. Não editar à mão.
 window.VAGAS_DADOS = {
- "atualizado_em": "2026-12-08T20:15:27-03:00",
+ "atualizado_em": "2026-12-08T21:50:38-03:00",
  "vagas": [
   {
    "id": "linkedin-4497459820",
@@ -135,6 +135,33 @@ window.VAGAS_DADOS = {
     "fonte_url": "https://jobrise.io/pt/blog/tabela-de-salarios-tech-brasil-2026/"
    },
    "curriculo": "curriculos/gupy-12989673.pdf"
+  },
+  {
+   "id": "linkedin-4497488601",
+   "dia": "2026-12-08",
+   "titulo": "Analista de Dados Pleno",
+   "empresa": "AI/R",
+   "contrato": "Não informado",
+   "local": "Brasil",
+   "modalidade": "Remoto",
+   "plataformas": [
+    "LinkedIn"
+   ],
+   "link": "https://www.linkedin.com/jobs/view/4497488601/",
+   "links": {
+    "LinkedIn": "https://www.linkedin.com/jobs/view/4497488601/"
+   },
+   "descricao": "Descrição da vaga\nA AI/R Company é um ecossistema global de tecnologia que reúne empresas especializadas em transformação digital, desenvolvimento de software, dados, inteligência artificial, cloud e plataformas de negócios. Atuamos com clientes de diferentes segmentos e portes, desenvolvendo soluções inovadoras que geram impacto real nos negócios.\nResponsabilidades e atribuições\nConstruir dashboards e relatórios analíticos;\nRealizar análises exploratórias e diagnósticas;\nApoiar áreas de negócio com insights;\nAutomatizar rotinas de análise de dados;\nGarantir consistência e qualidade das informações.\n Diferenciais\n Python básico para análise;\nExperiência com modelagem de dados.\nRequisitos e qualificações\nSQL intermediário;\nExperiência com ferramentas de BI;\nExperiência com análise de dados.\nInformações adicionais\n Benefícios\n - Vale-alimentação e/ou vale-refeição;\n- Plano de saúde e plano odontológico;\n- Plano de saúde para o seu pet;\n- Auxílio home office (para vagas remotas);\n- Kit de boas-vindas no onboarding;\n- Seguro de vida;\n- Zenklub, com acompanhamento psicológico e nutricional;\n- TotalPass;\n- Programa de Certificações e Capacitação Contínua com parceiros (Adobe, Anthropic, AWS, Google, Microsoft, Salesforce);\n- Parcerias e descontos para o seu desenvolvimento;\n- Acesso ao conteúdo UOL;\n- Kit Maternidade;\n- Licença maternidade e paternidade estendidas;\n- Programa de indicações.\n Become a Compasser, be part of AI/R.\nCompass UOL is a global firm and part of the AI Revolution Company, together transforming organizations using Artificial Intelligence, Generative AI, and other of today’s most advanced technologies.\nWe equip our team with proprietary and external AI-driven tools to design and build digital-native platforms, integrating cutting-edge technologies and enabling companies to innovate, transform their businesses, and drive success in their markets.\nTo achieve this, we attract and develop the best talent, creating opportunities that enhance people’s lives and highlight the positive impact of disruptive technologies.\nWe empower borderless talent and promote knowledge and opportunities in the latest market trends, driving significant personal and professional growth.\n Join us and be part of the AI-driven revolution.",
+   "tipo": "analista",
+   "li_ap": "externa",
+   "internacional": false,
+   "salario": {
+    "valor": "R$ 6.000 – R$ 9.000/mês",
+    "origem": "pesquisado",
+    "fonte_nome": "Estimativa de mercado por cargo e nível (JobRise 2026 / Jooble); a empresa não divulga faixa",
+    "fonte_url": "https://jobrise.io/pt/blog/tabela-de-salarios-tech-brasil-2026/"
+   },
+   "curriculo": "curriculos/linkedin-4497488601.pdf"
   },
   {
    "id": "gupy-12999644",
