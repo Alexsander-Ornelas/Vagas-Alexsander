@@ -1197,66 +1197,6 @@ window.VAGAS_DADOS = {
    }
   },
   {
-   "id": "linkedin-4494881107",
-   "dia": "2026-12-01",
-   "titulo": "Junior Data Engineer",
-   "empresa": "Sigma Software",
-   "contrato": "Não informado",
-   "local": "Brasil",
-   "modalidade": "Remoto",
-   "plataformas": [
-    "LinkedIn"
-   ],
-   "link": "https://www.linkedin.com/jobs/view/4494881107/",
-   "links": {
-    "LinkedIn": "https://www.linkedin.com/jobs/view/4494881107/"
-   },
-   "descricao": "Junior Data Engineer to join a collaborative full-time remote team focused on analytics, reporting, and scalable data solutions, with Python, SQL, Databricks, Snowflake and Apache Spark. The customer is an enterprise organization investing in modern cloud-based data platforms (AWS) for analytics and business intelligence; the project modernizes legacy systems.\nKey Technologies: Python, SQL, Databricks, Apache Spark, Snowflake, AWS, ETL/ELT, Git.\nJob Description: develop and maintain data pipelines and data transformation processes under the guidance of senior team members; build and optimize SQL queries for reporting and analytics; assist in developing ETL/ELT workflows with Databricks, Snowflake and Python; monitor data pipelines and investigate data quality issues; perform data validation, testing and troubleshooting; contribute to data models and datasets; collaborate with Data Engineers and Analysts. Vaga em inglês.",
-   "tipo": "engenheiro",
-   "internacional": true,
-   "salario": {
-    "valor": "US$ 2.500 – US$ 4.500/mês (vaga internacional, faixa não divulgada)",
-    "origem": "pesquisado",
-    "fonte_nome": "Referência: vaga remota de Data Engineer da Sezzle no Brasil divulga US$ 2.800–4.500/mês",
-    "fonte_url": "https://www.linkedin.com/jobs/view/4487945636/"
-   },
-   "curriculo": "curriculos/linkedin-4494881107.pdf",
-   "candidatura": {
-    "status": "solicitada",
-    "data": "2026-12-09"
-   }
-  },
-  {
-   "id": "linkedin-4495101733",
-   "dia": "2026-12-01",
-   "titulo": "Pessoa Engenheira de Dados Pleno",
-   "empresa": "OrangeDoor",
-   "contrato": "Não informado",
-   "local": "Brasil",
-   "modalidade": "Remoto",
-   "plataformas": [
-    "LinkedIn"
-   ],
-   "link": "https://www.linkedin.com/jobs/view/4495101733/",
-   "links": {
-    "LinkedIn": "https://www.linkedin.com/jobs/view/4495101733/"
-   },
-   "descricao": "A OrangeDoor busca uma pessoa Engenheira de Dados Pleno para atuar em um projeto de transformação digital para o maior banco público do Brasil. Você vai construir e evoluir pipelines, integrar fontes de dados corporativas e preparar dados para a visão unificada do cliente, análises, segmentação e jornadas de relacionamento. Experiência prática em integrações com MuleSoft é obrigatória para esta vaga.\n Responsabilidades e atribuições\n Desenvolver e manter pipelines de ingestão e transformação de dados, com processamento batch e/ou streaming.\n Implementar e sustentar integrações de dados com MuleSoft, conectando APIs, sistemas corporativos e plataformas de dados.\n Modelar e harmonizar dados para consumo em soluções Salesforce, ferramentas analíticas e sistemas integrados.\n Implementar controles de qualidade, deduplicação e reconciliação para garantir a consistência e a rastreabilidade dos dados.\n Monitorar pipelines e integrações, investigar falhas e implementar rotinas de recuperação e reprocessamento.\n Documentar fluxos, contratos de dados e regras de transformação, em colaboração com os times de Arquitetura, Integrações e QA.\n Requisitos e qualificações\n Experiência prática na implementação ou sustentação de integrações com MuleSoft Anypoint Platform, incluindo integração via APIs e tratamento de erros.\n Experiência em engenharia de dados, com domínio de SQL e conhecimento de modelagem relacional ou dimensional.\n Experiência com pipelines ETL/ELT e processamento batch e/ou streaming.\n(Descrição completa no link da vaga.)",
-   "tipo": "engenheiro",
-   "internacional": false,
-   "salario": {
-    "valor": "R$ 9.000 – R$ 13.000/mês",
-    "origem": "pesquisado",
-    "fonte_nome": "Estimativa de mercado por cargo e nível (JobRise 2026 / Jooble); a empresa não divulga faixa",
-    "fonte_url": "https://jobrise.io/pt/blog/tabela-de-salarios-tech-brasil-2026/"
-   },
-   "curriculo": "curriculos/linkedin-4495101733.pdf",
-   "candidatura": {
-    "status": "solicitada",
-    "data": "2026-12-09"
-   }
-  },
-  {
    "id": "infojobs-11892422",
    "dia": "2026-11-30",
    "titulo": "Desenvolvedor de BI",
