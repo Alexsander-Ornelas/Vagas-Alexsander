@@ -319,12 +319,12 @@ def linkedin_feed(page, ja):
             if not re.search(r"(?i)vaga|contrat|hiring|oportunidade|estamos buscando|candidat", tx):
                 continue
             linhas = [l.strip() for l in tx.split("\n") if l.strip()]
-            tit = next((re.sub(r"^[^\\w]+|^\\d+[.)]\\s*[^\\w]*", "", l).strip() for l in linhas
+            tit = next((re.sub(r"^[^\w]+|^\d+[.)]\s*[^\w]*", "", l).strip() for l in linhas
                         if 8 < len(l) < 95 and not l.startswith(("#", "•")) and not re.search(r"(?i)certified|certifica|curso|webinar|aula|dica", l)
-                        and re.search(r"(?i)\\b(dados|data|bi|business intelligence|power ?bi|analytics)\\b", l) and cargo_ok(l)), "")
+                        and re.search(r"(?i)\b(dados|data|bi|business intelligence|power ?bi|analytics)\b", l) and cargo_ok(l)), "")
             if not tit:
                 continue
-            chave = re.sub(r"\\W+", "", tx[:140].lower())
+            chave = re.sub(r"\W+", "", tx[:140].lower())
             if chave in vistos:
                 continue
             vistos.add(chave)
