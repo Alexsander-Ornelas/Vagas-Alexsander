@@ -664,5 +664,23 @@
   "chave": "epam systems|data engineer",
   "motivo": "EPAM: vaga expirada; o Alexsander pediu para retirar",
   "em": "2026-12-08"
+ },
+ {
+  "id": "linkedin-4499887198",
+  "chave": "georgiatek systems inc|network data bi engineer",
+  "motivo": "Descrição diz Brazil (Remote/Hybrid): remoto não confirmado fora de Brasília",
+  "em": "2026-12-08"
+ },
+ {
+  "id": "linkedin-4497488601",
+  "chave": "ai r|analista de dados pleno",
+  "motivo": "Repetida: mesma vaga da Compass UOL (grupo AI/R) na Gupy",
+  "em": "2026-12-08"
+ },
+ {
+  "id": "catho-39588259",
+  "chave": "escolas cnec|analista de dados",
+  "motivo": "Repetida: mesma vaga da CNEC já no site (InfoJobs/Indeed)",
+  "em": "2026-12-08"
  }
 ]

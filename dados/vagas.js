@@ -57,33 +57,6 @@ window.VAGAS_DADOS = {
    "curriculo": "curriculos/linkedin-4497415628.pdf"
   },
   {
-   "id": "linkedin-4499887198",
-   "dia": "2026-12-08",
-   "titulo": "Network Data & BI Engineer",
-   "empresa": "GeorgiaTEK Systems Inc.",
-   "contrato": "Não informado",
-   "local": "Brasil",
-   "modalidade": "Remoto",
-   "plataformas": [
-    "LinkedIn (Simplificada)"
-   ],
-   "link": "https://www.linkedin.com/jobs/view/4499887198/",
-   "links": {
-    "LinkedIn (Simplificada)": "https://www.linkedin.com/jobs/view/4499887198/"
-   },
-   "descricao": "Network Data & BI Engineer \n Location: Brazil (Remote/Hybrid) \n Job Description \n We are seeking an experienced Network Data & BI Engineer to design and develop a centralized network system of record that provides accurate, real-time visibility into edge network assets and associated risks. The solution will integrate with the organization's CMDB to improve asset discovery, data accuracy, and risk identification.\n The ideal candidate should have strong experience in CMDB development, network infrastructure, data engineering, and BI , with the ability to correlate configuration data across multiple network technologies.\n Key Responsibilities \n - Design, build, and maintain network systems of record for enterprise infrastructure assets.\n- Develop and enhance CMDB solutions, ensuring accurate and reliable network asset information.\n- Integrate and correlate configuration data across routers, switches, firewalls, load balancers, and DNS.\n- Build data pipelines to collect, normalize, validate, and reconcile network configuration data.\n- Establish relationships between network assets, configurations, dependencies, and associated risks.\n- Integrate network asset data with enterprise CMDB platforms.\n- Develop dashboards, reports, and analytics to provide visibility into network assets and risk exposure.\n- Ensure data quality, consistency, completeness, and timely updates across systems.\n Required Skills & Experience \n - Proven experience building systems of record and enterprise CMDB solutions.\n- Extensive hands-on experience with CMDB development, data modeling, and integrations.\n- Strong understanding of networking concepts, including routers, switches, firewalls, load balancers, and DNS.\n- Experience correlating configuration data across different network devices and technologies.\n- Strong data engineering skills, including data ingestion, transformation, normalization, and validation.\n- Experience with BI tools and reporting platforms such as Power BI or Tableau.\n- Understanding of network asset discovery, configuration management, dependencies, and risk assessment.\n- Strong analytical and problem-solving skills.\n Preferred Qualifications \n - Experience with ServiceNow CMDB or similar enterprise configuration management platforms.\n- Knowledge of network automation and configuration management tools.\n- Experience integrating multiple infrastructure data sources into a centralized system.\n- Understanding of IT asset management, network security, and infrastructu",
-   "tipo": "engenheiro",
-   "li_ap": "simplificada",
-   "internacional": true,
-   "salario": {
-    "valor": "US$ 2.500 – US$ 4.500/mês (vaga internacional, faixa não divulgada)",
-    "origem": "pesquisado",
-    "fonte_nome": "Referência: vaga remota de Data Engineer da Sezzle no Brasil divulga US$ 2.800–4.500/mês",
-    "fonte_url": "https://www.linkedin.com/jobs/view/4487945636/"
-   },
-   "curriculo": "curriculos/linkedin-4499887198.pdf"
-  },
-  {
    "id": "linkedin-4498658957",
    "dia": "2026-12-08",
    "titulo": "Banco de Talentos - Engenheiro (a) de Dados Pleno",
@@ -137,37 +110,10 @@ window.VAGAS_DADOS = {
    "curriculo": "curriculos/gupy-12989673.pdf"
   },
   {
-   "id": "linkedin-4497488601",
-   "dia": "2026-12-08",
-   "titulo": "Analista de Dados Pleno",
-   "empresa": "AI/R",
-   "contrato": "Não informado",
-   "local": "Brasil",
-   "modalidade": "Remoto",
-   "plataformas": [
-    "LinkedIn"
-   ],
-   "link": "https://www.linkedin.com/jobs/view/4497488601/",
-   "links": {
-    "LinkedIn": "https://www.linkedin.com/jobs/view/4497488601/"
-   },
-   "descricao": "Descrição da vaga\nA AI/R Company é um ecossistema global de tecnologia que reúne empresas especializadas em transformação digital, desenvolvimento de software, dados, inteligência artificial, cloud e plataformas de negócios. Atuamos com clientes de diferentes segmentos e portes, desenvolvendo soluções inovadoras que geram impacto real nos negócios.\nResponsabilidades e atribuições\nConstruir dashboards e relatórios analíticos;\nRealizar análises exploratórias e diagnósticas;\nApoiar áreas de negócio com insights;\nAutomatizar rotinas de análise de dados;\nGarantir consistência e qualidade das informações.\n Diferenciais\n Python básico para análise;\nExperiência com modelagem de dados.\nRequisitos e qualificações\nSQL intermediário;\nExperiência com ferramentas de BI;\nExperiência com análise de dados.\nInformações adicionais\n Benefícios\n - Vale-alimentação e/ou vale-refeição;\n- Plano de saúde e plano odontológico;\n- Plano de saúde para o seu pet;\n- Auxílio home office (para vagas remotas);\n- Kit de boas-vindas no onboarding;\n- Seguro de vida;\n- Zenklub, com acompanhamento psicológico e nutricional;\n- TotalPass;\n- Programa de Certificações e Capacitação Contínua com parceiros (Adobe, Anthropic, AWS, Google, Microsoft, Salesforce);\n- Parcerias e descontos para o seu desenvolvimento;\n- Acesso ao conteúdo UOL;\n- Kit Maternidade;\n- Licença maternidade e paternidade estendidas;\n- Programa de indicações.\n Become a Compasser, be part of AI/R.\nCompass UOL is a global firm and part of the AI Revolution Company, together transforming organizations using Artificial Intelligence, Generative AI, and other of today’s most advanced technologies.\nWe equip our team with proprietary and external AI-driven tools to design and build digital-native platforms, integrating cutting-edge technologies and enabling companies to innovate, transform their businesses, and drive success in their markets.\nTo achieve this, we attract and develop the best talent, creating opportunities that enhance people’s lives and highlight the positive impact of disruptive technologies.\nWe empower borderless talent and promote knowledge and opportunities in the latest market trends, driving significant personal and professional growth.\n Join us and be part of the AI-driven revolution.",
-   "tipo": "analista",
-   "li_ap": "externa",
-   "internacional": false,
-   "salario": {
-    "valor": "R$ 6.000 – R$ 9.000/mês",
-    "origem": "pesquisado",
-    "fonte_nome": "Estimativa de mercado por cargo e nível (JobRise 2026 / Jooble); a empresa não divulga faixa",
-    "fonte_url": "https://jobrise.io/pt/blog/tabela-de-salarios-tech-brasil-2026/"
-   },
-   "curriculo": "curriculos/linkedin-4497488601.pdf"
-  },
-  {
    "id": "gupy-12999644",
    "dia": "2026-12-08",
    "titulo": "ANALISTA BI PL",
-   "empresa": "ADMINISTRADOR DE REDES",
+   "empresa": "Stefanini",
    "contrato": "CLT",
    "local": "Brasil",
    "modalidade": "Remoto",
@@ -394,8 +340,8 @@ window.VAGAS_DADOS = {
    "titulo": "Data Engineer - Databricks & PySpark - Remote - Latin America",
    "empresa": "FullStack",
    "contrato": "Não informado",
-   "local": "Brasília, DF",
-   "modalidade": "Não informado",
+   "local": "Brasil",
+   "modalidade": "Remoto",
    "plataformas": [
     "LinkedIn"
    ],
@@ -439,32 +385,6 @@ window.VAGAS_DADOS = {
     "fonte_url": "https://jobrise.io/pt/blog/tabela-de-salarios-tech-brasil-2026/"
    },
    "curriculo": "curriculos/linkedin-4498628346.pdf"
-  },
-  {
-   "id": "catho-39588259",
-   "dia": "2026-12-07",
-   "titulo": "Analista de dados",
-   "empresa": "ESCOLAS CNEC",
-   "contrato": "CLT",
-   "local": "Brasília, DF",
-   "modalidade": "Presencial",
-   "plataformas": [
-    "Catho"
-   ],
-   "link": "https://www.catho.com.br/vagas/analista-de-dados/39588259",
-   "links": {
-    "Catho": "https://www.catho.com.br/vagas/analista-de-dados/39588259"
-   },
-   "descricao": "Seu novo emprego está na palma das suas mãos! Baixe nosso app e obtenha vantagens :)\n Publicada Hoje\n Analista de dados\n ESCOLAS CNEC\n 1 vaga\n - Brasilia\n A Combinar\n Quero me candidatar\n Sobre a vaga\n VAGA ABERTA: Analista de Dados\nInício Imediato!\nBuscamos um(a) Analista de Dados com perfil analítico e forte orientação para negócios para integrar nossa equipe. O(A) profissional será responsável por transformar dados brutos em informações estratégicas, garantindo a integridade, confiabilidade e governança dos indicadores que apoiam a tomada de decisão das nossas áreas de negócio.\nPrincipais Atividades:\nModelagem e Extração de Dados: Desenvolver, otimizar e manter consultas complexas, views, stored procedures e jobs em bancos de dados relacionais para extração eficiente de informações.\nProcessos de ETL e BI: Estruturar fluxos de extração, transformação e carga (ETL), preparando bases consistentes para consumo em ferramentas de visualização de dados (Power BI, Qlik ou Tableau).\nDesenvolvimento de Dashboards: Criar e manter painéis gerenciais e operacionais intuitivos, traduzindo regras de negócio em KPIs claros para a liderança e áreas solicitantes.\nHomologação e Qualidade de Dados: Atuar em parceria direta com as áreas fim para validar métricas, indicadores e resultados extraídos, assegurando a acurácia e a confiabilidade dos dados antes da entrega final.\nMapeamento de Regras de Negócio: Interpretar a estrutura de tabelas e fluxos do ERP (Totvs RM) para garantir que as extrações reflitam fielmente a operação da empresa.\nDocumentação: Documentar dicionários de dados, regras de cálculo de indicadores e fluxos de ETL desenvolvidos.\nRequisitos:\nEnsino superior completo ou em andamento (a partir do 5o semestre) em Ciência da Computação, Sistemas de Informação, Análise e Desenvolvimento de Sistemas, Engenharia, Estatística ou áreas correlatas.\nExperiência sólida na construção de processos de ETL e modelagem de dados voltada para Business Intelligence.\nDomínio prático de ferramentas de visualização de dados (Power BI, Tableau ou Qlik).\nConhecimento avançado em linguagem SQL (criação e otimização de queries, views, stored procedures e jobs). Capacidade analítica para realizar testes de consistência e homologação de dados junto a usuários de negócio.\nDetalhes da Oportunidade:\nRegime: CLT\nCarga Horária: 200h mensais (Segunda a Sexta-feira)\nLocal: Presencial na Mantenedora CNEC (608 Norte, L2 Norte Brasília/DF)\nPacote de Benefícios:\nVale Alimentação/Refeição: R$ 400,",
-   "tipo": "analista",
-   "internacional": false,
-   "salario": {
-    "valor": "R$ 6.000 – R$ 9.000/mês",
-    "origem": "pesquisado",
-    "fonte_nome": "Estimativa de mercado por cargo e nível (JobRise 2026 / Jooble); a empresa não divulga faixa",
-    "fonte_url": "https://jobrise.io/pt/blog/tabela-de-salarios-tech-brasil-2026/"
-   },
-   "curriculo": "curriculos/catho-39588259.pdf"
   },
   {
    "id": "gupy-12936744",
