@@ -847,7 +847,11 @@ window.VAGAS_DADOS = {
     "fonte_nome": "Estimativa de mercado por cargo e nível (JobRise 2026 / Jooble); a empresa não divulga faixa",
     "fonte_url": "https://jobrise.io/pt/blog/tabela-de-salarios-tech-brasil-2026/"
    },
-   "curriculo": "curriculos/gupy-12865010.pdf"
+   "curriculo": "curriculos/gupy-12865010.pdf",
+   "candidatura": {
+    "status": "solicitada",
+    "data": "2026-12-09"
+   }
   },
   {
    "id": "linkedin-4496136184",
@@ -901,7 +905,11 @@ window.VAGAS_DADOS = {
     "fonte_nome": "Estimativa de mercado por cargo e nível (JobRise 2026 / Jooble); a empresa não divulga faixa",
     "fonte_url": "https://jobrise.io/pt/blog/tabela-de-salarios-tech-brasil-2026/"
    },
-   "curriculo": "curriculos/linkedin-4497512827.pdf"
+   "curriculo": "curriculos/linkedin-4497512827.pdf",
+   "candidatura": {
+    "status": "solicitada",
+    "data": "2026-12-09"
+   }
   },
   {
    "id": "linkedin-4497391515",
@@ -928,7 +936,11 @@ window.VAGAS_DADOS = {
     "fonte_url": "https://jobrise.io/pt/blog/tabela-de-salarios-tech-brasil-2026/"
    },
    "curriculo": "curriculos/linkedin-4497391515.pdf",
-   "li_ap": "externa"
+   "li_ap": "externa",
+   "candidatura": {
+    "status": "solicitada",
+    "data": "2026-12-09"
+   }
   },
   {
    "id": "gupy-12980393",
@@ -956,7 +968,11 @@ window.VAGAS_DADOS = {
     "fonte_nome": "Estimativa de mercado por cargo e nível (JobRise 2026 / Jooble); a empresa não divulga faixa",
     "fonte_url": "https://jobrise.io/pt/blog/tabela-de-salarios-tech-brasil-2026/"
    },
-   "curriculo": "curriculos/gupy-12980393.pdf"
+   "curriculo": "curriculos/gupy-12980393.pdf",
+   "candidatura": {
+    "status": "solicitada",
+    "data": "2026-12-09"
+   }
   },
   {
    "id": "gupy-12983657",
@@ -982,7 +998,11 @@ window.VAGAS_DADOS = {
     "fonte_nome": "Estimativa de mercado por cargo e nível (JobRise 2026 / Jooble); a empresa não divulga faixa",
     "fonte_url": "https://jobrise.io/pt/blog/tabela-de-salarios-tech-brasil-2026/"
    },
-   "curriculo": "curriculos/gupy-12983657.pdf"
+   "curriculo": "curriculos/gupy-12983657.pdf",
+   "candidatura": {
+    "status": "solicitada",
+    "data": "2026-12-09"
+   }
   },
   {
    "id": "linkedin-4488399599",
@@ -1008,7 +1028,11 @@ window.VAGAS_DADOS = {
     "fonte_nome": "Glassdoor: John Deere, cargo Engenheiro de Dados (26 salários enviados; média R$ 10 mil, faixa R$ 9–11 mil)",
     "fonte_url": "https://www.glassdoor.com.br/Sal%C3%A1rio/John-Deere-Engenheiro-De-Dados-Sal%C3%A1rios-E195_D_KO11,30.htm"
    },
-   "curriculo": "curriculos/linkedin-4488399599.pdf"
+   "curriculo": "curriculos/linkedin-4488399599.pdf",
+   "candidatura": {
+    "status": "solicitada",
+    "data": "2026-12-09"
+   }
   },
   {
    "id": "linkedin-4497651713",
@@ -1034,7 +1058,11 @@ window.VAGAS_DADOS = {
     "fonte_nome": "Referência: vaga remota de Data Engineer da Sezzle no Brasil divulga US$ 2.800–4.500/mês",
     "fonte_url": "https://www.linkedin.com/jobs/view/4487945636/"
    },
-   "curriculo": "curriculos/linkedin-4497651713.pdf"
+   "curriculo": "curriculos/linkedin-4497651713.pdf",
+   "candidatura": {
+    "status": "solicitada",
+    "data": "2026-12-09"
+   }
   },
   {
    "id": "linkedin-4497660424",
@@ -1060,7 +1088,11 @@ window.VAGAS_DADOS = {
     "fonte_nome": "Referência: vaga remota de Data Engineer da Sezzle no Brasil divulga US$ 2.800–4.500/mês",
     "fonte_url": "https://www.linkedin.com/jobs/view/4487945636/"
    },
-   "curriculo": "curriculos/linkedin-4497660424.pdf"
+   "curriculo": "curriculos/linkedin-4497660424.pdf",
+   "candidatura": {
+    "status": "solicitada",
+    "data": "2026-12-09"
+   }
   },
   {
    "id": "linkedin-4496936585",
@@ -1087,7 +1119,11 @@ window.VAGAS_DADOS = {
     "fonte_nome": "Referência: vaga remota de Data Engineer da Sezzle no Brasil divulga US$ 2.800–4.500/mês",
     "fonte_url": "https://www.linkedin.com/jobs/view/4487945636/"
    },
-   "curriculo": "curriculos/linkedin-4496936585.pdf"
+   "curriculo": "curriculos/linkedin-4496936585.pdf",
+   "candidatura": {
+    "status": "solicitada",
+    "data": "2026-12-09"
+   }
   },
   {
    "id": "linkedin-4497851765",
@@ -1114,7 +1150,11 @@ window.VAGAS_DADOS = {
     "fonte_nome": "Estimativa de mercado por cargo e nível (JobRise 2026 / Jooble); a empresa não divulga faixa",
     "fonte_url": "https://jobrise.io/pt/blog/tabela-de-salarios-tech-brasil-2026/"
    },
-   "curriculo": "curriculos/linkedin-4497851765.pdf"
+   "curriculo": "curriculos/linkedin-4497851765.pdf",
+   "candidatura": {
+    "status": "solicitada",
+    "data": "2026-12-09"
+   }
   },
   {
    "id": "linkedin-4497844943",
@@ -1141,7 +1181,11 @@ window.VAGAS_DADOS = {
     "fonte_nome": "Estimativa de mercado por cargo e nível (JobRise 2026 / Jooble); a empresa não divulga faixa",
     "fonte_url": "https://jobrise.io/pt/blog/tabela-de-salarios-tech-brasil-2026/"
    },
-   "curriculo": "curriculos/linkedin-4497844943.pdf"
+   "curriculo": "curriculos/linkedin-4497844943.pdf",
+   "candidatura": {
+    "status": "solicitada",
+    "data": "2026-12-09"
+   }
   },
   {
    "id": "linkedin-4496674455",
@@ -1200,7 +1244,11 @@ window.VAGAS_DADOS = {
     "fonte_nome": "Vaga de Azure Data Engineer da TCS no Brasil com faixa de R$ 120–160 mil/ano (JobLeads); mesma faixa das outras vagas de dados da TCS no site",
     "fonte_url": "https://www.jobleads.com/br/job/azure-data-engineer--olinda--e40522c384852353a030e0539266a5a4a"
    },
-   "curriculo": "curriculos/linkedin-4496787612.pdf"
+   "curriculo": "curriculos/linkedin-4496787612.pdf",
+   "candidatura": {
+    "status": "solicitada",
+    "data": "2026-12-09"
+   }
   },
   {
    "id": "linkedin-4494881107",
@@ -1226,7 +1274,11 @@ window.VAGAS_DADOS = {
     "fonte_nome": "Referência: vaga remota de Data Engineer da Sezzle no Brasil divulga US$ 2.800–4.500/mês",
     "fonte_url": "https://www.linkedin.com/jobs/view/4487945636/"
    },
-   "curriculo": "curriculos/linkedin-4494881107.pdf"
+   "curriculo": "curriculos/linkedin-4494881107.pdf",
+   "candidatura": {
+    "status": "solicitada",
+    "data": "2026-12-09"
+   }
   },
   {
    "id": "linkedin-4495101733",
@@ -1252,7 +1304,11 @@ window.VAGAS_DADOS = {
     "fonte_nome": "Estimativa de mercado por cargo e nível (JobRise 2026 / Jooble); a empresa não divulga faixa",
     "fonte_url": "https://jobrise.io/pt/blog/tabela-de-salarios-tech-brasil-2026/"
    },
-   "curriculo": "curriculos/linkedin-4495101733.pdf"
+   "curriculo": "curriculos/linkedin-4495101733.pdf",
+   "candidatura": {
+    "status": "solicitada",
+    "data": "2026-12-09"
+   }
   },
   {
    "id": "infojobs-11892422",
