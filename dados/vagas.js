@@ -849,8 +849,9 @@ window.VAGAS_DADOS = {
    },
    "curriculo": "curriculos/gupy-12865010.pdf",
    "candidatura": {
-    "status": "solicitada",
-    "data": "2026-12-09"
+    "status": "enviada",
+    "data": "2026-12-09",
+    "aplicada_em": "2026-12-09T18:19:40-03:00"
    }
   },
   {
@@ -972,8 +973,9 @@ window.VAGAS_DADOS = {
    },
    "curriculo": "curriculos/gupy-12980393.pdf",
    "candidatura": {
-    "status": "solicitada",
-    "data": "2026-12-09"
+    "status": "enviada",
+    "data": "2026-12-09",
+    "aplicada_em": "2026-12-09T18:19:40-03:00"
    }
   },
   {
@@ -1002,8 +1004,9 @@ window.VAGAS_DADOS = {
    },
    "curriculo": "curriculos/gupy-12983657.pdf",
    "candidatura": {
-    "status": "solicitada",
-    "data": "2026-12-09"
+    "status": "enviada",
+    "data": "2026-12-09",
+    "aplicada_em": "2026-12-09T18:19:40-03:00"
    }
   },
   {
@@ -1128,8 +1131,9 @@ window.VAGAS_DADOS = {
    },
    "curriculo": "curriculos/linkedin-4497844943.pdf",
    "candidatura": {
-    "status": "solicitada",
-    "data": "2026-12-09"
+    "status": "enviada",
+    "data": "2026-12-09",
+    "aplicada_em": "2026-12-09T18:19:40-03:00"
    }
   },
   {

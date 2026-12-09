@@ -1,6 +1,6 @@
 // Arquivo reescrito pela automação. Não editar à mão.
 window.STATUS_DADOS = {
- "atualizado_em": "2026-12-09T18:16:46-03:00",
+ "atualizado_em": "2026-12-09T18:19:40-03:00",
  "candidaturas": [
   {
    "titulo": "Engenheiro de Dados SR (Integração SAP)",
@@ -4351,6 +4351,70 @@ window.STATUS_DADOS = {
    "observacao": "E-mail de CESAR em 09/12/2026",
    "link": "https://www.linkedin.com/jobs/view/4497851765/",
    "fonte_email": true
+  },
+  {
+   "titulo": "Analista de Dados Pleno",
+   "empresa": "Quod",
+   "local": "Brasil · Remoto",
+   "plataforma": "Gupy",
+   "candidatura": "09/12/2026",
+   "data_aprox": "2026-12-09",
+   "status": "Aguardando retorno",
+   "etapa": "Candidatura enviada pela automação (pedido pelo site)",
+   "etapa_atual": null,
+   "etapas_total": null,
+   "observacao": "",
+   "link": "https://vempraquod.gupy.io/job/eyJqb2JJZCI6MTI4NjUwMTAsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=",
+   "automatica": true,
+   "aplicada_em": "2026-12-09T18:19:40-03:00"
+  },
+  {
+   "titulo": "ANALISTA DADOS JR - Brasília - DF",
+   "empresa": "Stefanini Group",
+   "local": "Brasília, DF · Presencial",
+   "plataforma": "Gupy",
+   "candidatura": "09/12/2026",
+   "data_aprox": "2026-12-09",
+   "status": "Aguardando retorno",
+   "etapa": "Candidatura enviada pela automação (pedido pelo site)",
+   "etapa_atual": null,
+   "etapas_total": null,
+   "observacao": "",
+   "link": "https://stefanini.gupy.io/job/eyJqb2JJZCI6MTI5ODAzOTMsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=",
+   "automatica": true,
+   "aplicada_em": "2026-12-09T18:19:40-03:00"
+  },
+  {
+   "titulo": "Engenheiro de Dados, Analytics e Automação (100% HOME OFFICE)",
+   "empresa": "NÚCLEO ENGENHARIA CONSULTIVA S.A.",
+   "local": "Brasil · Remoto",
+   "plataforma": "Gupy",
+   "candidatura": "09/12/2026",
+   "data_aprox": "2026-12-09",
+   "status": "Aguardando retorno",
+   "etapa": "Candidatura enviada pela automação (pedido pelo site)",
+   "etapa_atual": null,
+   "etapas_total": null,
+   "observacao": "",
+   "link": "https://nucleoengenharia.gupy.io/job/eyJqb2JJZCI6MTI5ODM2NTcsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=",
+   "automatica": true,
+   "aplicada_em": "2026-12-09T18:19:40-03:00"
+  },
+  {
+   "titulo": "Mid-Level Data Engineer Analyst (GCP)",
+   "empresa": "CESAR",
+   "local": "Brasil · Remoto",
+   "plataforma": "LinkedIn",
+   "candidatura": "09/12/2026",
+   "data_aprox": "2026-12-09",
+   "status": "Aguardando retorno",
+   "etapa": "Candidatura enviada pela automação (pedido pelo site)",
+   "etapa_atual": null,
+   "etapas_total": null,
+   "observacao": "",
+   "link": "https://www.linkedin.com/jobs/view/4497844943/",
+   "automatica": true,
+   "aplicada_em": "2026-12-09T18:19:40-03:00"
   }
  ],
  "plataformas": [
