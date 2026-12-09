@@ -537,8 +537,9 @@ window.VAGAS_DADOS = {
    },
    "curriculo": "curriculos/solides-964084.pdf",
    "candidatura": {
-    "status": "solicitada",
-    "data": "2026-12-09"
+    "status": "enviada",
+    "data": "2026-12-09",
+    "aplicada_em": "2026-12-09T13:25:16-03:00"
    }
   },
   {
@@ -1170,8 +1171,9 @@ window.VAGAS_DADOS = {
    },
    "curriculo": "curriculos/linkedin-4496674455.pdf",
    "candidatura": {
-    "status": "solicitada",
-    "data": "2026-12-09"
+    "status": "enviada",
+    "data": "2026-12-09",
+    "aplicada_em": "2026-12-09T13:25:16-03:00"
    }
   },
   {

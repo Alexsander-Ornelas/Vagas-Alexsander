@@ -1,6 +1,6 @@
 // Arquivo reescrito pela automação. Não editar à mão.
 window.STATUS_DADOS = {
- "atualizado_em": "2026-12-08T15:05:12-03:00",
+ "atualizado_em": "2026-12-09T13:25:16-03:00",
  "candidaturas": [
   {
    "titulo": "Engenheiro de Dados SR (Integração SAP)",
@@ -4224,6 +4224,38 @@ window.STATUS_DADOS = {
    "link": "https://jobgether.com/offer/6b07a8441870ab7f4cca41b3-data-analyst",
    "automatica": true,
    "aplicada_em": "2026-12-08T15:05:12-03:00"
+  },
+  {
+   "titulo": "Engenheiro(a) de Analytics Pleno",
+   "empresa": "PORTAL TELEMEDICINA LTDA",
+   "local": "Brasil · Remoto",
+   "plataforma": "Sólides",
+   "candidatura": "09/12/2026",
+   "data_aprox": "2026-12-09",
+   "status": "Aguardando retorno",
+   "etapa": "Candidatura enviada pela automação (pedido pelo site)",
+   "etapa_atual": null,
+   "etapas_total": null,
+   "observacao": "",
+   "link": "https://portaltelemedicina.vagas.solides.com.br/vaga/215914",
+   "automatica": true,
+   "aplicada_em": "2026-12-09T13:25:16-03:00"
+  },
+  {
+   "titulo": "Pessoa Engenheira de Dados PL",
+   "empresa": "Zallpy Digital",
+   "local": "Brasil · Remoto",
+   "plataforma": "LinkedIn",
+   "candidatura": "09/12/2026",
+   "data_aprox": "2026-12-09",
+   "status": "Aguardando retorno",
+   "etapa": "Candidatura enviada pela automação (pedido pelo site)",
+   "etapa_atual": null,
+   "etapas_total": null,
+   "observacao": "",
+   "link": "https://www.linkedin.com/jobs/view/4496674455/",
+   "automatica": true,
+   "aplicada_em": "2026-12-09T13:25:16-03:00"
   }
  ],
  "plataformas": [
