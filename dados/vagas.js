@@ -1,6 +1,6 @@
 // Arquivo reescrito pela automação a cada rodada. Não editar à mão.
 window.VAGAS_DADOS = {
- "atualizado_em": "2026-12-10T04:15:26-03:00",
+ "atualizado_em": "2026-12-10T11:18:47-03:00",
  "vagas": [
   {
    "id": "indeed-2cdae8fe394a3128",
@@ -1224,7 +1224,8 @@ window.VAGAS_DADOS = {
     "data": "2026-12-01",
     "obs": "Gupy reprovou na hora: pergunta eliminatória de inglês avançado",
     "aplicada_em": "2026-12-01T12:20:39-03:00"
-   }
+   },
+   "li_ap": "externa"
   },
   {
    "id": "indeed-c8984afebeca665d",

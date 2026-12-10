@@ -8,7 +8,7 @@
   },
   "Sólides": {
    "ok": true,
-   "requisicoes": 23,
+   "requisicoes": 28,
    "aprovadas": 0
   },
   "Trampos": {
@@ -19,13 +19,29 @@
  },
  "brutas": {
   "Gupy": {
-   "n": 302,
-   "mais_recente": "2026-12-09"
+   "n": 300,
+   "mais_recente": "2026-12-10"
   }
  },
- "total_aprovadas": 1,
- "ultima_ok": "2026-12-09",
+ "total_aprovadas": 0,
+ "ultima_ok": "2026-12-10",
  "descartes": {
+  "pcd": {
+   "n": 1,
+   "ex": [
+    "ANALISTA DE DADOS JR - SÃO PAULO/SP - Vaga EXCLUSIVA para PE"
+   ]
+  },
+  "cargo/nível": {
+   "n": 94,
+   "ex": [
+    "Analista de Dados Sr (Rio de Janeiro/RJ)",
+    "Analista de Dados Sr (Brasília/DF)",
+    "Analista Sênior de Dados & Performance ",
+    "Engenheiro de Dados SR - Líder Técnico",
+    "Power BI Data Analyst | Sr (Remoto)"
+   ]
+  },
   "local": {
    "n": 4,
    "ex": [
@@ -33,16 +49,6 @@
     "Engenheiro de Dados Jr. ",
     "Analista de Business Intelligence Júnior - Realize",
     "Analytics Engineer"
-   ]
-  },
-  "cargo/nível": {
-   "n": 65,
-   "ex": [
-    "Analista Sênior de Dados & Performance ",
-    "Engenheiro de Dados SR - Líder Técnico",
-    "PROFESSOR ADJUNTO I - ENGENHARIA DE DADOS - IBMEC BRASILIA",
-    "Líder Técnico de Engenharia de Dados SR",
-    "Especialista de Dados "
    ]
   }
  }
