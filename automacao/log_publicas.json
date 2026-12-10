@@ -1,14 +1,14 @@
 {
- "desde": "2026-12-08",
+ "desde": "2026-12-09",
  "plataformas": {
   "Gupy": {
    "ok": true,
    "requisicoes": 32,
-   "aprovadas": 4
+   "aprovadas": 3
   },
   "Sólides": {
    "ok": true,
-   "requisicoes": 28,
+   "requisicoes": 21,
    "aprovadas": 0
   },
   "Trampos": {
@@ -19,11 +19,11 @@
  },
  "brutas": {
   "Gupy": {
-   "n": 300,
+   "n": 304,
    "mais_recente": "2026-12-10"
   }
  },
- "total_aprovadas": 0,
+ "total_aprovadas": 2,
  "ultima_ok": "2026-12-10",
  "descartes": {
   "pcd": {
@@ -33,20 +33,21 @@
    ]
   },
   "cargo/nível": {
-   "n": 94,
+   "n": 40,
    "ex": [
     "Analista de Dados Sr (Rio de Janeiro/RJ)",
     "Analista de Dados Sr (Brasília/DF)",
-    "Analista Sênior de Dados & Performance ",
-    "Engenheiro de Dados SR - Líder Técnico",
-    "Power BI Data Analyst | Sr (Remoto)"
+    "Estágio em Business Intelligence e Indicadores - Controlador",
+    "Power BI Data Analyst | Sr (Remoto)",
+    "Especialista em Dados Industriais  | PI System (Remote)"
    ]
   },
   "local": {
-   "n": 4,
+   "n": 5,
    "ex": [
     "ANALISTA DE DADOS E CRM PLENO - BELO HORIZONTE/MG",
     "Engenheiro de Dados Jr. ",
+    "Analista de Business Intelligence Pleno (BI)",
     "Analista de Business Intelligence Júnior - Realize",
     "Analytics Engineer"
    ]

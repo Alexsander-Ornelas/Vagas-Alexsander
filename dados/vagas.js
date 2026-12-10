@@ -1,7 +1,59 @@
 // Arquivo reescrito pela automação a cada rodada. Não editar à mão.
 window.VAGAS_DADOS = {
- "atualizado_em": "2026-12-10T11:18:47-03:00",
+ "atualizado_em": "2026-12-10T14:58:30-03:00",
  "vagas": [
+  {
+   "id": "gupy-13016945",
+   "dia": "2026-12-10",
+   "titulo": "Pessoa Engenheira de Dados",
+   "empresa": "BIP Brasil",
+   "contrato": "CLT",
+   "local": "Brasil",
+   "modalidade": "Remoto",
+   "plataformas": [
+    "Gupy"
+   ],
+   "link": "https://vemprabip.gupy.io/job/eyJqb2JJZCI6MTMwMTY5NDUsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=",
+   "links": {
+    "Gupy": "https://vemprabip.gupy.io/job/eyJqb2JJZCI6MTMwMTY5NDUsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0="
+   },
+   "descricao": "Buscamos um profissional que domine o ciclo de vida completo\ndos dados — da ingestão e modelagem à análise, modelagem estatística e\ndisponibilização de modelos em produção. Este profissional será responsável por\nprojetar e sustentar pipelines de dados confiáveis e escaláveis, construir data\nlakes/lakehouses e data warehouses, e transformar dados em insumos para decisão\nde negócio por meio de análises avançadas e modelos de Machine Learning.\nExperiência com Inteligência Artificial (IA Generativa, LLMs, RAG) é fortemente\npreferencial. Atuação em squads ágeis (SCRUM e KANBAN), com controle e gestão\nde tarefas no Jira e forte atenção a governança, qualidade e segurança dos\ndados. \nResponsabilidades e atribuiçõesResponsabilidades:\nProjetar, desenvolver e\n sustentar pipelines de dados (batch e streaming) escaláveis, resilientes\n e monitorados; Modelar e evoluir as\n camadas de dados (lake, lakehouse e warehouse), garantindo performance,\n custo adequado e facilidade de consumo; Integrar dados de\n múltiplas fontes (sistemas transacionais, APIs, arquivos, eventos),\n assegurando consistência e rastreabilidade; Implementar controles de\n qualidade, governança, linhagem e catálogo de dados, em conformidade com\n a LGPD e as políticas de segurança da informação; Realizar análises\n exploratórias e estatísticas para identificar padrões, oportunidades e\n riscos de negócio; Desenvolver, treinar,\n validar e colocar em produção modelos de Machine Learning, monitorando\n desempenho, drift e necessidade de retreino; Prototipar e implantar\n soluções de IA (IA Generativa, LLMs, RAG, agentes) que gerem valor\n mensurável para o negócio, com atenção a custo, segurança e qualidade das\n respostas; Traduzir necessidades de\n negócio em problemas de dados e IA, definindo métricas de sucesso e\n comunicando resultados de forma clara a stakeholders técnicos e não\n técnicos; Desenvolver reports\n analíticos e dashboards de acompanhamento de indicadores; Atuar em squads ágeis,\n participando dos ritos de Scrum e Kanban e garantindo o cumprimento de\n prazos e a qualidade das entregas; Manter atualizada a\n documentação técnica de pipelines, modelos de dados e modelos de\n ML; Monitorar e tratar\n incidentes em ambientes de homologação e produção, cumprindo os SLAs\n estabelecidos; Apoiar a disseminação da\n cultura data-driven e de boas práticas de engenharia de dados e IA no\n time; Capacidade de transitar\n entre o discurso técnico e o de negócio; Comprometimento com\n prazos, performance e excelência na",
+   "tipo": "engenheiro",
+   "internacional": false,
+   "salario": {
+    "valor": "R$ 9.000 – R$ 13.000/mês",
+    "origem": "pesquisado",
+    "fonte_nome": "Estimativa de mercado por cargo e nível (JobRise 2026 / Jooble); a empresa não divulga faixa",
+    "fonte_url": "https://jobrise.io/pt/blog/tabela-de-salarios-tech-brasil-2026/"
+   },
+   "curriculo": "curriculos/gupy-13016945.pdf"
+  },
+  {
+   "id": "gupy-13012781",
+   "dia": "2026-12-10",
+   "titulo": "Engenheiro de Dados (Databricks/Kafka)| PL (Remote)",
+   "empresa": "Air Company",
+   "contrato": "CLT",
+   "local": "Brasil",
+   "modalidade": "Remoto",
+   "plataformas": [
+    "Gupy"
+   ],
+   "link": "https://aircompany.gupy.io/job/eyJqb2JJZCI6MTMwMTI3ODEsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=",
+   "links": {
+    "Gupy": "https://aircompany.gupy.io/job/eyJqb2JJZCI6MTMwMTI3ODEsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0="
+   },
+   "descricao": "SOMOS A AI/R, ESPECIALISTAS EM AGENTIC AIA AI/R é uma empresa de tecnologia que leva Agentic AI para o centro das operações de grandes players do mercado. Somos mais de 5.000 profissionais e unimos profundidade técnica e estratégia de negócio para entregar resultados mensuráveis em mais de 16 setores.Aqui, desenvolvimento faz parte do trabalho de todo dia. Cada profissional tem acesso a trilhas de aprendizado, certificações pagas pela empresa, mentoria e oportunidades de carreira internacional. Boa parte desse crescimento acontece ao lado dos nossos parceiros, como AWS, Salesforce, Databricks, Google Cloud, Microsoft, Adobe, ServiceNow, Zendesk, Oracle e GitHub. Com eles, nossos times usam ferramentas avançadas, conquistam certificações exclusivas e enfrentam desafios técnicos em escala global.Cuidamos de quem faz a AI/R acontecer. Nossos benefícios apoiam a saúde, o bem-estar e a qualidade de vida, e o modelo remoto dá liberdade para trabalhar de onde você rende mais.Buscamos talentos que queiram construir com a gente o que vem a seguir em Agentic AI.\nResponsabilidades e atribuiçõesSustentar as integrações on-line entre sistemas (APIs, mensageria e eventos) e as cargas de dados ligadas a elas.Desenvolver, manter e otimizar pipelines de dados utilizando Databricks e Azure Data Factory (ADF).Utilizar Python no desenvolvimento, na manutenção e na automação de processos de integração de dados.Monitorar as integrações e tratar incidentes dentro dos níveis de serviço acordados. Desenvolver e ajustar integrações de dados (REST, filas e streaming). Garantir a segurança e a rastreabilidade dos dados trafegados. Documentar as integrações e os procedimentos de suporte. Atuar em escala de sobreaviso, quando necessário.Requisitos e qualificaçõesExperiência necessária:Experiência com APIs REST e mensageria com Kafka, RabbitMQ. Experiência com Databricks e Azure Data Factory (ADF);Experiência com Python, e desejável com Java. Experiência com SQL. Construção de cargas ETL/ELT. Diferenciais:Experiência com plataformas de integração (por exemplo SAP PI/PO ou outros middlewares). Experiência com streaming de dados. Conhecimento de ITIL ou de processos de sustentação com níveis de serviço.Informações adicionaisBenefíciosVale-alimentação e/ou vale-refeição;Plano de saúde e plano odontológico;Plano de saúde para o seu pet;Auxílio home office (para vagas remotas);Kit de boas-vindas no onboarding;Seguro de vida;Zenklub, com acompanhamento psicológico e nutricional;TotalPass;Prog",
+   "tipo": "engenheiro",
+   "internacional": false,
+   "salario": {
+    "valor": "R$ 9.000 – R$ 13.000/mês",
+    "origem": "pesquisado",
+    "fonte_nome": "Estimativa de mercado por cargo e nível (JobRise 2026 / Jooble); a empresa não divulga faixa",
+    "fonte_url": "https://jobrise.io/pt/blog/tabela-de-salarios-tech-brasil-2026/"
+   },
+   "curriculo": "curriculos/gupy-13012781.pdf"
+  },
   {
    "id": "indeed-2cdae8fe394a3128",
    "dia": "2026-12-09",
@@ -1287,7 +1339,8 @@ window.VAGAS_DADOS = {
     "status": "enviada",
     "data": "2026-12-01",
     "aplicada_em": "2026-12-01T12:31:19-03:00"
-   }
+   },
+   "li_ap": "externa"
   },
   {
    "id": "linkedin-4496525137",

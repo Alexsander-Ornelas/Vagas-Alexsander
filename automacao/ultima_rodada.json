@@ -1,6 +1,19 @@
 {
- "quando": "2026-12-10T11:18:47-03:00",
- "novas": [],
+ "quando": "2026-12-10T14:58:30-03:00",
+ "novas": [
+  {
+   "id": "gupy-13012781",
+   "titulo": "Engenheiro de Dados (Databricks/Kafka)| PL (Remote)",
+   "empresa": "Air Company",
+   "plataforma": "Gupy"
+  },
+  {
+   "id": "gupy-13016945",
+   "titulo": "Pessoa Engenheira de Dados",
+   "empresa": "BIP Brasil",
+   "plataforma": "Gupy"
+  }
+ ],
  "buscas": [
   "busca_publicas.json",
   "busca_email_ok.json"
