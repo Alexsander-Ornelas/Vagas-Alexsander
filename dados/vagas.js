@@ -1,6 +1,6 @@
 // Arquivo reescrito pela automação a cada rodada. Não editar à mão.
 window.VAGAS_DADOS = {
- "atualizado_em": "2026-12-09T22:12:42-03:00",
+ "atualizado_em": "2026-12-09T22:26:51-03:00",
  "vagas": [
   {
    "id": "indeed-2cdae8fe394a3128",
@@ -117,6 +117,32 @@ window.VAGAS_DADOS = {
     "data": "2026-12-09",
     "aplicada_em": "2026-12-09T18:32:31-03:00"
    }
+  },
+  {
+   "id": "gupy-12979195",
+   "dia": "2026-12-09",
+   "titulo": "Analista de Dados II",
+   "empresa": "Grupo RBS",
+   "contrato": "CLT",
+   "local": "Brasil",
+   "modalidade": "Remoto",
+   "plataformas": [
+    "Gupy"
+   ],
+   "link": "https://gruporbs.gupy.io/job/eyJqb2JJZCI6MTI5NzkxOTUsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=",
+   "links": {
+    "Gupy": "https://gruporbs.gupy.io/job/eyJqb2JJZCI6MTI5NzkxOTUsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0="
+   },
+   "descricao": "Sobre a área:\nNo Grupo RBS, conectamos marcas, pessoas e comunidades por meio de um ecossistema de comunicação que integra mídia, conteúdo, eventos e soluções digitais. O time de Produto B2C desenvolve iniciativas voltadas à aquisição, retenção e engajamento dos clientes, apoiando decisões sobre os produtos digitais com análises de dados e insights.Esta é uma oportunidade para profissionais que gostam de investigar dados, identificar padrões e transformar análises em recomendações para o negócio. Pessoas que se interessam por produtos digitais e buscam contribuir para melhorar a experiência dos clientes encontrarão espaço para atuar de forma colaborativa com diferentes times.Aqui, valorizamos pessoas protagonistas, colaborativas, curiosas e orientadas para resultados, que queiram crescer em um ambiente dinâmico e inovador, conectado à evolução dos produtos digitais e à experiência dos clientes.Responsabilidades e atribuiçõesComo será seu dia a dia:\nEstruturar e manter pipelines de dados, integrando fontes internas e externas;Desenvolver e manter dashboards com diferentes escopos, alinhados às necessidades das áreas de negócio;Realizar análises exploratórias para identificar padrões, tendências e oportunidades;Apoiar os times na formulação de hipóteses, na interpretação dos resultados e na construção de recomendações;Participar de reuniões com stakeholders para entender demandas, apresentar análises e explicar os resultados dos projetos;Organizar e conduzir as demandas com autonomia, priorizando atividades e acompanhando entregas;Garantir a qualidade e a integridade dos dados utilizados nas análises;Conectar as análises aos objetivos do negócio, identificando como os projetos podem contribuir para resultados, como geração de receita ou redução de custos.Requisitos e qualificaçõesO que o Grupo RBS espera de você:Ensino superior em andamento ou completo. São bem-vindas diferentes formações, especialmente em Administração, Economia, Engenharia de Produção, Física ou Estatística;Conhecimento em tratamento e análise de dados;Experiência com Excel e SQL;Experiência com ferramentas de visualização de dados, preferencialmente Looker Studio;Capacidade analítica e raciocínio lógico;Autonomia para organizar demandas e conduzir entregas;Boa comunicação para apresentar análises e explicar, com clareza, o objetivo e os resultados de projetos para diferentes públicos;Visão de negócio para relacionar os dados às necessidades das áreas e aos resultados esperados;Interesse p",
+   "tipo": "analista",
+   "internacional": false,
+   "salario": {
+    "valor": "R$ 6.000 – R$ 9.000/mês",
+    "origem": "pesquisado",
+    "fonte_nome": "Estimativa de mercado por cargo e nível (JobRise 2026 / Jooble); a empresa não divulga faixa",
+    "fonte_url": "https://jobrise.io/pt/blog/tabela-de-salarios-tech-brasil-2026/"
+   },
+   "curriculo": "curriculos/gupy-12979195.pdf"
   },
   {
    "id": "glassdoor-datum-analista-dados-jr",
@@ -909,7 +935,8 @@ window.VAGAS_DADOS = {
     "status": "enviada",
     "data": "2026-12-09",
     "aplicada_em": "2026-12-09T18:09:32-03:00"
-   }
+   },
+   "li_ap": "externa"
   },
   {
    "id": "linkedin-4496936585",
@@ -1038,7 +1065,8 @@ window.VAGAS_DADOS = {
     "status": "enviada",
     "data": "2026-12-09",
     "aplicada_em": "2026-12-09T13:25:16-03:00"
-   }
+   },
+   "li_ap": "externa"
   },
   {
    "id": "linkedin-4496787612",

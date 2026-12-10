@@ -1,15 +1,15 @@
 {
- "desde": "2026-12-07",
+ "desde": "2026-12-08",
  "plataformas": {
   "Gupy": {
    "ok": true,
    "requisicoes": 32,
-   "aprovadas": 7
+   "aprovadas": 4
   },
   "Sólides": {
    "ok": true,
-   "requisicoes": 21,
-   "aprovadas": 1
+   "requisicoes": 23,
+   "aprovadas": 0
   },
   "Trampos": {
    "ok": true,
@@ -19,31 +19,30 @@
  },
  "brutas": {
   "Gupy": {
-   "n": 303,
-   "mais_recente": "2026-12-08"
+   "n": 302,
+   "mais_recente": "2026-12-09"
   }
  },
  "total_aprovadas": 1,
  "ultima_ok": "2026-12-09",
  "descartes": {
-  "cargo/nível": {
-   "n": 57,
+  "local": {
+   "n": 4,
    "ex": [
-    "Analista Sênior de Dados & Performance ",
-    "Power BI Analista de Dados | Senior (Remoto)",
-    "Analista III de Dados e Transformação Digital - FP&A",
-    "Analista de Dados Sr (BI)",
-    "Engenheiro de Dados SR - Líder Técnico"
+    "ANALISTA DE DADOS E CRM PLENO - BELO HORIZONTE/MG",
+    "Engenheiro de Dados Jr. ",
+    "Analista de Business Intelligence Júnior - Realize",
+    "Analytics Engineer"
    ]
   },
-  "local": {
-   "n": 6,
+  "cargo/nível": {
+   "n": 65,
    "ex": [
-    "Analista de Dados de TI Pleno",
-    "Analista de Dados",
-    "Analista de Dados Pleno | Caieiras/SP",
-    "ANALISTA BUSINESS INTELLIGENCE JR",
-    "ANALISTA DE BI "
+    "Analista Sênior de Dados & Performance ",
+    "Engenheiro de Dados SR - Líder Técnico",
+    "PROFESSOR ADJUNTO I - ENGENHARIA DE DADOS - IBMEC BRASILIA",
+    "Líder Técnico de Engenharia de Dados SR",
+    "Especialista de Dados "
    ]
   }
  }
