@@ -1,13 +1,6 @@
 {
- "quando": "2026-12-09T22:26:51-03:00",
- "novas": [
-  {
-   "id": "gupy-12979195",
-   "titulo": "Analista de Dados II",
-   "empresa": "Grupo RBS",
-   "plataforma": "Gupy"
-  }
- ],
+ "quando": "2026-12-10T04:15:26-03:00",
+ "novas": [],
  "buscas": [
   "busca_publicas.json",
   "busca_email_ok.json"

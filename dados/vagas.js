@@ -1,6 +1,6 @@
 // Arquivo reescrito pela automação a cada rodada. Não editar à mão.
 window.VAGAS_DADOS = {
- "atualizado_em": "2026-12-09T22:26:51-03:00",
+ "atualizado_em": "2026-12-10T04:15:26-03:00",
  "vagas": [
   {
    "id": "indeed-2cdae8fe394a3128",
@@ -1077,11 +1077,11 @@ window.VAGAS_DADOS = {
    "local": "Brasil",
    "modalidade": "Remoto",
    "plataformas": [
-    "LinkedIn"
+    "LinkedIn (Simplificada)"
    ],
    "link": "https://www.linkedin.com/jobs/view/4496787612/",
    "links": {
-    "LinkedIn": "https://www.linkedin.com/jobs/view/4496787612/"
+    "LinkedIn (Simplificada)": "https://www.linkedin.com/jobs/view/4496787612/"
    },
    "descricao": "We are looking for Azure Data Engineer, Remote in Brazil.\nRequirements: Azure Databricks, Azure Data Factory, Azure Synapse, Azure Data Lake Storage; Spark, PySpark, SQL; data warehousing, data lakes, data pipelines; data quality frameworks (SODA, Great Expectations); Agile (Scrum, SAFe), Jira, Confluence; Python, SQL; Advanced English (MUST).\nResponsibilities: ensure data security, governance and compliance (IAM, encryption, VPC, logging); design and implement monitoring, alerting and observability for data platforms and pipelines; integrate monitoring tools such as Datadog, Prometheus, Grafana, CloudWatch; create dashboards, alerts and SLIs/SLOs; collaborate with data engineers, analysts and platform teams; automate deployments via CI/CD.\nTCS Benefits – Brazil: health and dental insurance, life insurance, transportation and meal vouchers, childcare assistance, Gympass, certification reimbursement.",
    "tipo": "engenheiro",
@@ -1097,7 +1097,8 @@ window.VAGAS_DADOS = {
     "status": "enviada",
     "data": "2026-12-09",
     "aplicada_em": "2026-12-09T17:53:23-03:00"
-   }
+   },
+   "li_ap": "simplificada"
   },
   {
    "id": "infojobs-11892422",
@@ -1157,7 +1158,8 @@ window.VAGAS_DADOS = {
     "status": "enviada",
     "data": "2026-11-30",
     "aplicada_em": "2026-11-30T17:11:18-03:00"
-   }
+   },
+   "li_ap": "indefinida"
   },
   {
    "id": "solides-960306",
