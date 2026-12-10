@@ -1,33 +1,7 @@
 // Arquivo reescrito pela automação a cada rodada. Não editar à mão.
 window.VAGAS_DADOS = {
- "atualizado_em": "2026-12-09T20:16:53-03:00",
+ "atualizado_em": "2026-12-09T22:12:42-03:00",
  "vagas": [
-  {
-   "id": "linkedin-post-6b2936eafb2c",
-   "dia": "2026-12-09",
-   "titulo": "ANALISTA BI PL",
-   "empresa": "Todas as Vagas",
-   "contrato": "Não informado",
-   "local": "Brasil",
-   "modalidade": "Remoto",
-   "plataformas": [
-    "LinkedIn (post)"
-   ],
-   "link": "https://www.linkedin.com/feed/",
-   "links": {
-    "LinkedIn (post)": "https://www.linkedin.com/feed/"
-   },
-   "descricao": "Todas as Vagas\n5 h • \nSeguir\n💼 AS MELHORES VAGAS DO DIA — Edição de Hoje (08/12/2026)\nCuradoria exclusiva com as principais posições abertas no mercado corporativo e de tecnologia (100% Remotas e Híbridas):\n1. 🔹 Consultor(a) de Negócios | Franquias Melissa | São Paulo/SP\n🏢 Grendene · 100% Remoto\n🔗 https://lnkd.in/e9Vy5UAX\n2. 🔹 Fulstack Developer (ASP Clássico)\n🏢 SoftDesign · 100% Remoto\n🔗 https://lnkd.in/eyRcMqBC\n3. 🔹 Desenvolvedor Fullstack React Web & Mobile - Sênior\n🏢 ICON Solutions do Brasil · 100% Remoto\n🔗 https://lnkd.in/emwA_58c\n4. 🔹 ANALISTA BI PL\n🏢 ADMINISTRADOR DE REDES · 100% Remoto\n🔗 https://lnkd.in/eq637dAe\n5. 🔹 Pessoa Desenvolvedora Backend Pleno\n🏢 Cora · 100% Remoto\n🔗 https://lnkd.in/eSUuzzwp\n6. 🔹 Arquiteto de Soluções - Absorvibilidade e Engenharia de Software\n🏢 Montreal | Tecnologia e Inovação · 100% Remoto\n🔗 https://lnkd.in/e9sTBtr4\n7. 🔹 Analista de Martech Sênior\n🏢 Cadastra · 100% Remoto\n🔗 https://lnkd.in/ecXJEbWD\n8. 🔹 ANALISTA DE PROJETOS DE TI PL\n🏢 Quality Digital · 100% Remoto\n🔗 https://lnkd.in/eqstBi8a\n9. 🔹 Desenvolvedor Full-Stack Sênior (Java/React)\n🏢 Empresa confidencial · 100% Remoto\n🔗 https://lnkd.in/e_p8RT3q\n10. 🔹 Analista de Dados Pleno\n🏢 Compass UOL · 100% Remoto\n🔗 https://lnkd.in/emXnQZii\n11. 🔹 QA SÊNIOR\n🏢 Evertec Brasil · 100% Remoto\n🔗 https://lnkd.in/ekju9PBy\n🔎 Explore e filtre mais de 78 mil vagas gratuitas em nosso portal:\nhttps://lnkd.in/epgM-ird\n📲 Entre no Canal Oficial no WhatsApp para não perder novas vagas diárias:\nhttps://lnkd.in/eFGAS3KM\n#TodasAsVagas #MelhoresVagasDoDia #VagasRemotas #TrabalhoRemoto #HomeOffice #Emprego #Carreira #VagasTech\n… mais\n​\n​\n​\n​",
-   "tipo": "analista",
-   "internacional": false,
-   "salario": {
-    "valor": "R$ 6.000 – R$ 9.000/mês",
-    "origem": "pesquisado",
-    "fonte_nome": "Estimativa de mercado por cargo e nível (JobRise 2026 / Jooble); a empresa não divulga faixa",
-    "fonte_url": "https://jobrise.io/pt/blog/tabela-de-salarios-tech-brasil-2026/"
-   },
-   "curriculo": "curriculos/linkedin-post-6b2936eafb2c.pdf"
-  },
   {
    "id": "indeed-2cdae8fe394a3128",
    "dia": "2026-12-09",
@@ -55,11 +29,11 @@ window.VAGAS_DADOS = {
    "curriculo": "curriculos/indeed-2cdae8fe394a3128.pdf"
   },
   {
-   "id": "linkedin-post-a1b1ff004efa",
+   "id": "linkedin-post-240b56518de9",
    "dia": "2026-12-09",
-   "titulo": "Engenheiro de Dados",
-   "empresa": "Marcio Ricardo dos Santos Costa",
-   "contrato": "Não informado",
+   "titulo": "Data Engineer",
+   "empresa": "Jusfy",
+   "contrato": "PJ",
    "local": "Brasil",
    "modalidade": "Remoto",
    "plataformas": [
@@ -69,7 +43,7 @@ window.VAGAS_DADOS = {
    "links": {
     "LinkedIn (post)": "https://www.linkedin.com/feed/"
    },
-   "descricao": "Marcio Ricardo dos Santos Costa\n • 3º e +\nTrabalhador Portuário Multifuncional na ICTSI RIO BRASIL 1\n2 h • \nSeguir\nRJ EMPREGOS : O MELHOR SITE DE EMPREGOS DO RIO:\nMassoterapeuta\n📍 Rio de Janeiro, RJ\n🏢 Casa da Coluna\n👉 https://lnkd.in/deU5ydAR\nZelador II\n📍 Rio Bonito, RJ\n🏢 Eacri Pet Food do Brasil\n👉 https://lnkd.in/dK3_MpWz\nAuxiliar de Serviços Gerais – Tijuca RJ\n📍 Tijuca RJ\n🏢 Rio Vagas de Emprego RJ\n👉 https://lnkd.in/daq67j6a\nGarçom – Tijuca RJ\n📍 Tijuca RJ\n🏢 Rio Vagas de Emprego RJ\n👉 https://lnkd.in/d7CrTRyH\nAtendente de Salão – Tijuca RJ\n📍 Tijuca RJ\n🏢 Rio Vagas de Emprego RJ\n👉 https://lnkd.in/dcTmZfye\nBarman – Tijuca RJ\n📍 Tijuca RJ\n🏢 Rio Vagas de Emprego RJ\n👉 https://lnkd.in/dv-T4Jbw\nALMOXARIFE / Storekeeper\n📍 Rio de Janeiro, RJ\n🏢 MODEC\n👉 https://lnkd.in/dpYccUMV\nTécnico de Enfermagem – Cer Centro\n📍 Rio de Janeiro, RJ\n🏢 SPDM/PAIS RIO DE JANEIRO\n👉 https://lnkd.in/dY7pnqaM\nTécnica de Enfermagem – Alojamento Conjunto\n📍 Rio de Janeiro, RJ\n🏢 SPDM/PAIS RIO DE JANEIRO\n👉 https://lnkd.in/dvRiZ-az\nSubchef de cozinha\n📍 Rio de Janeiro, RJ\n🏢 Winner RH\n👉 https://lnkd.in/dAHSUNDR\nTécnica de Enfermagem – CER Centro\n📍 Rio de Janeiro, RJ\n🏢 SPDM/PAIS RIO DE JANEIRO\n👉 https://lnkd.in/drCJEGui\nEspecialista Fiscal\n📍 Rio de Janeiro, RJ\n🏢 Sonho Dos Pés\n👉 https://lnkd.in/dDAgxwH3\nEnfermeiro – Cer Centro\n📍 Rio de Janeiro, RJ\n🏢 SPDM/PAIS RIO DE JANEIRO\n👉 https://lnkd.in/dWgUegXy\nExecutivo de Contas I – Baixada Fluminense\n📍 Nova Iguaçu, RJ\n🏢 Vigor Alimentos\n👉 https://lnkd.in/dRt4jRhJ\nConferente\n📍 Rio de Janeiro, RJ\n🏢 M. Dias Branco\n👉 https://lnkd.in/d-hkYAJR\nGerente Comercial III – Benefícios Corporate\n📍 Rio de Janeiro, RJ\n🏢 Alper\n👉 https://lnkd.in/dzeFvckj\nAssistente Financeiro/Comercial – Rio de Janeiro/Barra da Tijuca\n📍 Rio de Janeiro, RJ\n🏢 Alqia\n👉 https://lnkd.in/dMJUv-jj\nDev .NET Sênior – C# – Microsserviços – Azure\n📍 Home office\n🏢 Spread Tecnologia\n👉 https://lnkd.in/d4fTD6qS\nEstagiário(a) de Direito\n📍 Home office\n🏢 Ativa GR\n👉 https://lnkd.in/dDPztbJ8\nTécnico de Qualidade – QA Pleno / (Time Escrita Fiscal)\n📍 Home office\n🏢 Alterdata Software\n👉 https://lnkd.in/dAj5S2QD\nEngenheiro de Dados\n📍 Home office\n🏢 +A Educação\n👉 https://lnkd.in/dzNXJ2nN\nAuxiliar de Limpeza\n📍 Rio de Janeiro, RJ\n🏢 Inbrands\n👉 https://lnkd.in/drmw7rWW\nCozinheiro – Coco Bambu Tijuca\n📍 Rio de Janeiro, RJ\n🏢 Coco Bambu\n👉 https://lnkd.in/dSGCJq9y\nCoordenador de DHO\n📍 Rio de Janeiro, RJ\n🏢 DaVita Tratamento Renal\n👉 https://lnkd.in/d3zNzprG\nProfessor(a) de Web Design (SEO)\n📍 Rio de Janeiro, RJ\n🏢 ECDD\n👉 https://lnkd.in/",
+   "descricao": "Elton Jonhn Rodrigues Cavalcante\n • 2º\nEngenheiro de Dados & IA | SQL • Python • ETL/ELT • Pipelines | Infraestrutura, Redes e Engenharia de Software | +20 anos em TI\n10 min • \nSeguir\nTerça é dia de vagas no Brasil — e hoje são 3 oportunidades 100% remotas em Engenharia de Dados, conferidas hoje, 08/12.\n📌 Jusfy — Data Engineer (PJ, remoto)\nLegaltech em crescimento busca quem construa e opere pipelines em produção. Python, SQL sólido, Airflow (ou Dagster/Prefect), AWS e data warehouse (BigQuery/Redshift). Diferencial: uso diário de IA (Claude) com visão crítica sobre o que o modelo gera. Sem exigência de inglês no anúncio.\n📌 Mellro Serviços de TI — Engenheiro(a) de Dados Sênior (PJ, remoto)\nArquitetura de dados com Databricks, AWS e PostgreSQL. Pede 3+ anos em Engenharia ou Arquitetura de Dados, PySpark, Delta Lake e Unity Catalog. Sem exigência de inglês no anúncio.\n📌 Nucleoengenharia — Engenheiro(a) de Dados, Analytics e Automação (CLT, remoto)\nDados aplicados a engenharia, manutenção e planejamento. Databricks, SQL, Power BI (DAX e Power Query) e CI/CD. Exige formação superior completa em Engenharia. Sem exigência de inglês no anúncio.\nNenhuma das três anuncia salário — e nenhuma exige inglês, um filtro que costuma barrar muita gente boa. Antes de se candidatar, confira se o seu perfil cobre os requisitos principais e adapte o currículo para a vaga.\nQual dessas combina mais com o seu momento? Conta nos comentários — e marque alguém que está procurando uma vaga em Dados.\n#VagasTI #EngenhariaDeDados #Dados #TrabalhoRemoto #CarreiraTech\n… mais\n​\n​\n​\n​",
    "tipo": "engenheiro",
    "internacional": false,
    "salario": {
@@ -78,7 +52,7 @@ window.VAGAS_DADOS = {
     "fonte_nome": "Estimativa de mercado por cargo e nível (JobRise 2026 / Jooble); a empresa não divulga faixa",
     "fonte_url": "https://jobrise.io/pt/blog/tabela-de-salarios-tech-brasil-2026/"
    },
-   "curriculo": "curriculos/linkedin-post-a1b1ff004efa.pdf"
+   "curriculo": "curriculos/linkedin-post-240b56518de9.pdf"
   },
   {
    "id": "linkedin-4499074599",
@@ -145,161 +119,30 @@ window.VAGAS_DADOS = {
    }
   },
   {
-   "id": "linkedin-post-5546bb9f07da",
+   "id": "glassdoor-datum-analista-dados-jr",
    "dia": "2026-12-09",
-   "titulo": "Vaga home office de Analista BI Pl na Grupo Stefanini",
-   "empresa": "Go Jobs Brasil",
-   "contrato": "CLT",
-   "local": "Brasil",
-   "modalidade": "Remoto",
-   "plataformas": [
-    "LinkedIn (post)"
-   ],
-   "link": "https://www.linkedin.com/feed/",
-   "links": {
-    "LinkedIn (post)": "https://www.linkedin.com/feed/"
-   },
-   "descricao": "Go Jobs Brasil\n1 min • \nSeguir\n🏠✅ Nova Vaga Remota Encontrada!\nVaga 100% remota de Analista BI Pl na Grupo Stefanini com contratação CLT \\(efetivo\\). Veja atividades, requisitos e como se candidatar.\n👉🏻 https://lnkd.in/evkidKRg\n#homeoffice #vagaremota\n… mais\nVaga home office de Analista BI Pl na Grupo Stefanini\nVaga home office de Analista BI Pl na Grupo Stefanini\nquerohome.com.br\n​\n​\n​\n​",
-   "tipo": "analista",
-   "internacional": false,
-   "salario": {
-    "valor": "R$ 6.000 – R$ 9.000/mês",
-    "origem": "pesquisado",
-    "fonte_nome": "Estimativa de mercado por cargo e nível (JobRise 2026 / Jooble); a empresa não divulga faixa",
-    "fonte_url": "https://jobrise.io/pt/blog/tabela-de-salarios-tech-brasil-2026/"
-   },
-   "curriculo": "curriculos/linkedin-post-5546bb9f07da.pdf"
-  },
-  {
-   "id": "linkedin-4500209105",
-   "dia": "2026-12-09",
-   "titulo": "Engenheiro(a) de Dados & IA",
-   "empresa": "FMX Soluções",
+   "titulo": "Pessoa Analista de Dados Júnior",
+   "empresa": "Datum Software",
    "contrato": "Não informado",
    "local": "Brasil",
    "modalidade": "Remoto",
    "plataformas": [
-    "LinkedIn"
+    "Glassdoor"
    ],
-   "link": "https://www.linkedin.com/jobs/view/4500209105/",
+   "link": "https://www.glassdoor.com.br/partner/jobListing.htm?jobListingId=1010326180651",
    "links": {
-    "LinkedIn": "https://www.linkedin.com/jobs/view/4500209105/"
+    "Glassdoor": "https://www.glassdoor.com.br/partner/jobListing.htm?jobListingId=1010326180651"
    },
-   "descricao": "Engenheiro(a) de Dados IA Sênior\n PJ | Remoto | Atuação em pipelines, integrações, arquitetura de dados e suporte a Analytics e IA\n Estamos em busca de uma pessoa Engenheira de Dados Sênior para atuar na construção e evolução de soluções de dados de alta relevância, contribuindo diretamente para a arquitetura, confiabilidade e escalabilidade da plataforma.\nA posição terá forte interface com Engenharia, Arquitetura, Analytics, Inteligência Artificial e áreas de negócio, assumindo maior autonomia nas decisões técnicas e apoiando a definição de padrões para disponibilização de dados confiáveis, governados e preparados para diferentes contextos de uso.\n O que você vai encontrar no desafio:\n - Projetar, desenvolver e evoluir pipelines de dados ETL/ELT\n- Integrar dados provenientes de bancos, APIs, arquivos e sistemas corporativos\n- Evoluir arquiteturas de Data Lake, Data Warehouse e Lakehouse\n- Definir modelos de dados para consumo por Analytics, BI e aplicações de IA\n- Estruturar processos de tratamento, transformação e qualidade de dados\n- Implementar monitoramento, observabilidade e tratamento de falhas nos pipelines\n- Apoiar decisões arquiteturais e definição de padrões técnicos\n- Garantir documentação, versionamento e rastreabilidade das soluções\n- Evoluir práticas de CI/CD, segurança, governança e DataOps\n- Atuar como referência técnica na análise e resolução de problemas complexos\n- Apoiar tecnicamente profissionais de menor senioridade\n Requisitos técnicos:\n Banco de Dados e Programação\n - SQL avançado\n- Python aplicado à Engenharia de Dados\n- PostgreSQL, SQL Server, Oracle ou MySQL\n- Modelagem de dados relacional e dimensional\n- Otimização e análise de consultas e processamento de dados\n Engenharia e Arquitetura de Dados\n - Experiência sólida com pipelines ETL/ELT\n- Integração via APIs REST\n- Manipulação de JSON, CSV e Parquet\n- Data Lake e Data Warehouse\n- Arquiteturas Lakehouse\n- Tratamento, transformação e qualidade de dados\n- Capacidade de definir soluções escaláveis e sustentáveis\n Cloud e Engenharia\n - Experiência com AWS, Azure, GCP ou Oracle Cloud\n- Git e controle de versão\n- CI/CD\n- Segurança e governança de dados\n- Experiência em ambientes ágeis\n Diferenciais:\n - Apache Spark / PySpark\n- Databricks\n- Airflow ou outras ferramentas de orquestração\n- dbt\n- Kafka ou tecnologias de streaming e mensageria\n- Delta Lake, Iceberg ou Hudi\n- Docker\n- DataOps\n- Terraform ou Infrastructure as Code\n- Ferramentas de catálogo e governança de dados\n- Power BI",
-   "tipo": "engenheiro",
-   "li_ap": "externa",
-   "internacional": false,
-   "salario": {
-    "valor": "R$ 9.000 – R$ 13.000/mês",
-    "origem": "pesquisado",
-    "fonte_nome": "Estimativa de mercado por cargo e nível (JobRise 2026 / Jooble); a empresa não divulga faixa",
-    "fonte_url": "https://jobrise.io/pt/blog/tabela-de-salarios-tech-brasil-2026/"
-   },
-   "curriculo": "curriculos/linkedin-4500209105.pdf"
-  },
-  {
-   "id": "linkedin-post-6fcbc6462f4b",
-   "dia": "2026-12-09",
-   "titulo": "Air Company contrata Power BI Analista de Dados em home office",
-   "empresa": "EmpregosTec",
-   "contrato": "CLT",
-   "local": "Brasil",
-   "modalidade": "Remoto",
-   "plataformas": [
-    "LinkedIn (post)"
-   ],
-   "link": "https://www.linkedin.com/feed/",
-   "links": {
-    "LinkedIn (post)": "https://www.linkedin.com/feed/"
-   },
-   "descricao": "EmpregosTec\n8 h • \nSeguir\n🏠✅ Nova Vaga Remota Encontrada!\nPower BI Analista de Dados na Air Company: trabalho 100% remoto, CLT \\(efetivo\\). Veja atividades, requisitos e como se candidatar.\n👉🏻 https://lnkd.in/d6HvXQhz\n#homeoffice #vagaremota\n… mais\nAir Company contrata Power BI Analista de Dados em home office\nAir Company contrata Power BI Analista de Dados em home office\nquerohome.com.br\n​\n​\n​\n​",
+   "descricao": "Vaga recebida pelo alerta do Glassdoor (trabalho remoto). Descrição completa no link da vaga.",
    "tipo": "analista",
    "internacional": false,
    "salario": {
-    "valor": "R$ 6.000 – R$ 9.000/mês",
+    "valor": "R$ 4.000 – R$ 6.000/mês",
     "origem": "pesquisado",
     "fonte_nome": "Estimativa de mercado por cargo e nível (JobRise 2026 / Jooble); a empresa não divulga faixa",
     "fonte_url": "https://jobrise.io/pt/blog/tabela-de-salarios-tech-brasil-2026/"
    },
-   "curriculo": "curriculos/linkedin-post-6fcbc6462f4b.pdf"
-  },
-  {
-   "id": "linkedin-post-16c7b1d149c6",
-   "dia": "2026-12-09",
-   "titulo": "Air Company contrata Power BI Analista de Dados em home office",
-   "empresa": "Empregando BR",
-   "contrato": "CLT",
-   "local": "Brasil",
-   "modalidade": "Remoto",
-   "plataformas": [
-    "LinkedIn (post)"
-   ],
-   "link": "https://www.linkedin.com/feed/",
-   "links": {
-    "LinkedIn (post)": "https://www.linkedin.com/feed/"
-   },
-   "descricao": "Empregando BR\n4 h • \nSeguir\n🏠✅ Nova Vaga Remota Encontrada!\r\nPower BI Analista de Dados na Air Company: trabalho 100% remoto, CLT \\(efetivo\\). Veja atividades, requisitos e como se candidatar.\r\n👉🏻 https://lnkd.in/d6HvXQhz\n#homeoffice #vagaremota\n… mais\nAir Company contrata Power BI Analista de Dados em home office\nAir Company contrata Power BI Analista de Dados em home office\nquerohome.com.br\n​\n​\n​\n​",
-   "tipo": "analista",
-   "internacional": false,
-   "salario": {
-    "valor": "R$ 6.000 – R$ 9.000/mês",
-    "origem": "pesquisado",
-    "fonte_nome": "Estimativa de mercado por cargo e nível (JobRise 2026 / Jooble); a empresa não divulga faixa",
-    "fonte_url": "https://jobrise.io/pt/blog/tabela-de-salarios-tech-brasil-2026/"
-   },
-   "curriculo": "curriculos/linkedin-post-16c7b1d149c6.pdf"
-  },
-  {
-   "id": "linkedin-post-240b56518de9",
-   "dia": "2026-12-09",
-   "titulo": "Jusfy — Data Engineer (PJ, remoto)",
-   "empresa": "Elton Jonhn Rodrigues Cavalcante",
-   "contrato": "CLT",
-   "local": "Brasil",
-   "modalidade": "Remoto",
-   "plataformas": [
-    "LinkedIn (post)"
-   ],
-   "link": "https://www.linkedin.com/feed/",
-   "links": {
-    "LinkedIn (post)": "https://www.linkedin.com/feed/"
-   },
-   "descricao": "Elton Jonhn Rodrigues Cavalcante\n • 2º\nEngenheiro de Dados & IA | SQL • Python • ETL/ELT • Pipelines | Infraestrutura, Redes e Engenharia de Software | +20 anos em TI\n10 min • \nSeguir\nTerça é dia de vagas no Brasil — e hoje são 3 oportunidades 100% remotas em Engenharia de Dados, conferidas hoje, 08/12.\n📌 Jusfy — Data Engineer (PJ, remoto)\nLegaltech em crescimento busca quem construa e opere pipelines em produção. Python, SQL sólido, Airflow (ou Dagster/Prefect), AWS e data warehouse (BigQuery/Redshift). Diferencial: uso diário de IA (Claude) com visão crítica sobre o que o modelo gera. Sem exigência de inglês no anúncio.\n📌 Mellro Serviços de TI — Engenheiro(a) de Dados Sênior (PJ, remoto)\nArquitetura de dados com Databricks, AWS e PostgreSQL. Pede 3+ anos em Engenharia ou Arquitetura de Dados, PySpark, Delta Lake e Unity Catalog. Sem exigência de inglês no anúncio.\n📌 Nucleoengenharia — Engenheiro(a) de Dados, Analytics e Automação (CLT, remoto)\nDados aplicados a engenharia, manutenção e planejamento. Databricks, SQL, Power BI (DAX e Power Query) e CI/CD. Exige formação superior completa em Engenharia. Sem exigência de inglês no anúncio.\nNenhuma das três anuncia salário — e nenhuma exige inglês, um filtro que costuma barrar muita gente boa. Antes de se candidatar, confira se o seu perfil cobre os requisitos principais e adapte o currículo para a vaga.\nQual dessas combina mais com o seu momento? Conta nos comentários — e marque alguém que está procurando uma vaga em Dados.\n#VagasTI #EngenhariaDeDados #Dados #TrabalhoRemoto #CarreiraTech\n… mais\n​\n​\n​\n​",
-   "tipo": "engenheiro",
-   "internacional": false,
-   "salario": {
-    "valor": "R$ 9.000 – R$ 13.000/mês",
-    "origem": "pesquisado",
-    "fonte_nome": "Estimativa de mercado por cargo e nível (JobRise 2026 / Jooble); a empresa não divulga faixa",
-    "fonte_url": "https://jobrise.io/pt/blog/tabela-de-salarios-tech-brasil-2026/"
-   },
-   "curriculo": "curriculos/linkedin-post-240b56518de9.pdf"
-  },
-  {
-   "id": "linkedin-post-b5c00dc1ca22",
-   "dia": "2026-12-09",
-   "titulo": "Data Engineer",
-   "empresa": "Bianca Fernandes",
-   "contrato": "Não informado",
-   "local": "Brasil",
-   "modalidade": "Remoto",
-   "plataformas": [
-    "LinkedIn (post)"
-   ],
-   "link": "https://www.linkedin.com/feed/",
-   "links": {
-    "LinkedIn (post)": "https://www.linkedin.com/feed/"
-   },
-   "descricao": "Bianca Fernandes\n • 2º\nTech Recruiter e Mentora de Carreira para profissionais de Tecnologia | Soft skills | LinkedIn | Currículo | Preparação para entrevistas | Posicionamento estratégico\n6 h • \nSeguir\n🔊 Vagas para Área de Dados! 🚀🚀(Compartilhando)\n📁 : Data Engineer\n🏭 : OSF Digital\n🌎 : Remoto\n🔗 : https://lnkd.in/dhVvFCqR\n📁 : ENGENHEIRO DE DADOS (AZURE)\n🏭 : Brid Soluções®\n🌎 : Remoto\n🔗 : https://lnkd.in/d3bGTYbJ\n📁 : Data Engineer Senior - Microsoft Fabric\n🏭 : Arkano\n🌎 : Remoto\n🔗 : https://lnkd.in/djZ9UF8X\n📁 : Data Engineer\n🏭 : Jobgether\n🌎 : Remoto\n🔗 : https://lnkd.in/d3khuuaU\n📁 : Data Engineer - Databricks & PySpark\n🏭 : FullStack\n🌎 : Remoto\n🔗 : https://lnkd.in/dBESPCet\n📁 : Engenheiro de Dados Sênior\n🏭 : Jobgether\n🌎 : Remoto\n🔗 : https://lnkd.in/d979jRmS\n📁 : Senior Data Engineer GCP\n🏭 : Jobgether\n🌎 : Remoto\n🔗 : https://lnkd.in/dPPn7Wcb\n📁 : Pessoa Engenheira de Dados Sênior\n🏭 : BRQ Digital Solutions\n🌎 : São Paulo, SP (Híbrido)\n🔗 : https://lnkd.in/dHxc6nwn\n📁 : Analista de dados sênior\n🏭 : AI/R\n🌎 : Remoto\n🔗 : https://lnkd.in/dCUfDkts\n📁 : Analista de Dados Junior\n🏭 : B3\n🌎 : São Paulo, SP (Híbrido)\n🔗 : https://lnkd.in/dWeZXKa6\n📁 : Analista de Dados - Júnior\n🏭 : Accenture Brasil\n🌎 : São José dos Campos, SP (Híbrido)\n🔗 : https://lnkd.in/d9zRSfgA\n📁 : Analista de BI Pleno\n🏭 : Snack Content\n🌎 : São Paulo, SP (Híbrido)\n🔗 : https://lnkd.in/dZKc7W6t\n📁 : AI Engineer Semi Senior - Databricks\n🏭 : Jobgether\n🌎 : Remoto\n🔗 : https://lnkd.in/dJ7vqfjb\n📁 : Senior Machine Learning Engineer\n🏭 : Jobgether\n🌎 : Remoto\n🔗 : https://lnkd.in/dq4Zyk22\n📁 : Senior Machine Learning Engineer\n🏭 : More Espresso\n🌎 : Remoto\n🔗 : https://lnkd.in/dZFVRUib\n📁 : AI Engineer\n🏭 : Vindler\n🌎 : Remoto\n🔗 : https://lnkd.in/dz2Djsbt\n📁 : Senior AI/Machine Learning Engineer\n🏭 : Handoff\n🌎 : São Paulo, SP (Híbrido)\n🔗 : https://lnkd.in/d3z7Ei5c\n📁 : Machine Learning Engineer - Especialista\n🏭 : TIM Brasil\n🌎 : Rio de Janeiro, RJ (Híbrido)\n🔗 : https://lnkd.in/diMnV5gN\n🚀🚀🚀\n… mais\n​\n​\n​\n​",
-   "tipo": "engenheiro",
-   "internacional": true,
-   "salario": {
-    "valor": "US$ 2.500 – US$ 4.500/mês (vaga internacional, faixa não divulgada)",
-    "origem": "pesquisado",
-    "fonte_nome": "Referência: vaga remota de Data Engineer da Sezzle no Brasil divulga US$ 2.800–4.500/mês",
-    "fonte_url": "https://www.linkedin.com/jobs/view/4487945636/"
-   },
-   "curriculo": "curriculos/linkedin-post-b5c00dc1ca22.pdf"
+   "curriculo": "curriculos/glassdoor-datum-analista-dados-jr.pdf"
   },
   {
    "id": "gupy-12999644",
@@ -320,39 +163,12 @@ window.VAGAS_DADOS = {
    "tipo": "analista",
    "internacional": false,
    "salario": {
-    "valor": "R$ 6.000 – R$ 9.000/mês",
+    "valor": "R$ 6.000/mês (média na empresa)",
     "origem": "pesquisado",
-    "fonte_nome": "Estimativa de mercado por cargo e nível (JobRise 2026 / Jooble); a empresa não divulga faixa",
-    "fonte_url": "https://jobrise.io/pt/blog/tabela-de-salarios-tech-brasil-2026/"
+    "fonte_nome": "Indeed: Stefanini, cargo Analista de BI (6 salários; média R$ 6.016; cópia de 11/09/2026)",
+    "fonte_url": "https://br.indeed.com/cmp/Stefanini-1/salaries"
    },
    "curriculo": "curriculos/gupy-12999644.pdf"
-  },
-  {
-   "id": "linkedin-4497459820",
-   "dia": "2026-12-08",
-   "titulo": "Data Engineer",
-   "empresa": "OSF Digital",
-   "contrato": "Não informado",
-   "local": "Brasil",
-   "modalidade": "Remoto",
-   "plataformas": [
-    "LinkedIn"
-   ],
-   "link": "https://www.linkedin.com/jobs/view/4497459820/",
-   "links": {
-    "LinkedIn": "https://www.linkedin.com/jobs/view/4497459820/"
-   },
-   "descricao": "Buscamos um(a) Engenheiro(a) de Dados Sênior com foco em Inteligência Artificial para atuar na construção e evolução da infraestrutura de dados que suporta soluções de IA e Machine Learning. \n Esse profissional será responsável por desenvolver arquiteturas escaláveis de dados, garantir qualidade, disponibilidade e segurança das informações, além de viabilizar a operacionalização de modelos de IA em ambiente produtivo. A posição exige forte interação com áreas de negócio, cientistas de dados, engenharia de software e arquitetura de dados, transformando necessidades estratégicas em soluções tecnológicas de alto impacto. \n Atuação 100% remoto\n Principais Responsabilidades:\n - Desenvolver, otimizar e orquestrar pipelines de dados (ETL/ELT) para ambientes de Data Lake e Data Warehouse em AWS e GCP. \n - Implementar processos de ingestão, transformação, padronização, enriquecimento e disponibilização de grandes volumes de dados para projetos de IA e Machine Learning. \n - Construir e gerenciar Feature Stores, garantindo o uso de dados reutilizáveis e padronizados para modelos analíticos. \n - Automatizar fluxos de treinamento, validação, deploy e monitoramento de modelos utilizando práticas de MLOps. \n - Operacionalizar modelos desenvolvidos pelos times de Data Science, assegurando escalabilidade, estabilidade e eficiência em produção. \n - Projetar soluções de dados voltadas para todo o ciclo de vida da IA, desde a coleta até a disponibilização de features para consumo dos modelos. \n - Garantir qualidade, observabilidade, governança e segurança dos dados, atuando em conformidade com a LGPD. \n - Provisionar e otimizar ambientes em nuvem utilizando Infraestrutura como Código (IaC). \n - Atuar como interface técnica entre áreas de negócio e tecnologia, apoiando decisões baseadas em dados e IA. \n Requisitos\n - Experiência sólida na construção e manutenção de pipelines de dados para projetos de Inteligência Artificial e Machine Learning. \n - Vivência com arquitetura de dados em ambientes cloud (AWS e/ou GCP). \n - Experiência em MLOps e automação de ciclos de Machine Learning. \n - Conhecimento em desenvolvimento e orquestração de pipelines de dados. \n - Experiência com Data Lakes, Data Warehouses e grandes volumes de dados. \n - Atuação em ambientes ágeis utilizando Scrum e/ou Kanban. \n - Experiência com observabilidade, monitoramento e governança de dados. \n Competências técnicas:\n Linguagens e programação\n - Python (obrigatório) \n - Bash/Shell Script \n Frameworks de IA e",
-   "tipo": "engenheiro",
-   "li_ap": "externa",
-   "internacional": false,
-   "salario": {
-    "valor": "R$ 9.000 – R$ 13.000/mês",
-    "origem": "pesquisado",
-    "fonte_nome": "Estimativa de mercado por cargo e nível (JobRise 2026 / Jooble); a empresa não divulga faixa",
-    "fonte_url": "https://jobrise.io/pt/blog/tabela-de-salarios-tech-brasil-2026/"
-   },
-   "curriculo": "curriculos/linkedin-4497459820.pdf"
   },
   {
    "id": "linkedin-4497415628",
@@ -434,10 +250,10 @@ window.VAGAS_DADOS = {
    "tipo": "analista",
    "internacional": false,
    "salario": {
-    "valor": "R$ 6.000 – R$ 9.000/mês",
+    "valor": "R$ 5.000 – R$ 6.000/mês",
     "origem": "pesquisado",
-    "fonte_nome": "Estimativa de mercado por cargo e nível (JobRise 2026 / Jooble); a empresa não divulga faixa",
-    "fonte_url": "https://jobrise.io/pt/blog/tabela-de-salarios-tech-brasil-2026/"
+    "fonte_nome": "Glassdoor: Compass UOL, cargo Analista de Dados Pleno (2 salários; faixa informada)",
+    "fonte_url": "https://www.glassdoor.com/Salary/Compass-Uol-Lhost-80-Salaries-EI_IE1331935.0,11_IL.12,20_IC2422860.htm"
    },
    "curriculo": "curriculos/gupy-12989673.pdf"
   },

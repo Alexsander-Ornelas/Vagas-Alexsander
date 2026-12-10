@@ -706,5 +706,53 @@
   "chave": "orangedoor|pessoa engenheira de dados pleno",
   "motivo": "Removida a pedido do usuário",
   "em": "2026-12-09"
+ },
+ {
+  "id": "linkedin-post-6b2936eafb2c",
+  "chave": "todas as vagas|analista bi pl",
+  "motivo": "Repetida: lista de vagas com o mesmo ANALISTA BI PL da Stefanini (gupy-12999644)",
+  "em": "2026-12-09"
+ },
+ {
+  "id": "linkedin-post-5546bb9f07da",
+  "chave": "go jobs brasil|vaga home office de analista bi pl na grupo stefanini",
+  "motivo": "Repetida: Analista BI Pl da Stefanini (gupy-12999644)",
+  "em": "2026-12-09"
+ },
+ {
+  "id": "linkedin-post-a1b1ff004efa",
+  "chave": "marcio ricardo dos santos costa|engenheiro de dados",
+  "motivo": "Repetida: lista de vagas com o Engenheiro de Dados da +A Educação (gupy-13003325)",
+  "em": "2026-12-09"
+ },
+ {
+  "id": "linkedin-4500209105",
+  "chave": "fmx solucoes|engenheiro a de dados ia",
+  "motivo": "Nível Sênior (informado na descrição)",
+  "em": "2026-12-09"
+ },
+ {
+  "id": "linkedin-4497459820",
+  "chave": "osf digital|data engineer",
+  "motivo": "Nível Sênior (informado na descrição)",
+  "em": "2026-12-09"
+ },
+ {
+  "id": "linkedin-post-b5c00dc1ca22",
+  "chave": "bianca fernandes|data engineer",
+  "motivo": "Lista de vagas; o Data Engineer (OSF Digital) é Sênior",
+  "em": "2026-12-09"
+ },
+ {
+  "id": "linkedin-post-6fcbc6462f4b",
+  "chave": "empregostec|air company contrata power bi analista de dados em home office",
+  "motivo": "Nível Sênior: Power BI Analista de Dados | Senior (Air Company)",
+  "em": "2026-12-09"
+ },
+ {
+  "id": "linkedin-post-16c7b1d149c6",
+  "chave": "empregando br|air company contrata power bi analista de dados em home office",
+  "motivo": "Nível Sênior: Power BI Analista de Dados | Senior (Air Company)",
+  "em": "2026-12-09"
  }
 ]
