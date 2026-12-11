@@ -2070,5 +2070,299 @@
   "sal": "R$ 1.828,04/mês",
   "link": "https://br.indeed.com/viewjob?jk=d04486aa860e921c",
   "desc": "&lt;ul style=\"list-style-type:circle;Margin-top: 0px;Margin-bottom: 0px;padding-left:20px;\"&gt; &lt;li style=\"Margin-bottom:0px;\"&gt;II. Realizar cadastro de biometria de novos funcionários;&lt;/li&gt;&lt;li&gt;IV. Abrir chamada no sistema quando houver alguma intercorrência (relacionada a TI);&lt;/li&gt;&lt;/ul&gt;"
+ },
+ {
+  "id": "indeed-595a2e81e8f0e2ea",
+  "src": [
+   "Indeed"
+  ],
+  "tit": "Data Engineer - (Mid-Level) | (Remote)",
+  "emp": "Air Company",
+  "dia": "2026-12-10",
+  "loc_txt": "Remoto",
+  "remoto": true,
+  "sal": "",
+  "link": "https://br.indeed.com/viewjob?jk=595a2e81e8f0e2ea",
+  "desc": "A AI/R é uma empresa de tecnologia que leva Agentic AI para o centro das operações de grandes players do mercado. Kit de boas-vindas no onboarding;"
+ },
+ {
+  "id": "indeed-f59a4e5294294703",
+  "src": [
+   "Indeed"
+  ],
+  "tit": "Profissional Analista de Power BI",
+  "emp": "Radix Engenharia e Software",
+  "dia": "2026-12-10",
+  "loc_txt": "Remoto",
+  "remoto": true,
+  "sal": "",
+  "link": "https://br.indeed.com/viewjob?jk=f59a4e5294294703",
+  "desc": "Familiaridade com Azure, Snowflake ou outras plataformas de dados em nuvem. Experiência de pelo menos 1 ano em linguagens de programação estatísticas (python ou…"
+ },
+ {
+  "id": "indeed-75ddfb4ac89f4ad1",
+  "src": [
+   "Indeed"
+  ],
+  "tit": "Analista de Dados II",
+  "emp": "Grupo RBS",
+  "dia": "2026-12-09",
+  "loc_txt": "Remoto",
+  "remoto": true,
+  "sal": "",
+  "link": "https://br.indeed.com/viewjob?jk=75ddfb4ac89f4ad1",
+  "desc": "No Grupo RBS, conectamos marcas, pessoas e comunidades por meio de um ecossistema de comunicação que integra mídia, conteúdo, eventos e soluções digitais."
+ },
+ {
+  "id": "indeed-4333a98f80ff30b1",
+  "src": [
+   "Indeed"
+  ],
+  "tit": "Power BI Data Analyst | Sr (Remoto)",
+  "emp": "Air Company",
+  "dia": "2026-12-10",
+  "loc_txt": "Remoto",
+  "remoto": true,
+  "sal": "",
+  "link": "https://br.indeed.com/viewjob?jk=4333a98f80ff30b1",
+  "desc": "A AI/R é uma empresa de tecnologia que leva Agentic AI para o centro das operações de grandes players do mercado. Experiência com dados de origem SAP;"
+ },
+ {
+  "id": "indeed-12687bebd634804d",
+  "src": [
+   "Indeed"
+  ],
+  "tit": "ANALISTA PLANEJAMENTO FINANCEIRO PL - MTZ",
+  "emp": "Azul Linhas Aéreas Brasileiras",
+  "dia": "2026-12-10",
+  "loc_txt": "Remoto",
+  "remoto": true,
+  "sal": "",
+  "link": "https://br.indeed.com/viewjob?jk=12687bebd634804d",
+  "desc": "Participar da manutenção e evolução de dashboards e relatórios em Excel, Power BI ou ferramentas similares; Ensino superior em Administração, Economia, Ciências…"
+ },
+ {
+  "id": "indeed-0ad8848154f78e4a",
+  "src": [
+   "Indeed"
+  ],
+  "tit": "Analista de Testes (Sistemas 4) | Cresol CSC (remoto)",
+  "emp": "Cresol Oficial",
+  "dia": "2026-12-10",
+  "loc_txt": "Remoto",
+  "remoto": true,
+  "sal": "",
+  "link": "https://br.indeed.com/viewjob?jk=0ad8848154f78e4a",
+  "desc": "Estamos em busca de um Analista de Qualidade de Software (QA) para integrar nosso time de desenvolvimento. Conhecimento em banco de dados SQL (PostgreSQL);"
+ },
+ {
+  "id": "indeed-17f0baad2b7f3d58",
+  "src": [
+   "Indeed"
+  ],
+  "tit": "Analista de Sistemas Pleno | QA",
+  "emp": "Riachuelo",
+  "dia": "2026-12-09",
+  "loc_txt": "Remoto",
+  "remoto": true,
+  "sal": "",
+  "link": "https://br.indeed.com/viewjob?jk=17f0baad2b7f3d58",
+  "desc": "Lembramos que nossas oportunidades são para todos. Conhecimento em escrita de cenários utilizando BDD (Behavior Driven Development);"
+ },
+ {
+  "id": "indeed-f83abb435ff960ce",
+  "src": [
+   "Indeed"
+  ],
+  "tit": "ANALISTA DE DESENVOLVIMENTO DE SOFTWARE PLENO (Runtalent)",
+  "emp": "Jobbol",
+  "dia": "2026-12-10",
+  "loc_txt": "Remoto",
+  "remoto": true,
+  "sal": "",
+  "link": "https://br.indeed.com/viewjob?jk=f83abb435ff960ce",
+  "desc": "Implementação de interfaces responsivas e componentes reutilizáveis. Desenvolvimento e manutenção de aplicações web e APIs REST."
+ },
+ {
+  "id": "indeed-5578e3b663a2f4ef",
+  "src": [
+   "Indeed"
+  ],
+  "tit": "ANALISTA FINANCEIRO (Opten BPO)",
+  "emp": "Jobbol",
+  "dia": "2026-12-09",
+  "loc_txt": "Remoto",
+  "remoto": true,
+  "sal": "",
+  "link": "https://br.indeed.com/viewjob?jk=5578e3b663a2f4ef",
+  "desc": "Empresa de BPO Contábil e Financeiro busca profissional Analista Financeiro em Salvador. A Opten BPO é uma empresa especializada em terceirização de…"
+ },
+ {
+  "id": "indeed-5a53254e7101a284",
+  "src": [
+   "Indeed"
+  ],
+  "tit": "ANALISTA DE MÍDIA PAGA (ADS)",
+  "emp": "The Coffee Canada",
+  "dia": "2026-12-09",
+  "loc_txt": "Remoto",
+  "remoto": true,
+  "sal": "R$ 4.000 – R$ 5.000/mês",
+  "link": "https://br.indeed.com/viewjob?jk=5a53254e7101a284",
+  "desc": "Mínimo de 3 anos de experiência comprovada com gestão de campanhas de ADS. Desenvolver testes A/B e estratégias de otimização de conversão (CRO)."
+ },
+ {
+  "id": "indeed-99bfb6271eec1f54",
+  "src": [
+   "Indeed"
+  ],
+  "tit": "Analista de Cybersecurity Sênior | Remoto",
+  "emp": "Sympla",
+  "dia": "2026-12-10",
+  "loc_txt": "Remoto",
+  "remoto": true,
+  "sal": "",
+  "link": "https://br.indeed.com/viewjob?jk=99bfb6271eec1f54",
+  "desc": "Vivência em investigação de incidentes de segurança ou fraude. Experiência com Threat Modeling e práticas de Secure by Design."
+ },
+ {
+  "id": "indeed-72096084a990dfa3",
+  "src": [
+   "Indeed"
+  ],
+  "tit": "Big Data Engineer",
+  "emp": "Timofi",
+  "dia": "2026-12-10",
+  "loc_txt": "Remoto",
+  "remoto": true,
+  "sal": "",
+  "link": "https://br.indeed.com/viewjob?jk=72096084a990dfa3",
+  "desc": "De 2 a 6 anos de experiência profissional em engenharia de dados. Melhorar a qualidade dos dados, a documentação e os fluxos de processamento."
+ },
+ {
+  "id": "indeed-f59a4e5294294703",
+  "src": [
+   "Indeed"
+  ],
+  "tit": "Profissional Analista de Power BI",
+  "emp": "Radix Engenharia e Software",
+  "dia": "2026-12-10",
+  "loc_txt": "Remoto",
+  "remoto": true,
+  "sal": "",
+  "link": "https://br.indeed.com/viewjob?jk=f59a4e5294294703",
+  "desc": "Familiaridade com Azure, Snowflake ou outras plataformas de dados em nuvem. Experiência de pelo menos 1 ano em linguagens de programação estatísticas (python ou…"
+ },
+ {
+  "id": "indeed-75ddfb4ac89f4ad1",
+  "src": [
+   "Indeed"
+  ],
+  "tit": "Analista de Dados II",
+  "emp": "Grupo RBS",
+  "dia": "2026-12-10",
+  "loc_txt": "Remoto",
+  "remoto": true,
+  "sal": "",
+  "link": "https://br.indeed.com/viewjob?jk=75ddfb4ac89f4ad1",
+  "desc": "No Grupo RBS, conectamos marcas, pessoas e comunidades por meio de um ecossistema de comunicação que integra mídia, conteúdo, eventos e soluções digitais."
+ },
+ {
+  "id": "indeed-4333a98f80ff30b1",
+  "src": [
+   "Indeed"
+  ],
+  "tit": "Power BI Data Analyst | Sr (Remoto)",
+  "emp": "Air Company",
+  "dia": "2026-12-10",
+  "loc_txt": "Remoto",
+  "remoto": true,
+  "sal": "",
+  "link": "https://br.indeed.com/viewjob?jk=4333a98f80ff30b1",
+  "desc": "Experiência com dados de origem SAP; Trabalhar em um time ágil com Product Owner, Agile Master, engenheiros e cientistas de dados."
+ },
+ {
+  "id": "indeed-cf8529b5745ca01f",
+  "src": [
+   "Indeed"
+  ],
+  "tit": "Senior Analytics Engineer",
+  "emp": "Remessa Online",
+  "dia": "2026-12-09",
+  "loc_txt": "Remoto",
+  "remoto": true,
+  "sal": "",
+  "link": "https://br.indeed.com/viewjob?jk=cf8529b5745ca01f",
+  "desc": "Evoluir a arquitetura medalhão (bronze, silver e gold) no Databricks, junto com o time de engenharia de dados, para que a camada gold seja a fonte oficial dos…"
+ },
+ {
+  "id": "indeed-88957ad67f9ef07a",
+  "src": [
+   "Indeed"
+  ],
+  "tit": "Cientista de Dados Pleno (Remoto)",
+  "emp": "DUX Company",
+  "dia": "2026-12-09",
+  "loc_txt": "Remoto",
+  "remoto": true,
+  "sal": "",
+  "link": "https://br.indeed.com/viewjob?jk=88957ad67f9ef07a",
+  "desc": "Documentar os modelos e contribuir com a disseminação de boas práticas de ciência de dados no time. Day-off de aniversário + vale-presente;"
+ },
+ {
+  "id": "indeed-467b92251816c796",
+  "src": [
+   "Indeed"
+  ],
+  "tit": "Profissional Líder de Consultoria em Operações de Produção",
+  "emp": "Radix Engenharia e Software",
+  "dia": "2026-12-09",
+  "loc_txt": "Remoto",
+  "remoto": true,
+  "sal": "",
+  "link": "https://br.indeed.com/viewjob?jk=467b92251816c796",
+  "desc": "Buscamos uma pessoa para liderar um projeto de consultoria voltado à definição da Filosofia de Operação de um centro que vai monitorar cerca de 1.200…"
+ },
+ {
+  "id": "indeed-b81dabe1290bdb40",
+  "src": [
+   "Indeed"
+  ],
+  "tit": "Automação de Testes Pleno",
+  "emp": "NTconsult",
+  "dia": "2026-12-09",
+  "loc_txt": "Remoto",
+  "remoto": true,
+  "sal": "",
+  "link": "https://br.indeed.com/viewjob?jk=b81dabe1290bdb40",
+  "desc": "Desenvolvimento de frameworks e scripts para criação de massa de testes. O Projeto: Estamos procurando excepcionais profissionais em Automação de testes para…"
+ },
+ {
+  "id": "indeed-681eadc4c8575c3b",
+  "src": [
+   "Indeed"
+  ],
+  "tit": "Profissional Desenvolvedor Fullstack Pleno",
+  "emp": "Radix Engenharia e Software",
+  "dia": "2026-12-09",
+  "loc_txt": "Remoto",
+  "remoto": true,
+  "sal": "",
+  "link": "https://br.indeed.com/viewjob?jk=681eadc4c8575c3b",
+  "desc": "Conhecimento em bancos de dados relacionais e SQL. Parceria com empresa de coworkings no Brasil. Clube de Vantagens com descontos em diversos parceiros."
+ },
+ {
+  "id": "indeed-99bfb6271eec1f54",
+  "src": [
+   "Indeed"
+  ],
+  "tit": "Analista de Cybersecurity Sênior | Remoto",
+  "emp": "Sympla",
+  "dia": "2026-12-10",
+  "loc_txt": "Remoto",
+  "remoto": true,
+  "sal": "",
+  "link": "https://br.indeed.com/viewjob?jk=99bfb6271eec1f54",
+  "desc": "Vivência em investigação de incidentes de segurança ou fraude. Experiência com Threat Modeling e práticas de Secure by Design."
  }
 ]
