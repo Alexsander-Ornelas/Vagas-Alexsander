@@ -1,6 +1,6 @@
 // Arquivo reescrito pela automação a cada rodada. Não editar à mão.
 window.VAGAS_DADOS = {
- "atualizado_em": "2026-12-11T20:06:47-03:00",
+ "atualizado_em": "2026-12-11T20:15:38-03:00",
  "vagas": [
   {
    "id": "gupy-13022928",
@@ -91,11 +91,13 @@ window.VAGAS_DADOS = {
    "local": "Brasil",
    "modalidade": "Remoto",
    "plataformas": [
-    "Gupy"
+    "Gupy",
+    "Indeed"
    ],
    "link": "https://aircompany.gupy.io/job/eyJqb2JJZCI6MTMwMTU0MTEsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=",
    "links": {
-    "Gupy": "https://aircompany.gupy.io/job/eyJqb2JJZCI6MTMwMTU0MTEsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0="
+    "Gupy": "https://aircompany.gupy.io/job/eyJqb2JJZCI6MTMwMTU0MTEsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=",
+    "Indeed": "https://br.indeed.com/viewjob?jk=01d0c852704280ad"
    },
    "descricao": "SOMOS A AI/R, ESPECIALISTAS EM AGENTIC AIA AI/R é uma empresa de tecnologia que leva Agentic AI para o centro das operações de grandes players do mercado. Somos mais de 5.000 profissionais e unimos profundidade técnica e estratégia de negócio para entregar resultados mensuráveis em mais de 16 setores.Aqui, desenvolvimento faz parte do trabalho de todo dia. Cada profissional tem acesso a trilhas de aprendizado, certificações pagas pela empresa, mentoria e oportunidades de carreira internacional. Boa parte desse crescimento acontece ao lado dos nossos parceiros, como AWS, Salesforce, Databricks, Google Cloud, Microsoft, Adobe, ServiceNow, Zendesk, Oracle e GitHub. Com eles, nossos times usam ferramentas avançadas, conquistam certificações exclusivas e enfrentam desafios técnicos em escala global.Cuidamos de quem faz a AI/R acontecer. Nossos benefícios apoiam a saúde, o bem-estar e a qualidade de vida, e o modelo remoto dá liberdade para trabalhar de onde você rende mais.Buscamos talentos que queiram construir com a gente o que vem a seguir em Agentic AI.\nResponsabilidades e atribuições\nDesenvolver, implementar e manter pipelines de dados escaláveis e confiáveis, garantindo a ingestão, transformação e disponibilização de dados;Construir e otimizar processos ETL/ELT, incluindo a orquestração e automação de cargas de dados;Desenvolver soluções de processamento e transformação de dados utilizando Python, PySpark e SQL;Implementar e evoluir arquiteturas de Data Lake e Data Lakehouse;Aplicar técnicas de modelagem de dados, visando qualidade, consistência e eficiência no consumo das informações;Garantir a performance, confiabilidade e qualidade dos pipelines e processos de engenharia de dados;Aplicar boas práticas de desenvolvimento, versionamento de código, testes e integração e entrega contínua (CI/CD);Atuar na integração de diferentes fontes de dados, contribuindo para a disponibilização de informações para análises e soluções de negócio.\nRequisitos e qualificações\nExperiência com Databricks para desenvolvimento e processamento de soluções de engenharia de dados;Experiência com SQL avançado e Python, incluindo PySpark;Experiência na construção e manutenção de pipelines ETL/ELT e orquestração de cargas de dados;Conhecimento em modelagem de dados dimensional e para arquiteturas Lakehouse;Experiência com Git e boas práticas de engenharia de software, incluindo testes e CI/CD;Conhecimento em tecnologias de processamento distribuído, como Apache Spark;Experiência com",
    "tipo": "engenheiro",
@@ -160,7 +162,8 @@ window.VAGAS_DADOS = {
     "fonte_nome": "Estimativa de mercado por cargo e nível (JobRise 2026 / Jooble); a empresa não divulga faixa",
     "fonte_url": "https://jobrise.io/pt/blog/tabela-de-salarios-tech-brasil-2026/"
    },
-   "curriculo": "curriculos/indeed-f59a4e5294294703.pdf"
+   "curriculo": "curriculos/indeed-f59a4e5294294703.pdf",
+   "li_ap": "externa"
   },
   {
    "id": "linkedin-4361991873",
@@ -278,11 +281,13 @@ window.VAGAS_DADOS = {
    "local": "Brasil",
    "modalidade": "Remoto",
    "plataformas": [
-    "Gupy"
+    "Gupy",
+    "Indeed"
    ],
    "link": "https://aircompany.gupy.io/job/eyJqb2JJZCI6MTMwMTc5MjksInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=",
    "links": {
-    "Gupy": "https://aircompany.gupy.io/job/eyJqb2JJZCI6MTMwMTc5MjksInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0="
+    "Gupy": "https://aircompany.gupy.io/job/eyJqb2JJZCI6MTMwMTc5MjksInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=",
+    "Indeed": "https://br.indeed.com/viewjob?jk=de8e1c5f6ef9f680"
    },
    "descricao": "SOMOS A AI/R, ESPECIALISTAS EM AGENTIC AIA AI/R é uma empresa de tecnologia que leva Agentic AI para o centro das operações de grandes players do mercado. Somos mais de 5.000 profissionais e unimos profundidade técnica e estratégia de negócio para entregar resultados mensuráveis em mais de 16 setores.Aqui, desenvolvimento faz parte do trabalho de todo dia. Cada profissional tem acesso a trilhas de aprendizado, certificações pagas pela empresa, mentoria e oportunidades de carreira internacional. Boa parte desse crescimento acontece ao lado dos nossos parceiros, como AWS, Salesforce, Databricks, Google Cloud, Microsoft, Adobe, ServiceNow, Zendesk, Oracle e GitHub. Com eles, nossos times usam ferramentas avançadas, conquistam certificações exclusivas e enfrentam desafios técnicos em escala global.Cuidamos de quem faz a AI/R acontecer. Nossos benefícios apoiam a saúde, o bem-estar e a qualidade de vida, e o modelo remoto dá liberdade para trabalhar de onde você rende mais.Buscamos talentos que queiram construir com a gente o que vem a seguir em Agentic AI.\nResponsabilidades e atribuições\nProjetar, desenvolver e manter pipelines de dados (ingestão, transformação e disponibilização), em lote e quase em tempo real.Integrar dados de sistemas corporativos e operacionais, inclusive sistemas legados e ambientes on-premises e em nuvem.Modelar dados e estruturar camadas de dados (data lake ou lakehouse) para consumo por BI, analytics e ciência de dados.Aplicar práticas de governança, qualidade e segurança de dados: catalogação, linhagem, controle de acesso e monitoramento de qualidade.Participar das decisões de arquitetura de dados do time, com foco em escalabilidade, custo e confiabilidade.Atuar na sustentação das soluções em produção: monitoramento, correção de falhas e melhoria contínua.Trabalhar em time ágil, junto com Product Owner, Agile Master, analistas de BI e cientistas de dados.\nRequisitos e qualificações\nAzure Data Factory, Azure Data Lake, Databricks, DataSphere e Python.SQL avançado e Python (incluindo PySpark).Construção de pipelines ETL/ELT e orquestração de cargas.Modelagem de dados (dimensional e para lakehouse).Versionamento com Git e boas práticas de engenharia (testes, CI/CD).Diferenciais:Experiência com SAP Datasphere, Cognite ou Dataiku, e certificações nessas plataformas.Experiência com integração de dados de origem SAP.Experiência com dados industriais ou do setor de energia.Experiência com Power BI como camada de consumo.\nInformações adicionai",
    "tipo": "engenheiro",

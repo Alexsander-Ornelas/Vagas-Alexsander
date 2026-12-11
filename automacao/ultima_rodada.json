@@ -1,37 +1,6 @@
 {
- "quando": "2026-12-11T20:06:47-03:00",
- "novas": [
-  {
-   "id": "linkedin-4361991873",
-   "titulo": "Analista em Governança de Dados IA - Pipeline",
-   "empresa": "EY",
-   "plataforma": "LinkedIn"
-  },
-  {
-   "id": "linkedin-4495510058",
-   "titulo": "Engenheiro(a) de Dados | Data Warehouse, Governança e Qualidade de Dados",
-   "empresa": "Engesoftware Tecnologia S.A",
-   "plataforma": "LinkedIn (Simplificada)"
-  },
-  {
-   "id": "linkedin-4467798415",
-   "titulo": "DevOps Engineer (Data Services & Linux) - Remote - Latin America",
-   "empresa": "FullStack",
-   "plataforma": "LinkedIn"
-  },
-  {
-   "id": "linkedin-4474285067",
-   "titulo": "Analista Power BI Pleno",
-   "empresa": "DBC Company",
-   "plataforma": "LinkedIn"
-  },
-  {
-   "id": "linkedin-4500147202",
-   "titulo": "Analytics Engineer",
-   "empresa": "Docusign",
-   "plataforma": "LinkedIn"
-  }
- ],
+ "quando": "2026-12-11T20:15:38-03:00",
+ "novas": [],
  "buscas": [
   "busca_publicas.json",
   "busca_email_ok.json"
