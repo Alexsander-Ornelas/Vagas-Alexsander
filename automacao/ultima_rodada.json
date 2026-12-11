@@ -1,19 +1,6 @@
 {
- "quando": "2026-12-10T22:15:27-03:00",
- "novas": [
-  {
-   "id": "indeed-595a2e81e8f0e2ea",
-   "titulo": "Data Engineer - (Mid-Level) | (Remote)",
-   "empresa": "Air Company",
-   "plataforma": "Indeed"
-  },
-  {
-   "id": "indeed-f59a4e5294294703",
-   "titulo": "Profissional Analista de Power BI",
-   "empresa": "Radix Engenharia e Software",
-   "plataforma": "Indeed"
-  }
- ],
+ "quando": "2026-12-11T02:15:33-03:00",
+ "novas": [],
  "buscas": [
   "busca_publicas.json",
   "busca_email_ok.json"

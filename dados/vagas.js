@@ -1,6 +1,6 @@
 // Arquivo reescrito pela automação a cada rodada. Não editar à mão.
 window.VAGAS_DADOS = {
- "atualizado_em": "2026-12-10T22:15:27-03:00",
+ "atualizado_em": "2026-12-11T02:15:33-03:00",
  "vagas": [
   {
    "id": "glassdoor-toccato-desenvolvedor-bi",
@@ -1550,7 +1550,8 @@ window.VAGAS_DADOS = {
     "status": "enviada",
     "data": "2026-11-29",
     "aplicada_em": "2026-11-29T12:26:41-03:00"
-   }
+   },
+   "li_ap": "indefinida"
   },
   {
    "id": "linkedin-4493899452",
@@ -1580,7 +1581,8 @@ window.VAGAS_DADOS = {
     "status": "enviada",
     "data": "2026-11-29",
     "aplicada_em": "2026-11-29T12:26:41-03:00"
-   }
+   },
+   "li_ap": "indefinida"
   },
   {
    "id": "linkedin-4495870861",
