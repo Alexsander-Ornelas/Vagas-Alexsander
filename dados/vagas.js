@@ -1,7 +1,33 @@
 // Arquivo reescrito pela automação a cada rodada. Não editar à mão.
 window.VAGAS_DADOS = {
- "atualizado_em": "2026-12-10T14:58:30-03:00",
+ "atualizado_em": "2026-12-10T22:11:48-03:00",
  "vagas": [
+  {
+   "id": "glassdoor-toccato-desenvolvedor-bi",
+   "dia": "2026-12-10",
+   "titulo": "Desenvolvedor de BI",
+   "empresa": "Toccato Tecnologia em Sistemas",
+   "contrato": "Não informado",
+   "local": "Brasília, DF",
+   "modalidade": "Não informado",
+   "plataformas": [
+    "Glassdoor"
+   ],
+   "link": "https://www.glassdoor.com.br/partner/jobListing.htm?jobListingId=1009706163452",
+   "links": {
+    "Glassdoor": "https://www.glassdoor.com.br/partner/jobListing.htm?jobListingId=1009706163452"
+   },
+   "descricao": "Vaga recebida pelo alerta do Glassdoor (Brasília/DF; anúncio publicado há mais de 30 dias). Descrição completa no link da vaga.",
+   "tipo": "analista",
+   "internacional": false,
+   "salario": {
+    "valor": "R$ 6.000 – R$ 9.000/mês",
+    "origem": "pesquisado",
+    "fonte_nome": "Estimativa de mercado por cargo e nível (JobRise 2026 / Jooble); a empresa não divulga faixa",
+    "fonte_url": "https://jobrise.io/pt/blog/tabela-de-salarios-tech-brasil-2026/"
+   },
+   "curriculo": "curriculos/glassdoor-toccato-desenvolvedor-bi.pdf"
+  },
   {
    "id": "gupy-13016945",
    "dia": "2026-12-10",
@@ -189,10 +215,10 @@ window.VAGAS_DADOS = {
    "tipo": "analista",
    "internacional": false,
    "salario": {
-    "valor": "R$ 6.000 – R$ 9.000/mês",
+    "valor": "R$ 4.410/mês",
     "origem": "pesquisado",
-    "fonte_nome": "Estimativa de mercado por cargo e nível (JobRise 2026 / Jooble); a empresa não divulga faixa",
-    "fonte_url": "https://jobrise.io/pt/blog/tabela-de-salarios-tech-brasil-2026/"
+    "fonte_nome": "Indeed: Grupo RBS, cargo Analista de Dados (4 salários informados)",
+    "fonte_url": "https://br.indeed.com/cmp/Grupo-RBS/salaries"
    },
    "curriculo": "curriculos/gupy-12979195.pdf"
   },
