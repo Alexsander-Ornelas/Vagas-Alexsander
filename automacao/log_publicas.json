@@ -4,11 +4,11 @@
   "Gupy": {
    "ok": true,
    "requisicoes": 32,
-   "aprovadas": 3
+   "aprovadas": 5
   },
   "Sólides": {
    "ok": true,
-   "requisicoes": 21,
+   "requisicoes": 24,
    "aprovadas": 0
   },
   "Trampos": {
@@ -19,37 +19,37 @@
  },
  "brutas": {
   "Gupy": {
-   "n": 304,
+   "n": 309,
    "mais_recente": "2026-12-10"
   }
  },
  "total_aprovadas": 2,
- "ultima_ok": "2026-12-10",
+ "ultima_ok": "2026-12-11",
  "descartes": {
+  "local": {
+   "n": 8,
+   "ex": [
+    "Analista de Dados",
+    "ANALISTA DE DADOS E CRM PLENO - BELO HORIZONTE/MG",
+    "Engenheiro de Dados | Cresol CSC (Presencial)",
+    "Engenheiro de Dados Jr. ",
+    "Analista de Business Intelligence Pleno (BI)"
+   ]
+  },
+  "cargo/nível": {
+   "n": 66,
+   "ex": [
+    "Pessoa Analista de Dados Sênior de Crédito",
+    "Analista de Dados Sr (Rio de Janeiro/RJ)",
+    "Analista de Dados Sr (Brasília/DF)",
+    "Estágio em Business Intelligence e Indicadores - Controlador",
+    "Power BI Data Analyst | Senior (Remote)"
+   ]
+  },
   "pcd": {
    "n": 1,
    "ex": [
     "ANALISTA DE DADOS JR - SÃO PAULO/SP - Vaga EXCLUSIVA para PE"
-   ]
-  },
-  "cargo/nível": {
-   "n": 40,
-   "ex": [
-    "Analista de Dados Sr (Rio de Janeiro/RJ)",
-    "Analista de Dados Sr (Brasília/DF)",
-    "Estágio em Business Intelligence e Indicadores - Controlador",
-    "Power BI Data Analyst | Sr (Remoto)",
-    "Especialista em Dados Industriais  | PI System (Remote)"
-   ]
-  },
-  "local": {
-   "n": 5,
-   "ex": [
-    "ANALISTA DE DADOS E CRM PLENO - BELO HORIZONTE/MG",
-    "Engenheiro de Dados Jr. ",
-    "Analista de Business Intelligence Pleno (BI)",
-    "Analista de Business Intelligence Júnior - Realize",
-    "Analytics Engineer"
    ]
   }
  }

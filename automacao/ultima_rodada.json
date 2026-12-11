@@ -1,6 +1,13 @@
 {
- "quando": "2026-12-11T02:15:33-03:00",
- "novas": [],
+ "quando": "2026-12-11T06:41:31-03:00",
+ "novas": [
+  {
+   "id": "gupy-13017929",
+   "titulo": "Data Engineer (Databricks) | PL (Remoto)",
+   "empresa": "Air Company",
+   "plataforma": "Gupy"
+  }
+ ],
  "buscas": [
   "busca_publicas.json",
   "busca_email_ok.json"

@@ -1,6 +1,6 @@
 // Arquivo reescrito pela automação a cada rodada. Não editar à mão.
 window.VAGAS_DADOS = {
- "atualizado_em": "2026-12-11T02:15:33-03:00",
+ "atualizado_em": "2026-12-11T06:41:31-03:00",
  "vagas": [
   {
    "id": "glassdoor-toccato-desenvolvedor-bi",
@@ -115,11 +115,13 @@ window.VAGAS_DADOS = {
    "local": "Brasil",
    "modalidade": "Remoto",
    "plataformas": [
-    "Indeed"
+    "Indeed",
+    "Gupy"
    ],
    "link": "https://br.indeed.com/viewjob?jk=595a2e81e8f0e2ea",
    "links": {
-    "Indeed": "https://br.indeed.com/viewjob?jk=595a2e81e8f0e2ea"
+    "Indeed": "https://br.indeed.com/viewjob?jk=595a2e81e8f0e2ea",
+    "Gupy": "https://aircompany.gupy.io/job/eyJqb2JJZCI6MTMwMTc2NDUsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0="
    },
    "descricao": "A AI/R é uma empresa de tecnologia que leva Agentic AI para o centro das operações de grandes players do mercado. Kit de boas-vindas no onboarding;\n\nDescrição completa no link da vaga (Indeed).",
    "tipo": "engenheiro",
@@ -131,6 +133,32 @@ window.VAGAS_DADOS = {
     "fonte_url": "https://jobrise.io/pt/blog/tabela-de-salarios-tech-brasil-2026/"
    },
    "curriculo": "curriculos/indeed-595a2e81e8f0e2ea.pdf"
+  },
+  {
+   "id": "gupy-13017929",
+   "dia": "2026-12-10",
+   "titulo": "Data Engineer (Databricks) | PL (Remoto)",
+   "empresa": "Air Company",
+   "contrato": "CLT",
+   "local": "Brasil",
+   "modalidade": "Remoto",
+   "plataformas": [
+    "Gupy"
+   ],
+   "link": "https://aircompany.gupy.io/job/eyJqb2JJZCI6MTMwMTc5MjksInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=",
+   "links": {
+    "Gupy": "https://aircompany.gupy.io/job/eyJqb2JJZCI6MTMwMTc5MjksInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0="
+   },
+   "descricao": "SOMOS A AI/R, ESPECIALISTAS EM AGENTIC AIA AI/R é uma empresa de tecnologia que leva Agentic AI para o centro das operações de grandes players do mercado. Somos mais de 5.000 profissionais e unimos profundidade técnica e estratégia de negócio para entregar resultados mensuráveis em mais de 16 setores.Aqui, desenvolvimento faz parte do trabalho de todo dia. Cada profissional tem acesso a trilhas de aprendizado, certificações pagas pela empresa, mentoria e oportunidades de carreira internacional. Boa parte desse crescimento acontece ao lado dos nossos parceiros, como AWS, Salesforce, Databricks, Google Cloud, Microsoft, Adobe, ServiceNow, Zendesk, Oracle e GitHub. Com eles, nossos times usam ferramentas avançadas, conquistam certificações exclusivas e enfrentam desafios técnicos em escala global.Cuidamos de quem faz a AI/R acontecer. Nossos benefícios apoiam a saúde, o bem-estar e a qualidade de vida, e o modelo remoto dá liberdade para trabalhar de onde você rende mais.Buscamos talentos que queiram construir com a gente o que vem a seguir em Agentic AI.\nResponsabilidades e atribuições\nProjetar, desenvolver e manter pipelines de dados (ingestão, transformação e disponibilização), em lote e quase em tempo real.Integrar dados de sistemas corporativos e operacionais, inclusive sistemas legados e ambientes on-premises e em nuvem.Modelar dados e estruturar camadas de dados (data lake ou lakehouse) para consumo por BI, analytics e ciência de dados.Aplicar práticas de governança, qualidade e segurança de dados: catalogação, linhagem, controle de acesso e monitoramento de qualidade.Participar das decisões de arquitetura de dados do time, com foco em escalabilidade, custo e confiabilidade.Atuar na sustentação das soluções em produção: monitoramento, correção de falhas e melhoria contínua.Trabalhar em time ágil, junto com Product Owner, Agile Master, analistas de BI e cientistas de dados.\nRequisitos e qualificações\nAzure Data Factory, Azure Data Lake, Databricks, DataSphere e Python.SQL avançado e Python (incluindo PySpark).Construção de pipelines ETL/ELT e orquestração de cargas.Modelagem de dados (dimensional e para lakehouse).Versionamento com Git e boas práticas de engenharia (testes, CI/CD).Diferenciais:Experiência com SAP Datasphere, Cognite ou Dataiku, e certificações nessas plataformas.Experiência com integração de dados de origem SAP.Experiência com dados industriais ou do setor de energia.Experiência com Power BI como camada de consumo.\nInformações adicionai",
+   "tipo": "engenheiro",
+   "internacional": false,
+   "salario": {
+    "valor": "R$ 9.000 – R$ 13.000/mês",
+    "origem": "pesquisado",
+    "fonte_nome": "Estimativa de mercado por cargo e nível (JobRise 2026 / Jooble); a empresa não divulga faixa",
+    "fonte_url": "https://jobrise.io/pt/blog/tabela-de-salarios-tech-brasil-2026/"
+   },
+   "curriculo": "curriculos/gupy-13017929.pdf"
   },
   {
    "id": "indeed-2cdae8fe394a3128",
@@ -1593,11 +1621,11 @@ window.VAGAS_DADOS = {
    "local": "Brasil",
    "modalidade": "Remoto",
    "plataformas": [
-    "LinkedIn"
+    "LinkedIn (Simplificada)"
    ],
    "link": "https://www.linkedin.com/jobs/view/4495870861/",
    "links": {
-    "LinkedIn": "https://www.linkedin.com/jobs/view/4495870861/"
+    "LinkedIn (Simplificada)": "https://www.linkedin.com/jobs/view/4495870861/"
    },
    "descricao": "Remoto. Descrição em inglês.\nDesign, develop and maintain data ingestion and integration pipelines using AIIF (Automated Ingestion and Integration Framework), an internal ETL platform: connect source systems, SQL-based extraction scripts and stored procedures, load data into Amazon Redshift and implement transformations for enterprise reporting and analytics.\nAlso: Amazon S3 storage, metadata repositories in PostgreSQL, Python and SQL ingestion workflows, ETL jobs on AWS EC2 Linux, batch scheduling and monitoring with Control-M, Redshift data models and views.\nMandatory skills: AWS Redshift, S3, Athena, EC2 (Linux), PostgreSQL, Python, SQL & stored procedures, Control-M, AIIF, English.\nBenefits (Brazil): health and dental plan, life insurance, meal voucher, Totalpass, certification reimbursement.",
    "tipo": "engenheiro",
@@ -1613,7 +1641,8 @@ window.VAGAS_DADOS = {
     "status": "enviada",
     "data": "2026-12-08",
     "aplicada_em": "2026-12-08T15:01:25-03:00"
-   }
+   },
+   "li_ap": "simplificada"
   },
   {
    "id": "linkedin-4493828932",
@@ -1643,7 +1672,8 @@ window.VAGAS_DADOS = {
     "status": "enviada",
     "data": "2026-11-29",
     "aplicada_em": "2026-11-29T12:31:53-03:00"
-   }
+   },
+   "li_ap": "externa"
   },
   {
    "id": "linkedin-4495822352",
