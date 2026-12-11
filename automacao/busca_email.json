@@ -2238,5 +2238,131 @@
   "sal": "",
   "link": "https://br.indeed.com/viewjob?jk=2965514fe1b598ce",
   "desc": "O que você vai fazer (Responsabilidades). Formação superior em Administração, Recursos Humanos, Direito ou áreas correlatas, ou experiência prática equivalente."
+ },
+ {
+  "id": "indeed-de8e1c5f6ef9f680",
+  "src": [
+   "Indeed"
+  ],
+  "tit": "Data Engineer (Databricks) | PL (Remoto)",
+  "emp": "Air Company",
+  "dia": "2026-12-11",
+  "loc_txt": "Remoto",
+  "remoto": true,
+  "sal": "",
+  "link": "https://br.indeed.com/viewjob?jk=de8e1c5f6ef9f680",
+  "desc": "Experiência com integração de dados de origem SAP. Trabalhar em time ágil, junto com Product Owner, Agile Master, analistas de BI e cientistas de dados."
+ },
+ {
+  "id": "indeed-01d0c852704280ad",
+  "src": [
+   "Indeed"
+  ],
+  "tit": "Azure Databricks Data Engineer | Mid (Remote)",
+  "emp": "Air Company",
+  "dia": "2026-12-11",
+  "loc_txt": "Remoto",
+  "remoto": true,
+  "sal": "",
+  "link": "https://br.indeed.com/viewjob?jk=01d0c852704280ad",
+  "desc": "Experiência com Databricks para desenvolvimento e processamento de soluções de engenharia de dados; Experiência na construção e manutenção de pipelines ETL/ELT…"
+ },
+ {
+  "id": "indeed-c1f4f14e5675910b",
+  "src": [
+   "Indeed"
+  ],
+  "tit": "Data Scientist",
+  "emp": "Timofi",
+  "dia": "2026-12-10",
+  "loc_txt": "Remoto",
+  "remoto": true,
+  "sal": "",
+  "link": "https://br.indeed.com/viewjob?jk=c1f4f14e5675910b",
+  "desc": "Trabalhar com o engenheiro de big data para definir que dados coletar e como guardá-los. De 2 a 6 anos de experiência profissional em ciência de dados ou…"
+ },
+ {
+  "id": "indeed-48b6896e425ee207",
+  "src": [
+   "Indeed"
+  ],
+  "tit": "Pessoa Engenheira de IA",
+  "emp": "MJV Innovation",
+  "dia": "2026-12-11",
+  "loc_txt": "Remoto",
+  "remoto": true,
+  "sal": "",
+  "link": "https://br.indeed.com/viewjob?jk=48b6896e425ee207",
+  "desc": "Vivência prática integrando APIs de modelos de IA, frameworks de orquestração ou pipelines de dados/ML em ambientes de produção."
+ },
+ {
+  "id": "indeed-bde41b51523a30f5",
+  "src": [
+   "Indeed"
+  ],
+  "tit": "Pessoa Arquiteta de IA",
+  "emp": "MJV Innovation",
+  "dia": "2026-12-11",
+  "loc_txt": "Remoto",
+  "remoto": true,
+  "sal": "",
+  "link": "https://br.indeed.com/viewjob?jk=bde41b51523a30f5",
+  "desc": "Parceria técnica e liderança: Colaborar com Product Managers, Engenheiros de Dados, ML/AI Engineers, Segurança da Informação e áreas de negócio para priorizar…"
+ },
+ {
+  "id": "indeed-caeae3974036398a",
+  "src": [
+   "Indeed"
+  ],
+  "tit": "Analista de Segurança de IA",
+  "emp": "MJV Innovation",
+  "dia": "2026-12-11",
+  "loc_txt": "Remoto",
+  "remoto": true,
+  "sal": "",
+  "link": "https://br.indeed.com/viewjob?jk=caeae3974036398a",
+  "desc": "Experiência sólida em Segurança da Informação, segurança de aplicações (AppSec) ou segurança em nuvem (AWS, GCP ou Azure)."
+ },
+ {
+  "id": "indeed-b854ab6eaf8d19a1",
+  "src": [
+   "Indeed"
+  ],
+  "tit": "[Job 33025] [SR. AI Engineer] Foco em Criação e Orquestração de Agentes (Agentic SDLC)",
+  "emp": "CI&T",
+  "dia": "2026-12-11",
+  "loc_txt": "Remoto",
+  "remoto": true,
+  "sal": "",
+  "link": "https://br.indeed.com/viewjob?jk=b854ab6eaf8d19a1",
+  "desc": "Tomar decisões de token economy no design da solução (tamanho de contexto, estratégia de RAG e número de chamadas de agentes), para equilibrar qualidade e custo…"
+ },
+ {
+  "id": "indeed-17182879e8889628",
+  "src": [
+   "Indeed"
+  ],
+  "tit": "Analista de Compras Júnior (CLT) | Remoto",
+  "emp": "Gran",
+  "dia": "2026-12-10",
+  "loc_txt": "Remoto",
+  "remoto": true,
+  "sal": "",
+  "link": "https://br.indeed.com/viewjob?jk=17182879e8889628",
+  "desc": "Conhecimento em metodologias de Compras, processos de negociação e gestão de contratos; Conhecimento em ferramentas de análise e acompanhamento de dados, como…"
+ },
+ {
+  "id": "indeed-7970bbea8f9540ba",
+  "src": [
+   "Indeed"
+  ],
+  "tit": "Analista de Vibe Coding",
+  "emp": "MJV Innovation",
+  "dia": "2026-12-11",
+  "loc_txt": "Remoto",
+  "remoto": true,
+  "sal": "",
+  "link": "https://br.indeed.com/viewjob?jk=7970bbea8f9540ba",
+  "desc": "Domínio prático de ferramentas de coding assistido por IA / agentes de desenvolvimento, engenharia de contexto (context engineering) e iteração rápida com…"
  }
 ]
