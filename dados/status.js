@@ -4545,6 +4545,21 @@ window.STATUS_DADOS = {
    "observacao": "",
    "link": "https://perfil.vagas.solides.com.br/applications",
    "fonte_email": true
+  },
+  {
+   "titulo": "*Analista",
+   "empresa": "Sólides",
+   "local": "",
+   "plataforma": "solides.com",
+   "candidatura": "",
+   "data_aprox": "2026-12-11",
+   "status": "Não avançou",
+   "etapa": "Candidatura recusada",
+   "etapa_atual": null,
+   "etapas_total": null,
+   "observacao": "E-mail de Sólides em 11/12/2026",
+   "link": "https://mail.google.com/mail/u/0/#search/S%C3%B3lides",
+   "fonte_email": true
   }
  ],
  "plataformas": [
@@ -4581,5 +4596,5 @@ window.STATUS_DADOS = {
    "conectada": true
   }
  ],
- "email_lido_em": "Gmail, lido em 10/12/2026 às 04:15"
+ "email_lido_em": "Gmail, lido em 11/12/2026 às 10:15"
 };
