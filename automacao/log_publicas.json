@@ -1,10 +1,10 @@
 {
- "desde": "2026-12-09",
+ "desde": "2026-12-10",
  "plataformas": {
   "Gupy": {
    "ok": true,
    "requisicoes": 32,
-   "aprovadas": 5
+   "aprovadas": 6
   },
   "Sólides": {
    "ok": true,
@@ -19,37 +19,38 @@
  },
  "brutas": {
   "Gupy": {
-   "n": 309,
-   "mais_recente": "2026-12-10"
+   "n": 310,
+   "mais_recente": "2026-12-11"
   }
  },
- "total_aprovadas": 2,
+ "total_aprovadas": 3,
  "ultima_ok": "2026-12-11",
  "descartes": {
   "local": {
-   "n": 8,
+   "n": 9,
    "ex": [
-    "Analista de Dados",
-    "ANALISTA DE DADOS E CRM PLENO - BELO HORIZONTE/MG",
-    "Engenheiro de Dados | Cresol CSC (Presencial)",
-    "Engenheiro de Dados Jr. ",
-    "Analista de Business Intelligence Pleno (BI)"
+    "Analista de Dados ",
+    "ANALISTA DE INTELIGÊNCIA DE DADOS - CAMPOS DOS GOYTACAZES/RJ",
+    "Analista de Performance de Dados MI II",
+    "Analista de Privacidade de Dados (Vaga Temporária)",
+    "Analista de Dados"
    ]
   },
   "cargo/nível": {
-   "n": 66,
+   "n": 74,
    "ex": [
+    "Analista de Sustentabilidade e Dados Sênior (ESG)",
     "Pessoa Analista de Dados Sênior de Crédito",
     "Analista de Dados Sr (Rio de Janeiro/RJ)",
     "Analista de Dados Sr (Brasília/DF)",
-    "Estágio em Business Intelligence e Indicadores - Controlador",
-    "Power BI Data Analyst | Senior (Remote)"
+    "Estágio em Business Intelligence e Indicadores - Controlador"
    ]
   },
   "pcd": {
-   "n": 1,
+   "n": 2,
    "ex": [
-    "ANALISTA DE DADOS JR - SÃO PAULO/SP - Vaga EXCLUSIVA para PE"
+    "ANALISTA DE DADOS JR - SÃO PAULO/SP - Vaga EXCLUSIVA para PE",
+    "Analista de Suporte N1 – Cloud e Infraestrutura – Vaga exclu"
    ]
   }
  }

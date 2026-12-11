@@ -1,9 +1,15 @@
 {
- "quando": "2026-12-11T06:41:31-03:00",
+ "quando": "2026-12-11T18:43:18-03:00",
  "novas": [
   {
-   "id": "gupy-13017929",
-   "titulo": "Data Engineer (Databricks) | PL (Remoto)",
+   "id": "gupy-13022928",
+   "titulo": "Data Engineer",
+   "empresa": "Stefanini Latam",
+   "plataforma": "Gupy"
+  },
+  {
+   "id": "gupy-13015411",
+   "titulo": "Azure Databricks Data Engineer | Mid (Remote)",
    "empresa": "Air Company",
    "plataforma": "Gupy"
   }

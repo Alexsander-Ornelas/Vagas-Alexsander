@@ -1,7 +1,59 @@
 // Arquivo reescrito pela automação a cada rodada. Não editar à mão.
 window.VAGAS_DADOS = {
- "atualizado_em": "2026-12-11T06:41:31-03:00",
+ "atualizado_em": "2026-12-11T18:43:18-03:00",
  "vagas": [
+  {
+   "id": "gupy-13022928",
+   "dia": "2026-12-11",
+   "titulo": "Data Engineer",
+   "empresa": "Stefanini Latam",
+   "contrato": "CLT",
+   "local": "Brasil",
+   "modalidade": "Remoto",
+   "plataformas": [
+    "Gupy"
+   ],
+   "link": "https://stefaninilatam.gupy.io/job/eyJqb2JJZCI6MTMwMjI5MjgsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=",
+   "links": {
+    "Gupy": "https://stefaninilatam.gupy.io/job/eyJqb2JJZCI6MTMwMjI5MjgsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0="
+   },
+   "descricao": "¡Sé parte de Stefanini!En Stefanini somos más de 30.000 genios, conectados desde 41 países, haciendo lo que les apasiona y co-creando un futuro mejor.Requisitos y calificacionesRequisitos:3+ years in data engineering● Teradata reading (mandatory): BTEQ and stored procedures● At least one source platform: PowerCenter, CDI, Perl or SSIS / DTS● AWS Glue / PySpark and advanced SQL● Apache Iceberg and Glue Data Catalog● Data testing: counts, hashes, partition comparison● Amazon MWAA / Airflow: DAGs, sensors, backfill; Control-M reading● Data migration at volume: historical load, daily sync and validation● Git and CI/CD pipelines● Terraform (user level",
+   "tipo": "engenheiro",
+   "internacional": true,
+   "salario": {
+    "valor": "US$ 2.500 – US$ 4.500/mês (vaga internacional, faixa não divulgada)",
+    "origem": "pesquisado",
+    "fonte_nome": "Referência: vaga remota de Data Engineer da Sezzle no Brasil divulga US$ 2.800–4.500/mês",
+    "fonte_url": "https://www.linkedin.com/jobs/view/4487945636/"
+   },
+   "curriculo": "curriculos/gupy-13022928.pdf"
+  },
+  {
+   "id": "gupy-13015411",
+   "dia": "2026-12-11",
+   "titulo": "Azure Databricks Data Engineer | Mid (Remote)",
+   "empresa": "Air Company",
+   "contrato": "CLT",
+   "local": "Brasil",
+   "modalidade": "Remoto",
+   "plataformas": [
+    "Gupy"
+   ],
+   "link": "https://aircompany.gupy.io/job/eyJqb2JJZCI6MTMwMTU0MTEsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=",
+   "links": {
+    "Gupy": "https://aircompany.gupy.io/job/eyJqb2JJZCI6MTMwMTU0MTEsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0="
+   },
+   "descricao": "SOMOS A AI/R, ESPECIALISTAS EM AGENTIC AIA AI/R é uma empresa de tecnologia que leva Agentic AI para o centro das operações de grandes players do mercado. Somos mais de 5.000 profissionais e unimos profundidade técnica e estratégia de negócio para entregar resultados mensuráveis em mais de 16 setores.Aqui, desenvolvimento faz parte do trabalho de todo dia. Cada profissional tem acesso a trilhas de aprendizado, certificações pagas pela empresa, mentoria e oportunidades de carreira internacional. Boa parte desse crescimento acontece ao lado dos nossos parceiros, como AWS, Salesforce, Databricks, Google Cloud, Microsoft, Adobe, ServiceNow, Zendesk, Oracle e GitHub. Com eles, nossos times usam ferramentas avançadas, conquistam certificações exclusivas e enfrentam desafios técnicos em escala global.Cuidamos de quem faz a AI/R acontecer. Nossos benefícios apoiam a saúde, o bem-estar e a qualidade de vida, e o modelo remoto dá liberdade para trabalhar de onde você rende mais.Buscamos talentos que queiram construir com a gente o que vem a seguir em Agentic AI.\nResponsabilidades e atribuições\nDesenvolver, implementar e manter pipelines de dados escaláveis e confiáveis, garantindo a ingestão, transformação e disponibilização de dados;Construir e otimizar processos ETL/ELT, incluindo a orquestração e automação de cargas de dados;Desenvolver soluções de processamento e transformação de dados utilizando Python, PySpark e SQL;Implementar e evoluir arquiteturas de Data Lake e Data Lakehouse;Aplicar técnicas de modelagem de dados, visando qualidade, consistência e eficiência no consumo das informações;Garantir a performance, confiabilidade e qualidade dos pipelines e processos de engenharia de dados;Aplicar boas práticas de desenvolvimento, versionamento de código, testes e integração e entrega contínua (CI/CD);Atuar na integração de diferentes fontes de dados, contribuindo para a disponibilização de informações para análises e soluções de negócio.\nRequisitos e qualificações\nExperiência com Databricks para desenvolvimento e processamento de soluções de engenharia de dados;Experiência com SQL avançado e Python, incluindo PySpark;Experiência na construção e manutenção de pipelines ETL/ELT e orquestração de cargas de dados;Conhecimento em modelagem de dados dimensional e para arquiteturas Lakehouse;Experiência com Git e boas práticas de engenharia de software, incluindo testes e CI/CD;Conhecimento em tecnologias de processamento distribuído, como Apache Spark;Experiência com",
+   "tipo": "engenheiro",
+   "internacional": false,
+   "salario": {
+    "valor": "R$ 9.000 – R$ 13.000/mês",
+    "origem": "pesquisado",
+    "fonte_nome": "Estimativa de mercado por cargo e nível (JobRise 2026 / Jooble); a empresa não divulga faixa",
+    "fonte_url": "https://jobrise.io/pt/blog/tabela-de-salarios-tech-brasil-2026/"
+   },
+   "curriculo": "curriculos/gupy-13015411.pdf"
+  },
   {
    "id": "glassdoor-toccato-desenvolvedor-bi",
    "dia": "2026-12-10",
