@@ -1,6 +1,6 @@
 // Arquivo reescrito pela automação a cada rodada. Não editar à mão.
 window.VAGAS_DADOS = {
- "atualizado_em": "2026-12-10T22:11:48-03:00",
+ "atualizado_em": "2026-12-10T22:15:27-03:00",
  "vagas": [
   {
    "id": "glassdoor-toccato-desenvolvedor-bi",
@@ -27,6 +27,32 @@ window.VAGAS_DADOS = {
     "fonte_url": "https://jobrise.io/pt/blog/tabela-de-salarios-tech-brasil-2026/"
    },
    "curriculo": "curriculos/glassdoor-toccato-desenvolvedor-bi.pdf"
+  },
+  {
+   "id": "indeed-f59a4e5294294703",
+   "dia": "2026-12-10",
+   "titulo": "Profissional Analista de Power BI",
+   "empresa": "Radix Engenharia e Software",
+   "contrato": "Não informado",
+   "local": "Brasil",
+   "modalidade": "Remoto",
+   "plataformas": [
+    "Indeed"
+   ],
+   "link": "https://br.indeed.com/viewjob?jk=f59a4e5294294703",
+   "links": {
+    "Indeed": "https://br.indeed.com/viewjob?jk=f59a4e5294294703"
+   },
+   "descricao": "Familiaridade com Azure, Snowflake ou outras plataformas de dados em nuvem. Experiência de pelo menos 1 ano em linguagens de programação estatísticas (python ou…\n\nDescrição completa no link da vaga (Indeed).",
+   "tipo": "analista",
+   "internacional": false,
+   "salario": {
+    "valor": "R$ 6.000 – R$ 9.000/mês",
+    "origem": "pesquisado",
+    "fonte_nome": "Estimativa de mercado por cargo e nível (JobRise 2026 / Jooble); a empresa não divulga faixa",
+    "fonte_url": "https://jobrise.io/pt/blog/tabela-de-salarios-tech-brasil-2026/"
+   },
+   "curriculo": "curriculos/indeed-f59a4e5294294703.pdf"
   },
   {
    "id": "gupy-13016945",
@@ -79,6 +105,32 @@ window.VAGAS_DADOS = {
     "fonte_url": "https://jobrise.io/pt/blog/tabela-de-salarios-tech-brasil-2026/"
    },
    "curriculo": "curriculos/gupy-13012781.pdf"
+  },
+  {
+   "id": "indeed-595a2e81e8f0e2ea",
+   "dia": "2026-12-10",
+   "titulo": "Data Engineer - (Mid-Level) | (Remote)",
+   "empresa": "Air Company",
+   "contrato": "Não informado",
+   "local": "Brasil",
+   "modalidade": "Remoto",
+   "plataformas": [
+    "Indeed"
+   ],
+   "link": "https://br.indeed.com/viewjob?jk=595a2e81e8f0e2ea",
+   "links": {
+    "Indeed": "https://br.indeed.com/viewjob?jk=595a2e81e8f0e2ea"
+   },
+   "descricao": "A AI/R é uma empresa de tecnologia que leva Agentic AI para o centro das operações de grandes players do mercado. Kit de boas-vindas no onboarding;\n\nDescrição completa no link da vaga (Indeed).",
+   "tipo": "engenheiro",
+   "internacional": false,
+   "salario": {
+    "valor": "R$ 9.000 – R$ 13.000/mês",
+    "origem": "pesquisado",
+    "fonte_nome": "Estimativa de mercado por cargo e nível (JobRise 2026 / Jooble); a empresa não divulga faixa",
+    "fonte_url": "https://jobrise.io/pt/blog/tabela-de-salarios-tech-brasil-2026/"
+   },
+   "curriculo": "curriculos/indeed-595a2e81e8f0e2ea.pdf"
   },
   {
    "id": "indeed-2cdae8fe394a3128",
@@ -205,11 +257,13 @@ window.VAGAS_DADOS = {
    "local": "Brasil",
    "modalidade": "Remoto",
    "plataformas": [
-    "Gupy"
+    "Gupy",
+    "Indeed"
    ],
    "link": "https://gruporbs.gupy.io/job/eyJqb2JJZCI6MTI5NzkxOTUsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=",
    "links": {
-    "Gupy": "https://gruporbs.gupy.io/job/eyJqb2JJZCI6MTI5NzkxOTUsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0="
+    "Gupy": "https://gruporbs.gupy.io/job/eyJqb2JJZCI6MTI5NzkxOTUsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=",
+    "Indeed": "https://br.indeed.com/viewjob?jk=75ddfb4ac89f4ad1"
    },
    "descricao": "Sobre a área:\nNo Grupo RBS, conectamos marcas, pessoas e comunidades por meio de um ecossistema de comunicação que integra mídia, conteúdo, eventos e soluções digitais. O time de Produto B2C desenvolve iniciativas voltadas à aquisição, retenção e engajamento dos clientes, apoiando decisões sobre os produtos digitais com análises de dados e insights.Esta é uma oportunidade para profissionais que gostam de investigar dados, identificar padrões e transformar análises em recomendações para o negócio. Pessoas que se interessam por produtos digitais e buscam contribuir para melhorar a experiência dos clientes encontrarão espaço para atuar de forma colaborativa com diferentes times.Aqui, valorizamos pessoas protagonistas, colaborativas, curiosas e orientadas para resultados, que queiram crescer em um ambiente dinâmico e inovador, conectado à evolução dos produtos digitais e à experiência dos clientes.Responsabilidades e atribuiçõesComo será seu dia a dia:\nEstruturar e manter pipelines de dados, integrando fontes internas e externas;Desenvolver e manter dashboards com diferentes escopos, alinhados às necessidades das áreas de negócio;Realizar análises exploratórias para identificar padrões, tendências e oportunidades;Apoiar os times na formulação de hipóteses, na interpretação dos resultados e na construção de recomendações;Participar de reuniões com stakeholders para entender demandas, apresentar análises e explicar os resultados dos projetos;Organizar e conduzir as demandas com autonomia, priorizando atividades e acompanhando entregas;Garantir a qualidade e a integridade dos dados utilizados nas análises;Conectar as análises aos objetivos do negócio, identificando como os projetos podem contribuir para resultados, como geração de receita ou redução de custos.Requisitos e qualificaçõesO que o Grupo RBS espera de você:Ensino superior em andamento ou completo. São bem-vindas diferentes formações, especialmente em Administração, Economia, Engenharia de Produção, Física ou Estatística;Conhecimento em tratamento e análise de dados;Experiência com Excel e SQL;Experiência com ferramentas de visualização de dados, preferencialmente Looker Studio;Capacidade analítica e raciocínio lógico;Autonomia para organizar demandas e conduzir entregas;Boa comunicação para apresentar análises e explicar, com clareza, o objetivo e os resultados de projetos para diferentes públicos;Visão de negócio para relacionar os dados às necessidades das áreas e aos resultados esperados;Interesse p",
    "tipo": "analista",
@@ -1399,7 +1453,8 @@ window.VAGAS_DADOS = {
     "data": "2026-12-01",
     "obs": "Enviada no LinkedIn; Indeed não enviado (mesmo processo da CI&T e pedia salário atual)",
     "aplicada_em": "2026-12-01T12:20:39-03:00"
-   }
+   },
+   "li_ap": "indefinida"
   },
   {
    "id": "linkedin-4415699380",
@@ -1410,11 +1465,11 @@ window.VAGAS_DADOS = {
    "local": "Brasil",
    "modalidade": "Remoto",
    "plataformas": [
-    "LinkedIn"
+    "LinkedIn (Simplificada)"
    ],
    "link": "https://www.linkedin.com/jobs/view/4415699380/",
    "links": {
-    "LinkedIn": "https://www.linkedin.com/jobs/view/4415699380/"
+    "LinkedIn (Simplificada)": "https://www.linkedin.com/jobs/view/4415699380/"
    },
    "descricao": "Own end-to-end data pipelines and migrations on Azure; ship reliable, production-ready data solutions, collaborate across teams, and ensure data accuracy.\nWe are seeking a Data Engineer to join our product development team. In this role, you will design, build, and support data migrations, pipelines, and APIs that power web and mobile software applications.\nThis role focuses on building data solutions that support core business operations and application workflows, not analytics or data science use cases.\nWhat You'll Do\nCollaborate with engineers to design and execute data migrations between systems\nPerform data mapping, transformation, validation, and reconciliation\nEnsure data accuracy and completeness across environments\nBuild and maintain production data pipelines and APIs\nDevelop scripts and services for data movement and validation\nModel data and analyze source and target schemas\nWrite complex SQL queries and work with relational and NoSQL databases\nIdentify and resolve data quality issues during migration\nSupport the full lifecycle of delivery: design, development, deployment, testing, monitoring, and ongoing support\nWho You Are\n3+ years of experience in a Data Engineering role.\nExperience working with transactional or financial data is a plus\nAt least 5 years of experience delivering production software solutions\nProficient in Python with experience shipping production pipelines\nStrong hands-on experience with SQL and NoSQL databases (SQL Server and MongoDB preferred)\nExperience building scripts or services for data movement and validation\nFamiliar with Azure data tools.",
    "tipo": "engenheiro",
@@ -1430,7 +1485,8 @@ window.VAGAS_DADOS = {
     "status": "enviada",
     "data": "2026-12-08",
     "aplicada_em": "2026-12-08T15:01:25-03:00"
-   }
+   },
+   "li_ap": "simplificada"
   },
   {
    "id": "indeed-2986715f2f00c7a7",
