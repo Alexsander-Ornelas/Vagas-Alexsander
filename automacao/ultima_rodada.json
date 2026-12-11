@@ -1,17 +1,35 @@
 {
- "quando": "2026-12-11T18:43:18-03:00",
+ "quando": "2026-12-11T20:06:47-03:00",
  "novas": [
   {
-   "id": "gupy-13022928",
-   "titulo": "Data Engineer",
-   "empresa": "Stefanini Latam",
-   "plataforma": "Gupy"
+   "id": "linkedin-4361991873",
+   "titulo": "Analista em Governança de Dados IA - Pipeline",
+   "empresa": "EY",
+   "plataforma": "LinkedIn"
   },
   {
-   "id": "gupy-13015411",
-   "titulo": "Azure Databricks Data Engineer | Mid (Remote)",
-   "empresa": "Air Company",
-   "plataforma": "Gupy"
+   "id": "linkedin-4495510058",
+   "titulo": "Engenheiro(a) de Dados | Data Warehouse, Governança e Qualidade de Dados",
+   "empresa": "Engesoftware Tecnologia S.A",
+   "plataforma": "LinkedIn (Simplificada)"
+  },
+  {
+   "id": "linkedin-4467798415",
+   "titulo": "DevOps Engineer (Data Services & Linux) - Remote - Latin America",
+   "empresa": "FullStack",
+   "plataforma": "LinkedIn"
+  },
+  {
+   "id": "linkedin-4474285067",
+   "titulo": "Analista Power BI Pleno",
+   "empresa": "DBC Company",
+   "plataforma": "LinkedIn"
+  },
+  {
+   "id": "linkedin-4500147202",
+   "titulo": "Analytics Engineer",
+   "empresa": "Docusign",
+   "plataforma": "LinkedIn"
   }
  ],
  "buscas": [

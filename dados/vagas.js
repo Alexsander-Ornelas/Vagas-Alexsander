@@ -1,6 +1,6 @@
 // Arquivo reescrito pela automação a cada rodada. Não editar à mão.
 window.VAGAS_DADOS = {
- "atualizado_em": "2026-12-11T18:43:18-03:00",
+ "atualizado_em": "2026-12-11T20:06:47-03:00",
  "vagas": [
   {
    "id": "gupy-13022928",
@@ -27,6 +27,60 @@ window.VAGAS_DADOS = {
     "fonte_url": "https://www.linkedin.com/jobs/view/4487945636/"
    },
    "curriculo": "curriculos/gupy-13022928.pdf"
+  },
+  {
+   "id": "linkedin-4495510058",
+   "dia": "2026-12-11",
+   "titulo": "Engenheiro(a) de Dados | Data Warehouse, Governança e Qualidade de Dados",
+   "empresa": "Engesoftware Tecnologia S.A",
+   "contrato": "Não informado",
+   "local": "Brasília, DF",
+   "modalidade": "Presencial",
+   "plataformas": [
+    "LinkedIn (Simplificada)"
+   ],
+   "link": "https://www.linkedin.com/jobs/view/4495510058/",
+   "links": {
+    "LinkedIn (Simplificada)": "https://www.linkedin.com/jobs/view/4495510058/"
+   },
+   "descricao": "Engenheiro(a) de Dados Sênior | Data Warehouse, Governança e Qualidade de Dados\n 📍 Local de atuação: Brasília-DF\n 🏢 Presencial\n ♿ Vaga inclusiva para PCD\n Sobre a oportunidade: \n Estamos estruturando e consolidando nosso ambiente corporativo de dados e buscamos um(a) profissional com perfil altamente técnico, capacidade de execução e visão crítica para liderar a construção e evolução dessa plataforma.\n Esta posição é ideal para quem gosta de construir soluções do zero e atuar na interseção entre engenharia de dados, qualidade da informação e governança de dados.\n Você será responsável por estruturar e manter os ativos de dados da organização, garantindo que informações estratégicas sejam confiáveis, acessíveis e utilizem padrões corporativos consistentes.\n Principais responsabilidades \n - Modelar, implantar e manter o Data Warehouse e o Data Lake corporativos.\n- Desenvolver e operar processos de ETL/ELT integrando dados dos diversos sistemas da empresa.\n- Tratar, higienizar e transformar dados provenientes de sistemas, bases legadas e planilhas.\n- Planejar e executar projetos de estruturação de dados, desde o levantamento de requisitos até a entrega em produção.\n- Manter padrões de qualidade, integridade e confiabilidade dos dados corporativos.\n- Estruturar e manter catálogo de dados, dicionário de dados e responsabilidades sobre os ativos de informação.\n- Avaliar impactos técnicos de mudanças em processos, indicadores e modelos de dados.\n- Monitorar a aderência das áreas consumidoras às fontes oficiais de dados, definições corporativas de indicadores e requisitos de segurança e LGPD.\n- Apoiar a evolução das práticas de governança de dados por meio de avaliações e recomendações técnicas.\n Requisitos obrigatórios: \n - Experiência comprovada na implantação ou estruturação de ambientes de dados a partir do zero.\n- Conhecimento avançado em modelagem de dados, especialmente modelagem dimensional para Data Warehouse.\n- SQL avançado.\n- Experiência em desenvolvimento e sustentação de processos ETL/ELT.\n- Vivência com SQL Server, Oracle e MySQL.\n- Experiência com tratamento e saneamento de dados de baixa qualidade.\n- Atuação próxima às áreas de negócio para levantamento de requisitos e definição de indicadores.\n- Conhecimento prático em qualidade de dados, controle de acesso, governança e LGPD.\n- Formação superior em Computação, Sistemas de Informação, Engenharia, Estatística ou áreas correlatas.\n Diferenciais: \n - Python para automação e tratamento de dados.\n- Exp",
+   "tipo": "engenheiro",
+   "li_ap": "simplificada",
+   "internacional": false,
+   "salario": {
+    "valor": "R$ 9.000 – R$ 13.000/mês",
+    "origem": "pesquisado",
+    "fonte_nome": "Estimativa de mercado por cargo e nível (JobRise 2026 / Jooble); a empresa não divulga faixa",
+    "fonte_url": "https://jobrise.io/pt/blog/tabela-de-salarios-tech-brasil-2026/"
+   },
+   "curriculo": "curriculos/linkedin-4495510058.pdf"
+  },
+  {
+   "id": "linkedin-4500147202",
+   "dia": "2026-12-11",
+   "titulo": "Analytics Engineer",
+   "empresa": "Docusign",
+   "contrato": "Não informado",
+   "local": "Brasil",
+   "modalidade": "Remoto",
+   "plataformas": [
+    "LinkedIn"
+   ],
+   "link": "https://www.linkedin.com/jobs/view/4500147202/",
+   "links": {
+    "LinkedIn": "https://www.linkedin.com/jobs/view/4500147202/"
+   },
+   "descricao": "Company Overview\n Docusign brings agreements to life. More than 1.8 million customers and more than a billion people in over 180 countries use Docusign solutions to accelerate the process of doing business and simplify people’s lives. With intelligent agreement management, Docusign unleashes business-critical data that is trapped inside of documents. Until now, these were disconnected from business systems of record, costing businesses time, money, and opportunity. Using the Docusign AI-native IAM platform, companies can create, commit, and manage agreements with solutions created by the #1 company in e-signature and contract lifecycle management (CLM).\nWhat you'll do\nAs an Analytics Engineer on the Global Customer Support Analytics team, you will build the trusted data foundation and self-service reporting experiences that help teams understand customer needs, improve support experiences, and operate effectively at global scale. You will turn data from support and customer systems into well-modeled, tested, documented data products, consistent measures, and intuitive dashboards that make better decisions easier to reach. This is a hands-on individual contributor role with end-to-end ownership of defined data models and analytics engineering work. You will partner with Support leaders, analysts, Data Engineering, Workforce Management, and technology teams to clarify requirements, deliver reliable solutions, and improve them over time. Your work will help colleagues spend less time reconciling data and more time removing customer friction.\nThis position is an individual contributor role reporting to the Lead Analytics Engineer.\n Responsibility\n - Build, test, document, and maintain reliable analytical data models and reusable datasets for Global Customer Support\n- Transform data from operational systems into clean, well-structured models using sound software-development practices, including modular design, version control, code review, and deployment workflows\n- Apply appropriate modeling patterns-including clear fact and dimension structures, grain, and shared dimensions-to make data understandable, reusable, and fit for downstream reporting and analysis\n- Develop and maintain data marts and metric-ready layers that support recurring Support questions and business rhythms, while coordinating with Data Engineering on source ingestion and platform-level concerns\n- Translate stakeholder needs into clear technical requirements, model designs, acceptance criter",
+   "tipo": "engenheiro",
+   "li_ap": "externa",
+   "internacional": true,
+   "salario": {
+    "valor": "US$ 2.500 – US$ 4.500/mês (vaga internacional, faixa não divulgada)",
+    "origem": "pesquisado",
+    "fonte_nome": "Referência: vaga remota de Data Engineer da Sezzle no Brasil divulga US$ 2.800–4.500/mês",
+    "fonte_url": "https://www.linkedin.com/jobs/view/4487945636/"
+   },
+   "curriculo": "curriculos/linkedin-4500147202.pdf"
   },
   {
    "id": "gupy-13015411",
@@ -89,11 +143,13 @@ window.VAGAS_DADOS = {
    "local": "Brasil",
    "modalidade": "Remoto",
    "plataformas": [
-    "Indeed"
+    "Indeed",
+    "LinkedIn"
    ],
    "link": "https://br.indeed.com/viewjob?jk=f59a4e5294294703",
    "links": {
-    "Indeed": "https://br.indeed.com/viewjob?jk=f59a4e5294294703"
+    "Indeed": "https://br.indeed.com/viewjob?jk=f59a4e5294294703",
+    "LinkedIn": "https://www.linkedin.com/jobs/view/4498776294/"
    },
    "descricao": "Familiaridade com Azure, Snowflake ou outras plataformas de dados em nuvem. Experiência de pelo menos 1 ano em linguagens de programação estatísticas (python ou…\n\nDescrição completa no link da vaga (Indeed).",
    "tipo": "analista",
@@ -105,6 +161,33 @@ window.VAGAS_DADOS = {
     "fonte_url": "https://jobrise.io/pt/blog/tabela-de-salarios-tech-brasil-2026/"
    },
    "curriculo": "curriculos/indeed-f59a4e5294294703.pdf"
+  },
+  {
+   "id": "linkedin-4361991873",
+   "dia": "2026-12-10",
+   "titulo": "Analista em Governança de Dados IA - Pipeline",
+   "empresa": "EY",
+   "contrato": "Não informado",
+   "local": "Brasília, DF",
+   "modalidade": "Não informado",
+   "plataformas": [
+    "LinkedIn"
+   ],
+   "link": "https://www.linkedin.com/jobs/view/4361991873/",
+   "links": {
+    "LinkedIn": "https://www.linkedin.com/jobs/view/4361991873/"
+   },
+   "descricao": "Sabemos que carreiras podem ser tão diferentes quanto as próprias pessoas. Por isso, na EY, você terá a liberdade, as ferramentas e as condições para se desenvolver e construir uma carreira tão única quanto você.\nEm Tech Financial Services (Tech FSO), estamos construindo um mundo de negócios melhor apoiando as necessidades e desafios tecnológicos dos nossos clientes do segmento financeiro (Mercado de Capitais, Bancos, Fintechs, Seguros e Gestão de Ativos). Entregamos soluções sob medida com base nas necessidades específicas de cada negócio, a partir de uma equipe multidisciplinar de especialistas com diferentes perfis, como especialistas em Dados, UX, até analistas de negócios e scrum masters.\n #TechEY\n Qual será o seu papel nesse propósito?\n Como Analista em Governança de Dados você irá atuar em cliente de grande porte, com oportunidade de crescimento em frentes diversas na área de dados voltados para o segmento financeiro. Você poderá contar com ferramentas, conhecimentos e oportunidades para avançar e estar pronto/a para construir um mundo de negócios melhor para nossas pessoas, clientes e as comunidades que nos apoiam.\n Por que você?\n Se você é apaixonado(a) por dados, colaboração e tem as seguintes qualificações, queremos você em nossa equipe!\n - Formação completa/cursando nas áreas de Tecnologia, Ciências da Computação, Análise de Sistemas,Matemática, Estatística, Engenharias e ou correlatas;\n- Experiência com Governança de Dados, LGPD e princípios DAMA-DMBOK;\n- Conhecimento em Cloud (AWS/ Azure/ GCP) para integração com catálogo/linhagem\n- Databricks Unity Catalog, IBM Data Catalog ou Azure Puview EDC Apache Atlas Erwin Data Quality/MDM: Informatica, Talend ou Ataccama Data Quality/MDM: Informatica, Talend, Ataccama (diferencial);\n- Experiência com linguagens SQL e Python;\n- Governança de IA/IA Generativa\n- Inglês intermediário será considerado um diferencial.\n- Certificações: DCAM, DAMA CDMP, Collibra Ranger/Administrator, Alation, LGPD/DPO, ITIL/ISO 27001 (Diferencial).\n Principais Responsabilidades:\n - Definir e operacionalizar políticas/procedimentos de governança de dados (acesso, qualidade, lineage, metadados);\n- Estruturar glossário de negócios, domínios e papéis (owners/stewards);\n- Implantar ferramentas de catálogo/linhagem (Collibra, Alation, Atlas, Informatica);\n- Desenhar e monitorar indicadores de qualidade (DQ Rules, SLAs, scorecards);\n- Mapear dados críticos (CDO office), riscos e controles (LGPD/segurança).\n O que oferecemos: Vale Al",
+   "tipo": "analista",
+   "li_ap": "externa",
+   "internacional": false,
+   "salario": {
+    "valor": "R$ 6.000 – R$ 9.000/mês",
+    "origem": "pesquisado",
+    "fonte_nome": "Estimativa de mercado por cargo e nível (JobRise 2026 / Jooble); a empresa não divulga faixa",
+    "fonte_url": "https://jobrise.io/pt/blog/tabela-de-salarios-tech-brasil-2026/"
+   },
+   "curriculo": "curriculos/linkedin-4361991873.pdf"
   },
   {
    "id": "gupy-13016945",
@@ -338,12 +421,14 @@ window.VAGAS_DADOS = {
    "modalidade": "Remoto",
    "plataformas": [
     "Gupy",
-    "Indeed"
+    "Indeed",
+    "LinkedIn"
    ],
    "link": "https://gruporbs.gupy.io/job/eyJqb2JJZCI6MTI5NzkxOTUsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=",
    "links": {
     "Gupy": "https://gruporbs.gupy.io/job/eyJqb2JJZCI6MTI5NzkxOTUsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=",
-    "Indeed": "https://br.indeed.com/viewjob?jk=75ddfb4ac89f4ad1"
+    "Indeed": "https://br.indeed.com/viewjob?jk=75ddfb4ac89f4ad1",
+    "LinkedIn": "https://www.linkedin.com/jobs/view/4498335268/"
    },
    "descricao": "Sobre a área:\nNo Grupo RBS, conectamos marcas, pessoas e comunidades por meio de um ecossistema de comunicação que integra mídia, conteúdo, eventos e soluções digitais. O time de Produto B2C desenvolve iniciativas voltadas à aquisição, retenção e engajamento dos clientes, apoiando decisões sobre os produtos digitais com análises de dados e insights.Esta é uma oportunidade para profissionais que gostam de investigar dados, identificar padrões e transformar análises em recomendações para o negócio. Pessoas que se interessam por produtos digitais e buscam contribuir para melhorar a experiência dos clientes encontrarão espaço para atuar de forma colaborativa com diferentes times.Aqui, valorizamos pessoas protagonistas, colaborativas, curiosas e orientadas para resultados, que queiram crescer em um ambiente dinâmico e inovador, conectado à evolução dos produtos digitais e à experiência dos clientes.Responsabilidades e atribuiçõesComo será seu dia a dia:\nEstruturar e manter pipelines de dados, integrando fontes internas e externas;Desenvolver e manter dashboards com diferentes escopos, alinhados às necessidades das áreas de negócio;Realizar análises exploratórias para identificar padrões, tendências e oportunidades;Apoiar os times na formulação de hipóteses, na interpretação dos resultados e na construção de recomendações;Participar de reuniões com stakeholders para entender demandas, apresentar análises e explicar os resultados dos projetos;Organizar e conduzir as demandas com autonomia, priorizando atividades e acompanhando entregas;Garantir a qualidade e a integridade dos dados utilizados nas análises;Conectar as análises aos objetivos do negócio, identificando como os projetos podem contribuir para resultados, como geração de receita ou redução de custos.Requisitos e qualificaçõesO que o Grupo RBS espera de você:Ensino superior em andamento ou completo. São bem-vindas diferentes formações, especialmente em Administração, Economia, Engenharia de Produção, Física ou Estatística;Conhecimento em tratamento e análise de dados;Experiência com Excel e SQL;Experiência com ferramentas de visualização de dados, preferencialmente Looker Studio;Capacidade analítica e raciocínio lógico;Autonomia para organizar demandas e conduzir entregas;Boa comunicação para apresentar análises e explicar, com clareza, o objetivo e os resultados de projetos para diferentes públicos;Visão de negócio para relacionar os dados às necessidades das áreas e aos resultados esperados;Interesse p",
    "tipo": "analista",
@@ -355,6 +440,33 @@ window.VAGAS_DADOS = {
     "fonte_url": "https://br.indeed.com/cmp/Grupo-RBS/salaries"
    },
    "curriculo": "curriculos/gupy-12979195.pdf"
+  },
+  {
+   "id": "linkedin-4467798415",
+   "dia": "2026-12-09",
+   "titulo": "DevOps Engineer (Data Services & Linux) - Remote - Latin America",
+   "empresa": "FullStack",
+   "contrato": "Não informado",
+   "local": "Brasília, DF",
+   "modalidade": "Remoto",
+   "plataformas": [
+    "LinkedIn"
+   ],
+   "link": "https://www.linkedin.com/jobs/view/4467798415/",
+   "links": {
+    "LinkedIn": "https://www.linkedin.com/jobs/view/4467798415/"
+   },
+   "descricao": "About FullStack\n FullStack is your AI-native engineering partner, built to turn AI capability into certainty. Most companies can demo AI; few can get it to production and prove what it produced. We close that gap with three capabilities, AI built into your products from the start, elite vetted talent who apply it, and transparent execution that shows value every step of the way. With now over 600 customers in North America, FullStack is one integrated partner for all your AI engineering needs. With FullStack, you move forward with confidence.\n We’re Most Proud Of\n - Offering life-changing career opportunities to talented software professionals across the Americas.\n- Building highly-skilled software development teams for hundreds of the world’s greatest companies.\n- Having delivered hundreds of successful custom software solutions, which have positively impacted the lives and careers of millions of users.\n- Our 4.1-star rating on GlassDoor.\n- Our client Net Promoter Score of 68, twice the industry average.\n The Opportunity\n Join our talent network and connect with U.S. clients for flexible, project-based development work as a DevOps Engineer (Data Services & Linux).\n - You will integrate directly into our client's team and work alongside their existing designers and engineers on a daily basis.\n What We're Looking For\n - 3+ years of professional experience as a DevOps Engineer.\n- Advanced English is required.\n- Successful completion of a four-year college degree is required.\n- Strong background in Linux systems administration, including server maintenance, patching, Active Directory integration, security, and backups.\n- Hands-on expertise with database administration, configuration, and troubleshooting across engines like MS SQL, PostgreSQL, and MySQL.\n- Proficiency in scripting (Python, Bash) and supporting application build tools (Java/Maven/Gradle, Spring, NodeJS).\n- Demonstrated experience with Infrastructure as Code (IaC) and configuration management tools (Terraform, Ansible, CloudFormation, Puppet, or Chef).\n- Solid track record in containerization and CI/CD pipelines using Docker, GitLab CI, Artifactory, and Git.\n- Proven ability in enterprise monitoring, logging, and process documentation using platforms like Splunk or Dynatrace.\n- Ability to work through new and difficult issues and contribute to libraries as needed.\n- Ability to create and maintain continuous integration and delivery of applications.\n- Forensic attention to detail.\n- A positive mi",
+   "tipo": "engenheiro",
+   "li_ap": "externa",
+   "internacional": true,
+   "salario": {
+    "valor": "US$ 2.500 – US$ 4.500/mês (vaga internacional, faixa não divulgada)",
+    "origem": "pesquisado",
+    "fonte_nome": "Referência: vaga remota de Data Engineer da Sezzle no Brasil divulga US$ 2.800–4.500/mês",
+    "fonte_url": "https://www.linkedin.com/jobs/view/4487945636/"
+   },
+   "curriculo": "curriculos/linkedin-4467798415.pdf"
   },
   {
    "id": "glassdoor-datum-analista-dados-jr",
@@ -381,6 +493,33 @@ window.VAGAS_DADOS = {
     "fonte_url": "https://jobrise.io/pt/blog/tabela-de-salarios-tech-brasil-2026/"
    },
    "curriculo": "curriculos/glassdoor-datum-analista-dados-jr.pdf"
+  },
+  {
+   "id": "linkedin-4474285067",
+   "dia": "2026-12-09",
+   "titulo": "Analista Power BI Pleno",
+   "empresa": "DBC Company",
+   "contrato": "Não informado",
+   "local": "Brasil",
+   "modalidade": "Remoto",
+   "plataformas": [
+    "LinkedIn"
+   ],
+   "link": "https://www.linkedin.com/jobs/view/4474285067/",
+   "links": {
+    "LinkedIn": "https://www.linkedin.com/jobs/view/4474285067/"
+   },
+   "descricao": "Quais serão suas responsabilidades?\n - Foco em alavancar resultados com Dados;\n- Realizar análises sobre o desempenho dos diferentes negócios e produtos;\n- Trabalhar em parceria com as áreas de negócio para tomada de decisão a partir de análises com dados;\n- Tornar visível e evidente em painéis, relatórios e apresentações o crescimento dos negócios e campanhas.\n O que é necessário para participar desse processo seletivo?\n - Capacidade de estruturar problemas de negócio ambíguos em soluções data-driven;\n- Conhecimentos em Power BI;\n- Experiência banco de Dados SQL Server;\n- Experiência avançada com SQL;\n- Conhecimentos de modelagem de dados relacional e dimensional (star-schema);\n- Desejavel Experiência no segmento financeiro;.\n- Conhecimento em Power Apps para embedar dashboards em Power BI\n Por que fazer parte do time DBC Company?\n - Somos a 13ª melhor empresa para trabalhar do Brasil e a 2ª melhor empresa para trabalhar no Rio Grande do Sul, segundo o GPTW 2025;\n- Todos os profissionais que estão alocados em clientes e/ou projetos são acompanhados por Gestor da DBC e também por Business Partner;\n- A DBC incentiva seus colaboradores a obterem certificações relacionadas à sua área de atuação e alinhadas com sua Gestão DBC.\n O que é importante saber?\n - Nosso time promove um ambiente seguro para todos os profissionais independente de sua etnia, crença religiosa, orientação sexual, identidade de gênero, idade, etc.\n- Essa vaga também é destinada a Pessoas com Deficiência.",
+   "tipo": "analista",
+   "li_ap": "externa",
+   "internacional": false,
+   "salario": {
+    "valor": "R$ 6.000 – R$ 9.000/mês",
+    "origem": "pesquisado",
+    "fonte_nome": "Estimativa de mercado por cargo e nível (JobRise 2026 / Jooble); a empresa não divulga faixa",
+    "fonte_url": "https://jobrise.io/pt/blog/tabela-de-salarios-tech-brasil-2026/"
+   },
+   "curriculo": "curriculos/linkedin-4474285067.pdf"
   },
   {
    "id": "gupy-12999644",
