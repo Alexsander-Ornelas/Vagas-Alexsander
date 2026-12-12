@@ -1,14 +1,14 @@
 {
- "desde": "2026-12-10",
+ "desde": "2026-12-11",
  "plataformas": {
   "Gupy": {
    "ok": true,
    "requisicoes": 32,
-   "aprovadas": 6
+   "aprovadas": 2
   },
   "Sólides": {
    "ok": true,
-   "requisicoes": 24,
+   "requisicoes": 16,
    "aprovadas": 0
   },
   "Trampos": {
@@ -23,34 +23,27 @@
    "mais_recente": "2026-12-11"
   }
  },
- "total_aprovadas": 1,
+ "total_aprovadas": 0,
  "ultima_ok": "2026-12-12",
  "descartes": {
   "local": {
-   "n": 9,
+   "n": 5,
    "ex": [
     "Analista de Dados ",
     "ANALISTA DE INTELIGÊNCIA DE DADOS - CAMPOS DOS GOYTACAZES/RJ",
     "Analista de Performance de Dados MI II",
     "Analista de Privacidade de Dados (Vaga Temporária)",
-    "Analista de Dados"
+    "Analista de Informações Gerenciais | Cresol Vale Europeu"
    ]
   },
   "cargo/nível": {
-   "n": 79,
+   "n": 7,
    "ex": [
     "Analista de Sustentabilidade e Dados Sênior (ESG)",
-    "Pessoa Analista de Dados Sênior de Crédito",
-    "Analista de Dados Sr (Rio de Janeiro/RJ)",
-    "Analista de Dados Sr (Brasília/DF)",
-    "Estágio em Business Intelligence e Indicadores - Controlador"
-   ]
-  },
-  "pcd": {
-   "n": 2,
-   "ex": [
-    "ANALISTA DE DADOS JR - SÃO PAULO/SP - Vaga EXCLUSIVA para PE",
-    "Analista de Suporte N1 – Cloud e Infraestrutura – Vaga exclu"
+    "Analista de BI e CRM Analytics SR",
+    "Gestão em Logística",
+    "ANALISTA DE RH (RIO BONITO - RJ)",
+    "Analista Fiscal"
    ]
   }
  }
