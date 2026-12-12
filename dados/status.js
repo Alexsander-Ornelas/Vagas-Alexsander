@@ -4477,11 +4477,11 @@ window.STATUS_DADOS = {
    "plataforma": "LinkedIn (Simplificada)",
    "candidatura": "09/12/2026",
    "data_aprox": "2026-12-09",
-   "status": "Aguardando retorno",
-   "etapa": "Candidatura enviada pelo LinkedIn",
+   "status": "Não avançou",
+   "etapa": "Candidatura recusada",
    "etapa_atual": null,
    "etapas_total": null,
-   "observacao": "E-mail de linkedin.com em 09/12/2026",
+   "observacao": "E-mail de linkedin.com em 12/12/2026",
    "link": "https://www.linkedin.com/jobs/view/4498508683/",
    "automatica": true,
    "aplicada_em": "2026-12-09T18:32:31-03:00",
@@ -4598,5 +4598,5 @@ window.STATUS_DADOS = {
    "conectada": true
   }
  ],
- "email_lido_em": "Gmail, lido em 12/12/2026 às 18:15"
+ "email_lido_em": "Gmail, lido em 12/12/2026 às 20:15"
 };
