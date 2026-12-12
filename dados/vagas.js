@@ -1,7 +1,137 @@
 // Arquivo reescrito pela automação a cada rodada. Não editar à mão.
 window.VAGAS_DADOS = {
- "atualizado_em": "2026-12-12T04:15:29-03:00",
+ "atualizado_em": "2026-12-12T13:01:00-03:00",
  "vagas": [
+  {
+   "id": "linkedin-post-c3b0c94f31c6",
+   "dia": "2026-12-12",
+   "titulo": "Pessoa Engenheira de Dados | BIP",
+   "empresa": "Recruta | Vagas Home Office",
+   "contrato": "Não informado",
+   "local": "Brasil",
+   "modalidade": "Remoto",
+   "plataformas": [
+    "LinkedIn (post)"
+   ],
+   "link": "https://www.linkedin.com/feed/",
+   "links": {
+    "LinkedIn (post)": "https://www.linkedin.com/feed/"
+   },
+   "descricao": "Recruta | Vagas Home Office\nLarissa Alvarim • 2º\nConheça meus serviços\n14 h • Editado • \nParticipar\nSextou com oportunidades de trabalho remoto! 💙\nPara fechar a nossa sexta-feira, preparei uma lista com 19 oportunidades em diferentes áreas e níveis de experiência. Temos vagas de estágio, posições júnior, pleno, sênior e liderança.\nConfira a lista:\nEstágio em diferentes áreas (8 vagas) | Nube\nhttps://lnkd.in/gSG6WAnQ\nCoordenador(a) Técnico(a) Comercial – Pecuária de Precisão | Ponta\nhttps://lnkd.in/gdG-CyTW\nPessoa Coordenadora de Desenvolvimento de Software | Starian\nhttps://lnkd.in/g_GR2Tzj\nDesenvolvedor(a) PL/SQL Sênior | Vetta\nhttps://lnkd.in/g4q_uHux\nPessoa Engenheira de Dados | BIP\nhttps://lnkd.in/g3eDd24F\nAnalista Contábil Sênior | Grupo Stefanini\nhttps://lnkd.in/gPhvdMh6\nDesenvolvedor Fullstack .NET Pleno | FCamara\nhttps://lnkd.in/gTEaCybF\nPessoa Analista de Customer Success Pleno | Checklist Fácil\nhttps://lnkd.in/gSB7ywqr\nPessoa Analista de Dados Sênior de Crédito | Caju\nhttps://lnkd.in/g3zf5usz\nPessoa Analista de Dados Sênior de Crédito | BHS\nhttps://lnkd.in/gTRCraiv\nEngenheiro de Software Pleno (Android) | PagBank\nhttps://lnkd.in/gGDCBHgY\nAnalista de Testes (Sistemas 4) | Cresol CSC\nhttps://lnkd.in/g_su6CRT\nKey Account Manager – Soluções e Serviços de TI | BHS\nhttps://lnkd.in/gQuyhkGy\nCientista de Dados Pleno | Grupo Stefanini\nhttps://lnkd.in/gpzM8vna\nConsultor de Sistemas Sênior | Montreal\nhttps://lnkd.in/g2GY4eZc\nAnalista de Suporte NOC – Escala 12x36 | Hunting\nhttps://lnkd.in/ga_djDrZ\nAnalista de Compras Júnior | Gran\nhttps://lnkd.in/gGj5g2Tc\nAssistente de Compras | Gran\nhttps://lnkd.in/gkbGVnrQ\nPessoa Estagiária – Central de Atendimento | BHS\nhttps://lnkd.in/gTRCraiv\n💙 E por hoje é isso, gente!\nSegunda-feira tem mais oportunidades por aqui. Aproveitem o final de semana para atualizar o currículo, revisar o LinkedIn e preparar as candidaturas.\n⚠️ Importante: apenas divulgamos as vagas. Inscrições e dúvidas devem ser tratadas diretamente com as empresas.\nQuer mais vagas?\nMe siga aqui no LinkedIn (Larissa Alvarim) e participe da comunidade de vagas Recruta.\n… mais\n1 reação\n1\nGostar\nComentar\nCompartilhar\nEnviar",
+   "tipo": "engenheiro",
+   "internacional": false,
+   "salario": {
+    "valor": "R$ 9.000 – R$ 13.000/mês",
+    "origem": "pesquisado",
+    "fonte_nome": "Estimativa de mercado por cargo e nível (JobRise 2026 / Jooble); a empresa não divulga faixa",
+    "fonte_url": "https://jobrise.io/pt/blog/tabela-de-salarios-tech-brasil-2026/"
+   },
+   "curriculo": "curriculos/linkedin-post-c3b0c94f31c6.pdf"
+  },
+  {
+   "id": "linkedin-post-897372a999a4",
+   "dia": "2026-12-12",
+   "titulo": "VAGA REMOTA — ENGENHEIRO DE DADOS",
+   "empresa": "RDV - Robo de Vagas",
+   "contrato": "Não informado",
+   "local": "Brasil",
+   "modalidade": "Remoto",
+   "plataformas": [
+    "LinkedIn (post)"
+   ],
+   "link": "https://www.linkedin.com/feed/",
+   "links": {
+    "LinkedIn (post)": "https://www.linkedin.com/feed/"
+   },
+   "descricao": "RDV - Robo de Vagas\n3 h • \nSeguir\n💻 VAGA REMOTA — ENGENHEIRO DE DADOS\n🏢 Empresa: +A Educação\n🌎 100% Remoto · Brasil\nConfira os requisitos, detalhes e candidate-se pelo Robô de Vagas:\nhttps://lnkd.in/drrSBHUN\n#Vagas #HomeOffice #TrabalhoRemoto #VagasRemotas #Emprego #Brasil #RoboDeVagas #RDV\nPara mais vagas acesse https://lnkd.in/eencFZYz\n… mais\nGostar\nComentar\nCompartilhar\nEnviar",
+   "tipo": "engenheiro",
+   "internacional": false,
+   "salario": {
+    "valor": "R$ 9.000 – R$ 13.000/mês",
+    "origem": "pesquisado",
+    "fonte_nome": "Estimativa de mercado por cargo e nível (JobRise 2026 / Jooble); a empresa não divulga faixa",
+    "fonte_url": "https://jobrise.io/pt/blog/tabela-de-salarios-tech-brasil-2026/"
+   },
+   "curriculo": "curriculos/linkedin-post-897372a999a4.pdf"
+  },
+  {
+   "id": "linkedin-post-1c382fe947f2",
+   "dia": "2026-12-12",
+   "titulo": "VAGA REMOTA — ANALISTA DE DADOS PLENO",
+   "empresa": "RDV - Robo de Vagas",
+   "contrato": "Não informado",
+   "local": "Brasil",
+   "modalidade": "Remoto",
+   "plataformas": [
+    "LinkedIn (post)"
+   ],
+   "link": "https://www.linkedin.com/feed/",
+   "links": {
+    "LinkedIn (post)": "https://www.linkedin.com/feed/"
+   },
+   "descricao": "RDV - Robo de Vagas\n14 h • \nSeguir\n💻 VAGA REMOTA — ANALISTA DE DADOS PLENO\n🏢 Empresa: Compass UOL\n🌎 100% Remoto · Brasil\nConfira os requisitos, detalhes e candidate-se pelo Robô de Vagas:\nhttps://lnkd.in/d23U7iRH\n#Vagas #HomeOffice #TrabalhoRemoto #VagasRemotas #Emprego #Brasil #RoboDeVagas #RDV\nPara mais vagas acesse https://lnkd.in/eencFZYz\n… mais\nGostar\nComentar\nCompartilhar\nEnviar",
+   "tipo": "analista",
+   "internacional": false,
+   "salario": {
+    "valor": "R$ 6.000 – R$ 9.000/mês",
+    "origem": "pesquisado",
+    "fonte_nome": "Estimativa de mercado por cargo e nível (JobRise 2026 / Jooble); a empresa não divulga faixa",
+    "fonte_url": "https://jobrise.io/pt/blog/tabela-de-salarios-tech-brasil-2026/"
+   },
+   "curriculo": "curriculos/linkedin-post-1c382fe947f2.pdf"
+  },
+  {
+   "id": "linkedin-post-50921ad900e0",
+   "dia": "2026-12-12",
+   "titulo": "VAGA REMOTA: Engenheiro(a) de Integração de Dados PL",
+   "empresa": "Cinthia Daniele",
+   "contrato": "Não informado",
+   "local": "Brasil",
+   "modalidade": "Remoto",
+   "plataformas": [
+    "LinkedIn (post)"
+   ],
+   "link": "https://www.linkedin.com/feed/",
+   "links": {
+    "LinkedIn (post)": "https://www.linkedin.com/feed/"
+   },
+   "descricao": "Cinthia Daniele\n • 2º\nRecrutadora que faz candidatos gerarem entrevistas e propostas em poucos dias| Mentora de Carreira do Time JP Bradley | +10 mil entrevistas geradas para nossos clientes | Mentorados na Ambev, Boticário, Amazon e mais\nAcesse meu site\n2 h • \nSeguir\n📍 VAGA REMOTA: Engenheiro(a) de Integração de Dados PL\n⠀\n💰FAIXA SALARIAL DE MERCADO PARA O CARGO: Média de R$ 14.557, com faixa de R$ 9.593 a R$ 26.180 (referência: Engenheiro de Dados). Salário da vaga não divulgado.\n⠀\nUma empresa de software está contratando uma pessoa Engenheira de Integração de Dados Pleno, 100% remoto e em tempo integral. As inscrições vão até 29/01/2027. Vaga também para PcD.\n⠀\n📌 O que você vai fazer:\n-> Trabalhar com integrações de dados entre plataformas\n-> Criar interfaces de integração em tempo real\n-> Desenvolver APIs reutilizáveis\n⠀\n👤 Perfil que querem:\n-> De 3 a 5 anos de experiência em desenvolvimento\n-> Experiência em integração de dados entre plataformas\n-> Conhecimento em APIs para integração em tempo real\n⠀\nInteressado(a)? Comenta aqui embaixo \"INTEGRACAO\" e eu te mando o link direto da vaga.\n⠀\n… mais\nJefferson Sarmento e mais 20 pessoas reagiram\nJefferson Sarmento e mais 20 pessoas\n18 comentários\n18 comentários\nGostar\nComentar\nCompartilhar\nEnviar",
+   "tipo": "engenheiro",
+   "internacional": false,
+   "salario": {
+    "valor": "R$ 9.000 – R$ 13.000/mês",
+    "origem": "pesquisado",
+    "fonte_nome": "Estimativa de mercado por cargo e nível (JobRise 2026 / Jooble); a empresa não divulga faixa",
+    "fonte_url": "https://jobrise.io/pt/blog/tabela-de-salarios-tech-brasil-2026/"
+   },
+   "curriculo": "curriculos/linkedin-post-50921ad900e0.pdf"
+  },
+  {
+   "id": "linkedin-post-720bf340b987",
+   "dia": "2026-12-12",
+   "titulo": "Experiência sólida como desenvolvedor(a) back-end ou engenheiro(a) de dados",
+   "empresa": "Ana Clara dos Anjos",
+   "contrato": "Não informado",
+   "local": "Brasil",
+   "modalidade": "Remoto",
+   "plataformas": [
+    "LinkedIn (post)"
+   ],
+   "link": "https://www.linkedin.com/feed/",
+   "links": {
+    "LinkedIn (post)": "https://www.linkedin.com/feed/"
+   },
+   "descricao": "Ana Clara dos Anjos\n • 2º\nRecrutadora que faz Candidatos saírem do zero para entrevistas e propostas em poucas semanas | Especialista de Carreira | Psicologia | +5000 oportunidades geradas para nossos clientes | Mentorados em 10 países diferentes\nAcesse meu site\n4 h • \nSeguir\n📍 VAGA REMOTA: Engenheiro(a) de Software Especialista I (Java/Kotlin)\n⠀\n💰FAIXA SALARIAL DE MERCADO PARA O CARGO: Média de R$ 14.805, com faixa de R$ 9.730 a R$ 27.377. Salário da vaga não divulgado.\n⠀\nGrande grupo do varejo de beleza contrata Engenheiro(a) de Software Especialista I em formato 100% remoto, em tempo integral. As inscrições vão até 31/12/2026.\n⠀\nBenefícios 🎁\n-> Plano médico e odontológico\n-> Portfólio com mais de 20 benefícios de saúde, bem-estar e família\n⠀\n📌 O que você vai fazer:\n-> Construir e evoluir a ingestão de dados via Kafka (Amazon MSK), levando dados analíticos do GCP para a AWS\n-> Modelar e otimizar dados em PostgreSQL (Amazon RDS), com SQL avançado e stored procedures\n-> Aplicar regras de negócio aos dados, incluindo motores de regras\n-> Atuar no roteamento e distribuição de dados via eventos e arquitetura Apache Iceberg\n-> Participar dos refinamentos técnicos, traduzindo necessidades de negócio em soluções\n⠀\n👤 Perfil que querem:\n-> Experiência sólida como desenvolvedor(a) back-end ou engenheiro(a) de dados\n-> Forte conhecimento em Kotlin e/ou Java\n-> Vivência com Kafka ou arquitetura orientada a eventos\n-> PostgreSQL, SQL avançado e stored procedures\n-> AWS e testes automatizados\n-> Facilidade para transitar entre o técnico e o negócio\n⠀\nInteressado(a)? Comenta aqui embaixo \"KOTLIN\" e eu te mando o link direto da vaga.\n… mais\n7 reações\n7\n6 comentários\n6 comentários\nGostar\nComentar\nCompartilhar\nEnviar",
+   "tipo": "engenheiro",
+   "internacional": false,
+   "salario": {
+    "valor": "R$ 9.000 – R$ 13.000/mês",
+    "origem": "pesquisado",
+    "fonte_nome": "Estimativa de mercado por cargo e nível (JobRise 2026 / Jooble); a empresa não divulga faixa",
+    "fonte_url": "https://jobrise.io/pt/blog/tabela-de-salarios-tech-brasil-2026/"
+   },
+   "curriculo": "curriculos/linkedin-post-720bf340b987.pdf"
+  },
   {
    "id": "gupy-13022928",
    "dia": "2026-12-11",

@@ -1,8 +1,38 @@
 {
- "quando": "2026-12-12T04:15:29-03:00",
- "novas": [],
+ "quando": "2026-12-12T13:01:00-03:00",
+ "novas": [
+  {
+   "id": "linkedin-post-50921ad900e0",
+   "titulo": "VAGA REMOTA: Engenheiro(a) de Integração de Dados PL",
+   "empresa": "Cinthia Daniele",
+   "plataforma": "LinkedIn (post)"
+  },
+  {
+   "id": "linkedin-post-897372a999a4",
+   "titulo": "VAGA REMOTA — ENGENHEIRO DE DADOS",
+   "empresa": "RDV - Robo de Vagas",
+   "plataforma": "LinkedIn (post)"
+  },
+  {
+   "id": "linkedin-post-720bf340b987",
+   "titulo": "Experiência sólida como desenvolvedor(a) back-end ou engenheiro(a) de dados",
+   "empresa": "Ana Clara dos Anjos",
+   "plataforma": "LinkedIn (post)"
+  },
+  {
+   "id": "linkedin-post-1c382fe947f2",
+   "titulo": "VAGA REMOTA — ANALISTA DE DADOS PLENO",
+   "empresa": "RDV - Robo de Vagas",
+   "plataforma": "LinkedIn (post)"
+  },
+  {
+   "id": "linkedin-post-c3b0c94f31c6",
+   "titulo": "Pessoa Engenheira de Dados | BIP",
+   "empresa": "Recruta | Vagas Home Office",
+   "plataforma": "LinkedIn (post)"
+  }
+ ],
  "buscas": [
-  "busca_publicas.json",
-  "busca_email_ok.json"
+  "busca_local.json"
  ]
 }
