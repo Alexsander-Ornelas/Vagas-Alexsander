@@ -14,48 +14,6 @@
   "desc": "Conhecimento em SQL e bancos de dados relacionais. Especificação funcional e regras de negócio. Integração entre sistemas e APIs REST."
  },
  {
-  "id": "indeed-20af357b054793a1",
-  "src": [
-   "Indeed"
-  ],
-  "tit": "Analista I - Automação de Processos e Inteligência Artificial",
-  "emp": "Sistema Indústria - CNI SESI SENAI IEL - Departamento Nacional",
-  "dia": "2026-12-04",
-  "loc_txt": "Brasília, DF",
-  "remoto": false,
-  "sal": "",
-  "link": "https://br.indeed.com/viewjob?jk=20af357b054793a1",
-  "desc": "Todas as nossas vagas são abertas para públicos minorizados (pessoas pretas, trans, com deficiência, LGBTQIAPN+ e outros)."
- },
- {
-  "id": "indeed-46c467fd4fbab15b",
-  "src": [
-   "Indeed"
-  ],
-  "tit": "Analista de Teste Sr",
-  "emp": "MIRANTE TECNOLOGIA",
-  "dia": "2026-12-04",
-  "loc_txt": "Brasília, DF",
-  "remoto": false,
-  "sal": "",
-  "link": "https://br.indeed.com/viewjob?jk=46c467fd4fbab15b",
-  "desc": "Linguagem de programação, preferencialmente Java. Acreditamos que tecnologia só gera valor quando resolve problemas reais."
- },
- {
-  "id": "indeed-7f4c6b8b60ac7a75",
-  "src": [
-   "Indeed"
-  ],
-  "tit": "Analista de Teste",
-  "emp": "MIRANTE TECNOLOGIA",
-  "dia": "2026-12-04",
-  "loc_txt": "Brasília, DF",
-  "remoto": false,
-  "sal": "",
-  "link": "https://br.indeed.com/viewjob?jk=7f4c6b8b60ac7a75",
-  "desc": "Conhecimento em banco de dados e comandos SQL (SELECT, JOIN e UPDATE). Executar consultas SQL utilizando SELECT, JOIN e UPDATE."
- },
- {
   "id": "indeed-6aa81d04c04e21b3",
   "src": [
    "Indeed"
@@ -112,48 +70,6 @@
   "desc": "Como Técnico de Suporte - N2 da Montreal, você fará parte de uma das melhores empresas de tecnologia do Brasil. Nossa trajetória iniciou há mais de trinta…"
  },
  {
-  "id": "indeed-dfc8e8a06563891d",
-  "src": [
-   "Indeed"
-  ],
-  "tit": "ASSISTENTE DE ENGENHARIA (PROJETO EXECUTIVO)",
-  "emp": "BELA MARES CONSTRUTORA",
-  "dia": "2026-12-04",
-  "loc_txt": "Brasília, DF",
-  "remoto": false,
-  "sal": "",
-  "link": "https://br.indeed.com/viewjob?jk=dfc8e8a06563891d",
-  "desc": "Utilizar Microsoft Excel para análise de dados. Habilidade em Microsoft Excel e uso de banco de dados. Formação necessariamente em ENGENHARIA CIVIL."
- },
- {
-  "id": "indeed-331482222d72b14c",
-  "src": [
-   "Indeed"
-  ],
-  "tit": "PROFESSOR ADJUNTO I - PROJETO EM CIÊNCIA DE DADOS VI - IBMEC BRASILIA",
-  "emp": "Ibmec",
-  "dia": "2026-12-04",
-  "loc_txt": "Brasília, DF",
-  "remoto": false,
-  "sal": "",
-  "link": "https://br.indeed.com/viewjob?jk=331482222d72b14c",
-  "desc": "VENHA SER UMA PROFESSOR ADJUNTO I NO IBMEC. Orientar os alunos nos trabalhos de conclusão de curso; É indispensável que o candidato tenha currículo Lattes…"
- },
- {
-  "id": "indeed-256edd69bcb6ec97",
-  "src": [
-   "Indeed"
-  ],
-  "tit": "COLETOR - Asa Sul (Valor Ambiental)",
-  "emp": "Jobbol",
-  "dia": "2026-12-04",
-  "loc_txt": "Brasília, DF",
-  "remoto": false,
-  "sal": "",
-  "link": "https://br.indeed.com/viewjob?jk=256edd69bcb6ec97",
-  "desc": "Empresa de Engenharia Sanitária e Gestão de Resíduos Urbanos busca profissional Coletor em Brasília (Asa Sul). A Valor Ambiental é uma empresa de grande…"
- },
- {
   "id": "indeed-47972ed487a3aecd",
   "src": [
    "Indeed"
@@ -168,34 +84,6 @@
   "desc": "In line with the commitment to safeguard capacity and support personnel already in the Organization, a majority of UNDP UNCDF/UNV vacancies are advertised using…"
  },
  {
-  "id": "indeed-00e7cd923f7ac104",
-  "src": [
-   "Indeed"
-  ],
-  "tit": "Assistente de Processo e Qualidade (Documentista)",
-  "emp": "BR 22",
-  "dia": "2026-12-04",
-  "loc_txt": "Brasília, DF",
-  "remoto": false,
-  "sal": "R$ 2.100 – R$ 2.300/mês",
-  "link": "https://br.indeed.com/viewjob?jk=00e7cd923f7ac104",
-  "desc": "O que você vai fazer (Responsabilidades). Colaborar com equipes multidisciplinares para alinhar processos e garantir a aderência às normas internas e externas."
- },
- {
-  "id": "indeed-1095536497defcfe",
-  "src": [
-   "Indeed"
-  ],
-  "tit": "Analista Financeiro Júnior",
-  "emp": "Brasília Segurança",
-  "dia": "2026-12-04",
-  "loc_txt": "Brasília, DF",
-  "remoto": false,
-  "sal": "R$ 3.500/mês",
-  "link": "https://br.indeed.com/viewjob?jk=1095536497defcfe",
-  "desc": "Ensino superior completo ou em andamento em Administração, Ciências Contábeis, Economia ou áreas correlatas;"
- },
- {
   "id": "indeed-6432b2e000d55245",
   "src": [
    "Indeed"
@@ -208,20 +96,6 @@
   "sal": "",
   "link": "https://br.indeed.com/viewjob?jk=6432b2e000d55245",
   "desc": "Olá, somos o Sírio-Libanês! Realizar atendimento presencial e telefônico aos pacientes, familiares e demais clientes, prestando informações e garantindo um…"
- },
- {
-  "id": "indeed-20af357b054793a1",
-  "src": [
-   "Indeed"
-  ],
-  "tit": "Analista I - Automação de Processos e Inteligência Artificial",
-  "emp": "Sistema Indústria - CNI SESI SENAI IEL - Departamento Nacional",
-  "dia": "2026-12-04",
-  "loc_txt": "Brasília, DF",
-  "remoto": false,
-  "sal": "",
-  "link": "https://br.indeed.com/viewjob?jk=20af357b054793a1",
-  "desc": "Todas as nossas vagas são abertas para públicos minorizados (pessoas pretas, trans, com deficiência, LGBTQIAPN+ e outros)."
  },
  {
   "id": "indeed-e174e637bc2eb999",
@@ -278,76 +152,6 @@
   "sal": "",
   "link": "https://br.indeed.com/viewjob?jk=e4423d6486f2404c",
   "desc": "Procuramos um profissional com perfil de gestor generalista de operações logísticas, com capacidade de transitar entre a visão estratégica e a execução…"
- },
- {
-  "id": "indeed-dfc8e8a06563891d",
-  "src": [
-   "Indeed"
-  ],
-  "tit": "ASSISTENTE DE ENGENHARIA (PROJETO EXECUTIVO)",
-  "emp": "BELA MARES CONSTRUTORA",
-  "dia": "2026-12-04",
-  "loc_txt": "Brasília, DF",
-  "remoto": false,
-  "sal": "",
-  "link": "https://br.indeed.com/viewjob?jk=dfc8e8a06563891d",
-  "desc": "Utilizar Microsoft Excel para análise de dados. Habilidade em Microsoft Excel e uso de banco de dados. Formação necessariamente em ENGENHARIA CIVIL."
- },
- {
-  "id": "indeed-1095536497defcfe",
-  "src": [
-   "Indeed"
-  ],
-  "tit": "Analista Financeiro Júnior",
-  "emp": "Brasília Segurança",
-  "dia": "2026-12-04",
-  "loc_txt": "Brasília, DF",
-  "remoto": false,
-  "sal": "R$ 3.500/mês",
-  "link": "https://br.indeed.com/viewjob?jk=1095536497defcfe",
-  "desc": "Ensino superior completo ou em andamento em Administração, Ciências Contábeis, Economia ou áreas correlatas;"
- },
- {
-  "id": "indeed-0ec08dc3f061710e",
-  "src": [
-   "Indeed"
-  ],
-  "tit": "Assistente de Treinamento | Brasília- DF",
-  "emp": "Mais Pet Planos Veterinários",
-  "dia": "2026-12-04",
-  "loc_txt": "Brasília, DF",
-  "remoto": false,
-  "sal": "",
-  "link": "https://br.indeed.com/viewjob?jk=0ec08dc3f061710e",
-  "desc": "Treinar equipes de recepção, agendamento, caixa e estoque no fluxo de atendimento hospitalar e no sistema. Experiência em recepção, atendimento, agendamento ou…"
- },
- {
-  "id": "indeed-3ff636be14e534ac",
-  "src": [
-   "Indeed"
-  ],
-  "tit": "Instrutor Operacional | Brasília- DF",
-  "emp": "Mais Pet Planos Veterinários",
-  "dia": "2026-12-04",
-  "loc_txt": "Brasília, DF",
-  "remoto": false,
-  "sal": "",
-  "link": "https://br.indeed.com/viewjob?jk=3ff636be14e534ac",
-  "desc": "Treinar equipes de recepção, agendamento, caixa e estoque no fluxo de atendimento hospitalar e no sistema. Conduzir turmas online e atender dúvidas remotamente…"
- },
- {
-  "id": "indeed-00e7cd923f7ac104",
-  "src": [
-   "Indeed"
-  ],
-  "tit": "Assistente de Processo e Qualidade (Documentista)",
-  "emp": "BR 22",
-  "dia": "2026-12-04",
-  "loc_txt": "Brasília, DF",
-  "remoto": false,
-  "sal": "R$ 2.100 – R$ 2.300/mês",
-  "link": "https://br.indeed.com/viewjob?jk=00e7cd923f7ac104",
-  "desc": "O que você vai fazer (Responsabilidades). Colaborar com equipes multidisciplinares para alinhar processos e garantir a aderência às normas internas e externas."
  },
  {
   "id": "indeed-47972ed487a3aecd",
@@ -504,62 +308,6 @@
   "desc": "&lt;ul style=\"list-style-type:circle;Margin-top: 0px;Margin-bottom: 0px;padding-left:20px;\"&gt; &lt;li style=\"Margin-bottom:0px;\"&gt;A +Pet é uma plataforma completa de saúde para o seu pet.&lt;/li&gt;&lt;li&gt;Realiza o atendimento ao cliente via WhatsApp e telefone, agendando consultas, exames e procedimentos;&lt;/li&gt;&lt;/ul&gt;"
  },
  {
-  "id": "indeed-a91055b1c11640f2",
-  "src": [
-   "Indeed"
-  ],
-  "tit": "Analista de Dados Pleno",
-  "emp": "Quod",
-  "dia": "2026-12-04",
-  "loc_txt": "Remoto",
-  "remoto": true,
-  "sal": "",
-  "link": "https://br.indeed.com/viewjob?jk=a91055b1c11640f2",
-  "desc": "&lt;ul style=\"list-style-type:circle;Margin-top: 0px;Margin-bottom: 0px;padding-left:20px;\"&gt; &lt;li style=\"Margin-bottom:0px;\"&gt;Auxílio Creche para crianças de até 2 anos.&lt;/li&gt;&lt;li&gt;Transformamos informações em insights para que você possa tomar as melhores decisões para o seu negócio.&lt;/li&gt;&lt;/ul&gt;"
- },
- {
-  "id": "indeed-35e498117e1115f2",
-  "src": [
-   "Indeed"
-  ],
-  "tit": "Pessoa Engenheira de BI JR",
-  "emp": "Zallpy Digital",
-  "dia": "2026-12-04",
-  "loc_txt": "Remoto",
-  "remoto": true,
-  "sal": "",
-  "link": "https://br.indeed.com/viewjob?jk=35e498117e1115f2",
-  "desc": "&lt;ul style=\"list-style-type:circle;Margin-top: 0px;Margin-bottom: 0px;padding-left:20px;\"&gt; &lt;li style=\"Margin-bottom:0px;\"&gt;Conhecimento em SQL para consultas e manipulação de dados;&lt;/li&gt;&lt;li style=\"Margin-bottom:0px;\"&gt;Experiência com ferramentas de BI e construção de dashboards;&lt;/li&gt;&lt;li&gt;Tiver experiência em Data Analytics;&lt;/li&gt;&lt;/ul&gt;"
- },
- {
-  "id": "indeed-c154690214c9aaed",
-  "src": [
-   "Indeed"
-  ],
-  "tit": "Pessoa Engenheira de BI PL",
-  "emp": "Zallpy Digital",
-  "dia": "2026-12-04",
-  "loc_txt": "Remoto",
-  "remoto": true,
-  "sal": "",
-  "link": "https://br.indeed.com/viewjob?jk=c154690214c9aaed",
-  "desc": "&lt;ul style=\"list-style-type:circle;Margin-top: 0px;Margin-bottom: 0px;padding-left:20px;\"&gt; &lt;li style=\"Margin-bottom:0px;\"&gt;Um mimo especial para celebrar a chegada de novos babies zallpers.&lt;/li&gt;&lt;li&gt;Estamos buscando uma pessoa para atuar em um time que pensa grande, trabalha com atenção aos…&lt;/li&gt;&lt;/ul&gt;"
- },
- {
-  "id": "indeed-44fbdda0d7075c18",
-  "src": [
-   "Indeed"
-  ],
-  "tit": "Pessoa Engenheira de Dados PL",
-  "emp": "Zallpy Digital",
-  "dia": "2026-12-04",
-  "loc_txt": "Remoto",
-  "remoto": true,
-  "sal": "",
-  "link": "https://br.indeed.com/viewjob?jk=44fbdda0d7075c18",
-  "desc": "&lt;ul style=\"list-style-type:circle;Margin-top: 0px;Margin-bottom: 0px;padding-left:20px;\"&gt; &lt;li style=\"Margin-bottom:0px;\"&gt;Experiência com processos ETL/ELT e construção de pipelines de dados;&lt;/li&gt;&lt;li&gt;Um mimo especial para celebrar a chegada de novos babies zallpers.&lt;/li&gt;&lt;/ul&gt;"
- },
- {
   "id": "indeed-1cf6c5a9efcd7662",
   "src": [
    "Indeed"
@@ -616,20 +364,6 @@
   "desc": "&lt;ul style=\"list-style-type:circle;Margin-top: 0px;Margin-bottom: 0px;padding-left:20px;\"&gt; &lt;li&gt;Este profissional deve aliar a capacidade de modelagem de dados à habilidade de desenvolver rotinas complexas de integração, extração, transformação e carga (…&lt;/li&gt;&lt;/ul&gt;"
  },
  {
-  "id": "indeed-12664337d14b5f3f",
-  "src": [
-   "Indeed"
-  ],
-  "tit": "Profissional Analista de Dados Industriais Sênior",
-  "emp": "Radix Engenharia e Software",
-  "dia": "2026-12-04",
-  "loc_txt": "Remoto",
-  "remoto": true,
-  "sal": "",
-  "link": "https://br.indeed.com/viewjob?jk=12664337d14b5f3f",
-  "desc": "&lt;ul style=\"list-style-type:circle;Margin-top: 0px;Margin-bottom: 0px;padding-left:20px;\"&gt; &lt;li style=\"Margin-bottom:0px;\"&gt;Conhecimento de bancos de dados SQL; experiência com NoSQL será considerada.&lt;/li&gt;&lt;li&gt;Atuar em projetos de migração de dados e aplicações do AspenTech IP.21 para o AVEVA…&lt;/li&gt;&lt;/ul&gt;"
- },
- {
   "id": "indeed-45b7c769c067cd23",
   "src": [
    "Indeed"
@@ -642,34 +376,6 @@
   "sal": "",
   "link": "https://br.indeed.com/viewjob?jk=45b7c769c067cd23",
   "desc": "&lt;ul style=\"list-style-type:circle;Margin-top: 0px;Margin-bottom: 0px;padding-left:20px;\"&gt; &lt;li style=\"Margin-bottom:0px;\"&gt;Não tem problema, possibilitamos o trabalho remoto/home office.&lt;/li&gt;&lt;li&gt;Experiência com Databricks, Power BI ou ferramentas similares.&lt;/li&gt;&lt;/ul&gt;"
- },
- {
-  "id": "indeed-0aa4c1533ec5c176",
-  "src": [
-   "Indeed"
-  ],
-  "tit": "Analista de CRM",
-  "emp": "Dot Digital Group",
-  "dia": "2026-12-04",
-  "loc_txt": "Remoto",
-  "remoto": true,
-  "sal": "",
-  "link": "https://br.indeed.com/viewjob?jk=0aa4c1533ec5c176",
-  "desc": "&lt;ul style=\"list-style-type:circle;Margin-top: 0px;Margin-bottom: 0px;padding-left:20px;\"&gt; &lt;li style=\"Margin-bottom:0px;\"&gt;Noções de automação de marketing, estratégias de inbound, pipelines de vendas e gestão de jornadas de atendimento.&lt;/li&gt;&lt;li&gt;Auxílio home office (R$100);&lt;/li&gt;&lt;/ul&gt;"
- },
- {
-  "id": "indeed-483886e2a9ae4a5c",
-  "src": [
-   "Indeed"
-  ],
-  "tit": "22768-Cientista de Dados",
-  "emp": "Hitss Brasil",
-  "dia": "2026-12-04",
-  "loc_txt": "Remoto",
-  "remoto": true,
-  "sal": "",
-  "link": "https://br.indeed.com/viewjob?jk=483886e2a9ae4a5c",
-  "desc": "&lt;ul style=\"list-style-type:circle;Margin-top: 0px;Margin-bottom: 0px;padding-left:20px;\"&gt; &lt;li style=\"Margin-bottom:0px;\"&gt;Experiência com bancos de dados relacionais e linguagem SQL.&lt;/li&gt;&lt;li&gt;Ensino superior completo em cursos de Tecnologia.&lt;/li&gt;&lt;/ul&gt;"
  },
  {
   "id": "indeed-a03b5fcd83b038ff",
@@ -700,20 +406,6 @@
   "desc": "&lt;ul style=\"list-style-type:circle;Margin-top: 0px;Margin-bottom: 0px;padding-left:20px;\"&gt; &lt;li style=\"Margin-bottom:0px;\"&gt;Parceria com empresas de coworking no Brasil.&lt;/li&gt;&lt;li style=\"Margin-bottom:0px;\"&gt;Clube de vantagens com descontos em diversos parceiros.&lt;/li&gt;&lt;li&gt;Experiência em projetos offshore ou no setor de óleo e gás…&lt;/li&gt;&lt;/ul&gt;"
  },
  {
-  "id": "indeed-2a0d8d192837044f",
-  "src": [
-   "Indeed"
-  ],
-  "tit": "Profissional Business Analyst Senior - Dados",
-  "emp": "Radix Engenharia e Software",
-  "dia": "2026-12-04",
-  "loc_txt": "Remoto",
-  "remoto": true,
-  "sal": "",
-  "link": "https://br.indeed.com/viewjob?jk=2a0d8d192837044f",
-  "desc": "&lt;ul style=\"list-style-type:circle;Margin-top: 0px;Margin-bottom: 0px;padding-left:20px;\"&gt; &lt;li&gt;Experiência com conceitos de modelagem de dados, linhagem de dados, metadados, catálogo de dados ou governança de dados.&lt;/li&gt;&lt;/ul&gt;"
- },
- {
   "id": "indeed-f520a49d6f31d15b",
   "src": [
    "Indeed"
@@ -742,34 +434,6 @@
   "desc": "&lt;ul style=\"list-style-type:circle;Margin-top: 0px;Margin-bottom: 0px;padding-left:20px;\"&gt; &lt;li style=\"Margin-bottom:0px;\"&gt;Conhecimento intermediário/avançado em Excel e Power Point.&lt;/li&gt;&lt;li&gt;Experiência em Venture Capital, Corporate Venture Capital, M&A ou mercado financeiro;&lt;/li&gt;&lt;/ul&gt;"
  },
  {
-  "id": "indeed-4682b3a2e94f70bc",
-  "src": [
-   "Indeed"
-  ],
-  "tit": "Product Manager | Produtos Fiscais",
-  "emp": "NSTECH",
-  "dia": "2026-12-04",
-  "loc_txt": "Remoto",
-  "remoto": true,
-  "sal": "",
-  "link": "https://br.indeed.com/viewjob?jk=4682b3a2e94f70bc",
-  "desc": "&lt;ul style=\"list-style-type:circle;Margin-top: 0px;Margin-bottom: 0px;padding-left:20px;\"&gt; &lt;li&gt;Liderar o discovery e delivery de novas funcionalidades e melhorias no ecossistema do TMS Embarcador, garantindo o alinhamento com a estratégia macro da nstech.&lt;/li&gt;&lt;/ul&gt;"
- },
- {
-  "id": "indeed-fc573e448c8caf1b",
-  "src": [
-   "Indeed"
-  ],
-  "tit": "Head de Engenharia de Software | Remoto",
-  "emp": "NSTECH",
-  "dia": "2026-12-04",
-  "loc_txt": "Remoto",
-  "remoto": true,
-  "sal": "",
-  "link": "https://br.indeed.com/viewjob?jk=fc573e448c8caf1b",
-  "desc": "&lt;ul style=\"list-style-type:circle;Margin-top: 0px;Margin-bottom: 0px;padding-left:20px;\"&gt; &lt;li&gt;Buscamos uma liderança para assumir a frente de Engenharia de Software da nossa torre Fintech, conduzindo a evolução tecnológica de uma estrutura com…&lt;/li&gt;&lt;/ul&gt;"
- },
- {
   "id": "indeed-8a1fa37185c34013",
   "src": [
    "Indeed"
@@ -782,34 +446,6 @@
   "sal": "",
   "link": "https://br.indeed.com/viewjob?jk=8a1fa37185c34013",
   "desc": "&lt;ul style=\"list-style-type:circle;Margin-top: 0px;Margin-bottom: 0px;padding-left:20px;\"&gt; &lt;li&gt;Extensão da Licença Paternidade: 20 dias para que o pais também possa estar presente nos primeiros dias de vida.&lt;/li&gt;&lt;/ul&gt;"
- },
- {
-  "id": "indeed-dda10a019214bb80",
-  "src": [
-   "Indeed"
-  ],
-  "tit": "PRODUCT DESIGNER SENIOR",
-  "emp": "Qive",
-  "dia": "2026-12-04",
-  "loc_txt": "Remoto",
-  "remoto": true,
-  "sal": "",
-  "link": "https://br.indeed.com/viewjob?jk=dda10a019214bb80",
-  "desc": "&lt;ul style=\"list-style-type:circle;Margin-top: 0px;Margin-bottom: 0px;padding-left:20px;\"&gt; &lt;li style=\"Margin-bottom:0px;\"&gt;Auxílio creche ou babá para filhos de até 06 anos de idade;&lt;/li&gt;&lt;li&gt;Enviamos todos os equipamentos necessários para montar o seu escritório em casa, mas se você…&lt;/li&gt;&lt;/ul&gt;"
- },
- {
-  "id": "indeed-8ed1373d39aabe33",
-  "src": [
-   "Indeed"
-  ],
-  "tit": "Analista DBA SR",
-  "emp": "Pantheon Inc",
-  "dia": "2026-12-04",
-  "loc_txt": "Remoto",
-  "remoto": true,
-  "sal": "",
-  "link": "https://br.indeed.com/viewjob?jk=8ed1373d39aabe33",
-  "desc": "&lt;ul style=\"list-style-type:circle;Margin-top: 0px;Margin-bottom: 0px;padding-left:20px;\"&gt; &lt;li style=\"Margin-bottom:0px;\"&gt;Experiência com banco de dados relacional e não-relacional (Ex.: Oracle, SQL Server, MySQL, PostgreSQL, e Mongo DB);&lt;/li&gt;&lt;li&gt;Experiência com ambientes em nuvem (AWS);&lt;/li&gt;&lt;/ul&gt;"
  },
  {
   "id": "indeed-90fe570f968b236f",
@@ -826,34 +462,6 @@
   "desc": "&lt;ul style=\"list-style-type:circle;Margin-top: 0px;Margin-bottom: 0px;padding-left:20px;\"&gt; &lt;li style=\"Margin-bottom:0px;\"&gt;Conhecimento intermediário em SQL, manipulação de dados e Excel/Planilhas.&lt;/li&gt;&lt;li&gt;Tratar, validar e transformar dados, garantindo qualidade e consistência nas…&lt;/li&gt;&lt;/ul&gt;"
  },
  {
-  "id": "indeed-b74b1decee2bd6ca",
-  "src": [
-   "Indeed"
-  ],
-  "tit": "Analista de Banco de Dados",
-  "emp": "MIRANTE TECNOLOGIA",
-  "dia": "2026-12-04",
-  "loc_txt": "Remoto",
-  "remoto": true,
-  "sal": "",
-  "link": "https://br.indeed.com/viewjob?jk=b74b1decee2bd6ca",
-  "desc": "&lt;ul style=\"list-style-type:circle;Margin-top: 0px;Margin-bottom: 0px;padding-left:20px;\"&gt; &lt;li style=\"Margin-bottom:0px;\"&gt;Vivência com automação de rotinas utilizando Shell Script ouPython (desejável).&lt;/li&gt;&lt;li&gt;Microsoft Power BI / Tibco Spotfire.&lt;/li&gt;&lt;/ul&gt;"
- },
- {
-  "id": "indeed-eb9f742ce8605a02",
-  "src": [
-   "Indeed"
-  ],
-  "tit": "Analista de Dados PL",
-  "emp": "Zallpy Digital",
-  "dia": "2026-12-04",
-  "loc_txt": "Remoto",
-  "remoto": true,
-  "sal": "",
-  "link": "https://br.indeed.com/viewjob?jk=eb9f742ce8605a02",
-  "desc": "&lt;ul style=\"list-style-type:circle;Margin-top: 0px;Margin-bottom: 0px;padding-left:20px;\"&gt; &lt;li style=\"Margin-bottom:0px;\"&gt;Domínio de SQL e técnicas de análise exploratória de dados;&lt;/li&gt;&lt;li style=\"Margin-bottom:0px;\"&gt;Explorar, consultar e analisar dados utilizando SQL;&lt;/li&gt;&lt;li&gt;Conhecimento em Power BI e Excel;&lt;/li&gt;&lt;/ul&gt;"
- },
- {
   "id": "indeed-322c159a432cf726",
   "src": [
    "Indeed"
@@ -866,20 +474,6 @@
   "sal": "",
   "link": "https://br.indeed.com/viewjob?jk=322c159a432cf726",
   "desc": "&lt;ul style=\"list-style-type:circle;Margin-top: 0px;Margin-bottom: 0px;padding-left:20px;\"&gt; &lt;li style=\"Margin-bottom:0px;\"&gt;Conhecimentos básicos em Python aplicado à análise de dados.&lt;/li&gt;&lt;li&gt;Por isso, precisamos de pessoas apaixonados por desafios e com sede de aprendizado contínuo.&lt;/li&gt;&lt;/ul&gt;"
- },
- {
-  "id": "indeed-ddab14bd6fd95f5f",
-  "src": [
-   "Indeed"
-  ],
-  "tit": "Analista de Banco de Dados SR",
-  "emp": "LIGHTHOUSE SOLUÇÕES EM INFORMÁTICA LTDA",
-  "dia": "2026-12-04",
-  "loc_txt": "Remoto",
-  "remoto": true,
-  "sal": "",
-  "link": "https://br.indeed.com/viewjob?jk=ddab14bd6fd95f5f",
-  "desc": "&lt;ul style=\"list-style-type:circle;Margin-top: 0px;Margin-bottom: 0px;padding-left:20px;\"&gt; &lt;li style=\"Margin-bottom:0px;\"&gt;Executar tuning de bancos de dados e otimização de consultas SQL complexas.&lt;/li&gt;&lt;li&gt;Sólida experiência em administração de bancos de dados corporativos.&lt;/li&gt;&lt;/ul&gt;"
  },
  {
   "id": "indeed-83ff7196642f2db2",
@@ -2434,5 +2028,75 @@
   "sal": "",
   "link": "https://br.indeed.com/viewjob?jk=bdc4647df0d46935",
   "desc": "Empresa com alta taxa de resposta A Magalu Cloud é a plataforma de serviços de computação em nuvem criada pela maior e mais inovadora empresa de varejo do país, a Magazine Luiza. Nascemos em…"
+ },
+ {
+  "id": "indeed-309ae207e1f62def",
+  "src": [
+   "Indeed"
+  ],
+  "tit": "Desenvolvedor/ Desenvolvedora Fullstack Junior",
+  "emp": "Capgemini",
+  "dia": "2026-12-11",
+  "loc_txt": "Brasília, DF",
+  "remoto": false,
+  "sal": "",
+  "link": "https://br.indeed.com/viewjob?jk=309ae207e1f62def",
+  "desc": "Desenvolver, sustentar e evoluir aplicações Full Stack utilizando Java, Spring Boot e Angular. Conhecimentos em desenvolvimento Full Stack utilizando Java,…"
+ },
+ {
+  "id": "indeed-5ce0e8c4332d9956",
+  "src": [
+   "Indeed"
+  ],
+  "tit": "Gestor de Portfolio Operacional",
+  "emp": "Memora Processos Inovadores",
+  "dia": "2026-12-12",
+  "loc_txt": "Brasília, DF",
+  "remoto": false,
+  "sal": "",
+  "link": "https://br.indeed.com/viewjob?jk=5ce0e8c4332d9956",
+  "desc": "Habilidade avançada em Excel e softwares de análise de dados. Conhecimento em ferramentas de BI (Business Intelligence) para análise avançada de dados."
+ },
+ {
+  "id": "indeed-a3c90b554bc23790",
+  "src": [
+   "Indeed"
+  ],
+  "tit": "Superintendente de Operação",
+  "emp": "Memora Processos Inovadores",
+  "dia": "2026-12-12",
+  "loc_txt": "Brasília, DF",
+  "remoto": false,
+  "sal": "",
+  "link": "https://br.indeed.com/viewjob?jk=a3c90b554bc23790",
+  "desc": "Monitorar o resultado financeiro da carteira de contratos, implementando ações resultarão em contratos saudáveis (entregas com qualidade, time reconhecido,…"
+ },
+ {
+  "id": "indeed-07d1f890f02a133b",
+  "src": [
+   "Indeed"
+  ],
+  "tit": "Assistente de Projeto (Office based) [Open to internal and external applicants]",
+  "emp": "United Nations Development Programme (UNDP)",
+  "dia": "2026-12-12",
+  "loc_txt": "Brasília, DF",
+  "remoto": false,
+  "sal": "",
+  "link": "https://br.indeed.com/viewjob?jk=07d1f890f02a133b",
+  "desc": "Capacidade de reunir grupos diversos de pessoas, dados, informações, ideias e tecnologias para resolver problemas e projetar soluções ou serviços."
+ },
+ {
+  "id": "indeed-819038b14715df63",
+  "src": [
+   "Indeed"
+  ],
+  "tit": "Enfermeiro(a)",
+  "emp": "Aggrega Benefícios",
+  "dia": "2026-12-03",
+  "loc_txt": "Brasília, DF",
+  "remoto": false,
+  "sal": "",
+  "link": "https://br.indeed.com/viewjob?jk=819038b14715df63",
+  "desc": "Estamos em busca de um(a) Enfermeiro(a) para integrar o time de Gestão Médica da Aggrega Benefícios, atuando nos programas de Qualidade de Vida e Medicina…"
  }
 ]
