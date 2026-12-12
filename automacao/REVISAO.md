@@ -14,9 +14,15 @@ Preparar: add_repo Alexsander-Ornelas/Vagas-Alexsander (push), clonar, `pip inst
    cidade ou não deixar claro que é remota, descartar (o filtro de remoto do LinkedIn às vezes falha).
    Errada → `revisao.py descartar <id> --motivo "..."` (não volta mais). Dado errado (título, empresa, local, modalidade, contrato;
    comum nas vagas do WhatsApp e do Indeed) → `revisao.py corrigir <id> ...`.
-2. **Pretensão salarial** — para as vagas novas cujo salário é estimativa (fonte começa com "Estimativa" ou "Referência") e que não
-   divulgam faixa: uma busca na web por vaga ("<empresa> <cargo> salário Glassdoor"), pegar a faixa mensal típica e gravar com
-   `revisao.py salario <id> --valor "R$ X – R$ Y/mês" --fonte "Glassdoor: <empresa>, cargo <cargo> (N salários; faixa típica)" --url <link>`.
+2. **Pretensão salarial (mostrada no site)** — para as vagas novas cujo salário é estimativa (fonte começa com "Estimativa" ou "Referência") e que não
+   divulgam faixa, pesquisar na web nesta ordem e parar no primeiro nível que achar faixa mensal:
+   a) **empresa + cargo** (Glassdoor, Indeed, vaga da própria empresa): `"<empresa> <cargo> salário"`;
+   b) **cargo + local da vaga**: `"<cargo> <nível> salário <cidade/UF>"` (Brasília/DF para vagas de Brasília; para vaga remota, o Brasil). Use fonte que
+      detalhe o local (Robert Half, Indeed, Jooble, Portal Salário/CAGED); não usar valor de outra cidade como se fosse da vaga;
+   c) só se nada servir, manter a estimativa geral por cargo e nível.
+   Gravar com `revisao.py salario <id> --valor "R$ X – R$ Y/mês" --fonte "<Fonte>: <empresa+cargo | cargo em Brasília/DF | cargo no Brasil> (N salários; faixa típica)" --url <link>`.
+   A fonte deve dizer qual nível foi usado (empresa+cargo ou cargo+local), pois é isso que aparece no site.
+   Isto vale só para o que o site mostra; a pretensão digitada nos formulários segue `automacao/PRETENSAO_SALARIAL.md`.
    No máximo 15 por dia; vaga internacional: valor em US$ quando a fonte for em dólar.
 3. **Alertas de outros sites no Gmail** (o Indeed já entra sozinho) — `after:<ontem AAAA/MM/DD> (from:glassdoor.com OR from:jobseeker.com OR
    from:jobalerts-noreply@linkedin.com OR from:catho.com.br OR from:infojobs.com.br OR from:vagas.com.br OR from:gupy.io OR from:solides.com.br)`.
