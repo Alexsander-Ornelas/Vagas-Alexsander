@@ -4268,14 +4268,15 @@ window.STATUS_DADOS = {
    "plataforma": "LinkedIn",
    "candidatura": "09/12/2026",
    "data_aprox": "2026-12-09",
-   "status": "Aguardando retorno",
-   "etapa": "Candidatura enviada pela automação (pedido pelo site)",
+   "status": "Não avançou",
+   "etapa": "Candidatura recusada",
    "etapa_atual": null,
    "etapas_total": null,
-   "observacao": "",
+   "observacao": "E-mail de linkedin.com em 12/12/2026",
    "link": "https://www.linkedin.com/jobs/view/4496787612/",
    "automatica": true,
-   "aplicada_em": "2026-12-09T17:53:23-03:00"
+   "aplicada_em": "2026-12-09T17:53:23-03:00",
+   "fonte_email": true
   },
   {
    "titulo": "Analista Pleno de BI | Cybersecurity e Dados",
@@ -4597,5 +4598,5 @@ window.STATUS_DADOS = {
    "conectada": true
   }
  ],
- "email_lido_em": "Gmail, lido em 12/12/2026 às 16:15"
+ "email_lido_em": "Gmail, lido em 12/12/2026 às 18:15"
 };
