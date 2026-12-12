@@ -2364,5 +2364,75 @@
   "sal": "",
   "link": "https://br.indeed.com/viewjob?jk=7970bbea8f9540ba",
   "desc": "Domínio prático de ferramentas de coding assistido por IA / agentes de desenvolvimento, engenharia de contexto (context engineering) e iteração rápida com…"
+ },
+ {
+  "id": "indeed-8cd130784186c88a",
+  "src": [
+   "Indeed"
+  ],
+  "tit": "Power BI Data Analyst | Senior (Remote)",
+  "emp": "Air Company",
+  "dia": "2026-12-11",
+  "loc_txt": "Remoto",
+  "remoto": true,
+  "sal": "",
+  "link": "https://br.indeed.com/viewjob?jk=8cd130784186c88a",
+  "desc": "Boas práticas de visualização de dados e otimização de desempenho de dashboards. A AI/R é uma empresa de tecnologia que leva Agentic AI para o centro das…"
+ },
+ {
+  "id": "indeed-4af71a4f8f18bd4d",
+  "src": [
+   "Indeed"
+  ],
+  "tit": "[Cross Sell] Analista de Produtos e Projetos Sênior",
+  "emp": "CONTABILIZEI",
+  "dia": "2026-12-10",
+  "loc_txt": "Remoto",
+  "remoto": true,
+  "sal": "",
+  "link": "https://br.indeed.com/viewjob?jk=4af71a4f8f18bd4d",
+  "desc": "Contribuir para o cronograma de lançamentos de produtos e parcerias por meio da execução de projetos e alinhamento contínuo com times multidisciplinares."
+ },
+ {
+  "id": "indeed-95ccb98801fb529e",
+  "src": [
+   "Indeed"
+  ],
+  "tit": "Analista de Infraestrutura de IA SR",
+  "emp": "VEM SER #GENTEALGAR",
+  "dia": "2026-12-10",
+  "loc_txt": "Remoto",
+  "remoto": true,
+  "sal": "",
+  "link": "https://br.indeed.com/viewjob?jk=95ccb98801fb529e",
+  "desc": "Noções de containers (Docker) e de publicação de aplicações em nuvem. Noções de PostgreSQL (operação, backup e acompanhamento de desempenho);"
+ },
+ {
+  "id": "indeed-3a2868c0a48332d0",
+  "src": [
+   "Indeed"
+  ],
+  "tit": "ANALISTA DE DESENVOLVIMENTO DE SOFTWARE PLENO (Runtalent)",
+  "emp": "Jobbol",
+  "dia": "2026-12-10",
+  "loc_txt": "Remoto",
+  "remoto": true,
+  "sal": "",
+  "link": "https://br.indeed.com/viewjob?jk=3a2868c0a48332d0",
+  "desc": "Implementação de interfaces responsivas e componentes reutilizáveis. Desenvolvimento e manutenção de aplicações web e APIs REST."
+ },
+ {
+  "id": "indeed-bdc4647df0d46935",
+  "src": [
+   "Indeed"
+  ],
+  "tit": "ANALISTA FINANCEIRO SR - BACKOFFICE FINANCEIRO",
+  "emp": "Magazine Luiza",
+  "dia": "2026-12-10",
+  "loc_txt": "Remoto",
+  "remoto": true,
+  "sal": "",
+  "link": "https://br.indeed.com/viewjob?jk=bdc4647df0d46935",
+  "desc": "Empresa com alta taxa de resposta A Magalu Cloud é a plataforma de serviços de computação em nuvem criada pela maior e mais inovadora empresa de varejo do país, a Magazine Luiza. Nascemos em…"
  }
 ]
