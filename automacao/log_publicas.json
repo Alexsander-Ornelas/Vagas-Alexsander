@@ -1,64 +1,56 @@
 {
  "desde": "2026-12-10",
  "plataformas": {
-  "LinkedIn": {
-   "ok": false,
-   "completo": false,
-   "requisicoes": 99,
-   "encontradas": 281,
-   "do_email": 14,
-   "candidatas": 56,
-   "aprovadas": 9,
-   "buscas_interrompidas": 4,
-   "buscas_para_proxima": 16,
-   "detalhes_para_proxima": 6,
-   "interrompidas": [
-    "especialista em dados | Brasil | pág 2",
-    "data engineer | Brasil | pág 5",
-    "data analyst | Brasília | pág 2",
-    "analytics engineer | Brasil | pág 7"
-   ],
-   "erros": [
-    429,
-    429,
-    429,
-    429,
-    "det",
-    "det",
-    "det",
-    "det",
-    "det",
-    "det"
-   ]
+  "Gupy": {
+   "ok": true,
+   "requisicoes": 32,
+   "aprovadas": 6
+  },
+  "Sólides": {
+   "ok": true,
+   "requisicoes": 24,
+   "aprovadas": 0
+  },
+  "Trampos": {
+   "ok": true,
+   "requisicoes": 13,
+   "aprovadas": 0
   }
  },
- "total_aprovadas": 9,
- "ultima_ok": "2026-12-11",
+ "brutas": {
+  "Gupy": {
+   "n": 309,
+   "mais_recente": "2026-12-11"
+  }
+ },
+ "total_aprovadas": 1,
+ "ultima_ok": "2026-12-12",
  "descartes": {
-  "modalidade não confirmada (fora de BSB)": {
-   "n": 32,
-   "ex": [
-    "Analista de Dados",
-    "ANALISTA DE BI PL - Consórcio Servopa",
-    "ANALISTA DE DADOS & ANALYTICS (PERFOMANCE INDUSTRIAL) - GOIÂ",
-    "Analista de Dados (Planejamento de vendas)",
-    "Analista de Inteligencia de Dados"
-   ]
-  },
   "local": {
-   "n": 8,
+   "n": 9,
    "ex": [
-    "Analista de Dados Pleno",
-    "Engenheiro(a) de Dados",
-    "Engenheiro de Dados | Cresol CSC (Presencial)",
-    "Analista de BI Júnior",
-    "Data Analyst"
+    "Analista de Dados ",
+    "ANALISTA DE INTELIGÊNCIA DE DADOS - CAMPOS DOS GOYTACAZES/RJ",
+    "Analista de Performance de Dados MI II",
+    "Analista de Privacidade de Dados (Vaga Temporária)",
+    "Analista de Dados"
    ]
   },
   "cargo/nível": {
-   "n": 1,
+   "n": 79,
    "ex": [
-    "FBS Cloud Data Platform Engineer"
+    "Analista de Sustentabilidade e Dados Sênior (ESG)",
+    "Pessoa Analista de Dados Sênior de Crédito",
+    "Analista de Dados Sr (Rio de Janeiro/RJ)",
+    "Analista de Dados Sr (Brasília/DF)",
+    "Estágio em Business Intelligence e Indicadores - Controlador"
+   ]
+  },
+  "pcd": {
+   "n": 2,
+   "ex": [
+    "ANALISTA DE DADOS JR - SÃO PAULO/SP - Vaga EXCLUSIVA para PE",
+    "Analista de Suporte N1 – Cloud e Infraestrutura – Vaga exclu"
    ]
   }
  }
