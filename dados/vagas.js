@@ -594,10 +594,10 @@ window.VAGAS_DADOS = {
    "li_ap": "externa",
    "internacional": false,
    "salario": {
-    "valor": "R$ 6.000 – R$ 9.000/mês",
+    "valor": "R$ 7.650 – R$ 12.850/mês",
     "origem": "pesquisado",
-    "fonte_nome": "Estimativa de mercado por cargo e nível (JobRise 2026 / Jooble); a empresa não divulga faixa",
-    "fonte_url": "https://jobrise.io/pt/blog/tabela-de-salarios-tech-brasil-2026/"
+    "fonte_nome": "Robert Half: cargo Analista de BI Pleno no Brasil (faixa nacional; vaga remota; sem dado da empresa)",
+    "fonte_url": "https://www.roberthalf.com/br/pt/vagas-detalhes/analista-de-bi-pleno"
    },
    "curriculo": "curriculos/linkedin-4474285067.pdf"
   },
@@ -913,10 +913,10 @@ window.VAGAS_DADOS = {
    "tipo": "analista",
    "internacional": false,
    "salario": {
-    "valor": "R$ 6.000 – R$ 9.000/mês",
+    "valor": "R$ 8.300 – R$ 14.000/mês",
     "origem": "pesquisado",
-    "fonte_nome": "Estimativa de mercado por cargo e nível (JobRise 2026 / Jooble); a empresa não divulga faixa",
-    "fonte_url": "https://jobrise.io/pt/blog/tabela-de-salarios-tech-brasil-2026/"
+    "fonte_nome": "Robert Half: cargo Analista de BI Pleno em Brasília/DF (faixa do 25º ao 75º percentil; sem dado da empresa)",
+    "fonte_url": "https://www.roberthalf.com/br/pt/vagas-detalhes/analista-de-bi-pleno/brasilia"
    },
    "curriculo": "curriculos/gupy-12973334.pdf",
    "li_ap": "externa"
@@ -1259,10 +1259,10 @@ window.VAGAS_DADOS = {
    "tipo": "analista",
    "internacional": false,
    "salario": {
-    "valor": "R$ 6.000 – R$ 9.000/mês",
+    "valor": "R$ 7.650 – R$ 12.850/mês",
     "origem": "pesquisado",
-    "fonte_nome": "Estimativa de mercado por cargo e nível (JobRise 2026 / Jooble); a empresa não divulga faixa",
-    "fonte_url": "https://jobrise.io/pt/blog/tabela-de-salarios-tech-brasil-2026/"
+    "fonte_nome": "Robert Half: cargo Analista de BI Pleno no Brasil (faixa nacional; vaga remota; sem dado da empresa)",
+    "fonte_url": "https://www.roberthalf.com/br/pt/vagas-detalhes/analista-de-bi-pleno"
    },
    "curriculo": "curriculos/linkedin-4497391515.pdf",
    "li_ap": "externa",
@@ -2968,10 +2968,10 @@ window.VAGAS_DADOS = {
    "tipo": "analista",
    "internacional": false,
    "salario": {
-    "valor": "R$ 6.000 – R$ 9.000/mês",
+    "valor": "R$ 7.650 – R$ 12.850/mês",
     "origem": "pesquisado",
-    "fonte_nome": "Estimativa de mercado por cargo e nível (JobRise 2026 / Jooble); a empresa não divulga faixa",
-    "fonte_url": "https://jobrise.io/pt/blog/tabela-de-salarios-tech-brasil-2026/"
+    "fonte_nome": "Robert Half: cargo Analista de BI Pleno no Brasil (faixa nacional; vaga remota; sem dado da empresa)",
+    "fonte_url": "https://www.roberthalf.com/br/pt/vagas-detalhes/analista-de-bi-pleno"
    },
    "curriculo": "curriculos/whatsapp-dadosbsb-20261118-nexmuv.pdf",
    "candidatura": {
