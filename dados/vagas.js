@@ -29,33 +29,6 @@ window.VAGAS_DADOS = {
    "curriculo": "curriculos/gupy-13022928.pdf"
   },
   {
-   "id": "linkedin-4495510058",
-   "dia": "2026-12-11",
-   "titulo": "Engenheiro(a) de Dados | Data Warehouse, Governança e Qualidade de Dados",
-   "empresa": "Engesoftware Tecnologia S.A",
-   "contrato": "Não informado",
-   "local": "Brasília, DF",
-   "modalidade": "Presencial",
-   "plataformas": [
-    "LinkedIn (Simplificada)"
-   ],
-   "link": "https://www.linkedin.com/jobs/view/4495510058/",
-   "links": {
-    "LinkedIn (Simplificada)": "https://www.linkedin.com/jobs/view/4495510058/"
-   },
-   "descricao": "Engenheiro(a) de Dados Sênior | Data Warehouse, Governança e Qualidade de Dados\n 📍 Local de atuação: Brasília-DF\n 🏢 Presencial\n ♿ Vaga inclusiva para PCD\n Sobre a oportunidade: \n Estamos estruturando e consolidando nosso ambiente corporativo de dados e buscamos um(a) profissional com perfil altamente técnico, capacidade de execução e visão crítica para liderar a construção e evolução dessa plataforma.\n Esta posição é ideal para quem gosta de construir soluções do zero e atuar na interseção entre engenharia de dados, qualidade da informação e governança de dados.\n Você será responsável por estruturar e manter os ativos de dados da organização, garantindo que informações estratégicas sejam confiáveis, acessíveis e utilizem padrões corporativos consistentes.\n Principais responsabilidades \n - Modelar, implantar e manter o Data Warehouse e o Data Lake corporativos.\n- Desenvolver e operar processos de ETL/ELT integrando dados dos diversos sistemas da empresa.\n- Tratar, higienizar e transformar dados provenientes de sistemas, bases legadas e planilhas.\n- Planejar e executar projetos de estruturação de dados, desde o levantamento de requisitos até a entrega em produção.\n- Manter padrões de qualidade, integridade e confiabilidade dos dados corporativos.\n- Estruturar e manter catálogo de dados, dicionário de dados e responsabilidades sobre os ativos de informação.\n- Avaliar impactos técnicos de mudanças em processos, indicadores e modelos de dados.\n- Monitorar a aderência das áreas consumidoras às fontes oficiais de dados, definições corporativas de indicadores e requisitos de segurança e LGPD.\n- Apoiar a evolução das práticas de governança de dados por meio de avaliações e recomendações técnicas.\n Requisitos obrigatórios: \n - Experiência comprovada na implantação ou estruturação de ambientes de dados a partir do zero.\n- Conhecimento avançado em modelagem de dados, especialmente modelagem dimensional para Data Warehouse.\n- SQL avançado.\n- Experiência em desenvolvimento e sustentação de processos ETL/ELT.\n- Vivência com SQL Server, Oracle e MySQL.\n- Experiência com tratamento e saneamento de dados de baixa qualidade.\n- Atuação próxima às áreas de negócio para levantamento de requisitos e definição de indicadores.\n- Conhecimento prático em qualidade de dados, controle de acesso, governança e LGPD.\n- Formação superior em Computação, Sistemas de Informação, Engenharia, Estatística ou áreas correlatas.\n Diferenciais: \n - Python para automação e tratamento de dados.\n- Exp",
-   "tipo": "engenheiro",
-   "li_ap": "simplificada",
-   "internacional": false,
-   "salario": {
-    "valor": "R$ 9.000 – R$ 13.000/mês",
-    "origem": "pesquisado",
-    "fonte_nome": "Estimativa de mercado por cargo e nível (JobRise 2026 / Jooble); a empresa não divulga faixa",
-    "fonte_url": "https://jobrise.io/pt/blog/tabela-de-salarios-tech-brasil-2026/"
-   },
-   "curriculo": "curriculos/linkedin-4495510058.pdf"
-  },
-  {
    "id": "linkedin-4500147202",
    "dia": "2026-12-11",
    "titulo": "Analytics Engineer",
@@ -243,34 +216,6 @@ window.VAGAS_DADOS = {
     "fonte_url": "https://jobrise.io/pt/blog/tabela-de-salarios-tech-brasil-2026/"
    },
    "curriculo": "curriculos/gupy-13012781.pdf"
-  },
-  {
-   "id": "indeed-595a2e81e8f0e2ea",
-   "dia": "2026-12-10",
-   "titulo": "Data Engineer - (Mid-Level) | (Remote)",
-   "empresa": "Air Company",
-   "contrato": "Não informado",
-   "local": "Brasil",
-   "modalidade": "Remoto",
-   "plataformas": [
-    "Indeed",
-    "Gupy"
-   ],
-   "link": "https://br.indeed.com/viewjob?jk=595a2e81e8f0e2ea",
-   "links": {
-    "Indeed": "https://br.indeed.com/viewjob?jk=595a2e81e8f0e2ea",
-    "Gupy": "https://aircompany.gupy.io/job/eyJqb2JJZCI6MTMwMTc2NDUsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0="
-   },
-   "descricao": "A AI/R é uma empresa de tecnologia que leva Agentic AI para o centro das operações de grandes players do mercado. Kit de boas-vindas no onboarding;\n\nDescrição completa no link da vaga (Indeed).",
-   "tipo": "engenheiro",
-   "internacional": false,
-   "salario": {
-    "valor": "R$ 9.000 – R$ 13.000/mês",
-    "origem": "pesquisado",
-    "fonte_nome": "Estimativa de mercado por cargo e nível (JobRise 2026 / Jooble); a empresa não divulga faixa",
-    "fonte_url": "https://jobrise.io/pt/blog/tabela-de-salarios-tech-brasil-2026/"
-   },
-   "curriculo": "curriculos/indeed-595a2e81e8f0e2ea.pdf"
   },
   {
    "id": "gupy-13017929",
