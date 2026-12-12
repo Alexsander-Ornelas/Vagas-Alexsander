@@ -63,27 +63,6 @@
   "dia": "2026-12-02"
  },
  {
-  "id": "4494564384",
-  "t": "Técnico biomédico",
-  "c": "Aliança Medicina Diagnóstica",
-  "l": "Brasília, DF",
-  "dia": "2026-12-01"
- },
- {
-  "id": "4377607523",
-  "t": "Engenheiro de Dados Júnior, Pleno e Sênior (SQL e PySpark)",
-  "c": "Accenture Brasil",
-  "l": "São Paulo, SP",
-  "dia": "2026-12-01"
- },
- {
-  "id": "4494551792",
-  "t": "12947584 |Analista de Dados SR",
-  "c": "Almaviva Solutions",
-  "l": "Brasil",
-  "dia": "2026-12-01"
- },
- {
   "id": "4496936585",
   "t": "Seu alerta de vaga foi criado: Analista De Insights em: Brasil.",
   "c": "Você receberá notificações quando forem anunciadas novas vagas que correspondam às suas preferências de pesquisa.",
@@ -187,5 +166,12 @@
   "c": "Analista de Monitoramento de Cooperativas",
   "l": "Sicoob",
   "dia": "2026-12-11"
+ },
+ {
+  "id": "4495510058",
+  "t": "Gerenciar alertas: https://www.linkedin.com/comm/jobs/alerts?lipi=urn%3Ali%3Apage%3Aemail_email_job_alert_digest_01%3BoHe2rFs2QeWbeEbRXRv2uw%3D%3D&midToken=AQEFkXg1YK5F8g&midSig=1H_ZBzWRIX1sA1&trk=eml-email_job_alert_digest_01-primary_job_list-0-manage_alerts_text_ssid_5440572801_fmid_aywmmv~mxkdj55u~ka_crv_7&trkEmail=eml-email_job_alert_digest_01-primary_job_list-0-manage_alerts_text_ssid_5440572801_fmid_aywmmv~mxkdj55u~ka_crv_7-null-aywmmv~mxkdj55u~ka-null-null&eid=aywmmv-mxkdj55u-ka&otpToken=MDdmN2EyYmMxODY0NWM5YjBhNjlhMDM0ZjU1OGEwZWRmYzFkZDA0MmZlZWY0OGU5NzVkYjUzOWFhZjFhOGIwODEyZWUzNDViZWY0NWI0YTQ0MDdjOWZjMmQwZjQ4MzllYzdkNDNjZGU2ZmM0MGE5OGQ1ZjlhYzRlODVjNTA0M2I1YjJmNjU1ZTZkODNkNCwyLDE%3D",
+  "c": "Engenheiro(a) de Dados | Data Warehouse, Governança e Qualidade de Dados",
+  "l": "Engesoftware Tecnologia S.A",
+  "dia": "2026-12-12"
  }
 ]
