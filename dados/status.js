@@ -4023,11 +4023,11 @@ window.STATUS_DADOS = {
    "plataforma": "LinkedIn",
    "candidatura": "08/12/2026",
    "data_aprox": "2026-12-08",
-   "status": "Não avançou",
-   "etapa": "Recusa por e-mail em 10/12: sem vaga aberta para o seu nível de senioridade",
+   "status": "Em andamento",
+   "etapa": "Próxima etapa solicitado(a) (12/12/2026)",
    "etapa_atual": null,
    "etapas_total": null,
-   "observacao": "Corrigido na revisão: o e-mail tinha o assunto 'Thank you for your application', mas é recusa",
+   "observacao": "E-mail de AgileEngine em 12/12/2026",
    "link": "https://www.linkedin.com/jobs/view/4491846208/",
    "automatica": true,
    "aplicada_em": "2026-12-08T14:13:59-03:00",
@@ -4597,5 +4597,5 @@ window.STATUS_DADOS = {
    "conectada": true
   }
  ],
- "email_lido_em": "Gmail, lido em 11/12/2026 às 16:15"
+ "email_lido_em": "Gmail, lido em 12/12/2026 às 16:15"
 };
