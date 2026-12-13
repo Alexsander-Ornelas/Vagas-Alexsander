@@ -1,6 +1,6 @@
 // Arquivo reescrito pela automação a cada rodada. Não editar à mão.
 window.VAGAS_DADOS = {
- "atualizado_em": "2026-12-13T13:06:02-03:00",
+ "atualizado_em": "2026-12-13T17:25:27-03:00",
  "vagas": [
   {
    "id": "linkedin-post-1e81a126f7e6",
@@ -27,6 +27,32 @@ window.VAGAS_DADOS = {
     "fonte_url": "https://jobrise.io/pt/blog/tabela-de-salarios-tech-brasil-2026/"
    },
    "curriculo": "curriculos/linkedin-post-1e81a126f7e6.pdf"
+  },
+  {
+   "id": "linkedin-post-c353c6cd536a",
+   "dia": "2026-12-13",
+   "titulo": "Analista de Dados (CLT) - Vaga 100% Home Office",
+   "empresa": "Vagas Remotas",
+   "contrato": "CLT",
+   "local": "Brasil",
+   "modalidade": "Remoto",
+   "plataformas": [
+    "LinkedIn (post)"
+   ],
+   "link": "https://www.linkedin.com/feed/",
+   "links": {
+    "LinkedIn (post)": "https://www.linkedin.com/feed/"
+   },
+   "descricao": "Vagas Remotas\n1 h • \nSeguir\n📣 Analista de Dados (CLT) - Vaga 100% Home Office\n✅ Benefícios (em geral):\n🍽️ R$ 890,00 Vale Refeição e/ou Vale alimentação\n💻 R$ 120,00 Auxílio home office\n💰 Previdência Privada; \n😁 Plano Odontológico; \n🩺 Plano de Saúde sem desconto para o colaborador e dependentes; \n💪 TotalPass\n📒 Reembolso de certificação; \ne mais!\n✅ Requisitos: \n- Formação acadêmica compatível a área;\n- Conhecimento em ferramentas de visualização como Power BI, Tableau ou Looker Studio;\n- Experiência em linguagem de programação (Python e SQL); \n➡️ Mais informações nesta notícia https://lnkd.in/efenDRQN\nAcompanhe mais vagas remotas no Telegram ou Whatsapp: https://lnkd.in/dxWiR88S\nEm todas as notícias há o espaço dedicado sobre o recrutamento de contratante e demais detalhes, tal qual informado ao longo dos textos, para seguir na leitura.\nDesde já, que logo estejas no emprego desejado 🙏\n… mais\n1 reação\n1\nGostar\nComentar\nCompartilhar\nEnviar",
+   "tipo": "analista",
+   "internacional": false,
+   "salario": {
+    "valor": "R$ 6.000 – R$ 9.000/mês",
+    "origem": "pesquisado",
+    "fonte_nome": "Estimativa de mercado por cargo e nível (JobRise 2026 / Jooble); a empresa não divulga faixa",
+    "fonte_url": "https://jobrise.io/pt/blog/tabela-de-salarios-tech-brasil-2026/"
+   },
+   "curriculo": "curriculos/linkedin-post-c353c6cd536a.pdf"
   },
   {
    "id": "linkedin-post-e560424ec79e",
@@ -133,6 +159,32 @@ window.VAGAS_DADOS = {
    "curriculo": "curriculos/linkedin-post-c38d3bbadb5a.pdf"
   },
   {
+   "id": "linkedin-post-ee80c8f4b5d6",
+   "dia": "2026-12-13",
+   "titulo": "Analista de Dados II — Grupo RBS (100% Remoto / SQL + Meta & Google Ads)",
+   "empresa": "Fabiano G.",
+   "contrato": "CLT",
+   "local": "Brasília, DF",
+   "modalidade": "Não informado",
+   "plataformas": [
+    "LinkedIn (post)"
+   ],
+   "link": "https://www.linkedin.com/feed/",
+   "links": {
+    "LinkedIn (post)": "https://www.linkedin.com/feed/"
+   },
+   "descricao": "Fabiano G.\n • 2º\nTécnico de Suporte N1/N2 | Infraestrutura, Redes e Hardware | Consultor Comercial B2B/B2C — Prospecção, Carteira, CRM e Metas | Brasília/DF\n1 h • \nSeguir\n🚀 10 vagas abertas em TI, Dados, Marketing e Comercial (Brasília/DF e 100% Remoto)\nSeparei uma lista atualizada com oportunidades abertas para candidatura direta — tanto presenciais/híbridas no DF quanto remotas para todo o Brasil. Se alguma fizer sentido para você ou para alguém da sua rede, já salva e compartilha! 👇\n💻 Suporte Técnico, Service Desk e Infraestrutura\n🔹 Analista de Service Desk — Stefanini Group (100% Remoto / CLT)\nhttps://lnkd.in/dGiPgFpg\n🔹 Analista de Suporte Técnico N1 (Help Desk) — BRWEB / BRCondomínio (Brasília/DF / R$ 2.700 a R$ 3.300)\nhttps://lnkd.in/d9bgTfQq\n🔹 Atendente de Service Desk — BRB Serviços S.A. (Brasília/DF / 36h semanais)\nhttps://lnkd.in/dKZnrnHp\n🔹 Analista de Redes e Infraestrutura (Brasília/DF / PJ — R$ 5.500)\nhttps://lnkd.in/dQJefrky\n🔹 Analista de Infraestrutura — DXC Technology (Brasília/DF)\nhttps://lnkd.in/dRsXjK3N\n📊 Dados, Automação e IA\n🔹 Analista de Dados II — Grupo RBS (100% Remoto / SQL + Meta & Google Ads)\nhttps://lnkd.in/dtfpRz4X\n🔹 Analista de Dados e Migração de Sistemas Pl — Starian / Projuris (100% Remoto / inscrições até 16/12)\nhttps://lnkd.in/dvRMPYC8\n📈 Comercial, Pré-vendas e Social Media\n🔹 Analista de Pré-vendas Sênior — V.tal (Brasília/DF — Híbrido / Telecom & TI)\nhttps://lnkd.in/dPtf7cg9\n🔹 Consultor(a) de Atendimento e Vendas — Espaçolaser (Brasília/DF / CLT)\nhttps://lnkd.in/dZqgeqKU\n🔹 Analista de Conteúdo e Social Media Sênior — Helppi (100% Remoto / PJ)\nhttps://lnkd.in/dnGt6Jfv\n💡 Dica rápida: Antes de enviar seu currículo, adapte as palavras-chave da sua experiência aos requisitos exatos da vaga (como ITIL, SQL, ITSM, vendas consultivas ou métricas de performance) para passar com mais facilidade pela triagem inicial.\nConhece alguém procurando uma dessas posições? Marca nos comentários ou envia este post! 🤝\n#VagasDeEmprego #VagasTI #SuporteTecnico #AnalistaDeDados #MarketingDigital #VendasB2B #VagasBrasilia #TrabalhoRemoto #Oportunidades #Carreira\n… mais\nAnalista de Service Desk\nAnalista de Service Desk\nstefanini.gupy.io\n1 reação\n1\n1 compartilhamento\n1 compartilhamento\nGostar\nComentar\nCompartilhar\nEnviar\nSomente suas conexões podem comentar esta publicação. Você ainda pode reagir ou compartilhá-la.",
+   "tipo": "analista",
+   "internacional": false,
+   "salario": {
+    "valor": "R$ 6.000 – R$ 9.000/mês",
+    "origem": "pesquisado",
+    "fonte_nome": "Estimativa de mercado por cargo e nível (JobRise 2026 / Jooble); a empresa não divulga faixa",
+    "fonte_url": "https://jobrise.io/pt/blog/tabela-de-salarios-tech-brasil-2026/"
+   },
+   "curriculo": "curriculos/linkedin-post-ee80c8f4b5d6.pdf"
+  },
+  {
    "id": "linkedin-post-6a50d8e23665",
    "dia": "2026-12-13",
    "titulo": "OPORTUNIDADE | ANALISTA DE DADOS JUNIOR",
@@ -157,6 +209,58 @@ window.VAGAS_DADOS = {
     "fonte_url": "https://jobrise.io/pt/blog/tabela-de-salarios-tech-brasil-2026/"
    },
    "curriculo": "curriculos/linkedin-post-6a50d8e23665.pdf"
+  },
+  {
+   "id": "linkedin-post-0f1f5854e7b3",
+   "dia": "2026-12-13",
+   "titulo": "DADOS REMOTO] Analista de Dados Júnior (Tecnologia) (Comunidade Café Bugado)",
+   "empresa": "DEVagas",
+   "contrato": "CLT",
+   "local": "Brasil",
+   "modalidade": "Remoto",
+   "plataformas": [
+    "LinkedIn (post)"
+   ],
+   "link": "https://www.linkedin.com/feed/",
+   "links": {
+    "LinkedIn (post)": "https://www.linkedin.com/feed/"
+   },
+   "descricao": "DEVagas\n2 h • \nSeguir\n📊 [DADOS REMOTO] Analista de Dados Júnior (Tecnologia) (Comunidade Café Bugado)\n👉 https://lnkd.in/dTPA6yX8\n📍 100% Remoto (Brasil) | 💰 Regime CLT + Benefícios\n🎁 100% Trabalho Remoto\n🎁 Oportunidade de Entrada em Dados\n🛠️ Stack: SQL, Dados, BI, Excel, Python\n🚀 Candidate-se com link direto antes do encerramento:\n👉 https://lnkd.in/dTPA6yX8\n#vagasdev #programacao #tecnologia #remoto #dev\nPara mais vagas acesse: https://lnkd.in/dnVqKi5w\n… mais\n1 reação\n1\nGostar\nComentar\nCompartilhar\nEnviar\nOs comentários foram desabilitados nesta publicação. Você ainda pode reagir ou compartilhá-la.",
+   "tipo": "analista",
+   "internacional": false,
+   "salario": {
+    "valor": "R$ 4.000 – R$ 6.000/mês",
+    "origem": "pesquisado",
+    "fonte_nome": "Estimativa de mercado por cargo e nível (JobRise 2026 / Jooble); a empresa não divulga faixa",
+    "fonte_url": "https://jobrise.io/pt/blog/tabela-de-salarios-tech-brasil-2026/"
+   },
+   "curriculo": "curriculos/linkedin-post-0f1f5854e7b3.pdf"
+  },
+  {
+   "id": "linkedin-post-0d1fb2dbbf45",
+   "dia": "2026-12-13",
+   "titulo": "DADOS REMOTO] Analista de Dados Júnior (Stefanini Group)",
+   "empresa": "DEVagas",
+   "contrato": "CLT",
+   "local": "Brasil",
+   "modalidade": "Remoto",
+   "plataformas": [
+    "LinkedIn (post)"
+   ],
+   "link": "https://www.linkedin.com/feed/",
+   "links": {
+    "LinkedIn (post)": "https://www.linkedin.com/feed/"
+   },
+   "descricao": "DEVagas\n2 h • \nSeguir\n📊 [DADOS REMOTO] Analista de Dados Júnior (Stefanini Group)\n👉 https://lnkd.in/dZQTXHmk\n📍 100% Remoto (Brasil) | 💰 Regime CLT + Benefícios\n🎁 100% Trabalho Remoto\n🎁 Candidatura Direta Sem Intermediários\n🛠️ Stack: Dados, SQL, Analytics, Python\n🚀 Candidate-se com link direto antes do encerramento:\n👉 https://lnkd.in/dZQTXHmk\n#vagasdev #programacao #tecnologia #remoto #dev\nPara mais vagas acesse: https://lnkd.in/dnVqKi5w\n… mais\n1 reação\n1\nGostar\nComentar\nCompartilhar\nEnviar\nOs comentários foram desabilitados nesta publicação. Você ainda pode reagir ou compartilhá-la.",
+   "tipo": "analista",
+   "internacional": false,
+   "salario": {
+    "valor": "R$ 4.000 – R$ 6.000/mês",
+    "origem": "pesquisado",
+    "fonte_nome": "Estimativa de mercado por cargo e nível (JobRise 2026 / Jooble); a empresa não divulga faixa",
+    "fonte_url": "https://jobrise.io/pt/blog/tabela-de-salarios-tech-brasil-2026/"
+   },
+   "curriculo": "curriculos/linkedin-post-0d1fb2dbbf45.pdf"
   },
   {
    "id": "linkedin-post-1d43553ad487",
