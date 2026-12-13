@@ -406,7 +406,12 @@ window.VAGAS_DADOS = {
     "fonte_nome": "Estimativa de mercado por cargo e nível (JobRise 2026 / Jooble); a empresa não divulga faixa",
     "fonte_url": "https://jobrise.io/pt/blog/tabela-de-salarios-tech-brasil-2026/"
    },
-   "curriculo": "curriculos/linkedin-4361991873.pdf"
+   "curriculo": "curriculos/linkedin-4361991873.pdf",
+   "candidatura": {
+    "status": "enviada",
+    "data": "2026-12-13",
+    "aplicada_em": "2026-12-13T15:07:23-03:00"
+   }
   },
   {
    "id": "gupy-13016945",
@@ -706,7 +711,12 @@ window.VAGAS_DADOS = {
     "fonte_nome": "Estimativa de mercado por cargo e nível (JobRise 2026 / Jooble); a empresa não divulga faixa",
     "fonte_url": "https://jobrise.io/pt/blog/tabela-de-salarios-tech-brasil-2026/"
    },
-   "curriculo": "curriculos/glassdoor-datum-analista-dados-jr.pdf"
+   "curriculo": "curriculos/glassdoor-datum-analista-dados-jr.pdf",
+   "candidatura": {
+    "status": "enviada",
+    "data": "2026-12-13",
+    "aplicada_em": "2026-12-13T15:07:23-03:00"
+   }
   },
   {
    "id": "linkedin-4474285067",

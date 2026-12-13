@@ -1,6 +1,6 @@
 // Arquivo reescrito pela automação. Não editar à mão.
 window.STATUS_DADOS = {
- "atualizado_em": "2026-12-13T14:56:16-03:00",
+ "atualizado_em": "2026-12-13T15:07:23-03:00",
  "candidaturas": [
   {
    "titulo": "Engenheiro de Dados SR (Integração SAP)",
@@ -4788,6 +4788,38 @@ window.STATUS_DADOS = {
    "link": "https://compass.gupy.io/job/eyJqb2JJZCI6MTI5ODk2NzMsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=",
    "automatica": true,
    "aplicada_em": "2026-12-13T14:56:16-03:00"
+  },
+  {
+   "titulo": "Analista em Governança de Dados IA - Pipeline",
+   "empresa": "EY",
+   "local": "Brasília, DF · Não informado",
+   "plataforma": "LinkedIn",
+   "candidatura": "13/12/2026",
+   "data_aprox": "2026-12-13",
+   "status": "Aguardando retorno",
+   "etapa": "Candidatura enviada pela automação (pedido pelo site)",
+   "etapa_atual": null,
+   "etapas_total": null,
+   "observacao": "",
+   "link": "https://www.linkedin.com/jobs/view/4361991873/",
+   "automatica": true,
+   "aplicada_em": "2026-12-13T15:07:23-03:00"
+  },
+  {
+   "titulo": "Pessoa Analista de Dados Júnior",
+   "empresa": "Datum Software",
+   "local": "Brasil · Remoto",
+   "plataforma": "Glassdoor",
+   "candidatura": "13/12/2026",
+   "data_aprox": "2026-12-13",
+   "status": "Aguardando retorno",
+   "etapa": "Candidatura enviada pela automação (pedido pelo site)",
+   "etapa_atual": null,
+   "etapas_total": null,
+   "observacao": "",
+   "link": "https://www.glassdoor.com.br/partner/jobListing.htm?jobListingId=1010326180651",
+   "automatica": true,
+   "aplicada_em": "2026-12-13T15:07:23-03:00"
   }
  ],
  "plataformas": [
