@@ -1,6 +1,6 @@
 // Arquivo reescrito pela automação. Não editar à mão.
 window.STATUS_DADOS = {
- "atualizado_em": "2026-12-12T23:23:33-03:00",
+ "atualizado_em": "2026-12-12T23:24:20-03:00",
  "candidaturas": [
   {
    "titulo": "Engenheiro de Dados SR (Integração SAP)",
@@ -4610,6 +4610,22 @@ window.STATUS_DADOS = {
    "link": "https://vemprabip.gupy.io/job/eyJqb2JJZCI6MTI5MzY3NDQsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=",
    "automatica": true,
    "aplicada_em": "2026-12-12T23:23:33-03:00"
+  },
+  {
+   "titulo": "Pessoa Engenheira de BI PL",
+   "empresa": "Zallpy Digital",
+   "local": "Brasil · Remoto",
+   "plataforma": "Indeed",
+   "candidatura": "12/12/2026",
+   "data_aprox": "2026-12-12",
+   "status": "Aguardando retorno",
+   "etapa": "Candidatura enviada pela automação (pedido pelo site)",
+   "etapa_atual": null,
+   "etapas_total": null,
+   "observacao": "",
+   "link": "https://br.indeed.com/viewjob?jk=c154690214c9aaed",
+   "automatica": true,
+   "aplicada_em": "2026-12-12T23:24:19-03:00"
   }
  ],
  "plataformas": [

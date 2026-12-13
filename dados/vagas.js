@@ -1053,8 +1053,9 @@ window.VAGAS_DADOS = {
    },
    "curriculo": "curriculos/indeed-c154690214c9aaed.pdf",
    "candidatura": {
-    "status": "solicitada",
-    "data": "2026-12-12"
+    "status": "enviada",
+    "data": "2026-12-12",
+    "aplicada_em": "2026-12-12T23:24:19-03:00"
    }
   },
   {
