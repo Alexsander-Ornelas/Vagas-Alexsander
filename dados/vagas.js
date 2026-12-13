@@ -540,32 +540,6 @@ window.VAGAS_DADOS = {
    }
   },
   {
-   "id": "linkedin-post-240b56518de9",
-   "dia": "2026-12-09",
-   "titulo": "Data Engineer",
-   "empresa": "Jusfy",
-   "contrato": "PJ",
-   "local": "Brasil",
-   "modalidade": "Remoto",
-   "plataformas": [
-    "LinkedIn (post)"
-   ],
-   "link": "https://www.linkedin.com/feed/",
-   "links": {
-    "LinkedIn (post)": "https://www.linkedin.com/feed/"
-   },
-   "descricao": "Elton Jonhn Rodrigues Cavalcante\n • 2º\nEngenheiro de Dados & IA | SQL • Python • ETL/ELT • Pipelines | Infraestrutura, Redes e Engenharia de Software | +20 anos em TI\n10 min • \nSeguir\nTerça é dia de vagas no Brasil — e hoje são 3 oportunidades 100% remotas em Engenharia de Dados, conferidas hoje, 08/12.\n📌 Jusfy — Data Engineer (PJ, remoto)\nLegaltech em crescimento busca quem construa e opere pipelines em produção. Python, SQL sólido, Airflow (ou Dagster/Prefect), AWS e data warehouse (BigQuery/Redshift). Diferencial: uso diário de IA (Claude) com visão crítica sobre o que o modelo gera. Sem exigência de inglês no anúncio.\n📌 Mellro Serviços de TI — Engenheiro(a) de Dados Sênior (PJ, remoto)\nArquitetura de dados com Databricks, AWS e PostgreSQL. Pede 3+ anos em Engenharia ou Arquitetura de Dados, PySpark, Delta Lake e Unity Catalog. Sem exigência de inglês no anúncio.\n📌 Nucleoengenharia — Engenheiro(a) de Dados, Analytics e Automação (CLT, remoto)\nDados aplicados a engenharia, manutenção e planejamento. Databricks, SQL, Power BI (DAX e Power Query) e CI/CD. Exige formação superior completa em Engenharia. Sem exigência de inglês no anúncio.\nNenhuma das três anuncia salário — e nenhuma exige inglês, um filtro que costuma barrar muita gente boa. Antes de se candidatar, confira se o seu perfil cobre os requisitos principais e adapte o currículo para a vaga.\nQual dessas combina mais com o seu momento? Conta nos comentários — e marque alguém que está procurando uma vaga em Dados.\n#VagasTI #EngenhariaDeDados #Dados #TrabalhoRemoto #CarreiraTech\n… mais\n​\n​\n​\n​",
-   "tipo": "engenheiro",
-   "internacional": false,
-   "salario": {
-    "valor": "R$ 9.000 – R$ 13.000/mês",
-    "origem": "pesquisado",
-    "fonte_nome": "Estimativa de mercado por cargo e nível (JobRise 2026 / Jooble); a empresa não divulga faixa",
-    "fonte_url": "https://jobrise.io/pt/blog/tabela-de-salarios-tech-brasil-2026/"
-   },
-   "curriculo": "curriculos/linkedin-post-240b56518de9.pdf"
-  },
-  {
    "id": "linkedin-4499074599",
    "dia": "2026-12-09",
    "titulo": "Analista de Dados Pleno",
