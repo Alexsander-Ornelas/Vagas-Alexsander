@@ -314,7 +314,12 @@ window.VAGAS_DADOS = {
     "fonte_nome": "Data Hire Club: engenheiro de dados pleno no Brasil (faixa de referência 2026, sem nº de salários)",
     "fonte_url": "https://datahireclub.com.br/guias/salarios-dados-2026"
    },
-   "curriculo": "curriculos/gupy-13015411.pdf"
+   "curriculo": "curriculos/gupy-13015411.pdf",
+   "candidatura": {
+    "status": "enviada",
+    "data": "2026-12-13",
+    "aplicada_em": "2026-12-13T14:56:16-03:00"
+   }
   },
   {
    "id": "glassdoor-toccato-desenvolvedor-bi",
@@ -369,7 +374,12 @@ window.VAGAS_DADOS = {
     "fonte_url": "https://jobrise.io/pt/blog/tabela-de-salarios-tech-brasil-2026/"
    },
    "curriculo": "curriculos/indeed-f59a4e5294294703.pdf",
-   "li_ap": "externa"
+   "li_ap": "externa",
+   "candidatura": {
+    "status": "enviada",
+    "data": "2026-12-13",
+    "aplicada_em": "2026-12-13T14:56:16-03:00"
+   }
   },
   {
    "id": "linkedin-4361991873",
@@ -453,7 +463,12 @@ window.VAGAS_DADOS = {
     "fonte_nome": "Estimativa de mercado por cargo e nível (JobRise 2026 / Jooble); a empresa não divulga faixa",
     "fonte_url": "https://jobrise.io/pt/blog/tabela-de-salarios-tech-brasil-2026/"
    },
-   "curriculo": "curriculos/gupy-13012781.pdf"
+   "curriculo": "curriculos/gupy-13012781.pdf",
+   "candidatura": {
+    "status": "enviada",
+    "data": "2026-12-13",
+    "aplicada_em": "2026-12-13T14:56:16-03:00"
+   }
   },
   {
    "id": "gupy-13017929",
@@ -481,7 +496,12 @@ window.VAGAS_DADOS = {
     "fonte_nome": "Estimativa de mercado por cargo e nível (JobRise 2026 / Jooble); a empresa não divulga faixa",
     "fonte_url": "https://jobrise.io/pt/blog/tabela-de-salarios-tech-brasil-2026/"
    },
-   "curriculo": "curriculos/gupy-13017929.pdf"
+   "curriculo": "curriculos/gupy-13017929.pdf",
+   "candidatura": {
+    "status": "enviada",
+    "data": "2026-12-13",
+    "aplicada_em": "2026-12-13T14:56:16-03:00"
+   }
   },
   {
    "id": "indeed-2cdae8fe394a3128",
@@ -805,7 +825,12 @@ window.VAGAS_DADOS = {
     "fonte_nome": "Glassdoor: Compass UOL, cargo Analista de Dados Pleno (2 salários; faixa informada)",
     "fonte_url": "https://www.glassdoor.com/Salary/Compass-Uol-Lhost-80-Salaries-EI_IE1331935.0,11_IL.12,20_IC2422860.htm"
    },
-   "curriculo": "curriculos/gupy-12989673.pdf"
+   "curriculo": "curriculos/gupy-12989673.pdf",
+   "candidatura": {
+    "status": "enviada",
+    "data": "2026-12-13",
+    "aplicada_em": "2026-12-13T14:56:16-03:00"
+   }
   },
   {
    "id": "gupy-13003325",
