@@ -1,32 +1,8 @@
 {
- "quando": "2026-12-13T17:25:27-03:00",
- "novas": [
-  {
-   "id": "linkedin-post-c353c6cd536a",
-   "titulo": "Analista de Dados (CLT) - Vaga 100% Home Office",
-   "empresa": "Vagas Remotas",
-   "plataforma": "LinkedIn (post)"
-  },
-  {
-   "id": "linkedin-post-0f1f5854e7b3",
-   "titulo": "DADOS REMOTO] Analista de Dados Júnior (Tecnologia) (Comunidade Café Bugado)",
-   "empresa": "DEVagas",
-   "plataforma": "LinkedIn (post)"
-  },
-  {
-   "id": "linkedin-post-ee80c8f4b5d6",
-   "titulo": "Analista de Dados II — Grupo RBS (100% Remoto / SQL + Meta & Google Ads)",
-   "empresa": "Fabiano G.",
-   "plataforma": "LinkedIn (post)"
-  },
-  {
-   "id": "linkedin-post-0d1fb2dbbf45",
-   "titulo": "DADOS REMOTO] Analista de Dados Júnior (Stefanini Group)",
-   "empresa": "DEVagas",
-   "plataforma": "LinkedIn (post)"
-  }
- ],
+ "quando": "2026-12-13T20:15:28-03:00",
+ "novas": [],
  "buscas": [
-  "busca_local.json"
+  "busca_publicas.json",
+  "busca_email_ok.json"
  ]
 }
