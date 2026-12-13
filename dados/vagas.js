@@ -422,7 +422,12 @@ window.VAGAS_DADOS = {
     "fonte_nome": "Estimativa de mercado por cargo e nível (JobRise 2026 / Jooble); a empresa não divulga faixa",
     "fonte_url": "https://jobrise.io/pt/blog/tabela-de-salarios-tech-brasil-2026/"
    },
-   "curriculo": "curriculos/gupy-13016945.pdf"
+   "curriculo": "curriculos/gupy-13016945.pdf",
+   "candidatura": {
+    "status": "enviada",
+    "data": "2026-12-13",
+    "aplicada_em": "2026-12-13T14:36:10-03:00"
+   }
   },
   {
    "id": "gupy-13012781",
@@ -623,7 +628,12 @@ window.VAGAS_DADOS = {
     "fonte_url": "https://br.indeed.com/cmp/Grupo-RBS/salaries"
    },
    "curriculo": "curriculos/gupy-12979195.pdf",
-   "li_ap": "externa"
+   "li_ap": "externa",
+   "candidatura": {
+    "status": "enviada",
+    "data": "2026-12-13",
+    "aplicada_em": "2026-12-13T14:36:10-03:00"
+   }
   },
   {
    "id": "linkedin-4467798415",
