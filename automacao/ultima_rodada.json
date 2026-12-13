@@ -1,8 +1,20 @@
 {
- "quando": "2026-12-12T22:15:24-03:00",
- "novas": [],
+ "quando": "2026-12-13T01:01:31-03:00",
+ "novas": [
+  {
+   "id": "linkedin-post-e560424ec79e",
+   "titulo": "VAGA REMOTA — ENGENHEIRO DE DADOS, ANALYTICS E AUTOMAÇÃO 100% HOME OFFICE",
+   "empresa": "RDV - Robo de Vagas",
+   "plataforma": "LinkedIn (post)"
+  },
+  {
+   "id": "linkedin-post-7c4992642f39",
+   "titulo": "Analista de Dados Pleno (Planejamento & Performance)",
+   "empresa": "Marcio Ricardo dos Santos Costa",
+   "plataforma": "LinkedIn (post)"
+  }
+ ],
  "buscas": [
-  "busca_publicas.json",
-  "busca_email_ok.json"
+  "busca_local.json"
  ]
 }

@@ -1,7 +1,59 @@
 // Arquivo reescrito pela automação a cada rodada. Não editar à mão.
 window.VAGAS_DADOS = {
- "atualizado_em": "2026-12-12T22:15:24-03:00",
+ "atualizado_em": "2026-12-13T01:01:31-03:00",
  "vagas": [
+  {
+   "id": "linkedin-post-e560424ec79e",
+   "dia": "2026-12-13",
+   "titulo": "VAGA REMOTA — ENGENHEIRO DE DADOS, ANALYTICS E AUTOMAÇÃO 100% HOME OFFICE",
+   "empresa": "RDV - Robo de Vagas",
+   "contrato": "Não informado",
+   "local": "Brasil",
+   "modalidade": "Remoto",
+   "plataformas": [
+    "LinkedIn (post)"
+   ],
+   "link": "https://www.linkedin.com/feed/",
+   "links": {
+    "LinkedIn (post)": "https://www.linkedin.com/feed/"
+   },
+   "descricao": "RDV - Robo de Vagas\n2 h • \nSeguir\n💻 VAGA REMOTA — ENGENHEIRO DE DADOS, ANALYTICS E AUTOMAÇÃO 100% HOME OFFICE\n🏢 Empresa: NÚCLEO ENGENHARIA CONSULTIVA S.A.\n🌎 100% Remoto · Brasil\nConfira os requisitos, detalhes e candidate-se pelo Robô de Vagas:\nhttps://lnkd.in/dsf33H3G\n#Vagas #HomeOffice #TrabalhoRemoto #VagasRemotas #Emprego #Brasil #RoboDeVagas #RDV\nPara mais vagas acesse https://lnkd.in/eencFZYz\n… mais\nGostar\nComentar\nCompartilhar\nEnviar",
+   "tipo": "engenheiro",
+   "internacional": false,
+   "salario": {
+    "valor": "R$ 9.000 – R$ 13.000/mês",
+    "origem": "pesquisado",
+    "fonte_nome": "Estimativa de mercado por cargo e nível (JobRise 2026 / Jooble); a empresa não divulga faixa",
+    "fonte_url": "https://jobrise.io/pt/blog/tabela-de-salarios-tech-brasil-2026/"
+   },
+   "curriculo": "curriculos/linkedin-post-e560424ec79e.pdf"
+  },
+  {
+   "id": "linkedin-post-7c4992642f39",
+   "dia": "2026-12-13",
+   "titulo": "Analista de Dados Pleno (Planejamento & Performance)",
+   "empresa": "Marcio Ricardo dos Santos Costa",
+   "contrato": "Não informado",
+   "local": "Brasil",
+   "modalidade": "Remoto",
+   "plataformas": [
+    "LinkedIn (post)"
+   ],
+   "link": "https://www.linkedin.com/feed/",
+   "links": {
+    "LinkedIn (post)": "https://www.linkedin.com/feed/"
+   },
+   "descricao": "Marcio Ricardo dos Santos Costa\n • 3º e +\nTrabalhador Portuário Multifuncional na ICTSI RIO BRASIL 1\n2 h • \nSeguir\nRJ EMPREGOS : O MELHOR SITE DE EMPREGOS DO RIO:\nAssistente Administrativo – Faturamento – Barra da Tijuca (RJ)\n📍 Rio de Janeiro, RJ\n🏢 Personale Consultoria de RH\n👉 https://lnkd.in/dHxykyby\nPrefeitura do Rio abre 3,5 mil vagas em cursos gratuitos de tecnologia para jovens\n👉 https://lnkd.in/dtM6zRNW\nSoftware Engineer Sênior – GF Core\n📍 Home office\n🏢 Cobli\n👉 https://lnkd.in/d-SVNtmE\nContador Parceiro – Renda Extra com Seus Clientes\n📍 Remoto · Rio de Janeiro, RJ\n🏢 Fatorial Investimentos AAI\n👉 https://lnkd.in/dqkNjg9d\nDespachante Aduaneiro Parceiro – Renda Extra com Câmbio\n📍 Remoto · Rio de Janeiro, RJ\n🏢 Fatorial Investimentos AAI\n👉 https://lnkd.in/dsS7Q8uh\nVendedor(a) de Rua – Chips de Telefonia\n📍 Rio de Janeiro, RJ\n🏢 Ability\n👉 https://lnkd.in/dTnTf_xY\nAnalista de Compras JR – Duque de Caxias (RJ)\n📍 Duque de Caxias, RJ\n🏢 The Foursales Company\n👉 https://lnkd.in/dBkJs-7T\nAMcom está com vagas para Analista de Suporte, Desenvolvedor, Analista Técnico, entre outras no RJ\n👉 https://lnkd.in/dq34bHHf\nAnalista de Dados Pleno (Planejamento & Performance)\n📍 Rio de Janeiro, RJ\n🏢 Jaé\n👉 https://lnkd.in/d3cpyNGr\nTécnico(a) de Validadores\n📍 Rio de Janeiro, RJ\n🏢 Jaé\n👉 https://lnkd.in/dmavRrKr\nTorneiro Cnc I\n📍 Rio de Janeiro, RJ\n🏢 Primetals Technologies\n👉 https://lnkd.in/d93qnHjB\nEstoquista\n📍 Rio de Janeiro, RJ\n🏢 Sapore\n👉 https://lnkd.in/dtvtenRf\nCozinheiro\n📍 RJ\n🏢 Sapore\n👉 https://lnkd.in/dfabwU6s\nOficial de Cozinha\n📍 RJ\n🏢 Sapore\n👉 https://lnkd.in/dW7p5SDN\nDesenvolvedor Full Stack\n📍 Remoto · Localização não informada, RJ\n🏢 Randstad Brasil\n👉 https://lnkd.in/dUWdvgcc\nAssistente de Atendimento (Pitstop Movida)\n📍 Rio de Janeiro, RJ\n🏢 MOVIDA\n👉 https://lnkd.in/dxn8vcbm\nPromotor Vendedor\n📍 Rio de Janeiro, RJ\n🏢 Lactalis Brasil\n👉 https://lnkd.in/dKn7x_fR\nGerente Unidade Operacional I – Uan\n📍 Rio de Janeiro, RJ\n🏢 Sodexo\n👉 https://lnkd.in/dW2GneqA\nVendedor\n📍 Duque de Caxias, RJ\n🏢 LIVE\n👉 https://lnkd.in/dtkE2HDU\nMotoboy\n📍 Rio de Janeiro, RJ\n🏢 Rio Vagas de Emprego RJ\n👉 https://lnkd.in/d8WsPNXD\nAuxiliar Administrativo Comercial\n📍 Rio de Janeiro, RJ\n🏢 GRUPO EQUIPE\n👉 https://lnkd.in/djVs9ePN\nOperador de Loja – Barra da Tijuca\n📍 Rio de Janeiro, RJ\n🏢 Hortifruti Natural da Terra\n👉 https://lnkd.in/dtQhy_Vr\nManipulador de Alimentos – Barra da Tijuca\n📍 Rio de Janeiro, RJ\n🏢 Hortifruti Natural da Terra\n👉 https://lnkd.in/dYDNE53m\nCozinheiro(a) – Barra da Tijuca\n📍 Rio de Janeiro, RJ\n🏢 Horti",
+   "tipo": "analista",
+   "internacional": false,
+   "salario": {
+    "valor": "R$ 6.000 – R$ 9.000/mês",
+    "origem": "pesquisado",
+    "fonte_nome": "Estimativa de mercado por cargo e nível (JobRise 2026 / Jooble); a empresa não divulga faixa",
+    "fonte_url": "https://jobrise.io/pt/blog/tabela-de-salarios-tech-brasil-2026/"
+   },
+   "curriculo": "curriculos/linkedin-post-7c4992642f39.pdf"
+  },
   {
    "id": "linkedin-post-04230842201e",
    "dia": "2026-12-12",
