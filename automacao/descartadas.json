@@ -862,5 +862,11 @@
   "chave": "jusfy|data engineer",
   "motivo": "Sem link da vaga (só feed do LinkedIn); descartada a pedido",
   "em": "2026-12-13"
+ },
+ {
+  "id": "glassdoor-toccato-desenvolvedor-bi",
+  "chave": "toccato tecnologia em sistemas|desenvolvedor de bi",
+  "motivo": "Vaga exige Qlik Sense avançado; sem aderência ao perfil",
+  "em": "2026-12-13"
  }
 ]

@@ -286,7 +286,12 @@ window.VAGAS_DADOS = {
     "fonte_nome": "Referência: vaga remota de Data Engineer da Sezzle no Brasil divulga US$ 2.800–4.500/mês",
     "fonte_url": "https://www.linkedin.com/jobs/view/4487945636/"
    },
-   "curriculo": "curriculos/gupy-13022928.pdf"
+   "curriculo": "curriculos/gupy-13022928.pdf",
+   "candidatura": {
+    "status": "enviada",
+    "data": "2026-12-13",
+    "aplicada_em": "2026-12-13T15:53:08-03:00"
+   }
   },
   {
    "id": "gupy-13015411",
@@ -320,32 +325,6 @@ window.VAGAS_DADOS = {
     "data": "2026-12-13",
     "aplicada_em": "2026-12-13T14:56:16-03:00"
    }
-  },
-  {
-   "id": "glassdoor-toccato-desenvolvedor-bi",
-   "dia": "2026-12-10",
-   "titulo": "Desenvolvedor de BI",
-   "empresa": "Toccato Tecnologia em Sistemas",
-   "contrato": "Não informado",
-   "local": "Brasília, DF",
-   "modalidade": "Não informado",
-   "plataformas": [
-    "Glassdoor"
-   ],
-   "link": "https://www.glassdoor.com.br/partner/jobListing.htm?jobListingId=1009706163452",
-   "links": {
-    "Glassdoor": "https://www.glassdoor.com.br/partner/jobListing.htm?jobListingId=1009706163452"
-   },
-   "descricao": "Vaga recebida pelo alerta do Glassdoor (Brasília/DF; anúncio publicado há mais de 30 dias). Descrição completa no link da vaga.",
-   "tipo": "analista",
-   "internacional": false,
-   "salario": {
-    "valor": "R$ 6.000 – R$ 9.000/mês",
-    "origem": "pesquisado",
-    "fonte_nome": "Estimativa de mercado por cargo e nível (JobRise 2026 / Jooble); a empresa não divulga faixa",
-    "fonte_url": "https://jobrise.io/pt/blog/tabela-de-salarios-tech-brasil-2026/"
-   },
-   "curriculo": "curriculos/glassdoor-toccato-desenvolvedor-bi.pdf"
   },
   {
    "id": "indeed-f59a4e5294294703",
@@ -695,7 +674,12 @@ window.VAGAS_DADOS = {
     "fonte_nome": "Robert Half: cargo Analista de BI Pleno no Brasil (faixa nacional; vaga remota; sem dado da empresa)",
     "fonte_url": "https://www.roberthalf.com/br/pt/vagas-detalhes/analista-de-bi-pleno"
    },
-   "curriculo": "curriculos/linkedin-4474285067.pdf"
+   "curriculo": "curriculos/linkedin-4474285067.pdf",
+   "candidatura": {
+    "status": "enviada",
+    "data": "2026-12-13",
+    "aplicada_em": "2026-12-13T15:53:08-03:00"
+   }
   },
   {
    "id": "linkedin-4497415628",

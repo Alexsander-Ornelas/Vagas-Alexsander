@@ -1,6 +1,6 @@
 // Arquivo reescrito pela automação. Não editar à mão.
 window.STATUS_DADOS = {
- "atualizado_em": "2026-12-13T15:39:34-03:00",
+ "atualizado_em": "2026-12-13T15:53:08-03:00",
  "candidaturas": [
   {
    "titulo": "Engenheiro de Dados SR (Integração SAP)",
@@ -4836,6 +4836,22 @@ window.STATUS_DADOS = {
    "link": "https://br.indeed.com/viewjob?jk=2cdae8fe394a3128",
    "automatica": true,
    "aplicada_em": "2026-12-13T15:39:34-03:00"
+  },
+  {
+   "titulo": "Data Engineer",
+   "empresa": "Stefanini Latam",
+   "local": "Brasil · Remoto",
+   "plataforma": "Gupy",
+   "candidatura": "13/12/2026",
+   "data_aprox": "2026-12-13",
+   "status": "Aguardando retorno",
+   "etapa": "Candidatura enviada pela automação (pedido pelo site)",
+   "etapa_atual": null,
+   "etapas_total": null,
+   "observacao": "",
+   "link": "https://stefaninilatam.gupy.io/job/eyJqb2JJZCI6MTMwMjI5MjgsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=",
+   "automatica": true,
+   "aplicada_em": "2026-12-13T15:53:08-03:00"
   }
  ],
  "plataformas": [
