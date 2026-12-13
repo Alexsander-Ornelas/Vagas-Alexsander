@@ -1,20 +1,8 @@
 {
- "quando": "2026-12-13T05:20:29-03:00",
- "novas": [
-  {
-   "id": "linkedin-post-1d43553ad487",
-   "titulo": "Engenheiro(a) de Dados FinOps — Supabase",
-   "empresa": "Alexia Paola Pasqualotto da Silva Laibida",
-   "plataforma": "LinkedIn (post)"
-  },
-  {
-   "id": "linkedin-post-44981ec1ff7d",
-   "titulo": "Engenheiro(a) de Dados FinOps — Supabase",
-   "empresa": "Jaime Linhares Laibida Junior",
-   "plataforma": "LinkedIn (post)"
-  }
- ],
+ "quando": "2026-12-13T06:15:34-03:00",
+ "novas": [],
  "buscas": [
-  "busca_local.json"
+  "busca_publicas.json",
+  "busca_email_ok.json"
  ]
 }

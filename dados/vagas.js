@@ -1,6 +1,6 @@
 // Arquivo reescrito pela automação a cada rodada. Não editar à mão.
 window.VAGAS_DADOS = {
- "atualizado_em": "2026-12-13T05:20:29-03:00",
+ "atualizado_em": "2026-12-13T06:15:34-03:00",
  "vagas": [
   {
    "id": "linkedin-post-e560424ec79e",
@@ -1878,11 +1878,11 @@ window.VAGAS_DADOS = {
    "local": "Brasil",
    "modalidade": "Remoto",
    "plataformas": [
-    "LinkedIn"
+    "LinkedIn (Simplificada)"
    ],
    "link": "https://www.linkedin.com/jobs/view/4495843484/",
    "links": {
-    "LinkedIn": "https://www.linkedin.com/jobs/view/4495843484/"
+    "LinkedIn (Simplificada)": "https://www.linkedin.com/jobs/view/4495843484/"
    },
    "descricao": "Remote (Brazil). Vaga em inglês.\nAB InBev is the leading global brewer.\nWhat you'll do: implement ETL/ELT solutions and data integration between multiple systems and data sources; design, implement and maintain data pipelines to ingest, store and process large volumes of data; ensure data security and compliance; optimize performance and scalability of data processing systems.\nWhat you'll need: Bachelor's degree in Computer Science, Information Systems or similar; intermediate English; Python, PySpark, Scala and SQL; cloud platforms (AWS, Azure, Google Cloud); orchestration (Apache Airflow, Databricks Workflows); data modeling; PySpark and SQL performance tuning; APIs; Azure DevOps, Terraform and GitHub Actions.\nWe offer: performance bonus, private pension plan, meal allowance, health plan.",
    "tipo": "engenheiro",
@@ -1898,7 +1898,8 @@ window.VAGAS_DADOS = {
     "status": "enviada",
     "data": "2026-12-08",
     "aplicada_em": "2026-12-08T15:01:25-03:00"
-   }
+   },
+   "li_ap": "simplificada"
   },
   {
    "id": "gupy-12941708",
@@ -1963,7 +1964,8 @@ window.VAGAS_DADOS = {
     "data": "2026-11-29",
     "obs": "enviada pelo InfoJobs (o link do LinkedIn leva ao mesmo sistema)",
     "aplicada_em": "2026-11-29T17:37:40-03:00"
-   }
+   },
+   "li_ap": "indefinida"
   },
   {
    "id": "gupy-12949320",
