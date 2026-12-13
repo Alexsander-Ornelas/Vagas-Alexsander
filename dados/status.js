@@ -1,6 +1,6 @@
 // Arquivo reescrito pela automação. Não editar à mão.
 window.STATUS_DADOS = {
- "atualizado_em": "2026-12-12T23:26:03-03:00",
+ "atualizado_em": "2026-12-12T23:37:21-03:00",
  "candidaturas": [
   {
    "titulo": "Engenheiro de Dados SR (Integração SAP)",
@@ -4642,6 +4642,38 @@ window.STATUS_DADOS = {
    "link": "https://www.infojobs.com.br/vaga-de-analista-dados-em-distrito-federal__12284686.aspx",
    "automatica": true,
    "aplicada_em": "2026-12-12T23:26:03-03:00"
+  },
+  {
+   "titulo": "Banco de Talentos - Engenheiro (a) de Dados Pleno",
+   "empresa": "EY",
+   "local": "Brasília, DF · Não informado",
+   "plataforma": "LinkedIn",
+   "candidatura": "12/12/2026",
+   "data_aprox": "2026-12-12",
+   "status": "Aguardando retorno",
+   "etapa": "Candidatura enviada pela automação (pedido pelo site)",
+   "etapa_atual": null,
+   "etapas_total": null,
+   "observacao": "",
+   "link": "https://www.linkedin.com/jobs/view/4498658957/",
+   "automatica": true,
+   "aplicada_em": "2026-12-12T23:37:21-03:00"
+  },
+  {
+   "titulo": "Engenheiro (a) de Dados Cloud /Sas Pleno",
+   "empresa": "EY",
+   "local": "Brasília, DF · Não informado",
+   "plataforma": "LinkedIn",
+   "candidatura": "12/12/2026",
+   "data_aprox": "2026-12-12",
+   "status": "Aguardando retorno",
+   "etapa": "Candidatura enviada pela automação (pedido pelo site)",
+   "etapa_atual": null,
+   "etapas_total": null,
+   "observacao": "",
+   "link": "https://www.linkedin.com/jobs/view/4498628346/",
+   "automatica": true,
+   "aplicada_em": "2026-12-12T23:37:21-03:00"
   }
  ],
  "plataformas": [
