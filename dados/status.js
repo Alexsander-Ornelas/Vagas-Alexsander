@@ -1,6 +1,6 @@
 // Arquivo reescrito pela automação. Não editar à mão.
 window.STATUS_DADOS = {
- "atualizado_em": "2026-12-10T20:56:02-03:00",
+ "atualizado_em": "2026-12-12T23:23:33-03:00",
  "candidaturas": [
   {
    "titulo": "Engenheiro de Dados SR (Integração SAP)",
@@ -4578,6 +4578,38 @@ window.STATUS_DADOS = {
    "observacao": "Job 32881; a data da candidatura não foi identificada",
    "link": "https://mail.google.com/mail/u/0/#search/CI%26T",
    "fonte_email": true
+  },
+  {
+   "titulo": "Engenheiro de Dados",
+   "empresa": "+A Educação",
+   "local": "Brasil · Remoto",
+   "plataforma": "Gupy",
+   "candidatura": "12/12/2026",
+   "data_aprox": "2026-12-12",
+   "status": "Aguardando retorno",
+   "etapa": "Candidatura enviada pela automação (pedido pelo site)",
+   "etapa_atual": null,
+   "etapas_total": null,
+   "observacao": "",
+   "link": "https://maisaedu.gupy.io/job/eyJqb2JJZCI6MTMwMDMzMjUsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=",
+   "automatica": true,
+   "aplicada_em": "2026-12-12T23:23:33-03:00"
+  },
+  {
+   "titulo": "Pessoa Engenheira de Dados - Foco em Power Platform",
+   "empresa": "BIP Brasil",
+   "local": "Brasil · Remoto",
+   "plataforma": "Gupy",
+   "candidatura": "12/12/2026",
+   "data_aprox": "2026-12-12",
+   "status": "Aguardando retorno",
+   "etapa": "Candidatura enviada pela automação (pedido pelo site)",
+   "etapa_atual": null,
+   "etapas_total": null,
+   "observacao": "",
+   "link": "https://vemprabip.gupy.io/job/eyJqb2JJZCI6MTI5MzY3NDQsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=",
+   "automatica": true,
+   "aplicada_em": "2026-12-12T23:23:33-03:00"
   }
  ],
  "plataformas": [

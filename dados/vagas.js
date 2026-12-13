@@ -666,8 +666,9 @@ window.VAGAS_DADOS = {
    },
    "curriculo": "curriculos/gupy-13003325.pdf",
    "candidatura": {
-    "status": "solicitada",
-    "data": "2026-12-12"
+    "status": "enviada",
+    "data": "2026-12-12",
+    "aplicada_em": "2026-12-12T23:23:33-03:00"
    }
   },
   {
@@ -957,8 +958,9 @@ window.VAGAS_DADOS = {
    },
    "curriculo": "curriculos/gupy-12936744.pdf",
    "candidatura": {
-    "status": "solicitada",
-    "data": "2026-12-12"
+    "status": "enviada",
+    "data": "2026-12-12",
+    "aplicada_em": "2026-12-12T23:23:33-03:00"
    }
   },
   {
