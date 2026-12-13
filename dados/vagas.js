@@ -1,6 +1,6 @@
 // Arquivo reescrito pela automação a cada rodada. Não editar à mão.
 window.VAGAS_DADOS = {
- "atualizado_em": "2026-12-13T01:01:31-03:00",
+ "atualizado_em": "2026-12-13T05:20:29-03:00",
  "vagas": [
   {
    "id": "linkedin-post-e560424ec79e",
@@ -53,6 +53,58 @@ window.VAGAS_DADOS = {
     "fonte_url": "https://jobrise.io/pt/blog/tabela-de-salarios-tech-brasil-2026/"
    },
    "curriculo": "curriculos/linkedin-post-7c4992642f39.pdf"
+  },
+  {
+   "id": "linkedin-post-44981ec1ff7d",
+   "dia": "2026-12-13",
+   "titulo": "Engenheiro(a) de Dados FinOps — Supabase",
+   "empresa": "Jaime Linhares Laibida Junior",
+   "contrato": "Não informado",
+   "local": "Brasil",
+   "modalidade": "Remoto",
+   "plataformas": [
+    "LinkedIn (post)"
+   ],
+   "link": "https://www.linkedin.com/feed/",
+   "links": {
+    "LinkedIn (post)": "https://www.linkedin.com/feed/"
+   },
+   "descricao": "Jaime Linhares Laibida Junior\n • 2º\nArquiteto de Soluções e Líder Técnico | IA, Cloud, Cybersecurity e Microsoft 365 | Desenvolvimento e Automação\n23 min • \nSeguir\nEngenheiro(a) de Dados FinOps — Supabase\nVaga global remota em FinOps na Supabase, com foco em atribuição de custos, previsões e governança de nuvem.\nhttps://lnkd.in/dSN77yiN\n#amazonwebservices #analisededados #finops\n… mais\nGostar\nComentar\nCompartilhar\nEnviar",
+   "tipo": "engenheiro",
+   "internacional": false,
+   "salario": {
+    "valor": "R$ 9.000 – R$ 13.000/mês",
+    "origem": "pesquisado",
+    "fonte_nome": "Estimativa de mercado por cargo e nível (JobRise 2026 / Jooble); a empresa não divulga faixa",
+    "fonte_url": "https://jobrise.io/pt/blog/tabela-de-salarios-tech-brasil-2026/"
+   },
+   "curriculo": "curriculos/linkedin-post-44981ec1ff7d.pdf"
+  },
+  {
+   "id": "linkedin-post-1d43553ad487",
+   "dia": "2026-12-13",
+   "titulo": "Engenheiro(a) de Dados FinOps — Supabase",
+   "empresa": "Alexia Paola Pasqualotto da Silva Laibida",
+   "contrato": "Não informado",
+   "local": "Brasil",
+   "modalidade": "Remoto",
+   "plataformas": [
+    "LinkedIn (post)"
+   ],
+   "link": "https://www.linkedin.com/feed/",
+   "links": {
+    "LinkedIn (post)": "https://www.linkedin.com/feed/"
+   },
+   "descricao": "Alexia Paola Pasqualotto da Silva Laibida\n• 2º\nRedatora\n23 min • \nSeguir\nEngenheiro(a) de Dados FinOps — Supabase\nVaga global remota em FinOps na Supabase, com foco em atribuição de custos, previsões e governança de nuvem.\nhttps://lnkd.in/dT3rxY6e\n#amazonwebservices #analisededados #finops\n… mais\nGostar\nComentar\nCompartilhar\nEnviar",
+   "tipo": "engenheiro",
+   "internacional": false,
+   "salario": {
+    "valor": "R$ 9.000 – R$ 13.000/mês",
+    "origem": "pesquisado",
+    "fonte_nome": "Estimativa de mercado por cargo e nível (JobRise 2026 / Jooble); a empresa não divulga faixa",
+    "fonte_url": "https://jobrise.io/pt/blog/tabela-de-salarios-tech-brasil-2026/"
+   },
+   "curriculo": "curriculos/linkedin-post-1d43553ad487.pdf"
   },
   {
    "id": "linkedin-post-04230842201e",
