@@ -661,33 +661,6 @@ window.VAGAS_DADOS = {
    }
   },
   {
-   "id": "linkedin-4467798415",
-   "dia": "2026-12-09",
-   "titulo": "DevOps Engineer (Data Services & Linux) - Remote - Latin America",
-   "empresa": "FullStack",
-   "contrato": "Não informado",
-   "local": "Brasília, DF",
-   "modalidade": "Remoto",
-   "plataformas": [
-    "LinkedIn"
-   ],
-   "link": "https://www.linkedin.com/jobs/view/4467798415/",
-   "links": {
-    "LinkedIn": "https://www.linkedin.com/jobs/view/4467798415/"
-   },
-   "descricao": "About FullStack\n FullStack is your AI-native engineering partner, built to turn AI capability into certainty. Most companies can demo AI; few can get it to production and prove what it produced. We close that gap with three capabilities, AI built into your products from the start, elite vetted talent who apply it, and transparent execution that shows value every step of the way. With now over 600 customers in North America, FullStack is one integrated partner for all your AI engineering needs. With FullStack, you move forward with confidence.\n We’re Most Proud Of\n - Offering life-changing career opportunities to talented software professionals across the Americas.\n- Building highly-skilled software development teams for hundreds of the world’s greatest companies.\n- Having delivered hundreds of successful custom software solutions, which have positively impacted the lives and careers of millions of users.\n- Our 4.1-star rating on GlassDoor.\n- Our client Net Promoter Score of 68, twice the industry average.\n The Opportunity\n Join our talent network and connect with U.S. clients for flexible, project-based development work as a DevOps Engineer (Data Services & Linux).\n - You will integrate directly into our client's team and work alongside their existing designers and engineers on a daily basis.\n What We're Looking For\n - 3+ years of professional experience as a DevOps Engineer.\n- Advanced English is required.\n- Successful completion of a four-year college degree is required.\n- Strong background in Linux systems administration, including server maintenance, patching, Active Directory integration, security, and backups.\n- Hands-on expertise with database administration, configuration, and troubleshooting across engines like MS SQL, PostgreSQL, and MySQL.\n- Proficiency in scripting (Python, Bash) and supporting application build tools (Java/Maven/Gradle, Spring, NodeJS).\n- Demonstrated experience with Infrastructure as Code (IaC) and configuration management tools (Terraform, Ansible, CloudFormation, Puppet, or Chef).\n- Solid track record in containerization and CI/CD pipelines using Docker, GitLab CI, Artifactory, and Git.\n- Proven ability in enterprise monitoring, logging, and process documentation using platforms like Splunk or Dynatrace.\n- Ability to work through new and difficult issues and contribute to libraries as needed.\n- Ability to create and maintain continuous integration and delivery of applications.\n- Forensic attention to detail.\n- A positive mi",
-   "tipo": "engenheiro",
-   "li_ap": "externa",
-   "internacional": true,
-   "salario": {
-    "valor": "US$ 2.500 – US$ 4.500/mês (vaga internacional, faixa não divulgada)",
-    "origem": "pesquisado",
-    "fonte_nome": "Referência: vaga remota de Data Engineer da Sezzle no Brasil divulga US$ 2.800–4.500/mês",
-    "fonte_url": "https://www.linkedin.com/jobs/view/4487945636/"
-   },
-   "curriculo": "curriculos/linkedin-4467798415.pdf"
-  },
-  {
    "id": "glassdoor-datum-analista-dados-jr",
    "dia": "2026-12-09",
    "titulo": "Pessoa Analista de Dados Júnior",
