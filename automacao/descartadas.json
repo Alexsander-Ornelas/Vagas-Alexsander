@@ -832,5 +832,11 @@
   "chave": "hitss brasil|22880 engenheiro de dados multicloud",
   "motivo": "Vaga encerrada: LinkedIn mostra 'não aceita candidaturas', Indeed expirada e candidatura da Gupy retorna 404 (12/12/2026)",
   "em": "2026-12-12"
+ },
+ {
+  "id": "linkedin-4499455847",
+  "chave": "fullstack|data engineer databricks pyspark remote latin america",
+  "motivo": "Sem botão de candidatura no LinkedIn (12/12/2026); descartada a pedido",
+  "em": "2026-12-12"
  }
 ]

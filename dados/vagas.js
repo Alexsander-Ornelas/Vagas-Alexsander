@@ -771,37 +771,6 @@ window.VAGAS_DADOS = {
    "li_ap": "externa"
   },
   {
-   "id": "linkedin-4499455847",
-   "dia": "2026-12-07",
-   "titulo": "Data Engineer - Databricks & PySpark - Remote - Latin America",
-   "empresa": "FullStack",
-   "contrato": "Não informado",
-   "local": "Brasil",
-   "modalidade": "Remoto",
-   "plataformas": [
-    "LinkedIn"
-   ],
-   "link": "https://www.linkedin.com/jobs/view/4499455847/",
-   "links": {
-    "LinkedIn": "https://www.linkedin.com/jobs/view/4499455847/"
-   },
-   "descricao": "",
-   "tipo": "engenheiro",
-   "internacional": true,
-   "salario": {
-    "valor": "US$ 2.500 – US$ 4.500/mês (vaga internacional, faixa não divulgada)",
-    "origem": "pesquisado",
-    "fonte_nome": "Referência: vaga remota de Data Engineer da Sezzle no Brasil divulga US$ 2.800–4.500/mês",
-    "fonte_url": "https://www.linkedin.com/jobs/view/4487945636/"
-   },
-   "curriculo": "curriculos/linkedin-4499455847.pdf",
-   "li_ap": "externa",
-   "candidatura": {
-    "status": "solicitada",
-    "data": "2026-12-12"
-   }
-  },
-  {
    "id": "linkedin-4498628346",
    "dia": "2026-12-07",
    "titulo": "Engenheiro (a) de Dados Cloud /Sas Pleno",
