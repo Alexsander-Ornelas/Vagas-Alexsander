@@ -1,8 +1,26 @@
 {
- "quando": "2026-12-13T06:58:44-03:00",
- "novas": [],
+ "quando": "2026-12-13T09:00:24-03:00",
+ "novas": [
+  {
+   "id": "linkedin-post-c38d3bbadb5a",
+   "titulo": "VAGA 100% HOME OFFICE | ENGENHEIRO DE DADOS (Inscrições até 18/01/2027)",
+   "empresa": "Glauco Coreixas",
+   "plataforma": "LinkedIn (post)"
+  },
+  {
+   "id": "linkedin-post-1e81a126f7e6",
+   "titulo": "Analista de CRO Júnior e Analista de Dados https://lnkd.in/eP8pvZRd",
+   "empresa": "Vagas Remotas",
+   "plataforma": "LinkedIn (post)"
+  },
+  {
+   "id": "linkedin-post-6a50d8e23665",
+   "titulo": "OPORTUNIDADE | ANALISTA DE DADOS JUNIOR",
+   "empresa": "Domingos Calombe Gaspar",
+   "plataforma": "LinkedIn (post)"
+  }
+ ],
  "buscas": [
-  "busca_publicas.json",
-  "busca_email_ok.json"
+  "busca_local.json"
  ]
 }

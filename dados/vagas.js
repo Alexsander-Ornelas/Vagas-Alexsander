@@ -1,7 +1,33 @@
 // Arquivo reescrito pela automação a cada rodada. Não editar à mão.
 window.VAGAS_DADOS = {
- "atualizado_em": "2026-12-13T06:58:44-03:00",
+ "atualizado_em": "2026-12-13T09:00:24-03:00",
  "vagas": [
+  {
+   "id": "linkedin-post-1e81a126f7e6",
+   "dia": "2026-12-13",
+   "titulo": "Analista de CRO Júnior e Analista de Dados https://lnkd.in/eP8pvZRd",
+   "empresa": "Vagas Remotas",
+   "contrato": "Não informado",
+   "local": "Brasil",
+   "modalidade": "Remoto",
+   "plataformas": [
+    "LinkedIn (post)"
+   ],
+   "link": "https://www.linkedin.com/feed/",
+   "links": {
+    "LinkedIn (post)": "https://www.linkedin.com/feed/"
+   },
+   "descricao": "Vagas Remotas\n1 h • \nSeguir\n📣 Lista de Vagas Remotas 13/12\n➡️ Analista de Atendimento Júnior, Analista Fiscal, Analista Contábil e Analista de Controle Operacional https://lnkd.in/exAjeDSi\n➡️ Assistente de Compras, Consultor de Atendimento e Assistente de Planejamento https://lnkd.in/eycsA-Ag\n➡️ Estagiários(as) de Marketing/Vendas e de Customer Success, Assistente de Marketing e Analista de CS https://lnkd.in/egpykuhB\n➡️ Analista de Backoffice Júnior, Analista de BI e Cientista de Dados https://lnkd.in/eWPQFuRX\n➡️ Analista de CRO Júnior e Analista de Dados https://lnkd.in/eP8pvZRd\n➡️ Analista Jurídico (sem OAB), Advogados(as) Contencioso Tributário e Direito Digital, incluindo Júnior https://lnkd.in/eAA3PxqA\n➡️ Customer Success Manager, Analista de Implantação Júnior e Desenvolvedor(a) Back-End Júnior https://lnkd.in/erSfdq5i\n➡️ Analista de Marketing e Comunicação e Business Partner de FP&A (Afirmativa para Pessoas Negras) https://lnkd.in/eBd8HEqW\n➡️ Analista SOC, Analista de Service Desk e Analista de Testes https://lnkd.in/erYMuZ2v\n➡️ Desenvolvedor Full Stack Mobile, Desenvolvedora PHP e Product Marketing Manager https://lnkd.in/eB3q3nwq\nAcompanhe mais vagas remotas no Telegram ou Whatsapp: https://lnkd.in/dxWiR88S\nDesde já, que logo estejas no emprego desejado 🙏🏻\n… mais\n6 reações\n6\n4 compartilhamentos\n4 compartilhamentos\nGostar\nComentar\nCompartilhar\nEnviar",
+   "tipo": "analista",
+   "internacional": false,
+   "salario": {
+    "valor": "R$ 4.000 – R$ 6.000/mês",
+    "origem": "pesquisado",
+    "fonte_nome": "Estimativa de mercado por cargo e nível (JobRise 2026 / Jooble); a empresa não divulga faixa",
+    "fonte_url": "https://jobrise.io/pt/blog/tabela-de-salarios-tech-brasil-2026/"
+   },
+   "curriculo": "curriculos/linkedin-post-1e81a126f7e6.pdf"
+  },
   {
    "id": "linkedin-post-e560424ec79e",
    "dia": "2026-12-13",
@@ -79,6 +105,58 @@ window.VAGAS_DADOS = {
     "fonte_url": "https://jobrise.io/pt/blog/tabela-de-salarios-tech-brasil-2026/"
    },
    "curriculo": "curriculos/linkedin-post-44981ec1ff7d.pdf"
+  },
+  {
+   "id": "linkedin-post-c38d3bbadb5a",
+   "dia": "2026-12-13",
+   "titulo": "VAGA 100% HOME OFFICE | ENGENHEIRO DE DADOS (Inscrições até 18/01/2027)",
+   "empresa": "Glauco Coreixas",
+   "contrato": "Não informado",
+   "local": "Brasil",
+   "modalidade": "Remoto",
+   "plataformas": [
+    "LinkedIn (post)"
+   ],
+   "link": "mailto:curriculocoreixas@gmail.com",
+   "links": {
+    "LinkedIn (post)": "mailto:curriculocoreixas@gmail.com"
+   },
+   "descricao": "Glauco Coreixas\n • 2º\nTécnico de Planejamento Offshore | Técnico de Segurança do Trabalho | Maintenance Planner | Planner | Safety Officer HSE | TECOP | Técnico de Operações | Especialista em Gestão de Projetos.\n30 min • \nSeguir\n💻 VAGA 100% HOME OFFICE | ENGENHEIRO DE DADOS (Inscrições até 18/01/2027)\nA +A Educação está contratando Engenheiro de Dados em modelo 100% remoto!\nPrincipais responsabilidades:\n• Construir, evoluir e sustentar a arquitetura de dados (data warehouse, data lake e lakehouse);\n• Estruturar e otimizar pipelines de dados e realizar modelagem de bancos de dados para apoiar decisões estratégicas.\nBenefícios:\n• Trabalho 100% remoto + auxílio home office;\n• Vale Alimentação e Vale Refeição, assistência médica e odontológica (100% custeadas pela empresa), Wellhub (Gympass), Participação nos Resultados, day off de aniversário, auxílio educação e seguro de vida.\n🔗 Candidatura oficial:\nhttps://lnkd.in/d-WmD7_V\n🔍 Vai se candidatar? Seu currículo precisa passar pelos filtros ATS antes de chegar ao recrutador.\nEnvie seu currículo para análise gratuita com foco em ATS:\n📧 (contato no post)\n📌 Assunto: ANÁLISE GRATUITA\nGlauco Coreixas | Consultoria de Carreira\nAnálise independente, sem vínculo com a empresa contratante.\n#VagaRemota #HomeOffice #EngenheiroDeDados #DataEngineering #Dados #TrabalhoRemoto #Tecnologia\n… mais\nEngenheiro de Dados\nEngenheiro de Dados\nmaisaedu.gupy.io\n3 reações\n3\nGostar\nComentar\nCompartilhar\nEnviar",
+   "tipo": "engenheiro",
+   "internacional": false,
+   "salario": {
+    "valor": "R$ 9.000 – R$ 13.000/mês",
+    "origem": "pesquisado",
+    "fonte_nome": "Estimativa de mercado por cargo e nível (JobRise 2026 / Jooble); a empresa não divulga faixa",
+    "fonte_url": "https://jobrise.io/pt/blog/tabela-de-salarios-tech-brasil-2026/"
+   },
+   "curriculo": "curriculos/linkedin-post-c38d3bbadb5a.pdf"
+  },
+  {
+   "id": "linkedin-post-6a50d8e23665",
+   "dia": "2026-12-13",
+   "titulo": "OPORTUNIDADE | ANALISTA DE DADOS JUNIOR",
+   "empresa": "Domingos Calombe Gaspar",
+   "contrato": "PJ",
+   "local": "Brasil",
+   "modalidade": "Remoto",
+   "plataformas": [
+    "LinkedIn (post)"
+   ],
+   "link": "mailto:aline.silva@200dev.com",
+   "links": {
+    "LinkedIn (post)": "mailto:aline.silva@200dev.com"
+   },
+   "descricao": "Domingos Calombe Gaspar\n• 2º\nTécnico Generalista de RH | Especialista em Payroll | ERP : SAP • Odoo • Primavera • ZKBio Time • Power BI | Divulgação de vagas🇦🇴🇧🇷\n2 h • \nSeguir\n🚨 OPORTUNIDADE | ANALISTA DE DADOS JUNIOR\nSe você tem experiência com análise de dados, desenvolvimento de dashboards e indicadores estratégicos, além de domínio em SQL, Power BI e Metabase, essa oportunidade pode ser para você!\n🏠 Local: Home Office\n💻 Modelo: 100% remoto\n📄 Contratação: PJ\n💰Salário: 5k \n🔎 O que você vai fazer?\nVocê será responsável pela análise, tratamento e interpretação de dados, atuando principalmente com:\nDesenvolvimento e manutenção de dashboards em Power BI e Metabase;\nCriação e otimização de consultas SQL;\nEstruturação e acompanhamento de KPIs e métricas de negócio;\nRealização de análises exploratórias de dados;\nIdentificação de padrões, tendências e oportunidades de melhoria;\nGarantia da consistência e confiabilidade das informações;\nApoio às áreas de negócio na interpretação dos dados;\nLevantamento de requisitos para dashboards, relatórios e indicadores;\nGeração de insights para tomada de decisões estratégicas.\nO que é indispensável?\n💼 Experiência profissional comprovada em análise e manipulação de dados;\n📊 Experiência prática com Power BI e Metabase;\n💻 SQL avançado (joins, subqueries, CTEs, agregações e tratamento de dados);\n📈 Experiência com definição e acompanhamento de KPIs;\n📋 Capacidade de coletar, tratar e analisar dados de diferentes fontes;\n🔎 Capacidade de transformar dados em informações acionáveis.\nGostou? Pensou em alguém? Envie o currículo para o e-mail (contato no post) com o assunto sendo a nomenclatura da vaga.\n… mais\n5 reações\n5\nGostar\nComentar\nCompartilhar\nEnviar",
+   "tipo": "analista",
+   "internacional": false,
+   "salario": {
+    "valor": "R$ 4.000 – R$ 6.000/mês",
+    "origem": "pesquisado",
+    "fonte_nome": "Estimativa de mercado por cargo e nível (JobRise 2026 / Jooble); a empresa não divulga faixa",
+    "fonte_url": "https://jobrise.io/pt/blog/tabela-de-salarios-tech-brasil-2026/"
+   },
+   "curriculo": "curriculos/linkedin-post-6a50d8e23665.pdf"
   },
   {
    "id": "linkedin-post-1d43553ad487",
