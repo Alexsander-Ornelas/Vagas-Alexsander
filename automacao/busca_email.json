@@ -1972,5 +1972,89 @@
   "sal": "R$ 2.000/mês",
   "link": "https://br.indeed.com/viewjob?jk=d4215ce185ebcb96",
   "desc": "Registrar no CRM, no mesmo dia, as indicações de procedimentos feitas em consulta e sinalizar a equipe comercial para negociação."
+ },
+ {
+  "id": "indeed-f3c28454348e9b38",
+  "src": [
+   "Indeed"
+  ],
+  "tit": "Especialista em Dados Industriais | PI System (Remote)",
+  "emp": "Air Company",
+  "dia": "2026-12-11",
+  "loc_txt": "Remoto",
+  "remoto": true,
+  "sal": "",
+  "link": "https://br.indeed.com/viewjob?jk=f3c28454348e9b38",
+  "desc": "Tratamento de séries temporais de sensores. Atuar em time ágil com Product Owner, Agile Master, engenheiros e cientistas de dados."
+ },
+ {
+  "id": "indeed-483886e2a9ae4a5c",
+  "src": [
+   "Indeed"
+  ],
+  "tit": "22768-Cientista de Dados",
+  "emp": "Hitss Brasil",
+  "dia": "2026-12-04",
+  "loc_txt": "Remoto",
+  "remoto": true,
+  "sal": "",
+  "link": "https://br.indeed.com/viewjob?jk=483886e2a9ae4a5c",
+  "desc": "Ensino superior completo em cursos de Tecnologia. Conhecimento em Inteligência Artificial Generativa, incluindo LLMs e agentes inteligentes."
+ },
+ {
+  "id": "indeed-27efc66b06abae49",
+  "src": [
+   "Indeed"
+  ],
+  "tit": "Agile Master (Scrum Master) | Junior/Mid (Remote)",
+  "emp": "Air Company",
+  "dia": "2026-12-10",
+  "loc_txt": "Remoto",
+  "remoto": true,
+  "sal": "",
+  "link": "https://br.indeed.com/viewjob?jk=27efc66b06abae49",
+  "desc": "A AI/R é uma empresa de tecnologia que leva Agentic AI para o centro das operações de grandes players do mercado. Auxílio home office (para vagas remotas);"
+ },
+ {
+  "id": "indeed-49a536304d8f21d2",
+  "src": [
+   "Indeed"
+  ],
+  "tit": "CIENTISTA DE DADOS SÊNIOR (Grupo Miner)",
+  "emp": "Jobbol",
+  "dia": "2026-12-11",
+  "loc_txt": "Remoto",
+  "remoto": true,
+  "sal": "",
+  "link": "https://br.indeed.com/viewjob?jk=49a536304d8f21d2",
+  "desc": "Empresa de Segurança Privada e Facilities busca profissional Cientista de Dados Sênior em Goiânia. O Grupo Miner é referência na prestação de serviços…"
+ },
+ {
+  "id": "indeed-b8404a51c51d74bf",
+  "src": [
+   "Indeed"
+  ],
+  "tit": "Engenheiro de IA Sênior",
+  "emp": "VENHA SER #SANGUELARANJA",
+  "dia": "2026-12-13",
+  "loc_txt": "Remoto",
+  "remoto": true,
+  "sal": "",
+  "link": "https://br.indeed.com/viewjob?jk=b8404a51c51d74bf",
+  "desc": "Frameworks de desenvolvimento de agentes como Google ADK, CrewAI e etc - Experiência. Conceitos de Dados, MLOPS e Machine Learning - Experiência."
+ },
+ {
+  "id": "indeed-946f45095583e45e",
+  "src": [
+   "Indeed"
+  ],
+  "tit": "Profissional de Engenharia de Planejamento (Óleo e gás -Soluções Digitais)",
+  "emp": "Radix Engenharia e Software",
+  "dia": "2026-12-11",
+  "loc_txt": "Remoto",
+  "remoto": true,
+  "sal": "",
+  "link": "https://br.indeed.com/viewjob?jk=946f45095583e45e",
+  "desc": "Parceria com empresa de coworkings no Brasil. Clube de Vantagens com descontos em diversos parceiros. Experiência em gestão da mudança, especialmente em…"
  }
 ]
