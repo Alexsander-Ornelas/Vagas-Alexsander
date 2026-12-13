@@ -606,7 +606,11 @@ window.VAGAS_DADOS = {
     "fonte_nome": "Estimativa de mercado por cargo e nível (JobRise 2026 / Jooble); a empresa não divulga faixa",
     "fonte_url": "https://jobrise.io/pt/blog/tabela-de-salarios-tech-brasil-2026/"
    },
-   "curriculo": "curriculos/linkedin-4498658957.pdf"
+   "curriculo": "curriculos/linkedin-4498658957.pdf",
+   "candidatura": {
+    "status": "solicitada",
+    "data": "2026-12-12"
+   }
   },
   {
    "id": "gupy-12989673",
@@ -660,7 +664,11 @@ window.VAGAS_DADOS = {
     "fonte_nome": "Estimativa de mercado por cargo e nível (JobRise 2026 / Jooble); a empresa não divulga faixa",
     "fonte_url": "https://jobrise.io/pt/blog/tabela-de-salarios-tech-brasil-2026/"
    },
-   "curriculo": "curriculos/gupy-13003325.pdf"
+   "curriculo": "curriculos/gupy-13003325.pdf",
+   "candidatura": {
+    "status": "solicitada",
+    "data": "2026-12-12"
+   }
   },
   {
    "id": "infojobs-12286406",
@@ -686,7 +694,11 @@ window.VAGAS_DADOS = {
     "fonte_nome": "Estimativa de mercado por cargo e nível (JobRise 2026 / Jooble); a empresa não divulga faixa",
     "fonte_url": "https://jobrise.io/pt/blog/tabela-de-salarios-tech-brasil-2026/"
    },
-   "curriculo": "curriculos/infojobs-12286406.pdf"
+   "curriculo": "curriculos/infojobs-12286406.pdf",
+   "candidatura": {
+    "status": "solicitada",
+    "data": "2026-12-12"
+   }
   },
   {
    "id": "glassdoor-zallpy-engenheira-bi-jr",
@@ -717,7 +729,11 @@ window.VAGAS_DADOS = {
     "fonte_url": "https://jobrise.io/pt/blog/tabela-de-salarios-tech-brasil-2026/"
    },
    "curriculo": "curriculos/glassdoor-zallpy-engenheira-bi-jr.pdf",
-   "li_ap": "externa"
+   "li_ap": "externa",
+   "candidatura": {
+    "status": "solicitada",
+    "data": "2026-12-12"
+   }
   },
   {
    "id": "infojobs-12284686",
@@ -745,7 +761,11 @@ window.VAGAS_DADOS = {
     "fonte_nome": "Estimativa de mercado por cargo e nível (JobRise 2026 / Jooble); a empresa não divulga faixa",
     "fonte_url": "https://jobrise.io/pt/blog/tabela-de-salarios-tech-brasil-2026/"
    },
-   "curriculo": "curriculos/infojobs-12284686.pdf"
+   "curriculo": "curriculos/infojobs-12284686.pdf",
+   "candidatura": {
+    "status": "solicitada",
+    "data": "2026-12-12"
+   }
   },
   {
    "id": "solides-964084",
@@ -810,7 +830,11 @@ window.VAGAS_DADOS = {
     "fonte_url": "https://jobrise.io/pt/blog/tabela-de-salarios-tech-brasil-2026/"
    },
    "curriculo": "curriculos/gupy-12973335.pdf",
-   "li_ap": "externa"
+   "li_ap": "externa",
+   "candidatura": {
+    "status": "solicitada",
+    "data": "2026-12-12"
+   }
   },
   {
    "id": "gupy-12973334",
@@ -868,7 +892,11 @@ window.VAGAS_DADOS = {
     "fonte_url": "https://www.linkedin.com/jobs/view/4487945636/"
    },
    "curriculo": "curriculos/linkedin-4499455847.pdf",
-   "li_ap": "externa"
+   "li_ap": "externa",
+   "candidatura": {
+    "status": "solicitada",
+    "data": "2026-12-12"
+   }
   },
   {
    "id": "linkedin-4498628346",
@@ -895,7 +923,11 @@ window.VAGAS_DADOS = {
     "fonte_url": "https://jobrise.io/pt/blog/tabela-de-salarios-tech-brasil-2026/"
    },
    "curriculo": "curriculos/linkedin-4498628346.pdf",
-   "li_ap": "externa"
+   "li_ap": "externa",
+   "candidatura": {
+    "status": "solicitada",
+    "data": "2026-12-12"
+   }
   },
   {
    "id": "gupy-12936744",
@@ -923,7 +955,11 @@ window.VAGAS_DADOS = {
     "fonte_nome": "Estimativa de mercado por cargo e nível (JobRise 2026 / Jooble); a empresa não divulga faixa",
     "fonte_url": "https://jobrise.io/pt/blog/tabela-de-salarios-tech-brasil-2026/"
    },
-   "curriculo": "curriculos/gupy-12936744.pdf"
+   "curriculo": "curriculos/gupy-12936744.pdf",
+   "candidatura": {
+    "status": "solicitada",
+    "data": "2026-12-12"
+   }
   },
   {
    "id": "linkedin-4498456118",
@@ -952,7 +988,11 @@ window.VAGAS_DADOS = {
     "fonte_url": "https://jobrise.io/pt/blog/tabela-de-salarios-tech-brasil-2026/"
    },
    "curriculo": "curriculos/linkedin-4498456118.pdf",
-   "li_ap": "externa"
+   "li_ap": "externa",
+   "candidatura": {
+    "status": "solicitada",
+    "data": "2026-12-12"
+   }
   },
   {
    "id": "linkedin-4437192687",
@@ -979,7 +1019,11 @@ window.VAGAS_DADOS = {
     "fonte_url": "https://jobrise.io/pt/blog/tabela-de-salarios-tech-brasil-2026/"
    },
    "curriculo": "curriculos/linkedin-4437192687.pdf",
-   "li_ap": "externa"
+   "li_ap": "externa",
+   "candidatura": {
+    "status": "solicitada",
+    "data": "2026-12-12"
+   }
   },
   {
    "id": "indeed-c154690214c9aaed",
@@ -1005,7 +1049,11 @@ window.VAGAS_DADOS = {
     "fonte_nome": "Estimativa de mercado por cargo e nível (JobRise 2026 / Jooble); a empresa não divulga faixa",
     "fonte_url": "https://jobrise.io/pt/blog/tabela-de-salarios-tech-brasil-2026/"
    },
-   "curriculo": "curriculos/indeed-c154690214c9aaed.pdf"
+   "curriculo": "curriculos/indeed-c154690214c9aaed.pdf",
+   "candidatura": {
+    "status": "solicitada",
+    "data": "2026-12-12"
+   }
   },
   {
    "id": "indeed-eb9f742ce8605a02",
@@ -1031,7 +1079,11 @@ window.VAGAS_DADOS = {
     "fonte_nome": "Estimativa de mercado por cargo e nível (JobRise 2026 / Jooble); a empresa não divulga faixa",
     "fonte_url": "https://jobrise.io/pt/blog/tabela-de-salarios-tech-brasil-2026/"
    },
-   "curriculo": "curriculos/indeed-eb9f742ce8605a02.pdf"
+   "curriculo": "curriculos/indeed-eb9f742ce8605a02.pdf",
+   "candidatura": {
+    "status": "solicitada",
+    "data": "2026-12-12"
+   }
   },
   {
    "id": "linkedin-4498508683",
