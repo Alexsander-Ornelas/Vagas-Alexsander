@@ -1,6 +1,6 @@
 // Arquivo reescrito pela automação a cada rodada. Não editar à mão.
 window.VAGAS_DADOS = {
- "atualizado_em": "2026-12-12T21:37:29-03:00",
+ "atualizado_em": "2026-12-12T22:15:24-03:00",
  "vagas": [
   {
    "id": "linkedin-post-04230842201e",
@@ -2053,7 +2053,8 @@ window.VAGAS_DADOS = {
     "status": "enviada",
     "data": "2026-11-30",
     "aplicada_em": "2026-11-30T17:11:18-03:00"
-   }
+   },
+   "li_ap": "indefinida"
   },
   {
    "id": "linkedin-4486286379",
@@ -2064,11 +2065,11 @@ window.VAGAS_DADOS = {
    "local": "Brasil",
    "modalidade": "Remoto",
    "plataformas": [
-    "LinkedIn"
+    "LinkedIn (Simplificada)"
    ],
    "link": "https://www.linkedin.com/jobs/view/4486286379/",
    "links": {
-    "LinkedIn": "https://www.linkedin.com/jobs/view/4486286379/"
+    "LinkedIn (Simplificada)": "https://www.linkedin.com/jobs/view/4486286379/"
    },
    "descricao": "Remote (Brazil). Vaga em inglês.\nOur client is one of the largest insurers in the United States. The Life Data Platform (LDP) & Data Enablement team acquires, integrates, governs, models and publishes enterprise data across on-premises and cloud platforms (AWS, Dremio, Data Catalog).\nThe Associate Data Engineer will support the design, development and maintenance of data pipelines, data models and enterprise data products for reporting, analytics and operational use cases.\nKey responsibilities: develop and support scalable data pipelines and data integration solutions; build enterprise data products; develop data models, data warehouses and dimensional modeling solutions with guidance from senior team members; integrate data from internal systems, cloud platforms, APIs and vendors; support data quality and governance; optimize SQL queries and troubleshoot data processing issues; work within AWS-based data platforms; Agile ceremonies.\nRequired: 4-6 years of total professional experience, 2-4 years in data engineering; SQL; AWS; English.",
    "tipo": "engenheiro",
@@ -2084,7 +2085,8 @@ window.VAGAS_DADOS = {
     "status": "enviada",
     "data": "2026-12-08",
     "aplicada_em": "2026-12-08T15:01:25-03:00"
-   }
+   },
+   "li_ap": "simplificada"
   },
   {
    "id": "linkedin-4495843484",
