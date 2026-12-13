@@ -740,37 +740,6 @@ window.VAGAS_DADOS = {
    "li_ap": "externa"
   },
   {
-   "id": "gupy-12973334",
-   "dia": "2026-12-07",
-   "titulo": "22879-Analista de BI e Finops PL",
-   "empresa": "Hitss Brasil",
-   "contrato": "CLT",
-   "local": "Brasília, DF",
-   "modalidade": "Presencial",
-   "plataformas": [
-    "Gupy",
-    "LinkedIn",
-    "Indeed"
-   ],
-   "link": "https://globalhitss.gupy.io/job/eyJqb2JJZCI6MTI5NzMzMzQsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=",
-   "links": {
-    "Gupy": "https://globalhitss.gupy.io/job/eyJqb2JJZCI6MTI5NzMzMzQsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=",
-    "LinkedIn": "https://www.linkedin.com/jobs/view/4496812989/",
-    "Indeed": "https://br.indeed.com/viewjob?jk=1202e500791c762b"
-   },
-   "descricao": "Na Hitss, a inovação é o nosso combustível, a curiosidade é o nosso motor e o respeito pelo cliente é o nosso guia. Se você é movido pela paixão em criar soluções tecnológicas disruptivas, se busca constantemente desafios que ampliem os limites do possível e se acredita que colocar o cliente em primeiro lugar é a chave para o sucesso, então você está no lugar certo.Queremos pessoas que se destaquem, que pensem fora da caixa e estejam dispostas a desbravar novos horizontes. Aqui, cada ideia é valorizada, cada pergunta é incentivada e cada desafio é encarado como uma oportunidade de aprendizado e crescimento.Junte-se a nós e faça parte de uma cultura vibrante, onde a inovação é alimentada pela curiosidade incessante e onde o respeito pelo cliente permeia todas as nossas ações. Aqui, você terá a liberdade de explorar suas habilidades, colaborar com mentes brilhantes e transformar o futuro da tecnologia.Se você está pronto para fazer parte de uma empresa que acredita que o talento é a chave para o sucesso, envie seu currículo e junte-se à nossa equipe.Estamos ansiosos para conhecer você e impulsionar juntos a próxima geração de soluções tecnológicas.Venha ser um Hit!Responsabilidades e atribuiçõesDesenvolver, implementar e evoluir dashboards financeiros e operacionais de FinOps;Realizar a modelagem analítica dos dados disponibilizados pela equipe de Engenharia de Dados, utilizando Power BI;Desenvolver medidas, cálculos e indicadores por meio de DAX, contemplando métricas de custos, desperdícios, otimização e eficiência;Construir e publicar relatórios de transparência financeira (Showback), proporcionando visibilidade sobre o consumo e os custos dos serviços em nuvem;Realizar manutenção, otimização e monitoramento da performance dos modelos e relatórios;Desenvolver e aprimorar visualizações executivas e operacionais, considerando as necessidades das áreas técnicas e financeiras;Garantir a consistência, a qualidade e a confiabilidade das informações apresentadas nos dashboards.Requisitos e qualificaçõesRequisitos necessáriosEnsino superior completo em Tecnologia da Informação ou áreas correlatas acrescido de pós graduação em TI;Pós-graduação completa na área de Tecnologia da Informação;Experiência com Power BI, incluindo modelagem de dados, publicação de relatórios e gestão de capacidade;Domínio avançado de DAX e Power Query;Conhecimento em modelagem de dados dimensional;Conhecimento intermediário em SQL;Experiência na construção de dashboards executivos e opera",
-   "tipo": "analista",
-   "internacional": false,
-   "salario": {
-    "valor": "R$ 8.300 – R$ 14.000/mês",
-    "origem": "pesquisado",
-    "fonte_nome": "Robert Half: cargo Analista de BI Pleno em Brasília/DF (faixa do 25º ao 75º percentil; sem dado da empresa)",
-    "fonte_url": "https://www.roberthalf.com/br/pt/vagas-detalhes/analista-de-bi-pleno/brasilia"
-   },
-   "curriculo": "curriculos/gupy-12973334.pdf",
-   "li_ap": "externa"
-  },
-  {
    "id": "linkedin-4498628346",
    "dia": "2026-12-07",
    "titulo": "Engenheiro (a) de Dados Cloud /Sas Pleno",
