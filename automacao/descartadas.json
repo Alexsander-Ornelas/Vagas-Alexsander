@@ -766,5 +766,41 @@
   "chave": "air company|data engineer mid level remote",
   "motivo": "Repetida: mesma vaga Data Engineer Mid da Air Company já listada no Gupy",
   "em": "2026-12-11"
+ },
+ {
+  "id": "linkedin-post-c3b0c94f31c6",
+  "chave": "recruta vagas home office|pessoa engenheira de dados bip",
+  "motivo": "Vaga repetida: BIP Engenharia de Dados já está no site (Gupy); o post é uma lista de 19 vagas",
+  "em": "2026-12-12"
+ },
+ {
+  "id": "linkedin-post-897372a999a4",
+  "chave": "rdv robo de vagas|vaga remota engenheiro de dados",
+  "motivo": "Vaga repetida: +A Educação Engenheiro de Dados já está no site (Gupy)",
+  "em": "2026-12-12"
+ },
+ {
+  "id": "linkedin-post-1c382fe947f2",
+  "chave": "rdv robo de vagas|vaga remota analista de dados pleno",
+  "motivo": "Vaga repetida: Compass UOL Analista de Dados Pleno já está no site (Gupy)",
+  "em": "2026-12-12"
+ },
+ {
+  "id": "linkedin-post-720bf340b987",
+  "chave": "ana clara dos anjos|experiencia solida como desenvolvedor a back end ou engenheiro a de dados",
+  "motivo": "Não é cargo de dados/BI: Engenheiro de Software Especialista (Java/Kotlin)",
+  "em": "2026-12-12"
+ },
+ {
+  "id": "linkedin-post-50921ad900e0",
+  "chave": "cinthia daniele|vaga remota engenheiro a de integracao de dados pl",
+  "motivo": "Provável repetição da vaga de Integração de Dados Pl. da Prophix (já candidatado, não avançou)",
+  "em": "2026-12-12"
+ },
+ {
+  "id": "linkedin-4500147202",
+  "chave": "docusign|analytics engineer",
+  "motivo": "Remoto não confirmado: descrição não informa o modelo de trabalho",
+  "em": "2026-12-12"
  }
 ]

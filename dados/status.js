@@ -4563,6 +4563,21 @@ window.STATUS_DADOS = {
    "observacao": "E-mail de Sólides em 11/12/2026",
    "link": "https://mail.google.com/mail/u/0/#search/S%C3%B3lides",
    "fonte_email": true
+  },
+  {
+   "titulo": "Data Analyst Jr, Brazil",
+   "empresa": "CI&T",
+   "local": "",
+   "plataforma": "Lever",
+   "candidatura": "",
+   "data_aprox": "2026-12-12",
+   "status": "Não avançou",
+   "etapa": "Vaga preenchida por outra pessoa (e-mail da CI&T em 12/12/2026)",
+   "etapa_atual": null,
+   "etapas_total": null,
+   "observacao": "Job 32881; a data da candidatura não foi identificada",
+   "link": "https://mail.google.com/mail/u/0/#search/CI%26T",
+   "fonte_email": true
   }
  ],
  "plataformas": [
