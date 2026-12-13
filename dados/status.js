@@ -1,6 +1,6 @@
 // Arquivo reescrito pela automação. Não editar à mão.
 window.STATUS_DADOS = {
- "atualizado_em": "2026-12-12T23:24:20-03:00",
+ "atualizado_em": "2026-12-12T23:26:03-03:00",
  "candidaturas": [
   {
    "titulo": "Engenheiro de Dados SR (Integração SAP)",
@@ -4626,6 +4626,22 @@ window.STATUS_DADOS = {
    "link": "https://br.indeed.com/viewjob?jk=c154690214c9aaed",
    "automatica": true,
    "aplicada_em": "2026-12-12T23:24:19-03:00"
+  },
+  {
+   "titulo": "Analista De Dados",
+   "empresa": "SUPERINTENDENCIA NACIONAL DA CNEC",
+   "local": "Brasília, DF · Presencial",
+   "plataforma": "InfoJobs",
+   "candidatura": "12/12/2026",
+   "data_aprox": "2026-12-12",
+   "status": "Aguardando retorno",
+   "etapa": "Candidatura enviada pela automação (pedido pelo site)",
+   "etapa_atual": null,
+   "etapas_total": null,
+   "observacao": "",
+   "link": "https://www.infojobs.com.br/vaga-de-analista-dados-em-distrito-federal__12284686.aspx",
+   "automatica": true,
+   "aplicada_em": "2026-12-12T23:26:03-03:00"
   }
  ],
  "plataformas": [

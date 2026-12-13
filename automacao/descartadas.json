@@ -802,5 +802,29 @@
   "chave": "docusign|analytics engineer",
   "motivo": "Remoto não confirmado: descrição não informa o modelo de trabalho",
   "em": "2026-12-12"
+ },
+ {
+  "id": "infojobs-12286406",
+  "chave": "anima educacao|analista de dados academico pleno",
+  "motivo": "Vaga encerrada (expirada no Indeed/InfoJobs em 12/12/2026)",
+  "em": "2026-12-12"
+ },
+ {
+  "id": "indeed-eb9f742ce8605a02",
+  "chave": "zallpy digital|analista de dados pl",
+  "motivo": "Vaga encerrada (expirada no Indeed/InfoJobs em 12/12/2026)",
+  "em": "2026-12-12"
+ },
+ {
+  "id": "glassdoor-zallpy-engenheira-bi-jr",
+  "chave": "zallpy digital|pessoa engenheira de bi jr",
+  "motivo": "Vaga encerrada (expirada no Indeed/InfoJobs em 12/12/2026)",
+  "em": "2026-12-12"
+ },
+ {
+  "id": "linkedin-4498456118",
+  "chave": "amcom|pessoa analista de dados junior",
+  "motivo": "Vaga encerrada (expirada no Indeed/InfoJobs em 12/12/2026)",
+  "em": "2026-12-12"
  }
 ]

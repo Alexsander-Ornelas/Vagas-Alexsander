@@ -672,71 +672,6 @@ window.VAGAS_DADOS = {
    }
   },
   {
-   "id": "infojobs-12286406",
-   "dia": "2026-12-07",
-   "titulo": "Analista De Dados Acadêmico Pleno",
-   "empresa": "Ânima Educação",
-   "contrato": "CLT",
-   "local": "Brasil",
-   "modalidade": "Remoto",
-   "plataformas": [
-    "InfoJobs"
-   ],
-   "link": "https://www.infojobs.com.br/vaga-de-analista-dados-academico-pleno-em-__12286406.aspx",
-   "links": {
-    "InfoJobs": "https://www.infojobs.com.br/vaga-de-analista-dados-academico-pleno-em-__12286406.aspx"
-   },
-   "descricao": "O quê?\n Onde?\n ACHAR VAGAS\n ANALISTA DE DADOS ACADÊMICO PLENO\n 4,5\nÂnima\n Educação\n 946 avaliações\n Todo Brasil\nSalário a combinar \nHome office \n Ontem\n CANDIDATAR-ME\n VAGA\n EMPRESA\n AVALIAÇÕES\n COMPARATIVO\n Veja se esta vaga combina com você\n Saiba quantos já se inscreveram\n Recrutamento Interno - sua próxima oportunidade pode estar aqui!\nNa Ânima, a gente acredita que talento se desenvolve de dentro para fora. Por isso, o recrutamento interno é mais do que uma movimentação de carreira, é uma porta aberta para novas possibilidades, desafios e crescimento.\nAqui, você não precisa sair para evoluir. Pode explorar novas áreas, assumir projetos estratégicos, ampliar seu impacto e construir uma trajetória ainda mais alinhada com seus sonhos.\nA Ânima é um ecossistema cheio de caminhos: você pode se reinventar, se especializar, liderar, aprender algo completamente novo — tudo isso sem deixar de fazer parte do que já construiu até aqui.\nSe você sente que está pronto(a) para dar o próximo passo, esse é o momento. Fique atento(a) às oportunidades internas, converse com sua liderança e venha descobrir o quanto você pode crescer.\nConfira mais sobre a nossa oportunidade.\nDo que você precisa para concorrer à vaga:\nConhecimento em : SQL, Power BI, DAX e modelagem de dados, Databricks, Python;\nAnálise e validação de dados;\nCriação de indicadores e métricas;\nBoa comunicação e organização;\nEnsino superior em Tecnologia, Engenharia, Matemática, Estatística, Administração, Economia ou áreas correlatas;\nGrandes volumes de dados;\nGovernança e qualidade de dados;\nConhecimento em Indicadores acadêmicos ou educacionais.\nPerfil Analítico;\nInteresse em transformar dados em insights para o negócio.\nComo será seu dia a dia como educador(a):\nDesenvolver e manter dashboards e relatórios no Power BI;\nConstruir e otimizar consultas SQL no Databricks;\nDesenvolver e manter modelos de dados;\nCriar indicadores e medidas utilizando DAX;\nTransformar demandas de negócio em análises e KPIs;\nExplorar, tratar e validar dados;\nInvestigar inconsistências e garantir a qualidade das informações;\nDocumentar indicadores, métricas e regras de negócio;\nAtuar em parceria com áreas de negócio, tecnologia e dados;\nContribuir para a evolução contínua das soluções de BI e Analytics.\nEntenda como é o modelo para essa vaga:\nPara essa posição a atuação é: 100% remota\nHorário: 09:00 ás 18:48 (2a á 6a) 1h de intervalo \nLocal de trabalho: 100% HOME OFFICE \nRegras de Elegibilidade:\nCandidatura recebida dentro do prazo",
-   "tipo": "analista",
-   "internacional": false,
-   "salario": {
-    "valor": "R$ 6.000 – R$ 9.000/mês",
-    "origem": "pesquisado",
-    "fonte_nome": "Estimativa de mercado por cargo e nível (JobRise 2026 / Jooble); a empresa não divulga faixa",
-    "fonte_url": "https://jobrise.io/pt/blog/tabela-de-salarios-tech-brasil-2026/"
-   },
-   "curriculo": "curriculos/infojobs-12286406.pdf",
-   "candidatura": {
-    "status": "solicitada",
-    "data": "2026-12-12"
-   }
-  },
-  {
-   "id": "glassdoor-zallpy-engenheira-bi-jr",
-   "dia": "2026-12-07",
-   "titulo": "Pessoa Engenheira de BI JR",
-   "empresa": "Zallpy Digital",
-   "contrato": "Não informado",
-   "local": "Brasil",
-   "modalidade": "Remoto",
-   "plataformas": [
-    "Glassdoor",
-    "Indeed",
-    "LinkedIn"
-   ],
-   "link": "https://mail.google.com/mail/u/0/#search/from%3Aglassdoor.com+Zallpy",
-   "links": {
-    "Glassdoor": "https://mail.google.com/mail/u/0/#search/from%3Aglassdoor.com+Zallpy",
-    "Indeed": "https://br.indeed.com/viewjob?jk=35e498117e1115f2",
-    "LinkedIn": "https://www.linkedin.com/jobs/view/4497593084/"
-   },
-   "descricao": "Vaga recebida no alerta do Glassdoor de 07/12 (trabalho remoto, nível Júnior, área de BI). O alerta não traz a descrição; o link abre o e-mail do alerta para você chegar ao anúncio.",
-   "tipo": "",
-   "internacional": false,
-   "salario": {
-    "valor": "R$ 4.000 – R$ 6.000/mês",
-    "origem": "pesquisado",
-    "fonte_nome": "Estimativa de mercado por cargo e nível (JobRise 2026 / Jooble); a empresa não divulga faixa",
-    "fonte_url": "https://jobrise.io/pt/blog/tabela-de-salarios-tech-brasil-2026/"
-   },
-   "curriculo": "curriculos/glassdoor-zallpy-engenheira-bi-jr.pdf",
-   "li_ap": "externa",
-   "candidatura": {
-    "status": "solicitada",
-    "data": "2026-12-12"
-   }
-  },
-  {
    "id": "infojobs-12284686",
    "dia": "2026-12-07",
    "titulo": "Analista De Dados",
@@ -764,8 +699,9 @@ window.VAGAS_DADOS = {
    },
    "curriculo": "curriculos/infojobs-12284686.pdf",
    "candidatura": {
-    "status": "solicitada",
-    "data": "2026-12-12"
+    "status": "enviada",
+    "data": "2026-12-12",
+    "aplicada_em": "2026-12-12T23:26:03-03:00"
    }
   },
   {
@@ -964,39 +900,6 @@ window.VAGAS_DADOS = {
    }
   },
   {
-   "id": "linkedin-4498456118",
-   "dia": "2026-12-07",
-   "titulo": "Pessoa Analista de Dados Júnior",
-   "empresa": "AMcom",
-   "contrato": "Não informado",
-   "local": "Brasil",
-   "modalidade": "Remoto",
-   "plataformas": [
-    "LinkedIn",
-    "Indeed"
-   ],
-   "link": "https://www.linkedin.com/jobs/view/4498456118/",
-   "links": {
-    "LinkedIn": "https://www.linkedin.com/jobs/view/4498456118/",
-    "Indeed": "https://br.indeed.com/viewjob?jk=322c159a432cf726"
-   },
-   "descricao": "Somos inspired by tech powered by people. Por isso, precisamos de pessoas apaixonados por desafios e com sede de aprendizado contínuo.\nBuscamos por novos makers para sonharem com a gente, que enxerguem além do óbvio e que estejam prontos para se juntar a nós nessa jornada de transformação e crescimento. Estamos expandindo nossos horizontes e buscamos pessoas que compartilhem dessa mesma paixão pela tecnologia e pelo aprendizado contínuo. Se você se encaixa nesse perfil, venha fazer parte do nosso time!\nRESPONSABILIDADES E ATRIBUIÇÕES\n - Desenvolver e manter rotinas de extração, transformação e carga de dados (ETL).\n- Monitorar cargas, investigar falhas e propor correções para problemas recorrentes.\n- Elaborar consultas SQL e SOQL para extração, análise e validação de dados.\n- Usar Python para analisar dados e automatizar verificações de qualidade.\n- Participar da manutenção de fluxos no Azure Data Factory e no Databricks, seguindo as práticas de versionamento e implantação da equipe.\n- Colaborar com as áreas de negócio e tecnologia para entender requisitos e documentar regras de transformação de dados.\n REQUISITOS E QUALIFICAÇÕES\n - Experiência prática com integração de dados, processos de ETL e análise de falhas em cargas.\n- Conhecimentos básicos em Python aplicado à análise de dados.\n- Conhecimentos básicos em Oracle (PL/SQL), incluindo comandos DDL e DML.\n- Noções de SOQL (Salesforce Object Query Language) para consultas no Salesforce.\n DIFERENCIAIS\n - Conhecimentos básicos em IBM InfoSphere DataStage e de SQL em IBM Db2.\n- Familiaridade com Azure Data Factory, Databricks e ferramentas de DevOps.",
-   "tipo": "analista",
-   "internacional": false,
-   "salario": {
-    "valor": "R$ 4.000 – R$ 6.000/mês",
-    "origem": "pesquisado",
-    "fonte_nome": "Estimativa de mercado por cargo e nível (JobRise 2026 / Jooble); a empresa não divulga faixa",
-    "fonte_url": "https://jobrise.io/pt/blog/tabela-de-salarios-tech-brasil-2026/"
-   },
-   "curriculo": "curriculos/linkedin-4498456118.pdf",
-   "li_ap": "externa",
-   "candidatura": {
-    "status": "solicitada",
-    "data": "2026-12-12"
-   }
-  },
-  {
    "id": "linkedin-4437192687",
    "dia": "2026-12-05",
    "titulo": "Analista de Dados Pleno - CRM PME",
@@ -1056,36 +959,6 @@ window.VAGAS_DADOS = {
     "status": "enviada",
     "data": "2026-12-12",
     "aplicada_em": "2026-12-12T23:24:19-03:00"
-   }
-  },
-  {
-   "id": "indeed-eb9f742ce8605a02",
-   "dia": "2026-12-04",
-   "titulo": "Analista de Dados PL",
-   "empresa": "Zallpy Digital",
-   "contrato": "Não informado",
-   "local": "Brasil",
-   "modalidade": "Remoto",
-   "plataformas": [
-    "Indeed"
-   ],
-   "link": "https://br.indeed.com/viewjob?jk=eb9f742ce8605a02",
-   "links": {
-    "Indeed": "https://br.indeed.com/viewjob?jk=eb9f742ce8605a02"
-   },
-   "descricao": "&lt;ul style=\"list-style-type:circle;Margin-top: 0px;Margin-bottom: 0px;padding-left:20px;\"&gt; &lt;li style=\"Margin-bottom:0px;\"&gt;Domínio de SQL e técnicas de análise exploratória de dados;&lt;/li&gt;&lt;li style=\"Margin-bottom:0px;\"&gt;Explorar, consultar e analisar dados utilizando SQL;&lt;/li&gt;&lt;li&gt;Conhecimento em Power BI e Excel;&lt;/li&gt;&lt;/ul&gt;\n\nDescrição completa no link da vaga (Indeed).",
-   "tipo": "analista",
-   "internacional": false,
-   "salario": {
-    "valor": "R$ 6.000 – R$ 9.000/mês",
-    "origem": "pesquisado",
-    "fonte_nome": "Estimativa de mercado por cargo e nível (JobRise 2026 / Jooble); a empresa não divulga faixa",
-    "fonte_url": "https://jobrise.io/pt/blog/tabela-de-salarios-tech-brasil-2026/"
-   },
-   "curriculo": "curriculos/indeed-eb9f742ce8605a02.pdf",
-   "candidatura": {
-    "status": "solicitada",
-    "data": "2026-12-12"
    }
   },
   {
