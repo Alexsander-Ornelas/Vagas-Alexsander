@@ -42,27 +42,6 @@
   "dia": "2026-12-04"
  },
  {
-  "id": "4496657311",
-  "t": "Assistente técnico-administrativo",
-  "c": "G4F",
-  "l": "Brasília, DF",
-  "dia": "2026-12-02"
- },
- {
-  "id": "4491833833",
-  "t": "Mid Level Data Analyst",
-  "c": "Blip",
-  "l": "Brasil",
-  "dia": "2026-12-02"
- },
- {
-  "id": "4495101733",
-  "t": "Pessoa Engenheira de Dados Pleno",
-  "c": "OrangeDoor",
-  "l": "São Paulo, SP",
-  "dia": "2026-12-02"
- },
- {
   "id": "4496936585",
   "t": "Seu alerta de vaga foi criado: Analista De Insights em: Brasil.",
   "c": "Você receberá notificações quando forem anunciadas novas vagas que correspondam às suas preferências de pesquisa.",
@@ -173,5 +152,12 @@
   "c": "Engenheiro(a) de Dados | Data Warehouse, Governança e Qualidade de Dados",
   "l": "Engesoftware Tecnologia S.A",
   "dia": "2026-12-12"
+ },
+ {
+  "id": "4501734600",
+  "t": "Gerenciar alertas: https://www.linkedin.com/comm/jobs/alerts?lipi=urn%3Ali%3Apage%3Aemail_email_job_alert_digest_01%3BTIMkJkFGStisbZ89wrmt%2Fw%3D%3D&midToken=AQEFkXg1YK5F8g&midSig=0ASDFxgy3r2IA1&trk=eml-email_job_alert_digest_01-primary_job_list-0-manage_alerts_text_ssid_5827759257_fmid_aywmmv~mxlsyyp1~8j_crv_4&trkEmail=eml-email_job_alert_digest_01-primary_job_list-0-manage_alerts_text_ssid_5827759257_fmid_aywmmv~mxlsyyp1~8j_crv_4-null-aywmmv~mxlsyyp1~8j-null-null&eid=aywmmv-mxlsyyp1-8j&otpToken=MTA2Nzk5NjY1ZDNiODNkYTYyOWUyYjVjMmQyMzY4MDc4ZDQ1NTdkMTBmYmM1NmIyZDcwMDA5M2RkNWU4MDZjNzQyMGEyMGVlM2JhZTg5NWU0YmExYzgwNGRkMjIxMDk1ZmYwMWUwYmJlODVlYWYzY2RhYTY4MjYwZmNjYzc3NGFiN2ZlMjU5Zjg4NWM2MCwyLDE%3D",
+  "c": "Analista de Controladoria JR",
+  "l": "Sicoob",
+  "dia": "2026-12-13"
  }
 ]
