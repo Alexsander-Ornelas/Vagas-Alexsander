@@ -4655,7 +4655,7 @@ window.STATUS_DADOS = {
    "etapa": "Seu currículo está no banco de talentos da empresa",
    "etapa_atual": null,
    "etapas_total": null,
-   "observacao": "E-mail de EY  Acquisition em 12/12/2026",
+   "observacao": "E-mail de linkedin.com em 13/12/2026",
    "link": "https://www.linkedin.com/jobs/view/4498658957/",
    "automatica": true,
    "aplicada_em": "2026-12-12T23:37:21-03:00",
@@ -4852,6 +4852,21 @@ window.STATUS_DADOS = {
    "link": "https://stefaninilatam.gupy.io/job/eyJqb2JJZCI6MTMwMjI5MjgsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=",
    "automatica": true,
    "aplicada_em": "2026-12-13T15:53:08-03:00"
+  },
+  {
+   "titulo": "Pessoa Engenheira de Dados",
+   "empresa": "Business Integration Partners",
+   "local": "",
+   "plataforma": "gupy.com.br",
+   "candidatura": "",
+   "data_aprox": "2026-12-13",
+   "status": "Em andamento",
+   "etapa": "Entrevista solicitado(a)",
+   "etapa_atual": null,
+   "etapas_total": null,
+   "observacao": "E-mail de Business Integration Partners em 13/12/2026",
+   "link": "https://mail.google.com/mail/u/0/#search/Business%20Integration%20Partners",
+   "fonte_email": true
   }
  ],
  "plataformas": [
@@ -4888,5 +4903,5 @@ window.STATUS_DADOS = {
    "conectada": true
   }
  ],
- "email_lido_em": "Gmail, lido em 13/12/2026 às 00:15"
+ "email_lido_em": "Gmail, lido em 13/12/2026 às 16:15"
 };
