@@ -4635,13 +4635,14 @@ window.STATUS_DADOS = {
    "candidatura": "12/12/2026",
    "data_aprox": "2026-12-12",
    "status": "Aguardando retorno",
-   "etapa": "Candidatura enviada pela automação (pedido pelo site)",
+   "etapa": "Candidatura confirmada",
    "etapa_atual": null,
    "etapas_total": null,
-   "observacao": "",
+   "observacao": "E-mail de Infojobs em 12/12/2026",
    "link": "https://www.infojobs.com.br/vaga-de-analista-dados-em-distrito-federal__12284686.aspx",
    "automatica": true,
-   "aplicada_em": "2026-12-12T23:26:03-03:00"
+   "aplicada_em": "2026-12-12T23:26:03-03:00",
+   "fonte_email": true
   },
   {
    "titulo": "Banco de Talentos - Engenheiro (a) de Dados Pleno",
@@ -4650,14 +4651,15 @@ window.STATUS_DADOS = {
    "plataforma": "LinkedIn",
    "candidatura": "12/12/2026",
    "data_aprox": "2026-12-12",
-   "status": "Aguardando retorno",
-   "etapa": "Candidatura enviada pela automação (pedido pelo site)",
+   "status": "Banco de talentos",
+   "etapa": "Seu currículo está no banco de talentos da empresa",
    "etapa_atual": null,
    "etapas_total": null,
-   "observacao": "",
+   "observacao": "E-mail de EY  Acquisition em 12/12/2026",
    "link": "https://www.linkedin.com/jobs/view/4498658957/",
    "automatica": true,
-   "aplicada_em": "2026-12-12T23:37:21-03:00"
+   "aplicada_em": "2026-12-12T23:37:21-03:00",
+   "fonte_email": true
   },
   {
    "titulo": "Engenheiro (a) de Dados Cloud /Sas Pleno",
@@ -4726,5 +4728,5 @@ window.STATUS_DADOS = {
    "conectada": true
   }
  ],
- "email_lido_em": "Gmail, lido em 12/12/2026 às 20:15"
+ "email_lido_em": "Gmail, lido em 13/12/2026 às 00:15"
 };
