@@ -706,32 +706,6 @@ window.VAGAS_DADOS = {
    "curriculo": "curriculos/linkedin-4474285067.pdf"
   },
   {
-   "id": "gupy-12999644",
-   "dia": "2026-12-08",
-   "titulo": "ANALISTA BI PL",
-   "empresa": "Stefanini",
-   "contrato": "CLT",
-   "local": "Brasil",
-   "modalidade": "Remoto",
-   "plataformas": [
-    "Gupy"
-   ],
-   "link": "https://vagasstefanini.gupy.io/job/eyJqb2JJZCI6MTI5OTk2NDQsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=",
-   "links": {
-    "Gupy": "https://vagasstefanini.gupy.io/job/eyJqb2JJZCI6MTI5OTk2NDQsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0="
-   },
-   "descricao": "No Grupo Stefanini, acreditamos no poder da colaboração. Co-criamos soluções inovadoras em parceria com nossos clientes, combinando tecnologia de ponta, inteligência artificial e a criatividade humana. Estamos na vanguarda da resolução de problemas de negócios, proporcionando impacto real em escala global.Ao se juntar à Stefanini, você se torna parte de uma jornada global de transformação. Estamos empenhados em criar impacto positivo não apenas nos negócios, mas também na vida de nossos colaboradores. Se você procura uma oportunidade de crescimento profissional em uma empresa que valoriza inovação, respeito, autonomia e parceria, você encontra aqui!Junte-se a nós e seja parte da mudança!(Homeoffice)Requisitos e qualificaçõesContato com a área de sistema da informação e tratamento de dados há no mínimo 3 anos;Domínio da língua vernacula e habilidade de redação técnica;Conhecimento do pacote office 365;Experiencia em analises de banco de dados e linguagem SQL;Domínio de Power BI; Spotfire; VBA;Graduação concluída.Conhecimentos Desejáveis:- SAP BW;- SAP FI, MM, SD;- Salesforce;- Web design.Informações adicionais🍛 Vale-alimentação ou vale-refeição;👨🏼‍🎓 Desconto em cursos, universidades e instituições de idiomas;📚 Academia Stefanini — plataforma com cursos on-line, gratuitos, atualizados e com certificado;🗣 Mentoring;💉 Clube de vantagens para consultas e exames;🏥 Assistência médica;🦷 Assistência odontológica;💰 Clube de vantagens e descontos nos melhores estabelecimentos;🛫 Clube de viagens;🐶 Convênio para pets.",
-   "tipo": "analista",
-   "internacional": false,
-   "salario": {
-    "valor": "R$ 6.000/mês (média na empresa)",
-    "origem": "pesquisado",
-    "fonte_nome": "Indeed: Stefanini, cargo Analista de BI (6 salários; média R$ 6.016; cópia de 11/09/2026)",
-    "fonte_url": "https://br.indeed.com/cmp/Stefanini-1/salaries"
-   },
-   "curriculo": "curriculos/gupy-12999644.pdf"
-  },
-  {
    "id": "linkedin-4497415628",
    "dia": "2026-12-08",
    "titulo": "Data Engineer",
