@@ -740,41 +740,6 @@ window.VAGAS_DADOS = {
    "li_ap": "externa"
   },
   {
-   "id": "gupy-12973335",
-   "dia": "2026-12-07",
-   "titulo": "22880-Engenheiro de Dados Multicloud",
-   "empresa": "Hitss Brasil",
-   "contrato": "CLT",
-   "local": "Brasília, DF",
-   "modalidade": "Presencial",
-   "plataformas": [
-    "Gupy",
-    "LinkedIn",
-    "Indeed"
-   ],
-   "link": "https://globalhitss.gupy.io/job/eyJqb2JJZCI6MTI5NzMzMzUsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=",
-   "links": {
-    "Gupy": "https://globalhitss.gupy.io/job/eyJqb2JJZCI6MTI5NzMzMzUsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=",
-    "LinkedIn": "https://www.linkedin.com/jobs/view/4496817537/",
-    "Indeed": "https://br.indeed.com/viewjob?jk=c46af356916144d1"
-   },
-   "descricao": "Na Hitss, a inovação é o nosso combustível, a curiosidade é o nosso motor e o respeito pelo cliente é o nosso guia. Se você é movido pela paixão em criar soluções tecnológicas disruptivas, se busca constantemente desafios que ampliem os limites do possível e se acredita que colocar o cliente em primeiro lugar é a chave para o sucesso, então você está no lugar certo.Queremos pessoas que se destaquem, que pensem fora da caixa e estejam dispostas a desbravar novos horizontes. Aqui, cada ideia é valorizada, cada pergunta é incentivada e cada desafio é encarado como uma oportunidade de aprendizado e crescimento.Junte-se a nós e faça parte de uma cultura vibrante, onde a inovação é alimentada pela curiosidade incessante e onde o respeito pelo cliente permeia todas as nossas ações. Aqui, você terá a liberdade de explorar suas habilidades, colaborar com mentes brilhantes e transformar o futuro da tecnologia.Se você está pronto para fazer parte de uma empresa que acredita que o talento é a chave para o sucesso, envie seu currículo e junte-se à nossa equipe.Estamos ansiosos para conhecer você e impulsionar juntos a próxima geração de soluções tecnológicas.Venha ser um Hit!Responsabilidades e atribuiçõesDesenvolver e manter pipelines de ingestão, integração e transformação de dados provenientes de múltiplos provedores de nuvem;Integrar dados de consumo e faturamento em nuvem a um Data Lake corporativo;Realizar a normalização e padronização dos dados conforme o padrão FOCUS;Implementar processos de tratamento, validação e organização dos dados;Desenvolver e manter estruturas de dados voltadas ao consumo analítico;Automatizar processos de integração e processamento de dados por meio de linguagens de programação e scripts;Implementar práticas de monitoramento, observabilidade e controle de qualidade dos dados;Garantir a segurança, integridade e controle de acesso às informações;Disponibilizar bases de dados confiáveis para análises, indicadores e soluções de Inteligência Artificial.Requisitos e qualificaçõesRequisitos necessáriosFormação superior em Tecnologia da Informação ou áreas correlatas, acrescida de pós graduação em TI;Experiência em Engenharia de Dados e arquitetura de Data Lake;Experiência na integração de dados provenientes de múltiplos provedores de nuvem;Conhecimento em normalização e padronização de dados de consumo e faturamento em nuvem, preferencialmente seguindo o padrão FOCUS;Domínio de SQL avançado e modelagem de dados para consumo analítico;Experiên",
-   "tipo": "engenheiro",
-   "internacional": false,
-   "salario": {
-    "valor": "R$ 9.000 – R$ 13.000/mês",
-    "origem": "pesquisado",
-    "fonte_nome": "Estimativa de mercado por cargo e nível (JobRise 2026 / Jooble); a empresa não divulga faixa",
-    "fonte_url": "https://jobrise.io/pt/blog/tabela-de-salarios-tech-brasil-2026/"
-   },
-   "curriculo": "curriculos/gupy-12973335.pdf",
-   "li_ap": "externa",
-   "candidatura": {
-    "status": "solicitada",
-    "data": "2026-12-12"
-   }
-  },
-  {
    "id": "gupy-12973334",
    "dia": "2026-12-07",
    "titulo": "22879-Analista de BI e Finops PL",

@@ -826,5 +826,11 @@
   "chave": "amcom|pessoa analista de dados junior",
   "motivo": "Vaga encerrada (expirada no Indeed/InfoJobs em 12/12/2026)",
   "em": "2026-12-12"
+ },
+ {
+  "id": "gupy-12973335",
+  "chave": "hitss brasil|22880 engenheiro de dados multicloud",
+  "motivo": "Vaga encerrada: LinkedIn mostra 'não aceita candidaturas', Indeed expirada e candidatura da Gupy retorna 404 (12/12/2026)",
+  "em": "2026-12-12"
  }
 ]
