@@ -862,8 +862,9 @@ window.VAGAS_DADOS = {
    "curriculo": "curriculos/linkedin-4437192687.pdf",
    "li_ap": "externa",
    "candidatura": {
-    "status": "solicitada",
-    "data": "2026-12-12"
+    "status": "enviada",
+    "data": "2026-12-12",
+    "aplicada_em": "2026-12-12T23:43:06-03:00"
    }
   },
   {

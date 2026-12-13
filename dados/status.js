@@ -1,6 +1,6 @@
 // Arquivo reescrito pela automação. Não editar à mão.
 window.STATUS_DADOS = {
- "atualizado_em": "2026-12-12T23:37:21-03:00",
+ "atualizado_em": "2026-12-12T23:43:06-03:00",
  "candidaturas": [
   {
    "titulo": "Engenheiro de Dados SR (Integração SAP)",
@@ -4674,6 +4674,22 @@ window.STATUS_DADOS = {
    "link": "https://www.linkedin.com/jobs/view/4498628346/",
    "automatica": true,
    "aplicada_em": "2026-12-12T23:37:21-03:00"
+  },
+  {
+   "titulo": "Analista de Dados Pleno - CRM PME",
+   "empresa": "Serasa Experian",
+   "local": "Brasil · Remoto",
+   "plataforma": "LinkedIn",
+   "candidatura": "12/12/2026",
+   "data_aprox": "2026-12-12",
+   "status": "Aguardando retorno",
+   "etapa": "Candidatura enviada pela automação (pedido pelo site)",
+   "etapa_atual": null,
+   "etapas_total": null,
+   "observacao": "",
+   "link": "https://www.linkedin.com/jobs/view/4437192687/",
+   "automatica": true,
+   "aplicada_em": "2026-12-12T23:43:06-03:00"
   }
  ],
  "plataformas": [
