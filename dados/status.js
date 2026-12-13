@@ -1,6 +1,6 @@
 // Arquivo reescrito pela automação. Não editar à mão.
 window.STATUS_DADOS = {
- "atualizado_em": "2026-12-13T15:07:23-03:00",
+ "atualizado_em": "2026-12-13T15:39:34-03:00",
  "candidaturas": [
   {
    "titulo": "Engenheiro de Dados SR (Integração SAP)",
@@ -4820,6 +4820,22 @@ window.STATUS_DADOS = {
    "link": "https://www.glassdoor.com.br/partner/jobListing.htm?jobListingId=1010326180651",
    "automatica": true,
    "aplicada_em": "2026-12-13T15:07:23-03:00"
+  },
+  {
+   "titulo": "Data Science Analyst (Analista Ciências I)",
+   "empresa": "The Nature Conservancy",
+   "local": "Brasil · Remoto",
+   "plataforma": "Indeed",
+   "candidatura": "13/12/2026",
+   "data_aprox": "2026-12-13",
+   "status": "Aguardando retorno",
+   "etapa": "Candidatura enviada pela automação (pedido pelo site)",
+   "etapa_atual": null,
+   "etapas_total": null,
+   "observacao": "",
+   "link": "https://br.indeed.com/viewjob?jk=2cdae8fe394a3128",
+   "automatica": true,
+   "aplicada_em": "2026-12-13T15:39:34-03:00"
   }
  ],
  "plataformas": [

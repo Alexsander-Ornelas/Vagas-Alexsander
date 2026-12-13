@@ -532,7 +532,12 @@ window.VAGAS_DADOS = {
     "fonte_nome": "Estimativa de mercado por cargo e nível (JobRise 2026 / Jooble); a empresa não divulga faixa",
     "fonte_url": "https://jobrise.io/pt/blog/tabela-de-salarios-tech-brasil-2026/"
    },
-   "curriculo": "curriculos/indeed-2cdae8fe394a3128.pdf"
+   "curriculo": "curriculos/indeed-2cdae8fe394a3128.pdf",
+   "candidatura": {
+    "status": "enviada",
+    "data": "2026-12-13",
+    "aplicada_em": "2026-12-13T15:39:34-03:00"
+   }
   },
   {
    "id": "linkedin-post-240b56518de9",
