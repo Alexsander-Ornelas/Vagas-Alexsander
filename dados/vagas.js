@@ -1,7 +1,59 @@
 // Arquivo reescrito pela automação a cada rodada. Não editar à mão.
 window.VAGAS_DADOS = {
- "atualizado_em": "2026-12-12T20:15:25-03:00",
+ "atualizado_em": "2026-12-12T21:37:29-03:00",
  "vagas": [
+  {
+   "id": "linkedin-post-04230842201e",
+   "dia": "2026-12-12",
+   "titulo": "NOVA VAGA | Analista de Dados Júnior – Remoto – PJ",
+   "empresa": "ViUmaVaga Tech Hub",
+   "contrato": "PJ",
+   "local": "Brasil",
+   "modalidade": "Remoto",
+   "plataformas": [
+    "LinkedIn (post)"
+   ],
+   "link": "https://www.linkedin.com/feed/",
+   "links": {
+    "LinkedIn (post)": "https://www.linkedin.com/feed/"
+   },
+   "descricao": "ViUmaVaga Tech Hub\n6 h • \nSeguir\nNOVA VAGA | Analista de Dados Júnior – Remoto – PJ\n🧰 Pede Power BI, SQL. Mais informações abaixo 👇\nRemoto / Analista de Dados / Power BI e SQL. Dashboards, KPIs e insights para decisões estratégicas.\nVeja a vaga completa e confira outras oportunidades recentes, além das ferramentas gratuitas disponíveis para você no Conecta:\nhttps://lnkd.in/eiNw9KYH\n… mais\nGostar\nComentar\nCompartilhar\nEnviar",
+   "tipo": "analista",
+   "internacional": false,
+   "salario": {
+    "valor": "R$ 4.000 – R$ 6.000/mês",
+    "origem": "pesquisado",
+    "fonte_nome": "Estimativa de mercado por cargo e nível (JobRise 2026 / Jooble); a empresa não divulga faixa",
+    "fonte_url": "https://jobrise.io/pt/blog/tabela-de-salarios-tech-brasil-2026/"
+   },
+   "curriculo": "curriculos/linkedin-post-04230842201e.pdf"
+  },
+  {
+   "id": "linkedin-post-6960ca63c8b2",
+   "dia": "2026-12-12",
+   "titulo": "Analista de Dados Pleno (CLT) - Emprego 100% Home Office",
+   "empresa": "Vagas Remotas",
+   "contrato": "CLT",
+   "local": "Brasil",
+   "modalidade": "Remoto",
+   "plataformas": [
+    "LinkedIn (post)"
+   ],
+   "link": "https://www.linkedin.com/feed/",
+   "links": {
+    "LinkedIn (post)": "https://www.linkedin.com/feed/"
+   },
+   "descricao": "Vagas Remotas\n3 h • \nSeguir\n📣 Analista de Dados Pleno (CLT) - Emprego 100% Home Office\n✅ Benefícios (em geral):\n🍽️ R$ 832,50 de Benefício flexível no cartão Caju (Alimentação/Refeição)\n🩺 Plano de saúde \n😁 Plano odontológico \n💪 Wellhub para dar aquela turbinada na vida fitness\n🩷 Seguro de vida\n🛜 Auxílio home office\n✅ Requisitos: \n- SQL intermediário;\n- Experiência com ferramentas de BI;\n- Experiência com análise de dados. \n➡️ Mais informações nesta notícia https://lnkd.in/eP8pvZRd\nAcompanhe mais vagas remotas no Telegram ou Whatsapp: https://lnkd.in/dxWiR88S\nEm todas as notícias há o espaço dedicado sobre o recrutamento de contratante e demais detalhes, tal qual informado ao longo dos textos, para seguir na leitura.\nDesde já, que logo estejas no emprego desejado 🙏\n… mais\n2 reações\n2\nGostar\nComentar\nCompartilhar\nEnviar",
+   "tipo": "analista",
+   "internacional": false,
+   "salario": {
+    "valor": "R$ 6.000 – R$ 9.000/mês",
+    "origem": "pesquisado",
+    "fonte_nome": "Estimativa de mercado por cargo e nível (JobRise 2026 / Jooble); a empresa não divulga faixa",
+    "fonte_url": "https://jobrise.io/pt/blog/tabela-de-salarios-tech-brasil-2026/"
+   },
+   "curriculo": "curriculos/linkedin-post-6960ca63c8b2.pdf"
+  },
   {
    "id": "linkedin-post-c3b0c94f31c6",
    "dia": "2026-12-12",
@@ -105,6 +157,32 @@ window.VAGAS_DADOS = {
     "fonte_url": "https://jobrise.io/pt/blog/tabela-de-salarios-tech-brasil-2026/"
    },
    "curriculo": "curriculos/linkedin-post-50921ad900e0.pdf"
+  },
+  {
+   "id": "linkedin-post-ffbe49e6063a",
+   "dia": "2026-12-12",
+   "titulo": "OPORTUNIDADE | ANALISTA DE DADOS JÚNIOR",
+   "empresa": "Andréia Marques",
+   "contrato": "PJ",
+   "local": "Brasil",
+   "modalidade": "Remoto",
+   "plataformas": [
+    "LinkedIn (post)"
+   ],
+   "link": "mailto:aline.silva@200dev.com",
+   "links": {
+    "LinkedIn (post)": "mailto:aline.silva@200dev.com"
+   },
+   "descricao": "Andréia Marques\n • 2º\nRH Estratégico | Consultoria em Gestão de Pessoas | Soluções para Empresas e Profissionais | Estruturação de RH | Recrutamento & Headhunting | Carreira | People Analytics | IA Aplicada aos Negócios | Desenvolvimento\n1 min • Editado • \nSeguir\nOPORTUNIDADE | ANALISTA DE DADOS JÚNIOR\nEmpresa está contratando Analista de Dados Júnior para atuação 100% remota.\nInformações da vaga:\n- Modelo: Home Office (100% remoto)\n- Contratação: PJ\n- Remuneração: R$ 5.000,00\nPrincipais responsabilidades:\n- Desenvolvimento e manutenção de dashboards em Power BI e Metabase;\n- Criação e otimização de consultas SQL;\n- Estruturação e acompanhamento de KPIs;\n- Análise exploratória de dados e identificação de tendências;\n- Geração de insights para apoiar decisões estratégicas.\nRequisitos:\n- Experiência em análise e manipulação de dados;\n- Conhecimento prático em Power BI e Metabase;\n- SQL avançado (joins, subqueries, CTEs e agregações);\n- Experiência com indicadores e KPIs;\n- Capacidade analítica e interpretação de dados.\nComo se candidatar:\nEnvie seu currículo para:\n(contato no post)\nAssunto: Analista de Dados Júnior.\nCompartilhe e indique profissionais que tenham esse perfil!\nAndréia Marques RH Estratégico Consultoria | Recrutamento & Seleção | Headhunting | Carreira & Alta Performance | Currículo para ATS | LinkedIn & Gupy\n#Vagas #AnalistaDeDados #PowerBI #SQL #Metabase #HomeOffice #VagasRemotas #Tecnologia #Emprego\n… mais\nGostar\nComentar\nCompartilhar\nEnviar",
+   "tipo": "analista",
+   "internacional": false,
+   "salario": {
+    "valor": "R$ 4.000 – R$ 6.000/mês",
+    "origem": "pesquisado",
+    "fonte_nome": "Estimativa de mercado por cargo e nível (JobRise 2026 / Jooble); a empresa não divulga faixa",
+    "fonte_url": "https://jobrise.io/pt/blog/tabela-de-salarios-tech-brasil-2026/"
+   },
+   "curriculo": "curriculos/linkedin-post-ffbe49e6063a.pdf"
   },
   {
    "id": "linkedin-post-720bf340b987",
