@@ -1,6 +1,6 @@
 // Arquivo reescrito pela automação a cada rodada. Não editar à mão.
 window.VAGAS_DADOS = {
- "atualizado_em": "2026-12-13T22:15:25-03:00",
+ "atualizado_em": "2026-12-13T23:26:21-03:00",
  "vagas": [
   {
    "id": "linkedin-post-44981ec1ff7d",
@@ -2045,7 +2045,8 @@ window.VAGAS_DADOS = {
     "status": "enviada",
     "data": "2026-11-29",
     "aplicada_em": "2026-11-29T17:36:25-03:00"
-   }
+   },
+   "li_ap": "indefinida"
   },
   {
    "id": "linkedin-4494466246",
@@ -2077,7 +2078,8 @@ window.VAGAS_DADOS = {
     "data": "2026-11-25",
     "obs": "Enviada na Sólides (link do LinkedIn); a Sólides avisou que algumas respostas não atendem aos critérios, mas o recrutador pode revisar",
     "aplicada_em": "2026-11-25T11:01:28-03:00"
-   }
+   },
+   "li_ap": "indefinida"
   },
   {
    "id": "linkedin-4494150447",

@@ -1,14 +1,14 @@
 {
- "desde": "2026-12-11",
+ "desde": "2026-12-12",
  "plataformas": {
   "Gupy": {
    "ok": true,
    "requisicoes": 32,
-   "aprovadas": 2
+   "aprovadas": 0
   },
   "Sólides": {
    "ok": true,
-   "requisicoes": 16,
+   "requisicoes": 13,
    "aprovadas": 0
   },
   "Trampos": {
@@ -19,30 +19,17 @@
  },
  "brutas": {
   "Gupy": {
-   "n": 308,
+   "n": 300,
    "mais_recente": "2026-12-11"
   }
  },
  "total_aprovadas": 0,
  "ultima_ok": "2026-12-13",
  "descartes": {
-  "local": {
-   "n": 5,
-   "ex": [
-    "Analista de Dados ",
-    "ANALISTA DE INTELIGÊNCIA DE DADOS - CAMPOS DOS GOYTACAZES/RJ",
-    "Analista de Performance de Dados MI II",
-    "Analista de Privacidade de Dados (Vaga Temporária)",
-    "Analista de Informações Gerenciais | Cresol Vale Europeu"
-   ]
-  },
   "cargo/nível": {
-   "n": 7,
+   "n": 2,
    "ex": [
-    "Analista de Sustentabilidade e Dados Sênior (ESG)",
-    "Analista de BI e CRM Analytics SR",
-    "Gestão em Logística",
-    "ANALISTA DE RH (RIO BONITO - RJ)",
+    "Analista de Negócios Salesforce",
     "Analista Fiscal"
    ]
   }
