@@ -1,75 +1,5 @@
 [
  {
-  "id": "indeed-4a6ec19445540a81",
-  "src": [
-   "Indeed"
-  ],
-  "tit": "Analista de Sistemas Sr",
-  "emp": "MIRANTE TECNOLOGIA",
-  "dia": "2026-12-06",
-  "loc_txt": "Brasília, DF",
-  "remoto": false,
-  "sal": "",
-  "link": "https://br.indeed.com/viewjob?jk=4a6ec19445540a81",
-  "desc": "Conhecimento em SQL e bancos de dados relacionais. Especificação funcional e regras de negócio. Integração entre sistemas e APIs REST."
- },
- {
-  "id": "indeed-a754330248ac3859",
-  "src": [
-   "Indeed"
-  ],
-  "tit": "Analista CS III",
-  "emp": "Alldax - Grupo 3/SA",
-  "dia": "2026-12-06",
-  "loc_txt": "Brasília, DF",
-  "remoto": false,
-  "sal": "R$ 4.700,90/mês",
-  "link": "https://br.indeed.com/viewjob?jk=a754330248ac3859",
-  "desc": "Conhecimento em análise de dados utilizando Excel avançado ou ferramentas similares. Documentar processos e atualizar bases de conhecimento para a equipe de…"
- },
- {
-  "id": "indeed-2aed4c015ad3d46a",
-  "src": [
-   "Indeed"
-  ],
-  "tit": "Analista de SOC N1 Jr",
-  "emp": "EMPREGARE.com",
-  "dia": "2026-12-06",
-  "loc_txt": "Brasília, DF",
-  "remoto": false,
-  "sal": "",
-  "link": "https://br.indeed.com/viewjob?jk=2aed4c015ad3d46a",
-  "desc": "É uma empresa brasileira de tecnologia, pesquisa e inovação especializada no desenvolvimento de soluções avançadas de Cibersegurança, Ciência de Dados e…"
- },
- {
-  "id": "indeed-48222128b8acb64c",
-  "src": [
-   "Indeed"
-  ],
-  "tit": "Atendente de Service Desk",
-  "emp": "BRB SERVIÇOS S.A",
-  "dia": "2026-12-06",
-  "loc_txt": "Brasília, DF",
-  "remoto": false,
-  "sal": "R$ 1.893,31/mês",
-  "link": "https://br.indeed.com/viewjob?jk=48222128b8acb64c",
-  "desc": "&lt;ul style=\"list-style-type:circle;Margin-top: 0px;Margin-bottom: 0px;padding-left:20px;\"&gt; &lt;li style=\"Margin-bottom:0px;\"&gt;Regime de contratação: Efetivo – CLT.&lt;/li&gt;&lt;li style=\"Margin-bottom:0px;\"&gt;As principais atribuições do cargo:&lt;/li&gt;&lt;li&gt;I. Mobilizar recursos para o alcance dos resultados dos processos das áreas e…&lt;/li&gt;&lt;/ul&gt;"
- },
- {
-  "id": "indeed-1aed597e7b2fa758",
-  "src": [
-   "Indeed"
-  ],
-  "tit": "Auxiliar de Depósito Noturno",
-  "emp": "Opção Atacadista",
-  "dia": "2026-12-06",
-  "loc_txt": "Brasília, DF",
-  "remoto": false,
-  "sal": "R$ 1.600 – R$ 2.000/mês",
-  "link": "https://br.indeed.com/viewjob?jk=1aed597e7b2fa758",
-  "desc": "&lt;ul style=\"list-style-type:circle;Margin-top: 0px;Margin-bottom: 0px;padding-left:20px;\"&gt; &lt;li style=\"Margin-bottom:0px;\"&gt;Organizar os itens separados em caixas, pallets ou carrinhos, conforme padrão da empresa.&lt;/li&gt;&lt;li&gt;Curso técnico em Logística ou áreas afins.&lt;/li&gt;&lt;/ul&gt;"
- },
- {
   "id": "indeed-5dee6859ec090ebd",
   "src": [
    "Indeed"
@@ -2056,5 +1986,47 @@
   "sal": "",
   "link": "https://br.indeed.com/viewjob?jk=95446f41dc683efe",
   "desc": "Conhecimento de ferramentas de gestão de vulnerabilidades. Conhecimento de APIs REST, JSON e integração entre sistemas. Experiência com OCI, AWS, Azure ou GCP."
+ },
+ {
+  "id": "indeed-41efed20f521ce26",
+  "src": [
+   "Indeed"
+  ],
+  "tit": "Consultor de Viagens",
+  "emp": "Daniela Pereira da Silva",
+  "dia": "2026-12-11",
+  "loc_txt": "Águas Claras, DF",
+  "remoto": false,
+  "sal": "R$ 1.737,68 – R$ 2.242,96/mês",
+  "link": "https://br.indeed.com/viewjob?jk=41efed20f521ce26",
+  "desc": "Realizar atendimento aos clientes por telefone e WhatsApp, interpretando solicitações de emissão de passagens aéreas; Experiência em atendimento ao cliente;"
+ },
+ {
+  "id": "indeed-1673d9bb02a6b2c0",
+  "src": [
+   "Indeed"
+  ],
+  "tit": "ANIMALE | Jovem Aprendiz Loja | Parkshopping",
+  "emp": "ANIMALE",
+  "dia": "2026-12-12",
+  "loc_txt": "Brasília, DF",
+  "remoto": false,
+  "sal": "",
+  "link": "https://br.indeed.com/viewjob?jk=1673d9bb02a6b2c0",
+  "desc": "Atender os clientes informando preços e tirando dúvidas gerais; Acompanhar os clientes até o caixa para finalizar a compra;"
+ },
+ {
+  "id": "indeed-0f87b7eeb455ac4f",
+  "src": [
+   "Indeed"
+  ],
+  "tit": "ANIMALE | Jovem Aprendiz Loja | PARTAGE BRASILIA",
+  "emp": "ANIMALE",
+  "dia": "2026-12-12",
+  "loc_txt": "Brasília, DF",
+  "remoto": false,
+  "sal": "",
+  "link": "https://br.indeed.com/viewjob?jk=0f87b7eeb455ac4f",
+  "desc": "Atender os clientes informando preços e tirando dúvidas gerais; Acompanhar os clientes até o caixa para finalizar a compra;"
  }
 ]
