@@ -1,33 +1,7 @@
 // Arquivo reescrito pela automação a cada rodada. Não editar à mão.
 window.VAGAS_DADOS = {
- "atualizado_em": "2026-12-13T21:35:55-03:00",
+ "atualizado_em": "2026-12-13T22:15:25-03:00",
  "vagas": [
-  {
-   "id": "linkedin-post-c353c6cd536a",
-   "dia": "2026-12-13",
-   "titulo": "Analista de Dados",
-   "empresa": "Não informada (via Vagas Remotas)",
-   "contrato": "CLT",
-   "local": "Brasil",
-   "modalidade": "Remoto",
-   "plataformas": [
-    "LinkedIn (post)"
-   ],
-   "link": "https://www.linkedin.com/feed/",
-   "links": {
-    "LinkedIn (post)": "https://www.linkedin.com/feed/"
-   },
-   "descricao": "Vagas Remotas\n1 h • \nSeguir\n📣 Analista de Dados (CLT) - Vaga 100% Home Office\n✅ Benefícios (em geral):\n🍽️ R$ 890,00 Vale Refeição e/ou Vale alimentação\n💻 R$ 120,00 Auxílio home office\n💰 Previdência Privada; \n😁 Plano Odontológico; \n🩺 Plano de Saúde sem desconto para o colaborador e dependentes; \n💪 TotalPass\n📒 Reembolso de certificação; \ne mais!\n✅ Requisitos: \n- Formação acadêmica compatível a área;\n- Conhecimento em ferramentas de visualização como Power BI, Tableau ou Looker Studio;\n- Experiência em linguagem de programação (Python e SQL); \n➡️ Mais informações nesta notícia https://lnkd.in/efenDRQN\nAcompanhe mais vagas remotas no Telegram ou Whatsapp: https://lnkd.in/dxWiR88S\nEm todas as notícias há o espaço dedicado sobre o recrutamento de contratante e demais detalhes, tal qual informado ao longo dos textos, para seguir na leitura.\nDesde já, que logo estejas no emprego desejado 🙏\n… mais\n1 reação\n1\nGostar\nComentar\nCompartilhar\nEnviar",
-   "tipo": "analista",
-   "internacional": false,
-   "salario": {
-    "valor": "R$ 8.294/mês",
-    "origem": "pesquisado",
-    "fonte_nome": "Jooble: analista de dados (cargo) no Brasil (11.101 salários; média)",
-    "fonte_url": "https://br.jooble.org/salary/data-analyst"
-   },
-   "curriculo": "curriculos/linkedin-post-c353c6cd536a.pdf"
-  },
   {
    "id": "linkedin-post-44981ec1ff7d",
    "dia": "2026-12-13",
@@ -55,32 +29,6 @@ window.VAGAS_DADOS = {
    "curriculo": "curriculos/linkedin-post-44981ec1ff7d.pdf"
   },
   {
-   "id": "linkedin-post-0f1f5854e7b3",
-   "dia": "2026-12-13",
-   "titulo": "Analista de Dados Júnior (Tecnologia)",
-   "empresa": "Comunidade Café Bugado",
-   "contrato": "CLT",
-   "local": "Brasil",
-   "modalidade": "Remoto",
-   "plataformas": [
-    "LinkedIn (post)"
-   ],
-   "link": "https://www.linkedin.com/feed/",
-   "links": {
-    "LinkedIn (post)": "https://www.linkedin.com/feed/"
-   },
-   "descricao": "DEVagas\n2 h • \nSeguir\n📊 [DADOS REMOTO] Analista de Dados Júnior (Tecnologia) (Comunidade Café Bugado)\n👉 https://lnkd.in/dTPA6yX8\n📍 100% Remoto (Brasil) | 💰 Regime CLT + Benefícios\n🎁 100% Trabalho Remoto\n🎁 Oportunidade de Entrada em Dados\n🛠️ Stack: SQL, Dados, BI, Excel, Python\n🚀 Candidate-se com link direto antes do encerramento:\n👉 https://lnkd.in/dTPA6yX8\n#vagasdev #programacao #tecnologia #remoto #dev\nPara mais vagas acesse: https://lnkd.in/dnVqKi5w\n… mais\n1 reação\n1\nGostar\nComentar\nCompartilhar\nEnviar\nOs comentários foram desabilitados nesta publicação. Você ainda pode reagir ou compartilhá-la.",
-   "tipo": "analista",
-   "internacional": false,
-   "salario": {
-    "valor": "R$ 3.500 – R$ 6.000/mês",
-    "origem": "pesquisado",
-    "fonte_nome": "Data Hire Club: analista de dados júnior (cargo) no Brasil (faixa de referência 2026, sem nº de salários)",
-    "fonte_url": "https://datahireclub.com.br/guias/salarios-dados-2026"
-   },
-   "curriculo": "curriculos/linkedin-post-0f1f5854e7b3.pdf"
-  },
-  {
    "id": "linkedin-post-0d1fb2dbbf45",
    "dia": "2026-12-13",
    "titulo": "Analista de Dados Júnior",
@@ -105,6 +53,58 @@ window.VAGAS_DADOS = {
     "fonte_url": "https://datahireclub.com.br/guias/salarios-dados-2026"
    },
    "curriculo": "curriculos/linkedin-post-0d1fb2dbbf45.pdf"
+  },
+  {
+   "id": "linkedin-post-c353c6cd536a",
+   "dia": "2026-12-13",
+   "titulo": "Analista de Dados",
+   "empresa": "Não informada (via Vagas Remotas)",
+   "contrato": "CLT",
+   "local": "Brasil",
+   "modalidade": "Remoto",
+   "plataformas": [
+    "LinkedIn (post)"
+   ],
+   "link": "https://www.linkedin.com/feed/",
+   "links": {
+    "LinkedIn (post)": "https://www.linkedin.com/feed/"
+   },
+   "descricao": "Vagas Remotas\n1 h • \nSeguir\n📣 Analista de Dados (CLT) - Vaga 100% Home Office\n✅ Benefícios (em geral):\n🍽️ R$ 890,00 Vale Refeição e/ou Vale alimentação\n💻 R$ 120,00 Auxílio home office\n💰 Previdência Privada; \n😁 Plano Odontológico; \n🩺 Plano de Saúde sem desconto para o colaborador e dependentes; \n💪 TotalPass\n📒 Reembolso de certificação; \ne mais!\n✅ Requisitos: \n- Formação acadêmica compatível a área;\n- Conhecimento em ferramentas de visualização como Power BI, Tableau ou Looker Studio;\n- Experiência em linguagem de programação (Python e SQL); \n➡️ Mais informações nesta notícia https://lnkd.in/efenDRQN\nAcompanhe mais vagas remotas no Telegram ou Whatsapp: https://lnkd.in/dxWiR88S\nEm todas as notícias há o espaço dedicado sobre o recrutamento de contratante e demais detalhes, tal qual informado ao longo dos textos, para seguir na leitura.\nDesde já, que logo estejas no emprego desejado 🙏\n… mais\n1 reação\n1\nGostar\nComentar\nCompartilhar\nEnviar",
+   "tipo": "analista",
+   "internacional": false,
+   "salario": {
+    "valor": "R$ 8.294/mês",
+    "origem": "pesquisado",
+    "fonte_nome": "Jooble: analista de dados (cargo) no Brasil (11.101 salários; média)",
+    "fonte_url": "https://br.jooble.org/salary/data-analyst"
+   },
+   "curriculo": "curriculos/linkedin-post-c353c6cd536a.pdf"
+  },
+  {
+   "id": "linkedin-post-0f1f5854e7b3",
+   "dia": "2026-12-13",
+   "titulo": "Analista de Dados Júnior (Tecnologia)",
+   "empresa": "Comunidade Café Bugado",
+   "contrato": "CLT",
+   "local": "Brasil",
+   "modalidade": "Remoto",
+   "plataformas": [
+    "LinkedIn (post)"
+   ],
+   "link": "https://www.linkedin.com/feed/",
+   "links": {
+    "LinkedIn (post)": "https://www.linkedin.com/feed/"
+   },
+   "descricao": "DEVagas\n2 h • \nSeguir\n📊 [DADOS REMOTO] Analista de Dados Júnior (Tecnologia) (Comunidade Café Bugado)\n👉 https://lnkd.in/dTPA6yX8\n📍 100% Remoto (Brasil) | 💰 Regime CLT + Benefícios\n🎁 100% Trabalho Remoto\n🎁 Oportunidade de Entrada em Dados\n🛠️ Stack: SQL, Dados, BI, Excel, Python\n🚀 Candidate-se com link direto antes do encerramento:\n👉 https://lnkd.in/dTPA6yX8\n#vagasdev #programacao #tecnologia #remoto #dev\nPara mais vagas acesse: https://lnkd.in/dnVqKi5w\n… mais\n1 reação\n1\nGostar\nComentar\nCompartilhar\nEnviar\nOs comentários foram desabilitados nesta publicação. Você ainda pode reagir ou compartilhá-la.",
+   "tipo": "analista",
+   "internacional": false,
+   "salario": {
+    "valor": "R$ 3.500 – R$ 6.000/mês",
+    "origem": "pesquisado",
+    "fonte_nome": "Data Hire Club: analista de dados júnior (cargo) no Brasil (faixa de referência 2026, sem nº de salários)",
+    "fonte_url": "https://datahireclub.com.br/guias/salarios-dados-2026"
+   },
+   "curriculo": "curriculos/linkedin-post-0f1f5854e7b3.pdf"
   },
   {
    "id": "linkedin-post-04230842201e",
