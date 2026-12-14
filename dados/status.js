@@ -4857,6 +4857,21 @@ window.STATUS_DADOS = {
    "link": "https://stefaninilatam.gupy.io/job/eyJqb2JJZCI6MTMwMjI5MjgsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=",
    "automatica": true,
    "aplicada_em": "2026-12-13T15:53:08-03:00"
+  },
+  {
+   "titulo": "at EPAM",
+   "empresa": "EPAM Hiring Team",
+   "local": "",
+   "plataforma": "epam.com",
+   "candidatura": "",
+   "data_aprox": "2026-12-14",
+   "status": "Aguardando retorno",
+   "etapa": "Candidatura confirmada",
+   "etapa_atual": null,
+   "etapas_total": null,
+   "observacao": "E-mail de EPAM Hiring Team em 14/12/2026",
+   "link": "https://mail.google.com/mail/u/0/#search/EPAM%20Hiring%20Team",
+   "fonte_email": true
   }
  ],
  "plataformas": [
@@ -4893,5 +4908,5 @@ window.STATUS_DADOS = {
    "conectada": true
   }
  ],
- "email_lido_em": "Gmail, lido em 13/12/2026 às 16:15"
+ "email_lido_em": "Gmail, lido em 14/12/2026 às 05:24"
 };
