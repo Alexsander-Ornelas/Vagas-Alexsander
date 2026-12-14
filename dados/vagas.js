@@ -1,6 +1,6 @@
 // Arquivo reescrito pela automação a cada rodada. Não editar à mão.
 window.VAGAS_DADOS = {
- "atualizado_em": "2026-12-13T20:15:28-03:00",
+ "atualizado_em": "2026-12-13T21:35:55-03:00",
  "vagas": [
   {
    "id": "linkedin-post-1e81a126f7e6",
@@ -53,6 +53,32 @@ window.VAGAS_DADOS = {
     "fonte_url": "https://jobrise.io/pt/blog/tabela-de-salarios-tech-brasil-2026/"
    },
    "curriculo": "curriculos/linkedin-post-c353c6cd536a.pdf"
+  },
+  {
+   "id": "linkedin-post-47850d614158",
+   "dia": "2026-12-13",
+   "titulo": "DADOS REMOTO] Engenheiro(a) de Dados (Também PcD) (BIP)",
+   "empresa": "SóRemoto Vagas",
+   "contrato": "CLT",
+   "local": "Brasil",
+   "modalidade": "Remoto",
+   "plataformas": [
+    "LinkedIn (post)"
+   ],
+   "link": "https://www.linkedin.com/feed/",
+   "links": {
+    "LinkedIn (post)": "https://www.linkedin.com/feed/"
+   },
+   "descricao": "SóRemoto Vagas\n29 min • \nSeguir\n📊 [DADOS REMOTO] Engenheiro(a) de Dados (Também PcD) (BIP)\n👉 https://lnkd.in/debBY7fc\n📍 100% Remoto (Brasil) | 💰 Regime CLT + Benefícios\n🎁 100% Home Office Nacional\n🎁 Candidatura Direta Sem Intermediários\n🛠️ Stack: Python, SQL, AWS, Engenharia de Dados\n🚀 Candidate-se com link direto antes do encerramento:\n👉 https://lnkd.in/debBY7fc\n#vagasremotas #homeoffice #trabalhoremoto #soremoto #qa\n🔗 Mais vagas 100% remotas em: https://lnkd.in/d-bgCjTS\n… mais\nGostar\nComentar\nCompartilhar\nEnviar\nOs comentários foram desabilitados nesta publicação. Você ainda pode reagir ou compartilhá-la.",
+   "tipo": "engenheiro",
+   "internacional": false,
+   "salario": {
+    "valor": "R$ 9.000 – R$ 13.000/mês",
+    "origem": "pesquisado",
+    "fonte_nome": "Estimativa de mercado por cargo e nível (JobRise 2026 / Jooble); a empresa não divulga faixa",
+    "fonte_url": "https://jobrise.io/pt/blog/tabela-de-salarios-tech-brasil-2026/"
+   },
+   "curriculo": "curriculos/linkedin-post-47850d614158.pdf"
   },
   {
    "id": "linkedin-post-e560424ec79e",
