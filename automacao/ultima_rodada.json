@@ -1,8 +1,14 @@
 {
- "quando": "2026-12-14T05:24:23-03:00",
- "novas": [],
+ "quando": "2026-12-14T05:27:21-03:00",
+ "novas": [
+  {
+   "id": "linkedin-post-5bb8ee123e7d",
+   "titulo": "Oportunidade para Analista de Dados Júnior (Remoto, PJ)",
+   "empresa": "Vagas de Emprego Brasil",
+   "plataforma": "LinkedIn (post)"
+  }
+ ],
  "buscas": [
-  "busca_publicas.json",
-  "busca_email_ok.json"
+  "busca_local.json"
  ]
 }

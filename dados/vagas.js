@@ -1,7 +1,33 @@
 // Arquivo reescrito pela automação a cada rodada. Não editar à mão.
 window.VAGAS_DADOS = {
- "atualizado_em": "2026-12-14T05:24:22-03:00",
+ "atualizado_em": "2026-12-14T05:27:21-03:00",
  "vagas": [
+  {
+   "id": "linkedin-post-5bb8ee123e7d",
+   "dia": "2026-12-14",
+   "titulo": "Oportunidade para Analista de Dados Júnior (Remoto, PJ)",
+   "empresa": "Vagas de Emprego Brasil",
+   "contrato": "PJ",
+   "local": "Brasil",
+   "modalidade": "Remoto",
+   "plataformas": [
+    "LinkedIn (post)"
+   ],
+   "link": "https://www.linkedin.com/feed/",
+   "links": {
+    "LinkedIn (post)": "https://www.linkedin.com/feed/"
+   },
+   "descricao": "Vagas de Emprego Brasil\n55 min • \nSeguir\nOportunidade para Analista de Dados Júnior (Remoto, PJ)\n.\nOportunidade para Analista de Dados Júnior (Remoto, PJ)\nVaga de Analista de Dados Júnior em regime 100% remoto (home office), contratação PJ, remuneração de R$ 5.000,00. O anúncio não identif...\n.\nLeia mais: https://lnkd.in/dBtvPgJV\n.\n… mais\nGostar\nComentar\nCompartilhar\nEnviar",
+   "tipo": "analista",
+   "internacional": false,
+   "salario": {
+    "valor": "R$ 4.000 – R$ 6.000/mês",
+    "origem": "pesquisado",
+    "fonte_nome": "Estimativa de mercado por cargo e nível (JobRise 2026 / Jooble); a empresa não divulga faixa",
+    "fonte_url": "https://jobrise.io/pt/blog/tabela-de-salarios-tech-brasil-2026/"
+   },
+   "curriculo": "curriculos/linkedin-post-5bb8ee123e7d.pdf"
+  },
   {
    "id": "linkedin-post-40ca7854a9cc",
    "dia": "2026-12-14",
