@@ -1,7 +1,85 @@
 // Arquivo reescrito pela automação a cada rodada. Não editar à mão.
 window.VAGAS_DADOS = {
- "atualizado_em": "2026-12-13T23:26:21-03:00",
+ "atualizado_em": "2026-12-14T01:20:00-03:00",
  "vagas": [
+  {
+   "id": "linkedin-post-40ca7854a9cc",
+   "dia": "2026-12-14",
+   "titulo": "Analista de Sistemas | Implantação de ERP | SQL | Power BI | Treinamento e Operações | Seguros",
+   "empresa": "Mateus Flores",
+   "contrato": "Não informado",
+   "local": "Brasil",
+   "modalidade": "Remoto",
+   "plataformas": [
+    "LinkedIn (post)"
+   ],
+   "link": "https://www.linkedin.com/feed/",
+   "links": {
+    "LinkedIn (post)": "https://www.linkedin.com/feed/"
+   },
+   "descricao": "Mateus Flores\n• 2º\nAnalista de Sistemas | Implantação de ERP | SQL | Power BI | Treinamento e Operações | Seguros\n1 h • Editado • \nSeguir\nOlá, rede!!! \n Estou em busca de uma nova oportunidade como Analista de Sistemas, Analista de Implantação, Analista de Dados, Consultor de ERP, Analista de Suporte ou Analista de Treinamento. Tenho mais de cinco anos de experiência entre o Mercado de Seguros de Frotas Veiculares e Implantação de Sistemas de Gestão ERP (Desktop e Web). Busco vagas presenciais ou híbridas em Porto Alegre e região, ou remotas. Se souber de alguma oportunidade ou puder indicar meu perfil, agradeço muito! Comentários e compartilhamentos também ajudam a publicação a chegar mais longe. #OpenToWork #AnalistaDeSistemas #ERP #Implantação #SQL #PowerBI #Dados #BI #Seguros\n… mais\nMateus está buscando emprego\nProcuro vagas no formato Presencial ou Híbrido ou Remoto em Porto Alegre, RS e Eldorado do Sul, RS\nVer preferências de vaga\n2 reações\n2\nGostar\nComentar\nCompartilhar\nEnviar",
+   "tipo": "analista",
+   "internacional": false,
+   "salario": {
+    "valor": "R$ 6.000 – R$ 9.000/mês",
+    "origem": "pesquisado",
+    "fonte_nome": "Estimativa de mercado por cargo e nível (JobRise 2026 / Jooble); a empresa não divulga faixa",
+    "fonte_url": "https://jobrise.io/pt/blog/tabela-de-salarios-tech-brasil-2026/"
+   },
+   "curriculo": "curriculos/linkedin-post-40ca7854a9cc.pdf"
+  },
+  {
+   "id": "linkedin-post-7444b0a0105d",
+   "dia": "2026-12-14",
+   "titulo": "Vagas de Engenheiro de Dados — curadoria semanal",
+   "empresa": "Leandro C.",
+   "contrato": "Não informado",
+   "local": "Brasil",
+   "modalidade": "Remoto",
+   "plataformas": [
+    "LinkedIn (post)"
+   ],
+   "link": "https://www.linkedin.com/feed/",
+   "links": {
+    "LinkedIn (post)": "https://www.linkedin.com/feed/"
+   },
+   "descricao": "Leandro C.\n • 2º\nAgency groups: every agency you own counting deals the same way in HubSpot | I work with MergeYourData\n2 h • \nSeguir\nToda semana eu vou publicar aqui as vagas de Engenheiro de Dados que valem a pena — remoto, Brasil e LATAM, com o que cada uma pede de verdade.\nA primeira curadoria já está no ar, com 8 vagas reais: BairesDev (dbt + Snowflake, salário em dólar), DreamSquad (AWS + lakehouse), Leega (Databricks + dbt), Nerdy, DB1 e outras.\nO dado da semana: dbt aparece em 8 de 8 vagas. AWS em 4 de 8. Orquestração (Airflow/Prefect/Dagster) em 4 de 8.\nSe você está procurando vaga ou quer entrar na área, a lista completa com link de candidatura de cada uma está aqui: https://lnkd.in/edqeTVTB\nToda segunda tem curadoria nova. Segue aí pra não perder.\n#EngenhariaDeDados #DataEngineering #Vagas #dbt #AWS\n… mais\nVagas de Engenheiro de Dados — curadoria semanal\nVagas de Engenheiro de Dados — curadoria semanal\nleandrocaladoferreira.com\nGostar\nComentar\nCompartilhar\nEnviar",
+   "tipo": "engenheiro",
+   "internacional": false,
+   "salario": {
+    "valor": "R$ 9.000 – R$ 13.000/mês",
+    "origem": "pesquisado",
+    "fonte_nome": "Estimativa de mercado por cargo e nível (JobRise 2026 / Jooble); a empresa não divulga faixa",
+    "fonte_url": "https://jobrise.io/pt/blog/tabela-de-salarios-tech-brasil-2026/"
+   },
+   "curriculo": "curriculos/linkedin-post-7444b0a0105d.pdf"
+  },
+  {
+   "id": "linkedin-post-48f44cb1746f",
+   "dia": "2026-12-14",
+   "titulo": "DADOS REMOTO] Analista de Dados Júnior (Stefanini Group)",
+   "empresa": "DEVagas",
+   "contrato": "CLT",
+   "local": "Brasil",
+   "modalidade": "Remoto",
+   "plataformas": [
+    "LinkedIn (post)"
+   ],
+   "link": "https://www.linkedin.com/feed/",
+   "links": {
+    "LinkedIn (post)": "https://www.linkedin.com/feed/"
+   },
+   "descricao": "DEVagas\n10 h • \nSeguir\n📊 [DADOS REMOTO] Analista de Dados Júnior (Stefanini Group)\n👉 https://lnkd.in/dZQTXHmk\n📍 100% Remoto (Brasil) | 💰 Regime CLT + Benefícios\n🎁 100% Trabalho Remoto\n🎁 Candidatura Direta Sem Intermediários\n🛠️ Stack: Dados, SQL, Analytics, Python\n🚀 Candidate-se com link direto antes do encerramento:\n👉 https://lnkd.in/dZQTXHmk\n#vagasdev #programacao #tecnologia #remoto #dev\nPara mais vagas acesse: https://lnkd.in/dnVqKi5w\n… mais\n1 reação\n1\nGostar\nComentar\nCompartilhar\nEnviar\nOs comentários foram desabilitados nesta publicação. Você ainda pode reagir ou compartilhá-la.",
+   "tipo": "analista",
+   "internacional": false,
+   "salario": {
+    "valor": "R$ 4.000 – R$ 6.000/mês",
+    "origem": "pesquisado",
+    "fonte_nome": "Estimativa de mercado por cargo e nível (JobRise 2026 / Jooble); a empresa não divulga faixa",
+    "fonte_url": "https://jobrise.io/pt/blog/tabela-de-salarios-tech-brasil-2026/"
+   },
+   "curriculo": "curriculos/linkedin-post-48f44cb1746f.pdf"
+  },
   {
    "id": "linkedin-post-44981ec1ff7d",
    "dia": "2026-12-13",

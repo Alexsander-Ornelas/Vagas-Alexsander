@@ -1,8 +1,26 @@
 {
- "quando": "2026-12-13T23:26:21-03:00",
- "novas": [],
+ "quando": "2026-12-14T01:20:00-03:00",
+ "novas": [
+  {
+   "id": "linkedin-post-7444b0a0105d",
+   "titulo": "Vagas de Engenheiro de Dados — curadoria semanal",
+   "empresa": "Leandro C.",
+   "plataforma": "LinkedIn (post)"
+  },
+  {
+   "id": "linkedin-post-40ca7854a9cc",
+   "titulo": "Analista de Sistemas | Implantação de ERP | SQL | Power BI | Treinamento e Operações | Seguros",
+   "empresa": "Mateus Flores",
+   "plataforma": "LinkedIn (post)"
+  },
+  {
+   "id": "linkedin-post-48f44cb1746f",
+   "titulo": "DADOS REMOTO] Analista de Dados Júnior (Stefanini Group)",
+   "empresa": "DEVagas",
+   "plataforma": "LinkedIn (post)"
+  }
+ ],
  "buscas": [
-  "busca_publicas.json",
-  "busca_email_ok.json"
+  "busca_local.json"
  ]
 }
