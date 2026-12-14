@@ -8,7 +8,7 @@
   },
   "Sólides": {
    "ok": true,
-   "requisicoes": 13,
+   "requisicoes": 26,
    "aprovadas": 0
   },
   "Trampos": {
@@ -19,18 +19,30 @@
  },
  "brutas": {
   "Gupy": {
-   "n": 300,
-   "mais_recente": "2026-12-11"
+   "n": 293,
+   "mais_recente": "2026-12-14"
   }
  },
  "total_aprovadas": 0,
- "ultima_ok": "2026-12-13",
+ "ultima_ok": "2026-12-14",
  "descartes": {
-  "cargo/nível": {
-   "n": 2,
+  "local": {
+   "n": 4,
    "ex": [
-    "Analista de Negócios Salesforce",
-    "Analista Fiscal"
+    "22334-Analista de Dados e BI",
+    "Pessoa Analista de Dados Pl (Setor Público) - (Presencial em",
+    "Analista Financeiro - Conciliação Bancária e BI",
+    "ANALISTA DE DADOS PLENO"
+   ]
+  },
+  "cargo/nível": {
+   "n": 64,
+   "ex": [
+    "Data Engineer, Expert",
+    "Assistente Suporte TI - Power BI ",
+    "Analista Informações Gerenciais Sênior ( Controladoria )",
+    "Especialista I em Dados de Crédito e Fraudes",
+    "Digital Insights Analista SR"
    ]
   }
  }
