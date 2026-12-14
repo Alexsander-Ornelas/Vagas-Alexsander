@@ -1,6 +1,6 @@
 // Arquivo reescrito pela automação a cada rodada. Não editar à mão.
 window.VAGAS_DADOS = {
- "atualizado_em": "2026-12-14T01:20:00-03:00",
+ "atualizado_em": "2026-12-14T05:24:22-03:00",
  "vagas": [
   {
    "id": "linkedin-post-40ca7854a9cc",
@@ -2168,11 +2168,11 @@ window.VAGAS_DADOS = {
    "local": "Brasil",
    "modalidade": "Remoto",
    "plataformas": [
-    "LinkedIn"
+    "LinkedIn (Simplificada)"
    ],
    "link": "https://www.linkedin.com/jobs/view/4494150447/",
    "links": {
-    "LinkedIn": "https://www.linkedin.com/jobs/view/4494150447/"
+    "LinkedIn (Simplificada)": "https://www.linkedin.com/jobs/view/4494150447/"
    },
    "descricao": "We are looking for Data Engineer who wants to learn and transform his career.\nKey Responsibilities\nDevelop and orchestrate automated ingestion and transformation pipelines (batch and streaming) across source systems including SAP, LIMS and MES.\nImplement modular, testable transformation logic in SQL and Python, following the medallion/layered pattern into the Roche PT Common Data Layer.\nOperationalise pipelines through CI/CD, version control and automated deployment to ensure environment stability and reproducibility.\nEmbed data-quality, lineage and monitoring controls (freshness, completeness, accuracy) to sustain a single source of truth.\nEnsure all pipelines are compliant-by-design, honouring ALCOA+ principles and audit-trail requirements under 21 CFR Part 11 / EMA Annex 11.\nMandatory Skills\nAdvanced SQL and Python for data engineering\nELT/ETL pipeline design & data modelling (dimensional / medallion)\nWorkflow orchestration & scheduling\nCI/CD, Git branching & automated testing\nData quality, lineage & observability\nPerformance tuning & cost optimisation\nExperience with Pharma projects\nTCS Benefits – Brazil: health insurance, dental plan, life insurance, meal/food voucher, Totalpass, certifications reimbursement.",
    "tipo": "engenheiro",
@@ -2188,7 +2188,8 @@ window.VAGAS_DADOS = {
     "status": "enviada",
     "data": "2026-12-08",
     "aplicada_em": "2026-12-08T14:36:43-03:00"
-   }
+   },
+   "li_ap": "simplificada"
   },
   {
    "id": "linkedin-4494726103",
