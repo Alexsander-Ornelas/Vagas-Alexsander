@@ -4657,7 +4657,7 @@ window.STATUS_DADOS = {
    "etapa": "Seu currículo está no banco de talentos da empresa",
    "etapa_atual": null,
    "etapas_total": null,
-   "observacao": "E-mail de linkedin.com em 13/12/2026",
+   "observacao": "E-mail de linkedin.com em 14/12/2026",
    "link": "https://www.linkedin.com/jobs/view/4498658957/",
    "automatica": true,
    "aplicada_em": "2026-12-12T23:37:21-03:00",
@@ -4908,5 +4908,5 @@ window.STATUS_DADOS = {
    "conectada": true
   }
  ],
- "email_lido_em": "Gmail, lido em 14/12/2026 às 05:24"
+ "email_lido_em": "Gmail, lido em 14/12/2026 às 16:15"
 };
