@@ -1988,20 +1988,6 @@
   "desc": "Tratamento de séries temporais de sensores. Atuar em time ágil com Product Owner, Agile Master, engenheiros e cientistas de dados."
  },
  {
-  "id": "indeed-483886e2a9ae4a5c",
-  "src": [
-   "Indeed"
-  ],
-  "tit": "22768-Cientista de Dados",
-  "emp": "Hitss Brasil",
-  "dia": "2026-12-04",
-  "loc_txt": "Remoto",
-  "remoto": true,
-  "sal": "",
-  "link": "https://br.indeed.com/viewjob?jk=483886e2a9ae4a5c",
-  "desc": "Ensino superior completo em cursos de Tecnologia. Conhecimento em Inteligência Artificial Generativa, incluindo LLMs e agentes inteligentes."
- },
- {
   "id": "indeed-27efc66b06abae49",
   "src": [
    "Indeed"
@@ -2056,5 +2042,19 @@
   "sal": "",
   "link": "https://br.indeed.com/viewjob?jk=946f45095583e45e",
   "desc": "Parceria com empresa de coworkings no Brasil. Clube de Vantagens com descontos em diversos parceiros. Experiência em gestão da mudança, especialmente em…"
+ },
+ {
+  "id": "indeed-95446f41dc683efe",
+  "src": [
+   "Indeed"
+  ],
+  "tit": "[Cyber] Analista de Segurança da Informação Pleno- SecOps Servidores",
+  "emp": "TOTVS",
+  "dia": "2026-12-10",
+  "loc_txt": "Remoto",
+  "remoto": true,
+  "sal": "",
+  "link": "https://br.indeed.com/viewjob?jk=95446f41dc683efe",
+  "desc": "Conhecimento de ferramentas de gestão de vulnerabilidades. Conhecimento de APIs REST, JSON e integração entre sistemas. Experiência com OCI, AWS, Azure ou GCP."
  }
 ]
