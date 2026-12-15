@@ -1,6 +1,13 @@
 {
- "quando": "2026-12-15T00:15:36-03:00",
- "novas": [],
+ "quando": "2026-12-15T00:45:18-03:00",
+ "novas": [
+  {
+   "id": "gupy-12948242",
+   "titulo": "22637-Administrador de Banco de Dados – Teradata Vantage",
+   "empresa": "Hitss Brasil",
+   "plataforma": "Gupy"
+  }
+ ],
  "buscas": [
   "busca_publicas.json",
   "busca_email_ok.json"

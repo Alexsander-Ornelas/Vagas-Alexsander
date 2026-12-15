@@ -1,48 +1,48 @@
 {
- "desde": "2026-12-12",
+ "desde": "2026-12-01",
  "plataformas": {
   "Gupy": {
    "ok": true,
-   "requisicoes": 32,
-   "aprovadas": 0
+   "requisicoes": 6,
+   "aprovadas": 1
   },
   "Sólides": {
    "ok": true,
-   "requisicoes": 26,
+   "requisicoes": 9,
    "aprovadas": 0
   },
   "Trampos": {
    "ok": true,
-   "requisicoes": 13,
+   "requisicoes": 3,
    "aprovadas": 0
   }
  },
  "brutas": {
   "Gupy": {
-   "n": 293,
-   "mais_recente": "2026-12-14"
+   "n": 31,
+   "mais_recente": "2026-12-10"
   }
  },
- "total_aprovadas": 0,
- "ultima_ok": "2026-12-14",
+ "total_aprovadas": 1,
+ "ultima_ok": "2026-12-15",
  "descartes": {
   "local": {
    "n": 4,
    "ex": [
-    "22334-Analista de Dados e BI",
-    "Pessoa Analista de Dados Pl (Setor Público) - (Presencial em",
-    "Analista Financeiro - Conciliação Bancária e BI",
-    "ANALISTA DE DADOS PLENO"
+    "Analista de Banco de Dados Pleno (DBA Cloud & Infraestrutura",
+    "Administrador de Banco de Dados I - Foco em Oracle - 15:00 à",
+    "18638-Administrador de Banco de Dados - DB2",
+    "Administrador de Banco de Dados Pleno  "
    ]
   },
   "cargo/nível": {
-   "n": 64,
+   "n": 99,
    "ex": [
-    "Data Engineer, Expert",
-    "Assistente Suporte TI - Power BI ",
-    "Analista Informações Gerenciais Sênior ( Controladoria )",
-    "Especialista I em Dados de Crédito e Fraudes",
-    "Digital Insights Analista SR"
+    "Analista Banco de Dados (DBA) Sr.",
+    "Assistente de Relacionamento Jr",
+    "RH ESTRATÉGICO - Londrina/PR",
+    "ASSISTENTE ATENDIMENTO I",
+    "Assistente de Treinamento e Desenvolvimento"
    ]
   }
  }
