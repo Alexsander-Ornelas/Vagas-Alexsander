@@ -8,7 +8,7 @@
 import re, unicodedata
 
 CARGO = re.compile(r"(analista|analyst|engenheir[oa]|engineer|desenvolvedor[a]?|developer|consultor[a]?|especialista|administrador[a]?|\bdba\b|database)", re.I)
-AREA = re.compile(r"(dados|\bdata\b|\bdba\b|banco de dados|database|sql server|\bbi\b|business intelligence|analytics|power ?bi|intelig[êe]ncia (de )?(neg[óo]cios|mercado|comercial|anal[íi]tica)|informa[çc][õo]es gerenciais|indicadores|insights?|reporting|\betl\b)", re.I)
+AREA = re.compile(r"(dados|\bdata\b|\bdba\b|banco de dados|database|sql server|\bsql\b|t-sql|\bbi\b|business intelligence|analytics|power ?bi|intelig[êe]ncia (de )?(neg[óo]cios|mercado|comercial|anal[íi]tica)|informa[çc][õo]es gerenciais|indicadores|insights?|reporting|\betl\b)", re.I)
 FORA = re.compile(r"(cientista|scientist|est[áa]gi|intern\b|trainee|aprendiz|machine learning|\bml\b|professor|instrutor|student|custos|backend|\bredes\b|comunica[çc][ãa]o de dados)", re.I)
 SENIOR = re.compile(r"(s[eê]nior|\bsr\.?\b|\biii\b|\biv\b|\blead\b|l[ií]der|coordenador|gerente|manager|principal|staff|\bhead\b|expert)", re.I)
 ESPEC = re.compile(r"(especialista|specialist)", re.I)
@@ -69,7 +69,7 @@ def eh_pcd(texto):
     return bool(PCD.search(texto or ""))
 
 
-DBA = re.compile(r"\bdba\b|administrador[a]? (de )?(banco|base)s? de dados|banco de dados|database (administrator|engineer)|sql server", re.I)
+DBA = re.compile(r"\bdba\b|administrador[a]? (de )?(banco|base)s? de dados|administrador[a]? de dados|banco de dados|database|sql server|(desenvolvedor[a]?|developer|analista|especialista)\s+(de\s+|em\s+)?(t-?)?sql\b", re.I)
 
 
 def tipo(titulo):

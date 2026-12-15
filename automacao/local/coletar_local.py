@@ -41,7 +41,7 @@ MESES = {m: i for i, m in enumerate("jan fev mar abr mai jun jul ago set out nov
 TERMOS = ["analista de dados", "engenheiro de dados", "analista de bi", "business intelligence", "data engineer", "power bi",
           # nomes parecidos (sem acento, porque entram na URL dos sites)
           "inteligencia de negocios", "analista de indicadores", "analista de informacoes gerenciais",
-          "analista de insights", "analista de reporting", "especialista em dados", "dba", "administrador de banco de dados", "dba sql server"]
+          "analista de insights", "analista de reporting", "especialista em dados", "dba", "administrador de banco de dados", "dba sql server", "dba pleno", "dba junior", "analista de banco de dados", "engenheiro de banco de dados", "especialista em banco de dados", "administrador de dados", "database administrator", "database engineer", "sql server", "desenvolvedor sql", "sql developer", "analista sql", "administrador de banco de dados sql server"]
 RES = {}
 
 
@@ -199,7 +199,7 @@ def vagascom(page, ja):
 # ---------------------------------------------------------------- Indeed
 def indeed(page, ja):
     urls = [("https://br.indeed.com/jobs?q=%s&l=Brasil&fromage=2&sc=0kf%%3Aattr%%28DSQF7%%29%%3B" % t.replace(" ", "+"), False)
-            for t in ["analista de dados", "engenheiro de dados", "data engineer", "analista de bi", "power bi", "data analyst", "dba", "administrador de banco de dados"]]
+            for t in ["analista de dados", "engenheiro de dados", "data engineer", "analista de bi", "power bi", "data analyst", "dba", "administrador de banco de dados", "analista de banco de dados", "sql server", "database administrator"]]
     urls += [("https://br.indeed.com/jobs?q=%s&l=Bras%%C3%%ADlia%%2C+DF&fromage=2" % t.replace(" ", "+"), True)
              for t in ["analista de dados", "engenheiro de dados", "business intelligence", "dba"]]
     mapa = {}
@@ -297,7 +297,7 @@ FEED_JS = """() => [...document.querySelectorAll('[role="listitem"]')].filter(e 
   return {tx: tx.slice(0, 3000), urn: html ? html[0] : '', link: link.split('?')[0], ext: ext.slice(0, 3)};
 }).filter(x => x.tx.length > 80)"""
 BUSCAS_FEED = ["contratando analista de dados", "vaga engenheiro de dados", "vaga analista de BI", "estamos contratando power bi",
-               "vaga analista de dados remoto", "hiring data engineer brasil", "vaga dados Brasília", "vaga DBA", "vaga administrador de banco de dados"]
+               "vaga analista de dados remoto", "hiring data engineer brasil", "vaga dados Brasília", "vaga DBA", "vaga administrador de banco de dados", "vaga analista de banco de dados", "vaga SQL Server", "hiring database administrator brasil"]
 
 
 def linkedin_feed(page, ja):

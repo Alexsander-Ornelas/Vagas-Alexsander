@@ -112,7 +112,7 @@ if not A.agora:  # sem --agora: usa o momento em que a busca terminou = agora, n
     A.agora = datetime.now(timezone(timedelta(hours=-3))).isoformat(timespec="seconds")
 old = open(A.vagas, encoding="utf-8").read()
 existentes = json.loads(old[old.index("{"):old.rindex("}")+1])["vagas"]
-for v in existentes: v.setdefault("links", {v["plataformas"][0]: v["link"]}); v.setdefault("tipo", "dba" if re.search(r"\bdba\b|administrador[a]? (de )?(banco|base)s? de dados|database (administrator|engineer)", v["titulo"], re.I) else "engenheiro" if re.search(r"engenh|engineer", v["titulo"], re.I) else "analista")
+for v in existentes: v.setdefault("links", {v["plataformas"][0]: v["link"]}); v.setdefault("tipo", "dba" if re.search(r"\bdba\b|administrador[a]? (de )?(banco|base)s? de dados|banco de dados|database|sql server", v["titulo"], re.I) else "engenheiro" if re.search(r"engenh|engineer", v["titulo"], re.I) else "analista")
 novas = []
 for r in json.load(open(A.busca, encoding="utf-8")):
     novas.append({"id":r["id"],"dia":r["dia"],"titulo":r["tit"],"empresa":r["emp"],"contrato":r.get("ct") or "Não informado","local":r["loc"],"modalidade":r["mod"],

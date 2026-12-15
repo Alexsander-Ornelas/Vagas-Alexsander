@@ -27,7 +27,7 @@ def _desde_padrao():
 
 APENAS_DBA = os.environ.get("APENAS_DBA") == "1"   # busca só vagas de DBA / administrador de banco de dados
 def T(lista):
-    return [t for t in lista if re.search(r"dba|administrador", t)] if APENAS_DBA else lista
+    return [t for t in lista if re.search(r"dba|administrador|banco de dados|database|sql", t)] if APENAS_DBA else lista
 
 
 DESDE = os.environ.get("DESDE") or _desde_padrao()   # DESDE=AAAA-MM-DD para recuperar dias parados
@@ -90,7 +90,7 @@ def vaga(id_, src, tit, emp, dia, mod, loc, ct, link, desc, sal=""):
 # ---------------- Gupy ----------------
 def gupy():
     termos = T(["analista de dados", "engenheiro de dados", "business intelligence", "analista de bi", "data engineer",
-              "data analyst", "analytics engineer", "power bi", "engenharia de dados", "inteligência de negócios", "analista de informações gerenciais", "analista de indicadores", "especialista em dados", "especialista em bi", "analista de insights", "analista de reporting", "dba", "administrador de banco de dados", "dba sql server"])
+              "data analyst", "analytics engineer", "power bi", "engenharia de dados", "inteligência de negócios", "analista de informações gerenciais", "analista de indicadores", "especialista em dados", "especialista em bi", "analista de insights", "analista de reporting", "dba", "administrador de banco de dados", "dba sql server", "dba pleno", "dba junior", "analista de banco de dados", "engenheiro de banco de dados", "especialista em banco de dados", "administrador de dados", "database administrator", "database engineer", "sql server", "desenvolvedor sql", "sql developer", "analista sql", "administrador de banco de dados sql server"])
     out, vistos, req = [], set(), 0
     for termo in termos:
         for off in range(0, 1000, 100):
@@ -126,7 +126,7 @@ def gupy():
 
 # ---------------- Sólides ----------------
 def solides():
-    termos = T(["analista de dados", "engenheiro de dados", "analista de bi", "business intelligence", "data engineer", "power bi", "inteligência de negócios", "analista de informações gerenciais", "analista de indicadores", "especialista em dados", "especialista em bi", "analista de insights", "analista de reporting", "dba", "administrador de banco de dados", "dba sql server"])
+    termos = T(["analista de dados", "engenheiro de dados", "analista de bi", "business intelligence", "data engineer", "power bi", "inteligência de negócios", "analista de informações gerenciais", "analista de indicadores", "especialista em dados", "especialista em bi", "analista de insights", "analista de reporting", "dba", "administrador de banco de dados", "dba sql server", "dba pleno", "dba junior", "analista de banco de dados", "engenheiro de banco de dados", "especialista em banco de dados", "administrador de dados", "database administrator", "database engineer", "sql server", "desenvolvedor sql", "sql developer", "analista sql", "administrador de banco de dados sql server"])
     out, vistos, req = [], set(), 0
     for termo in termos:
         for page in range(1, 8):
@@ -178,7 +178,7 @@ def solides():
 
 # ---------------- Trampos ----------------
 def trampos():
-    termos = T(["analista de dados", "engenheiro de dados", "analista de bi", "business intelligence", "data engineer", "power bi", "inteligência de negócios", "analista de informações gerenciais", "analista de indicadores", "especialista em dados", "especialista em bi", "analista de insights", "analista de reporting", "dba", "administrador de banco de dados", "dba sql server"])
+    termos = T(["analista de dados", "engenheiro de dados", "analista de bi", "business intelligence", "data engineer", "power bi", "inteligência de negócios", "analista de informações gerenciais", "analista de indicadores", "especialista em dados", "especialista em bi", "analista de insights", "analista de reporting", "dba", "administrador de banco de dados", "dba sql server", "dba pleno", "dba junior", "analista de banco de dados", "engenheiro de banco de dados", "especialista em banco de dados", "administrador de dados", "database administrator", "database engineer", "sql server", "desenvolvedor sql", "sql developer", "analista sql", "administrador de banco de dados sql server"])
     out, vistos, req = [], set(), 0
     for termo in termos:
         r = S.get("https://trampos.co/api/v2/opportunities", params={"tr": termo}, timeout=30); req += 1
@@ -271,7 +271,7 @@ def alertas_email():
 def linkedin(ja_no_site):
     kws = T(["analista de dados", "engenheiro de dados", "analista de bi", "business intelligence", "data engineer",
            "data analyst", "analytics engineer", "power bi", "engenharia de dados", "inteligência de negócios",
-           "especialista em dados", "analista de indicadores", "dba", "administrador de banco de dados", "sql server dba"])
+           "especialista em dados", "analista de indicadores", "dba", "administrador de banco de dados", "dba sql server", "dba pleno", "dba junior", "analista de banco de dados", "engenheiro de banco de dados", "especialista em banco de dados", "administrador de dados", "database administrator", "database engineer", "sql server", "desenvolvedor sql", "sql developer", "analista sql", "administrador de banco de dados sql server"])
     # geoId fixa o país/cidade (o texto de "location" é ignorado quando a busca vem de servidor fora do Brasil)
     locs = [("Brasil", {"f_WT": "2", "geoId": "106057199"}, False), ("Brasília, Distrito Federal, Brasil", {"geoId": "104413988"}, True)]
     est = carregar_estado()
