@@ -916,5 +916,23 @@
   "chave": "domingos calombe gaspar|oportunidade analista de dados junior",
   "motivo": "Repetida: mesma vaga (mesmo contato, PJ R$ 5 mil) em outro post",
   "em": "2026-12-13"
+ },
+ {
+  "id": "linkedin-post-40ca7854a9cc",
+  "chave": "mateus flores|analista de sistemas implantacao de erp sql power bi treinamento e operacoes seguros",
+  "motivo": "Não é vaga: post de pessoa procurando emprego",
+  "em": "2026-12-14"
+ },
+ {
+  "id": "linkedin-post-7444b0a0105d",
+  "chave": "leandro c|vagas de engenheiro de dados curadoria semanal",
+  "motivo": "Post de lista/curadoria, sem vaga específica",
+  "em": "2026-12-14"
+ },
+ {
+  "id": "linkedin-post-48f44cb1746f",
+  "chave": "devagas|dados remoto analista de dados junior stefanini group",
+  "motivo": "Repetida: mesma vaga Analista de Dados Júnior da Stefanini em outro post",
+  "em": "2026-12-14"
  }
 ]

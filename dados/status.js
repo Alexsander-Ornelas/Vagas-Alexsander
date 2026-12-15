@@ -24,12 +24,13 @@ window.STATUS_DADOS = {
    "plataforma": "Gupy",
    "candidatura": "",
    "data_aprox": "",
-   "status": "Em andamento",
-   "etapa": "Etapa 1 de 6 · inscrição concluída, aguardando a próxima etapa",
+   "status": "Não avançou",
+   "etapa": "Devolutiva negativa",
    "etapa_atual": 1,
    "etapas_total": 6,
-   "observacao": "",
-   "link": "https://portal.gupy.io/my/applications"
+   "observacao": "E-mail da Vetta (Gupy) em 14/12/2026: o cliente seguiu com outro candidato",
+   "link": "https://portal.gupy.io/my/applications",
+   "fonte_email": true
   },
   {
    "titulo": "Analista de Inteligência e Performance III",
@@ -4319,11 +4320,11 @@ window.STATUS_DADOS = {
    "plataforma": "LinkedIn",
    "candidatura": "09/12/2026",
    "data_aprox": "2026-12-09",
-   "status": "Em andamento",
-   "etapa": "Confirmar a candidatura: criar conta na EPAM (e-mail de 09/12/2026)",
+   "status": "Não avançou",
+   "etapa": "Devolutiva negativa",
    "etapa_atual": null,
    "etapas_total": null,
-   "observacao": "A EPAM só confirma a candidatura depois que a conta for criada pelo link do e-mail 'Confirm your application'",
+   "observacao": "E-mail da EPAM em 14/12/2026: sem posição compatível no momento",
    "link": "https://www.linkedin.com/jobs/view/4496936585/",
    "automatica": true,
    "aplicada_em": "2026-12-09T18:09:32-03:00",
@@ -4857,21 +4858,6 @@ window.STATUS_DADOS = {
    "link": "https://stefaninilatam.gupy.io/job/eyJqb2JJZCI6MTMwMjI5MjgsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=",
    "automatica": true,
    "aplicada_em": "2026-12-13T15:53:08-03:00"
-  },
-  {
-   "titulo": "at EPAM",
-   "empresa": "EPAM Hiring Team",
-   "local": "",
-   "plataforma": "epam.com",
-   "candidatura": "",
-   "data_aprox": "2026-12-14",
-   "status": "Aguardando retorno",
-   "etapa": "Candidatura confirmada",
-   "etapa_atual": null,
-   "etapas_total": null,
-   "observacao": "E-mail de EPAM Hiring Team em 14/12/2026",
-   "link": "https://mail.google.com/mail/u/0/#search/EPAM%20Hiring%20Team",
-   "fonte_email": true
   }
  ],
  "plataformas": [
