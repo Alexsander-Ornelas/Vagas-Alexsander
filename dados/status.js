@@ -1,6 +1,6 @@
 // Arquivo reescrito pela automação. Não editar à mão.
 window.STATUS_DADOS = {
- "atualizado_em": "2026-12-13T20:56:17-03:00",
+ "atualizado_em": "2026-12-15T00:35:00-03:00",
  "candidaturas": [
   {
    "titulo": "Engenheiro de Dados SR (Integração SAP)",
@@ -1587,7 +1587,7 @@ window.STATUS_DADOS = {
    "etapa": "Candidatura confirmada (Indeed/InHire) em 13/12/2026",
    "etapa_atual": null,
    "etapas_total": null,
-   "observacao": "Nova candidatura; a de agosto tinha sido encerrada",
+   "observacao": "Nova candidatura; a de agosto tinha sido encerrada. Indeed em 15/12: vaga fechada ou expirada",
    "link": "https://myjobs.indeed.com/applied",
    "fonte_email": true
   },
@@ -3409,10 +3409,11 @@ window.STATUS_DADOS = {
    "etapa": "Candidatura enviada pela automação (pedido pelo site)",
    "etapa_atual": null,
    "etapas_total": null,
-   "observacao": "Enviada no Indeed; no LinkedIn a vaga não aceitava mais candidaturas",
+   "observacao": "Enviada no Indeed; no LinkedIn a vaga não aceitava mais candidaturas. Indeed em 15/12: vaga fechada ou expirada",
    "link": "https://www.linkedin.com/jobs/view/4494730634/",
    "automatica": true,
-   "aplicada_em": "2026-11-25T15:31:33-03:00"
+   "aplicada_em": "2026-11-25T15:31:33-03:00",
+   "fonte_email": true
   },
   {
    "titulo": "Engenheiro(a) de Analytics",
@@ -3931,10 +3932,11 @@ window.STATUS_DADOS = {
    "etapa": "Candidatura enviada pela automação (pedido pelo site)",
    "etapa_atual": null,
    "etapas_total": null,
-   "observacao": "",
+   "observacao": "LinkedIn em 15/12: anúncio não aceita mais candidaturas",
    "link": "https://www.linkedin.com/jobs/view/4488994148/",
    "automatica": true,
-   "aplicada_em": "2026-12-08T13:44:39-03:00"
+   "aplicada_em": "2026-12-08T13:44:39-03:00",
+   "fonte_email": true
   },
   {
    "titulo": "FBS Analytics Engineer",
@@ -4605,10 +4607,10 @@ window.STATUS_DADOS = {
    "candidatura": "12/12/2026",
    "data_aprox": "2026-12-12",
    "status": "Em andamento",
-   "etapa": "Fazer o teste de Fit Cultural na Gupy (e-mail de 12/12/2026)",
+   "etapa": "Etapa 2 de 9 · Fit Cultural concluído; aguardando a empresa",
    "etapa_atual": 2,
    "etapas_total": 9,
-   "observacao": "Etapa 2 de 9 na Gupy; o e-mail não informa prazo",
+   "observacao": "Conferido na Gupy em 15/12: nada pendente da sua parte",
    "link": "https://vemprabip.gupy.io/job/eyJqb2JJZCI6MTI5MzY3NDQsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=",
    "automatica": true,
    "aplicada_em": "2026-12-12T23:23:33-03:00",
@@ -4720,14 +4722,15 @@ window.STATUS_DADOS = {
    "plataforma": "Gupy",
    "candidatura": "13/12/2026",
    "data_aprox": "2026-12-13",
-   "status": "Aguardando retorno",
-   "etapa": "Candidatura enviada pela automação (pedido pelo site)",
+   "status": "Não avançou",
+   "etapa": "Não avançou no processo (Gupy, conferido em 15/12/2026)",
    "etapa_atual": 1,
    "etapas_total": 6,
-   "observacao": "",
+   "observacao": "A Gupy mostra que não avançou",
    "link": "https://gruporbs.gupy.io/job/eyJqb2JJZCI6MTI5NzkxOTUsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=",
    "automatica": true,
-   "aplicada_em": "2026-12-13T14:36:10-03:00"
+   "aplicada_em": "2026-12-13T14:36:10-03:00",
+   "fonte_email": true
   },
   {
    "titulo": "Azure Databricks Data Engineer | Mid (Remote)",
@@ -4736,14 +4739,15 @@ window.STATUS_DADOS = {
    "plataforma": "Gupy",
    "candidatura": "13/12/2026",
    "data_aprox": "2026-12-13",
-   "status": "Aguardando retorno",
-   "etapa": "Candidatura enviada pela automação (pedido pelo site)",
-   "etapa_atual": 1,
+   "status": "Em andamento",
+   "etapa": "Fazer o Mapeamento de Stack: teste técnico com a IA LLIA, na Gupy (e-mail de 14/12/2026)",
+   "etapa_atual": 2,
    "etapas_total": 7,
-   "observacao": "",
+   "observacao": "Etapa 2 de 7. Botão 'Iniciar teste' ainda disponível na Gupy em 15/12; o e-mail e a Gupy consultados não mostraram prazo",
    "link": "https://aircompany.gupy.io/job/eyJqb2JJZCI6MTMwMTU0MTEsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=",
    "automatica": true,
-   "aplicada_em": "2026-12-13T14:56:16-03:00"
+   "aplicada_em": "2026-12-13T14:56:16-03:00",
+   "fonte_email": true
   },
   {
    "titulo": "Engenheiro de Dados (Databricks/Kafka)| PL (Remote)",
@@ -4756,7 +4760,7 @@ window.STATUS_DADOS = {
    "etapa": "Fazer o Mapeamento de Stack: entrevista técnica com a IA Llia, dentro da Gupy (e-mail de 13/12/2026)",
    "etapa_atual": 2,
    "etapas_total": 8,
-   "observacao": "Etapa 2 de 8. O e-mail (Compass/AI-R) traz um PDF com orientações; o texto não informa prazo",
+   "observacao": "Etapa 2 de 8. Botão 'Iniciar teste' ainda disponível na Gupy em 15/12; o e-mail (Compass/AI-R) traz um PDF com orientações",
    "link": "https://aircompany.gupy.io/job/eyJqb2JJZCI6MTMwMTI3ODEsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=",
    "automatica": true,
    "aplicada_em": "2026-12-13T14:56:16-03:00",
