@@ -2028,5 +2028,75 @@
   "sal": "",
   "link": "https://br.indeed.com/viewjob?jk=0f87b7eeb455ac4f",
   "desc": "Atender os clientes informando preços e tirando dúvidas gerais; Acompanhar os clientes até o caixa para finalizar a compra;"
+ },
+ {
+  "id": "indeed-e0024f11ebbbae9d",
+  "src": [
+   "Indeed"
+  ],
+  "tit": "ANALISTA DE DADOS JÚNIOR (200DEV)",
+  "emp": "Jobbol",
+  "dia": "2026-12-14",
+  "loc_txt": "Remoto",
+  "remoto": true,
+  "sal": "R$ 5.000/mês",
+  "link": "https://br.indeed.com/viewjob?jk=e0024f11ebbbae9d",
+  "desc": "Empresa de Tecnologia busca profissional Analista de Dados Júnior em Recife. A 200DEV é uma empresa brasileira de tecnologia da informação, com sede em…"
+ },
+ {
+  "id": "indeed-287c1783ec408f0e",
+  "src": [
+   "Indeed"
+  ],
+  "tit": "ANALISTA DE GOVERNANÇA DE DADOS E IA SÊNIOR (DB4SERV)",
+  "emp": "Jobbol",
+  "dia": "2026-12-12",
+  "loc_txt": "Remoto",
+  "remoto": true,
+  "sal": "",
+  "link": "https://br.indeed.com/viewjob?jk=287c1783ec408f0e",
+  "desc": "Empresa de Tecnologia busca profissional Analista de Governança de Dados e IA Sênior em Rio de Janeiro. É uma consultoria especializada em soluções…"
+ },
+ {
+  "id": "indeed-945cf85c44fba44e",
+  "src": [
+   "Indeed"
+  ],
+  "tit": "[Suporte] Analista de Suporte Técnico Pleno - Framework | RM",
+  "emp": "TOTVS",
+  "dia": "2026-12-14",
+  "loc_txt": "Remoto",
+  "remoto": true,
+  "sal": "",
+  "link": "https://br.indeed.com/viewjob?jk=945cf85c44fba44e",
+  "desc": "Atendimento ao cliente via portal de atendimento; Suporte técnico ao cliente via telefone; 1 dia off por ano (Reset Day);"
+ },
+ {
+  "id": "indeed-f559b17adf9e24d3",
+  "src": [
+   "Indeed"
+  ],
+  "tit": "Analista de Sistemas Sênior",
+  "emp": "Riachuelo",
+  "dia": "2026-12-14",
+  "loc_txt": "Remoto",
+  "remoto": true,
+  "sal": "",
+  "link": "https://br.indeed.com/viewjob?jk=f559b17adf9e24d3",
+  "desc": "Nosso time de TI - ECOMM está em busca de Desenvolvedor(a) Java para contribuir com o Futuro da Riachuelo e impulsionar cada vez mais a Moda que inspira o…"
+ },
+ {
+  "id": "indeed-c53a3ba2d9bf9c5f",
+  "src": [
+   "Indeed"
+  ],
+  "tit": "Analista de Compras Pleno",
+  "emp": "iFood",
+  "dia": "2026-12-14",
+  "loc_txt": "Remoto",
+  "remoto": true,
+  "sal": "",
+  "link": "https://br.indeed.com/viewjob?jk=c53a3ba2d9bf9c5f",
+  "desc": "Competência no monitoramento de contratos, SLAs e KPIs, bem como na gestão de indicadores; Fornecer devolutivas resolutivas e proativas, mantendo os…"
  }
 ]
