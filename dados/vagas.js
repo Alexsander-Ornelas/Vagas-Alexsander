@@ -1,6 +1,6 @@
 // Arquivo reescrito pela automação a cada rodada. Não editar à mão.
 window.VAGAS_DADOS = {
- "atualizado_em": "2026-12-14T22:15:32-03:00",
+ "atualizado_em": "2026-12-15T00:15:36-03:00",
  "vagas": [
   {
    "id": "indeed-e0024f11ebbbae9d",
@@ -2138,7 +2138,8 @@ window.VAGAS_DADOS = {
     "data": "2026-11-25",
     "obs": "Enviada no site da Mesha (InHire), com 8 perguntas de nível técnico respondidas",
     "aplicada_em": "2026-11-25T15:31:33-03:00"
-   }
+   },
+   "li_ap": "externa"
   },
   {
    "id": "linkedin-4494730634",
@@ -2172,7 +2173,8 @@ window.VAGAS_DADOS = {
     "data": "2026-11-25",
     "obs": "Enviada no Indeed; no LinkedIn a vaga não aceitava mais candidaturas",
     "aplicada_em": "2026-11-25T15:31:33-03:00"
-   }
+   },
+   "li_ap": "indefinida"
   },
   {
    "id": "linkedin-4478511422",
