@@ -1,6 +1,13 @@
 {
- "quando": "2026-12-14T15:58:38-03:00",
- "novas": [],
+ "quando": "2026-12-14T22:15:32-03:00",
+ "novas": [
+  {
+   "id": "indeed-e0024f11ebbbae9d",
+   "titulo": "ANALISTA DE DADOS JÚNIOR (200DEV)",
+   "empresa": "Jobbol",
+   "plataforma": "Indeed"
+  }
+ ],
  "buscas": [
   "busca_publicas.json",
   "busca_email_ok.json"

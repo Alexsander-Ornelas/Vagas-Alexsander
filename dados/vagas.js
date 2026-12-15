@@ -1,32 +1,32 @@
 // Arquivo reescrito pela automação a cada rodada. Não editar à mão.
 window.VAGAS_DADOS = {
- "atualizado_em": "2026-12-14T15:58:38-03:00",
+ "atualizado_em": "2026-12-14T22:15:32-03:00",
  "vagas": [
   {
-   "id": "linkedin-post-5bb8ee123e7d",
+   "id": "indeed-e0024f11ebbbae9d",
    "dia": "2026-12-14",
-   "titulo": "Analista de Dados Júnior",
-   "empresa": "Não informada (via Vagas de Emprego Brasil)",
-   "contrato": "PJ",
+   "titulo": "ANALISTA DE DADOS JÚNIOR (200DEV)",
+   "empresa": "Jobbol",
+   "contrato": "Não informado",
    "local": "Brasil",
    "modalidade": "Remoto",
    "plataformas": [
-    "LinkedIn (post)"
+    "Indeed"
    ],
-   "link": "https://www.linkedin.com/feed/",
+   "link": "https://br.indeed.com/viewjob?jk=e0024f11ebbbae9d",
    "links": {
-    "LinkedIn (post)": "https://www.linkedin.com/feed/"
+    "Indeed": "https://br.indeed.com/viewjob?jk=e0024f11ebbbae9d"
    },
-   "descricao": "Vagas de Emprego Brasil\n55 min • \nSeguir\nOportunidade para Analista de Dados Júnior (Remoto, PJ)\n.\nOportunidade para Analista de Dados Júnior (Remoto, PJ)\nVaga de Analista de Dados Júnior em regime 100% remoto (home office), contratação PJ, remuneração de R$ 5.000,00. O anúncio não identif...\n.\nLeia mais: https://lnkd.in/dBtvPgJV\n.\n… mais\nGostar\nComentar\nCompartilhar\nEnviar",
+   "descricao": "Empresa de Tecnologia busca profissional Analista de Dados Júnior em Recife. A 200DEV é uma empresa brasileira de tecnologia da informação, com sede em…\n\nDescrição completa no link da vaga (Indeed).",
    "tipo": "analista",
    "internacional": false,
    "salario": {
     "valor": "R$ 5.000/mês",
-    "origem": "pesquisado",
-    "fonte_nome": "Anúncio da vaga (faixa informada no post)",
+    "origem": "divulgado",
+    "fonte_nome": "Descrição da vaga",
     "fonte_url": ""
    },
-   "curriculo": "curriculos/linkedin-post-5bb8ee123e7d.pdf"
+   "curriculo": "curriculos/indeed-e0024f11ebbbae9d.pdf"
   },
   {
    "id": "linkedin-post-44981ec1ff7d",
