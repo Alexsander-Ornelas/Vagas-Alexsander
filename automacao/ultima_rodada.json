@@ -1,13 +1,6 @@
 {
- "quando": "2026-12-15T00:48:15-03:00",
- "novas": [
-  {
-   "id": "gupy-12948251",
-   "titulo": "22608-Analista de Segurança de Banco de Dados JR",
-   "empresa": "Hitss Brasil",
-   "plataforma": "Gupy"
-  }
- ],
+ "quando": "2026-12-15T06:15:30-03:00",
+ "novas": [],
  "buscas": [
   "busca_publicas.json",
   "busca_email_ok.json"
