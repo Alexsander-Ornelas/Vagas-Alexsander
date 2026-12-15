@@ -934,5 +934,11 @@
   "chave": "devagas|dados remoto analista de dados junior stefanini group",
   "motivo": "Repetida: mesma vaga Analista de Dados Júnior da Stefanini em outro post",
   "em": "2026-12-14"
+ },
+ {
+  "id": "glassdoor-datum-analista-dados-jr",
+  "chave": "datum software|pessoa analista de dados junior",
+  "motivo": "Vaga expirada; inscrição não concluída",
+  "em": "2026-12-15"
  }
 ]

@@ -567,37 +567,6 @@ window.VAGAS_DADOS = {
    }
   },
   {
-   "id": "glassdoor-datum-analista-dados-jr",
-   "dia": "2026-12-09",
-   "titulo": "Pessoa Analista de Dados Júnior",
-   "empresa": "Datum Software",
-   "contrato": "Não informado",
-   "local": "Brasil",
-   "modalidade": "Remoto",
-   "plataformas": [
-    "Glassdoor"
-   ],
-   "link": "https://www.glassdoor.com.br/partner/jobListing.htm?jobListingId=1010326180651",
-   "links": {
-    "Glassdoor": "https://www.glassdoor.com.br/partner/jobListing.htm?jobListingId=1010326180651"
-   },
-   "descricao": "Vaga recebida pelo alerta do Glassdoor (trabalho remoto). Descrição completa no link da vaga.",
-   "tipo": "analista",
-   "internacional": false,
-   "salario": {
-    "valor": "R$ 4.000 – R$ 6.000/mês",
-    "origem": "pesquisado",
-    "fonte_nome": "Estimativa de mercado por cargo e nível (JobRise 2026 / Jooble); a empresa não divulga faixa",
-    "fonte_url": "https://jobrise.io/pt/blog/tabela-de-salarios-tech-brasil-2026/"
-   },
-   "curriculo": "curriculos/glassdoor-datum-analista-dados-jr.pdf",
-   "candidatura": {
-    "status": "enviada",
-    "data": "2026-12-13",
-    "aplicada_em": "2026-12-13T15:07:23-03:00"
-   }
-  },
-  {
    "id": "linkedin-4474285067",
    "dia": "2026-12-09",
    "titulo": "Analista Power BI Pleno",
