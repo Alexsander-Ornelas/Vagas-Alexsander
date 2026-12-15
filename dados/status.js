@@ -1469,12 +1469,13 @@ window.STATUS_DADOS = {
    "plataforma": "LinkedIn",
    "candidatura": "há 3 m",
    "data_aprox": "2026-08-26",
-   "status": "Encerrada sem retorno",
-   "etapa": "Vaga não aceita mais candidaturas",
+   "status": "Vaga cancelada",
+   "etapa": "Vaga finalizada pela Neon (e-mail de 15/12/2026)",
    "etapa_atual": null,
    "etapas_total": null,
-   "observacao": "",
-   "link": "https://www.linkedin.com/jobs/search-results/?keywords=Analista%20de%20Growth%20%28Business%20Analytics%29%20-%20Pleno%20Neon"
+   "observacao": "E-mail da Neon (Lever) em 15/12/2026: a posição foi finalizada; podem chamar de novo em novos processos",
+   "link": "https://www.linkedin.com/jobs/search-results/?keywords=Analista%20de%20Growth%20%28Business%20Analytics%29%20-%20Pleno%20Neon",
+   "fonte_email": true
   },
   {
    "titulo": "Analista de Business Intelligence",
