@@ -2663,7 +2663,7 @@ window.STATUS_DADOS = {
    "etapa_atual": null,
    "etapas_total": null,
    "observacao": "Inscrições confirmadas em 30/10 e 17/11/2026",
-   "link": "https://mail.google.com/mail/u/0/#search/Infotec%20Brasil",
+   "link": "https://mail.google.com/mail/?authuser=ornelasalexsander@gmail.com#all/thread-f:1882122807187471220",
    "fonte_email": true
   },
   {
@@ -2783,7 +2783,7 @@ window.STATUS_DADOS = {
    "etapa_atual": null,
    "etapas_total": null,
    "observacao": "",
-   "link": "https://mail.google.com/mail/u/0/#search/EY",
+   "link": "https://mail.google.com/mail/?authuser=ornelasalexsander@gmail.com#all/thread-f:1881171223750420051",
    "fonte_email": true
   },
   {
@@ -2933,7 +2933,7 @@ window.STATUS_DADOS = {
    "etapa_atual": null,
    "etapas_total": null,
    "observacao": "",
-   "link": "https://mail.google.com/mail/u/0/#search/Mirante%20Tecnologia",
+   "link": "https://mail.google.com/mail/?authuser=ornelasalexsander@gmail.com#all/thread-f:1882498802985554902",
    "fonte_email": true
   },
   {
@@ -3442,7 +3442,7 @@ window.STATUS_DADOS = {
    "etapa_atual": null,
    "etapas_total": null,
    "observacao": "A empresa diz que vai encerrar a candidatura se não houver novo agendamento",
-   "link": "https://mail.google.com/mail/u/0/#search/Remote%20Leverage",
+   "link": "https://mail.google.com/mail/?authuser=ornelasalexsander@gmail.com#all/thread-f:1883155314741950459",
    "fonte_email": true
   },
   {
@@ -3704,11 +3704,11 @@ window.STATUS_DADOS = {
    "plataforma": "LinkedIn",
    "candidatura": "01/12/2026",
    "data_aprox": "2026-12-01",
-   "status": "Em andamento",
-   "etapa": "Resposta em áudio (até 60 s) pedida com prazo 03/12/2026: prazo vencido, sem retorno depois do lembrete",
+   "status": "Vaga cancelada",
+   "etapa": "Descartada a pedido: áudio não gravado e prazo vencido",
    "etapa_atual": null,
    "etapas_total": null,
-   "observacao": "Conferido no Gmail em 08/12; se você não gravou, veja se o link ainda abre",
+   "observacao": "Descartada em 15/12/2026",
    "link": "https://www.linkedin.com/jobs/view/4492824149/",
    "automatica": true,
    "aplicada_em": "2026-12-01T12:20:39-03:00",
@@ -3808,7 +3808,7 @@ window.STATUS_DADOS = {
    "etapa_atual": null,
    "etapas_total": null,
    "observacao": "O e-mail pede para acessar o link e prosseguir com a candidatura no processo seletivo",
-   "link": "https://mail.google.com/mail/u/0/#search/Nerdin",
+   "link": "https://mail.google.com/mail/?authuser=ornelasalexsander@gmail.com#all/thread-f:1883403244002932646",
    "fonte_email": true
   },
   {

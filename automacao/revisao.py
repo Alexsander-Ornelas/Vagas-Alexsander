@@ -44,7 +44,7 @@ for c in ("titulo", "empresa", "local", "modalidade", "contrato"):
     p.add_argument("--" + c)
 p = sp.add_parser("salario"); p.add_argument("id"); p.add_argument("--valor", required=True); p.add_argument("--fonte", required=True); p.add_argument("--url", default="")
 p = sp.add_parser("status")
-for c in ("empresa", "titulo", "status", "etapa", "obs"):
+for c in ("empresa", "titulo", "status", "etapa", "obs", "link"):
     p.add_argument("--" + c, required=c in ("empresa", "titulo"))
 sp.add_parser("status-hoje")
 p = sp.add_parser("nova-candidatura")
@@ -91,7 +91,7 @@ elif a.cmd == "status":
     if len(alvo) != 1:
         sys.exit("precisa casar exatamente 1 candidatura; casou %d: %s" % (len(alvo), [c["empresa"] + " | " + c["titulo"] for c in alvo]))
     c = alvo[0]
-    for k, campo in (("status", "status"), ("etapa", "etapa"), ("obs", "observacao")):
+    for k, campo in (("status", "status"), ("etapa", "etapa"), ("obs", "observacao"), ("link", "link")):
         if getattr(a, k):
             c[campo] = getattr(a, k)
     c["fonte_email"] = True; gravar(STATUS, t, D); print("status:", c["empresa"], "|", c["titulo"], "->", c["status"], "|", c["etapa"])
