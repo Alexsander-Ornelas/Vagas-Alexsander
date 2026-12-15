@@ -1,6 +1,6 @@
 // Arquivo reescrito pela automação a cada rodada. Não editar à mão.
 window.VAGAS_DADOS = {
- "atualizado_em": "2026-12-15T00:45:18-03:00",
+ "atualizado_em": "2026-12-15T00:48:15-03:00",
  "vagas": [
   {
    "id": "indeed-e0024f11ebbbae9d",
@@ -1172,6 +1172,32 @@ window.VAGAS_DADOS = {
     "data": "2026-12-09",
     "aplicada_em": "2026-12-09T18:19:40-03:00"
    }
+  },
+  {
+   "id": "gupy-12948251",
+   "dia": "2026-12-03",
+   "titulo": "22608-Analista de Segurança de Banco de Dados JR",
+   "empresa": "Hitss Brasil",
+   "contrato": "CLT",
+   "local": "Brasília, DF",
+   "modalidade": "Presencial",
+   "plataformas": [
+    "Gupy"
+   ],
+   "link": "https://globalhitss.gupy.io/job/eyJqb2JJZCI6MTI5NDgyNTEsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=",
+   "links": {
+    "Gupy": "https://globalhitss.gupy.io/job/eyJqb2JJZCI6MTI5NDgyNTEsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0="
+   },
+   "descricao": "Na Hitss, a inovação é o nosso combustível, a curiosidade é o nosso motor e o respeito pelo cliente é o nosso guia. Se você é movido pela paixão em criar soluções tecnológicas disruptivas, se busca constantemente desafios que ampliem os limites do possível e se acredita que colocar o cliente em primeiro lugar é a chave para o sucesso, então você está no lugar certo.Queremos pessoas que se destaquem, que pensem fora da caixa e estejam dispostas a desbravar novos horizontes. Aqui, cada ideia é valorizada, cada pergunta é incentivada e cada desafio é encarado como uma oportunidade de aprendizado e crescimento.Junte-se a nós e faça parte de uma cultura vibrante, onde a inovação é alimentada pela curiosidade incessante e onde o respeito pelo cliente permeia todas as nossas ações. Aqui, você terá a liberdade de explorar suas habilidades, colaborar com mentes brilhantes e transformar o futuro da tecnologia.Se você está pronto para fazer parte de uma empresa que acredita que o talento é a chave para o sucesso, envie seu currículo e junte-se à nossa equipe.Estamos ansiosos para conhecer você e impulsionar juntos a próxima geração de soluções tecnológicas.Venha ser um Hit!Responsabilidades e atribuiçõesGerar relatórios e pareceres com base nos dados identificados nos repositórios de logs e nas ferramentas de monitoração de banco de dados;Analisar consultas SQL executadas nos ambientes de banco de dados;Identificar oportunidades de melhoria em consultas SQL, com ênfase em segurança;Monitorar proativamente os acessos aos bancos de dados;Identificar e analisar atividades suspeitas ou não autorizadas nos ambientes de banco de dados;Apoiar a análise de registros de auditoria e eventos de acesso às informações;Contribuir para a identificação de possíveis vulnerabilidades relacionadas ao acesso e à manipulação de dados.\nRequisitos e qualificaçõesRequisitos necessários\nGraduação em TI ou em qualquer curso + pós graduação em TI (360h);\nExperiência em TI preferência em segurança da informação;\nExperiência na utilização de ferramentas de banco de dados: DB2 para z/OS e Unix; Oracle; SQL Server; CA IDMS; SYBASE; PostgreSQL; Cachè. ;Conhecimento e uso de solução de Database Activity Monitoring (DAM).Informações adicionaisQuer conhecer todas as nossas vagas? Acesse a nossa página:Hitss - Trabalhe Conoscohttps://globalhitss.gupy.io/https://www.hitss.com/br/https://www.hitss.com/politicas/Importante: Todas as nossas vagas são elegíveis para profissionais com deficiência, equidade d",
+   "tipo": "dba",
+   "internacional": false,
+   "salario": {
+    "valor": "R$ 4.500 – R$ 6.500/mês",
+    "origem": "pesquisado",
+    "fonte_nome": "Estimativa de mercado por cargo e nível (JobRise 2026 / Jooble); a empresa não divulga faixa",
+    "fonte_url": "https://jobrise.io/pt/blog/tabela-de-salarios-tech-brasil-2026/"
+   },
+   "curriculo": "curriculos/gupy-12948251.pdf"
   },
   {
    "id": "linkedin-4488399599",

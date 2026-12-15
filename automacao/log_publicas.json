@@ -3,23 +3,23 @@
  "plataformas": {
   "Gupy": {
    "ok": true,
-   "requisicoes": 6,
-   "aprovadas": 1
+   "requisicoes": 32,
+   "aprovadas": 2
   },
   "Sólides": {
    "ok": true,
-   "requisicoes": 9,
+   "requisicoes": 29,
    "aprovadas": 0
   },
   "Trampos": {
    "ok": true,
-   "requisicoes": 3,
+   "requisicoes": 16,
    "aprovadas": 0
   }
  },
  "brutas": {
   "Gupy": {
-   "n": 31,
+   "n": 43,
    "mais_recente": "2026-12-10"
   }
  },
@@ -27,22 +27,23 @@
  "ultima_ok": "2026-12-15",
  "descartes": {
   "local": {
-   "n": 4,
+   "n": 13,
    "ex": [
     "Analista de Banco de Dados Pleno (DBA Cloud & Infraestrutura",
     "Administrador de Banco de Dados I - Foco em Oracle - 15:00 à",
     "18638-Administrador de Banco de Dados - DB2",
-    "Administrador de Banco de Dados Pleno  "
+    "Administrador de Banco de Dados Pleno  ",
+    "ANALISTA DE DADOS BI"
    ]
   },
   "cargo/nível": {
-   "n": 99,
+   "n": 140,
    "ex": [
     "Analista Banco de Dados (DBA) Sr.",
+    "ANALISTA BANCO DE DADOS SR (003990)",
+    "Administrador de Dados Sr. ",
     "Assistente de Relacionamento Jr",
-    "RH ESTRATÉGICO - Londrina/PR",
-    "ASSISTENTE ATENDIMENTO I",
-    "Assistente de Treinamento e Desenvolvimento"
+    "RH ESTRATÉGICO - Londrina/PR"
    ]
   }
  }
