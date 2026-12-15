@@ -1,6 +1,6 @@
 // Arquivo reescrito pela automação a cada rodada. Não editar à mão.
 window.VAGAS_DADOS = {
- "atualizado_em": "2026-12-15T06:15:30-03:00",
+ "atualizado_em": "2026-12-15T11:39:39-03:00",
  "vagas": [
   {
    "id": "indeed-e0024f11ebbbae9d",
@@ -27,6 +27,32 @@ window.VAGAS_DADOS = {
     "fonte_url": ""
    },
    "curriculo": "curriculos/indeed-e0024f11ebbbae9d.pdf"
+  },
+  {
+   "id": "gupy-13031363",
+   "dia": "2026-12-14",
+   "titulo": "Analista de BI.",
+   "empresa": "Conexões Profissionais",
+   "contrato": "CLT",
+   "local": "Brasília, DF",
+   "modalidade": "Híbrido",
+   "plataformas": [
+    "Gupy"
+   ],
+   "link": "https://carreiras360.gupy.io/job/eyJqb2JJZCI6MTMwMzEzNjMsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=",
+   "links": {
+    "Gupy": "https://carreiras360.gupy.io/job/eyJqb2JJZCI6MTMwMzEzNjMsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0="
+   },
+   "descricao": "Buscamos um(a) Business Intelligence, analítico, organizado e com vontade de crescer em um ambiente dinâmico e inovador.Se você gosta de desafios, é apaixonado(a) por dados e planejamento, venha trabalhar conosco!Responsabilidades e atribuiçõesResponsabilidades da Vaga:As principais atividades incluem:Pesquisas de nomenclaturas para ser utilizado pelo atendimento e a criação;Pesquisas de background de influenciadores/ famosos para campanhas;Levantamento de dados para insumos e geração de insights para a equipe de planejamento;Relatórios sob demanda do cliente;Relatórios de acompanhamento de produto;Relatórios de repercussão;Pós VendaExperiências Diferenciais:(Desenvolvimento possível com apoio do gestor e da ferramenta Zygon):Tagueamento de páginas para acompanhamento de dados.Parametrização de links para campanhas.Criação e manutenção de dashboards de monitoramento.Requisitos e qualificaçõesRequisitos e QualificaçõesHabilidades Essenciais:Capacidade analítica para realizar pesquisas detalhadas e organizar informações relevantes.Habilidade em coleta, tratamento e análise de dados, com foco na geração de insights estratégicos.Proatividade para criar relatórios personalizados e acompanhar resultados de campanhas e produtos.Comunicação clara e objetiva para traduzir informações em materiais de fácil entendimento para a equipe e clientes.Organização e atenção aos detalhes, especialmente em tarefas que envolvam levantamento de dados e pós-venda.Ferramentas Desejadas:Conhecimento básico ou interesse em ferramentas de análise de dados e visualização, como Excel ou Google Sheets.Familiaridade com plataformas de criação de relatórios ou dashboards (como Power BI ou Google Data Studio) será um diferencial.Experiência com ferramentas de parametrização de links e tagueamento de páginas, ou interesse em desenvolver essas competências.Experiências Diferenciais:Tagueamento de páginas para monitoramento de dados.Parametrização de links para rastreamento de campanhas digitais.Criação e manutenção de dashboards para visualização de métricas e acompanhamento de campanhas.Formação e Cursos Desejáveis:Graduação completa em Comunicação e afins.Cursos voltados para análise de dados, como introdução ao Power BI, Google Data Studio ou fundamentos de Google Analytics, são valorizados.Informações adicionaisBenefícios oferecidos:Alelo Alimentação e/ou Refeição: Para maior flexibilidade e conveniência no dia a dia.Vale Transporte: Garantindo facilidade no deslocamento.Assistência Médi",
+   "tipo": "analista",
+   "internacional": false,
+   "salario": {
+    "valor": "R$ 6.000 – R$ 9.000/mês",
+    "origem": "pesquisado",
+    "fonte_nome": "Estimativa de mercado por cargo e nível (JobRise 2026 / Jooble); a empresa não divulga faixa",
+    "fonte_url": "https://jobrise.io/pt/blog/tabela-de-salarios-tech-brasil-2026/"
+   },
+   "curriculo": "curriculos/gupy-13031363.pdf"
   },
   {
    "id": "linkedin-post-44981ec1ff7d",
@@ -2258,7 +2284,8 @@ window.VAGAS_DADOS = {
     "data": "2026-11-24",
     "obs": "Enviada pelo site da Chainlink Labs em 24/11 (em inglês)",
     "aplicada_em": "2026-11-24T23:56:17-03:00"
-   }
+   },
+   "li_ap": "externa"
   },
   {
    "id": "indeed-231d5fed1aa67b66",

@@ -1,49 +1,49 @@
 {
- "desde": "2026-12-01",
+ "desde": "2026-12-14",
  "plataformas": {
   "Gupy": {
    "ok": true,
-   "requisicoes": 32,
-   "aprovadas": 2
+   "requisicoes": 64,
+   "aprovadas": 1
   },
   "Sólides": {
    "ok": true,
-   "requisicoes": 29,
+   "requisicoes": 38,
    "aprovadas": 0
   },
   "Trampos": {
    "ok": true,
-   "requisicoes": 16,
+   "requisicoes": 29,
    "aprovadas": 0
   }
  },
  "brutas": {
   "Gupy": {
-   "n": 43,
-   "mais_recente": "2026-12-10"
+   "n": 324,
+   "mais_recente": "2026-12-15"
   }
  },
  "total_aprovadas": 1,
  "ultima_ok": "2026-12-15",
  "descartes": {
   "local": {
-   "n": 13,
+   "n": 10,
    "ex": [
-    "Analista de Banco de Dados Pleno (DBA Cloud & Infraestrutura",
-    "Administrador de Banco de Dados I - Foco em Oracle - 15:00 à",
-    "18638-Administrador de Banco de Dados - DB2",
-    "Administrador de Banco de Dados Pleno  ",
-    "ANALISTA DE DADOS BI"
+    "Analista de Engenharia de Dados Júnior",
+    "Pessoa Analista de Dados",
+    "Pessoa Analista de Dados",
+    "Pessoa Analista de Dados",
+    "Analista de Dados"
    ]
   },
   "cargo/nível": {
-   "n": 140,
+   "n": 32,
    "ex": [
-    "Analista Banco de Dados (DBA) Sr.",
-    "ANALISTA BANCO DE DADOS SR (003990)",
-    "Administrador de Dados Sr. ",
-    "Assistente de Relacionamento Jr",
-    "RH ESTRATÉGICO - Londrina/PR"
+    "Engenheiro(a) de Confiabilidade de Dados (DBRE III)",
+    "Data Engineer (Databricks) | Mid/SR (Remote)",
+    "Data Engineer, Expert",
+    "Assistente Suporte TI - Power BI ",
+    "COORDENADOR(A) DE ARQUITETURA, ENGENHARIA e PLATAFORMA DE DA"
    ]
   }
  }

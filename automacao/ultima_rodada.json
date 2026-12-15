@@ -1,6 +1,13 @@
 {
- "quando": "2026-12-15T06:15:30-03:00",
- "novas": [],
+ "quando": "2026-12-15T11:39:39-03:00",
+ "novas": [
+  {
+   "id": "gupy-13031363",
+   "titulo": "Analista de BI.",
+   "empresa": "Conexões Profissionais",
+   "plataforma": "Gupy"
+  }
+ ],
  "buscas": [
   "busca_publicas.json",
   "busca_email_ok.json"
