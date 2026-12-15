@@ -17,6 +17,10 @@ on:
         description: "Buscar desde AAAA-MM-DD (vazio = ontem e hoje)"
         required: false
         default: ""
+      so_dba:
+        description: "Buscar só vagas de DBA (sim/nao)"
+        required: false
+        default: "nao"
       publicar:
         description: "Publicar no site (não = só teste, mostra o resultado no log)"
         required: false
@@ -31,6 +35,7 @@ jobs:
     runs-on: ubuntu-latest
     env:
       DESDE: ${{ github.event.inputs.desde }}
+      APENAS_DBA: ${{ github.event.inputs.so_dba == 'sim' && '1' || '0' }}
       LI_ESTADO_DIR: /tmp/li_estado
       LI_NO_GITHUB: "1"   # LinkedIn roda só no computador; apague esta linha para voltar
     timeout-minutes: 90

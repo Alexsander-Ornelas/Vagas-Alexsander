@@ -25,6 +25,11 @@ def _desde_padrao():
     return max(d, HOJE - timedelta(days=14)).isoformat()
 
 
+APENAS_DBA = os.environ.get("APENAS_DBA") == "1"   # busca só vagas de DBA / administrador de banco de dados
+def T(lista):
+    return [t for t in lista if re.search(r"dba|administrador", t)] if APENAS_DBA else lista
+
+
 DESDE = os.environ.get("DESDE") or _desde_padrao()   # DESDE=AAAA-MM-DD para recuperar dias parados
 UA = {"User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0 Safari/537.36",
       "Accept-Language": "pt-BR,pt;q=0.9,en;q=0.8"}
@@ -84,8 +89,8 @@ def vaga(id_, src, tit, emp, dia, mod, loc, ct, link, desc, sal=""):
 
 # ---------------- Gupy ----------------
 def gupy():
-    termos = ["analista de dados", "engenheiro de dados", "business intelligence", "analista de bi", "data engineer",
-              "data analyst", "analytics engineer", "power bi", "engenharia de dados", "inteligência de negócios", "analista de informações gerenciais", "analista de indicadores", "especialista em dados", "especialista em bi", "analista de insights", "analista de reporting", "dba", "administrador de banco de dados", "dba sql server"]
+    termos = T(["analista de dados", "engenheiro de dados", "business intelligence", "analista de bi", "data engineer",
+              "data analyst", "analytics engineer", "power bi", "engenharia de dados", "inteligência de negócios", "analista de informações gerenciais", "analista de indicadores", "especialista em dados", "especialista em bi", "analista de insights", "analista de reporting", "dba", "administrador de banco de dados", "dba sql server"])
     out, vistos, req = [], set(), 0
     for termo in termos:
         for off in range(0, 1000, 100):
@@ -121,7 +126,7 @@ def gupy():
 
 # ---------------- Sólides ----------------
 def solides():
-    termos = ["analista de dados", "engenheiro de dados", "analista de bi", "business intelligence", "data engineer", "power bi", "inteligência de negócios", "analista de informações gerenciais", "analista de indicadores", "especialista em dados", "especialista em bi", "analista de insights", "analista de reporting", "dba", "administrador de banco de dados", "dba sql server"]
+    termos = T(["analista de dados", "engenheiro de dados", "analista de bi", "business intelligence", "data engineer", "power bi", "inteligência de negócios", "analista de informações gerenciais", "analista de indicadores", "especialista em dados", "especialista em bi", "analista de insights", "analista de reporting", "dba", "administrador de banco de dados", "dba sql server"])
     out, vistos, req = [], set(), 0
     for termo in termos:
         for page in range(1, 8):
@@ -173,7 +178,7 @@ def solides():
 
 # ---------------- Trampos ----------------
 def trampos():
-    termos = ["analista de dados", "engenheiro de dados", "analista de bi", "business intelligence", "data engineer", "power bi", "inteligência de negócios", "analista de informações gerenciais", "analista de indicadores", "especialista em dados", "especialista em bi", "analista de insights", "analista de reporting", "dba", "administrador de banco de dados", "dba sql server"]
+    termos = T(["analista de dados", "engenheiro de dados", "analista de bi", "business intelligence", "data engineer", "power bi", "inteligência de negócios", "analista de informações gerenciais", "analista de indicadores", "especialista em dados", "especialista em bi", "analista de insights", "analista de reporting", "dba", "administrador de banco de dados", "dba sql server"])
     out, vistos, req = [], set(), 0
     for termo in termos:
         r = S.get("https://trampos.co/api/v2/opportunities", params={"tr": termo}, timeout=30); req += 1
@@ -264,9 +269,9 @@ def alertas_email():
 
 
 def linkedin(ja_no_site):
-    kws = ["analista de dados", "engenheiro de dados", "analista de bi", "business intelligence", "data engineer",
+    kws = T(["analista de dados", "engenheiro de dados", "analista de bi", "business intelligence", "data engineer",
            "data analyst", "analytics engineer", "power bi", "engenharia de dados", "inteligência de negócios",
-           "especialista em dados", "analista de indicadores", "dba", "administrador de banco de dados", "sql server dba"]
+           "especialista em dados", "analista de indicadores", "dba", "administrador de banco de dados", "sql server dba"])
     # geoId fixa o país/cidade (o texto de "location" é ignorado quando a busca vem de servidor fora do Brasil)
     locs = [("Brasil", {"f_WT": "2", "geoId": "106057199"}, False), ("Brasília, Distrito Federal, Brasil", {"geoId": "104413988"}, True)]
     est = carregar_estado()
@@ -397,7 +402,7 @@ def main():
         except Exception as e:
             registra(nome, ok=False, erro=repr(e)[:300])
             print("FALHA", nome, repr(e)[:300])
-    novas = [v for v in todas if v["id"] not in ja]
+    novas = [v for v in todas if v["id"] not in ja and (not APENAS_DBA or v.get("tipo") == "dba")]
     json.dump(novas, open(a.saida, "w", encoding="utf-8"), ensure_ascii=False, indent=1)
     LOG["total_aprovadas"] = len(novas)
     ok_pub = all(LOG["plataformas"].get(n, {}).get("ok") for n in ("Gupy", "Sólides", "Trampos"))
