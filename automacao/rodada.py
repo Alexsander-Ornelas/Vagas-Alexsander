@@ -7,9 +7,9 @@
 import json, re, unicodedata, sys, os, argparse
 AQUI = os.path.dirname(os.path.abspath(__file__)); sys.path.insert(0, AQUI)
 from gerar_curriculo import gerar
-NOMES = {"PBI":"Power BI","DAX":"DAX","PQ":"Power Query","SQL":"SQL","SQLS":"SQL Server","PY":"Python","SPK":"PySpark","FAB":"Microsoft Fabric","ADF":"Data Factory","AZ":"Azure","LH":"Lakehouse","ETL":"ETL/ELT","XL":"Excel","GIT":"Git","DIM":"Modelagem Dimensional","API":"APIs","GOV":"Qualidade de Dados","DASH":"Dashboards"}
+NOMES = {"PBI":"Power BI","DAX":"DAX","PQ":"Power Query","SQL":"SQL","SQLS":"SQL Server","PY":"Python","SPK":"PySpark","FAB":"Microsoft Fabric","DBX":"Databricks","ADF":"Data Factory","AZ":"Azure","LH":"Lakehouse","ETL":"ETL/ELT","XL":"Excel","GIT":"Git","DIM":"Modelagem Dimensional","API":"APIs","GOV":"Qualidade de Dados","DASH":"Dashboards"}
 PRIO_A = ["PBI","DAX","SQL","PQ","PY","DIM","GOV","XL","ETL","DASH","FAB","AZ","SQLS","SPK","GIT","API","ADF","LH"]
-PRIO_E = ["SPK","PY","SQL","ETL","FAB","ADF","LH","AZ","SQLS","DIM","GOV","GIT","API","PBI","DAX","PQ","XL","DASH"]
+PRIO_E = ["SPK","DBX","PY","SQL","ETL","FAB","ADF","LH","AZ","SQLS","DIM","GOV","GIT","API","PBI","DAX","PQ","XL","DASH"]
 
 def kws(codes, tipo):
     s = set(c for c in codes.split(",") if c)
@@ -22,8 +22,19 @@ def kws(codes, tipo):
     return top[:3], s
 
 NOMES_EN = dict(NOMES, DIM="Dimensional Modeling", GOV="Data Quality", API="APIs", ETL="ETL/ELT")
+def cv_dba(v, s):
+    """Vagas de DBA / administrador de banco de dados: na Maxs Tecnologia o cargo vira DBA Pleno (pedido do Alexsander, 15/12/2026)."""
+    if v.get("internacional"):
+        p1 = "I administer SQL Server databases: installation, configuration, T-SQL scripting (triggers, views, procedures and functions), query tuning, backup and restore, and user and permission management."
+        p2 = "I model and normalize data, build and maintain ETL solutions, automate tasks with scripts (Shell, PL/SQL, Python), document procedures and use Git for versioning" + (", with experience on AWS and Azure." if ("AZ" in s) else ".")
+        return {"titulo": "SQL Server DBA | T-SQL, Query Tuning and Backup/Restore", "ordem": "dba", "idioma": "en", "resumo": [p1, p2]}
+    p1 = "Administro bancos de dados SQL Server: instalação, configuração, scripts T-SQL (triggers, views, procedures e functions), tuning de queries, rotinas de backup e restore e gestão de usuários e permissões."
+    p2 = "Faço modelagem e normalização de dados, desenvolvo e mantenho soluções de ETL, automatizo tarefas com scripts (Shell, PL/SQL, Python), documento procedimentos e versiono com Git" + (", com experiência em AWS e Azure." if ("AZ" in s) else ".")
+    return {"titulo": "DBA Pleno | SQL Server, T-SQL e Tuning de Queries", "ordem": "dba", "resumo": [p1, p2]}
+
 def cv_para(v):
     tipo = v["tipo"]; top, s = kws(v.get("kw",""), tipo)
+    if tipo == "dba": return cv_dba(v, s)
     if v.get("internacional"):
         n = [NOMES_EN[c] for c in top]; lista = f"{n[0]}, {n[1]} and {n[2]}"
         if tipo == "engenheiro":
@@ -62,7 +73,9 @@ def salario(v):
     jr = re.search(r"j[uú]nior|\bjr\b|junior|\bI\b|associate", v["titulo"], re.I)
     if intl:
         return {"valor": "US$ 2.500 – US$ 4.500/mês (vaga internacional, faixa não divulgada)", "origem": "pesquisado", "fonte_nome": "Referência: vaga remota de Data Engineer da Sezzle no Brasil divulga US$ 2.800–4.500/mês", "fonte_url": "https://www.linkedin.com/jobs/view/4487945636/"}
-    if v["tipo"] == "engenheiro":
+    if v["tipo"] == "dba":
+        val = "R$ 4.500 – R$ 6.500/mês" if jr else "R$ 7.000 – R$ 10.000/mês"
+    elif v["tipo"] == "engenheiro":
         val = "R$ 5.000 – R$ 7.000/mês" if jr else "R$ 9.000 – R$ 13.000/mês"
     else:
         val = "R$ 4.000 – R$ 6.000/mês" if jr else "R$ 6.000 – R$ 9.000/mês"
@@ -73,7 +86,7 @@ def norm(s):
     return re.sub(r"[^a-z0-9]+", " ", s).strip()
 
 
-KRE = {"PBI":r"power ?bi","DAX":r"\bDAX\b","PQ":r"power ?query","SQL":r"\bSQL\b","SQLS":r"sql server|t-sql","PY":r"python","SPK":r"pyspark|spark","FAB":r"fabric","ADF":r"data factory","AZ":r"azure","LH":r"lakehouse","ETL":r"\bETL|ELT\b","XL":r"excel","GIT":r"\bgit\b","DIM":r"dimensional|modelagem","API":r"\bAPIs?\b","GOV":r"governan|qualidade","EN":r"ingl[eê]s"}
+KRE = {"PBI":r"power ?bi","DAX":r"\bDAX\b","PQ":r"power ?query","SQL":r"\bSQL\b","SQLS":r"sql server|t-sql","PY":r"python","SPK":r"pyspark|spark","FAB":r"fabric","DBX":r"databricks","ADF":r"data factory","AZ":r"azure","LH":r"lakehouse","ETL":r"\bETL|ELT\b","XL":r"excel","GIT":r"\bgit\b","DIM":r"dimensional|modelagem","API":r"\bAPIs?\b","GOV":r"governan|qualidade","EN":r"ingl[eê]s"}
 
 def chave(v):
     e = norm(v["empresa"]).replace("brasil","").replace("group","").split()[0] if norm(v["empresa"]) else ""
@@ -99,7 +112,7 @@ if not A.agora:  # sem --agora: usa o momento em que a busca terminou = agora, n
     A.agora = datetime.now(timezone(timedelta(hours=-3))).isoformat(timespec="seconds")
 old = open(A.vagas, encoding="utf-8").read()
 existentes = json.loads(old[old.index("{"):old.rindex("}")+1])["vagas"]
-for v in existentes: v.setdefault("links", {v["plataformas"][0]: v["link"]}); v.setdefault("tipo", "engenheiro" if re.search(r"engenh|engineer", v["titulo"], re.I) else "analista")
+for v in existentes: v.setdefault("links", {v["plataformas"][0]: v["link"]}); v.setdefault("tipo", "dba" if re.search(r"\bdba\b|administrador[a]? (de )?(banco|base)s? de dados|database (administrator|engineer)", v["titulo"], re.I) else "engenheiro" if re.search(r"engenh|engineer", v["titulo"], re.I) else "analista")
 novas = []
 for r in json.load(open(A.busca, encoding="utf-8")):
     novas.append({"id":r["id"],"dia":r["dia"],"titulo":r["tit"],"empresa":r["emp"],"contrato":r.get("ct") or "Não informado","local":r["loc"],"modalidade":r["mod"],

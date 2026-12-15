@@ -41,7 +41,7 @@ MESES = {m: i for i, m in enumerate("jan fev mar abr mai jun jul ago set out nov
 TERMOS = ["analista de dados", "engenheiro de dados", "analista de bi", "business intelligence", "data engineer", "power bi",
           # nomes parecidos (sem acento, porque entram na URL dos sites)
           "inteligencia de negocios", "analista de indicadores", "analista de informacoes gerenciais",
-          "analista de insights", "analista de reporting", "especialista em dados"]
+          "analista de insights", "analista de reporting", "especialista em dados", "dba", "administrador de banco de dados", "dba sql server"]
 RES = {}
 
 
@@ -199,9 +199,9 @@ def vagascom(page, ja):
 # ---------------------------------------------------------------- Indeed
 def indeed(page, ja):
     urls = [("https://br.indeed.com/jobs?q=%s&l=Brasil&fromage=2&sc=0kf%%3Aattr%%28DSQF7%%29%%3B" % t.replace(" ", "+"), False)
-            for t in ["analista de dados", "engenheiro de dados", "data engineer", "analista de bi", "power bi", "data analyst"]]
+            for t in ["analista de dados", "engenheiro de dados", "data engineer", "analista de bi", "power bi", "data analyst", "dba", "administrador de banco de dados"]]
     urls += [("https://br.indeed.com/jobs?q=%s&l=Bras%%C3%%ADlia%%2C+DF&fromage=2" % t.replace(" ", "+"), True)
-             for t in ["analista de dados", "engenheiro de dados", "business intelligence"]]
+             for t in ["analista de dados", "engenheiro de dados", "business intelligence", "dba"]]
     mapa = {}
     for url, bsb in urls:
         page.goto(url, wait_until="domcontentloaded"); page.wait_for_timeout(3000)
@@ -297,7 +297,7 @@ FEED_JS = """() => [...document.querySelectorAll('[role="listitem"]')].filter(e 
   return {tx: tx.slice(0, 3000), urn: html ? html[0] : '', link: link.split('?')[0], ext: ext.slice(0, 3)};
 }).filter(x => x.tx.length > 80)"""
 BUSCAS_FEED = ["contratando analista de dados", "vaga engenheiro de dados", "vaga analista de BI", "estamos contratando power bi",
-               "vaga analista de dados remoto", "hiring data engineer brasil", "vaga dados Brasília"]
+               "vaga analista de dados remoto", "hiring data engineer brasil", "vaga dados Brasília", "vaga DBA", "vaga administrador de banco de dados"]
 
 
 def linkedin_feed(page, ja):

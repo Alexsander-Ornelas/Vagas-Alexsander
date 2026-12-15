@@ -1,15 +1,15 @@
 """Regras da busca de vagas do Alexsander (as mesmas que o Claude aplicava à mão).
 
-- Cargo: Analista de Dados, Engenheiro de Dados, BI e nomes parecidos.
+- Cargo: Analista de Dados, Engenheiro de Dados, BI, DBA / Administrador de Banco de Dados e nomes parecidos.
 - Local: Brasil só remoto; Brasília/DF qualquer modelo. Remota que exige morar em outra cidade não entra.
 - Nível: Júnior, Pleno ou sem nível no título; sem nível + mais de 5 anos exigidos = fora.
 - Vagas exclusivas/afirmativas PcD não entram (o rodada.py também descarta).
 """
 import re, unicodedata
 
-CARGO = re.compile(r"(analista|analyst|engenheir[oa]|engineer|desenvolvedor[a]?|developer|consultor[a]?|especialista)", re.I)
-AREA = re.compile(r"(dados|\bdata\b|\bbi\b|business intelligence|analytics|power ?bi|intelig[êe]ncia (de )?(neg[óo]cios|mercado|comercial|anal[íi]tica)|informa[çc][õo]es gerenciais|indicadores|insights?|reporting|\betl\b)", re.I)
-FORA = re.compile(r"(cientista|scientist|est[áa]gi|intern\b|trainee|aprendiz|machine learning|\bml\b|professor|instrutor|student|custos|backend|banco de dados|\bdba\b|\bredes\b|comunica[çc][ãa]o de dados)", re.I)
+CARGO = re.compile(r"(analista|analyst|engenheir[oa]|engineer|desenvolvedor[a]?|developer|consultor[a]?|especialista|administrador[a]?|\bdba\b|database)", re.I)
+AREA = re.compile(r"(dados|\bdata\b|\bdba\b|banco de dados|database|sql server|\bbi\b|business intelligence|analytics|power ?bi|intelig[êe]ncia (de )?(neg[óo]cios|mercado|comercial|anal[íi]tica)|informa[çc][õo]es gerenciais|indicadores|insights?|reporting|\betl\b)", re.I)
+FORA = re.compile(r"(cientista|scientist|est[áa]gi|intern\b|trainee|aprendiz|machine learning|\bml\b|professor|instrutor|student|custos|backend|\bredes\b|comunica[çc][ãa]o de dados)", re.I)
 SENIOR = re.compile(r"(s[eê]nior|\bsr\.?\b|\biii\b|\biv\b|\blead\b|l[ií]der|coordenador|gerente|manager|principal|staff|\bhead\b|expert)", re.I)
 ESPEC = re.compile(r"(especialista|specialist)", re.I)
 TEM_NIVEL = re.compile(r"(j[uú]nior|\bjr\.?\b|pleno|\bpl\b|\bi\b|\bii\b|mid[- ]?level|\bmid\b|associate)", re.I)
@@ -69,8 +69,14 @@ def eh_pcd(texto):
     return bool(PCD.search(texto or ""))
 
 
+DBA = re.compile(r"\bdba\b|administrador[a]? (de )?(banco|base)s? de dados|banco de dados|database (administrator|engineer)|sql server", re.I)
+
+
 def tipo(titulo):
-    return "engenheiro" if re.search(r"engenh|engineer", titulo or "", re.I) else "analista"
+    t = titulo or ""
+    if DBA.search(t):
+        return "dba"
+    return "engenheiro" if re.search(r"engenh|engineer", t, re.I) else "analista"
 
 
 def norm(s):

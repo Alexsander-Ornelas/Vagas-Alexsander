@@ -2,7 +2,7 @@
 
 Uso: python3 gerar_curriculo.py dados_vaga.json saida.pdf
 O JSON traz só o que muda por vaga: titulo, resumo (lista de parágrafos),
-ordem ("analista" ou "engenheiro"), idioma ("pt" ou "en") e, opcionalmente,
+ordem ("analista", "engenheiro" ou "dba"), idioma ("pt" ou "en") e, opcionalmente,
 bullets ajustados por experiência. Nada além do que está aqui pode entrar no currículo.
 """
 import json, sys
@@ -31,29 +31,43 @@ BASE = {
   "secoes": ["RESUMO PROFISSIONAL", "COMPETÊNCIAS TÉCNICAS", "EXPERIÊNCIA PROFISSIONAL", "FORMAÇÃO ACADÊMICA", "CURSOS E CERTIFICAÇÕES"],
   "competencias": [
     ("Engenharia de dados", "SQL Server, T-SQL, Python, PySpark, ETL/ELT, pipelines e notebooks."),
-    ("Plataforma e modelagem", "Microsoft Fabric, Data Factory, Lakehouse, Azure, modelagem relacional e dimensional."),
+    ("Banco de dados (DBA)", "administração de SQL Server, scripts T-SQL (triggers, views, procedures, functions), tuning de queries, backup e restore, usuários e permissões."),
+    ("Plataforma e modelagem", "Microsoft Fabric, Databricks, Data Factory, Lakehouse, AWS, Azure, modelagem relacional e dimensional (modelo estrela)."),
     ("Business Intelligence", "Power BI, DAX, Power Query (M), KPIs, visualização de dados e Excel avançado."),
     ("Qualidade e operação", "reconciliação, monitoramento, logs, alertas, governança, segurança de dados e documentação técnica."),
-    ("Ferramentas", "Git, Power Apps e Scrum."),
+    ("Ferramentas e métodos", "Git, Power Apps, Scrum e metodologias ágeis; automação de tarefas com scripts (Shell, PL/SQL, Python)."),
   ],
-  "extras": [("Integrações", "experiência com consumo de APIs."), ("Idioma", "inglês intermediário.")],
+  "extras": [("Integrações", "consumo de APIs, inclusive extração de dados do ERP TOTVS via API."), ("Idioma", "inglês intermediário.")],
   "maxs": {"cab": ("Maxs Tecnologia | São Paulo, SP", "Analista de Dados Pleno | 03/2023 - Atual"), "bullets": [
+    "Condução de projetos de dados para clientes, da solicitação à entrega, com metodologia ágil e Scrum.",
     "Extração, transformação e carga de dados em SQL Server, com cuidados de qualidade e governança na preparação de informações para relatórios e análises.",
     "Automação de relatórios de clientes com pipelines e notebooks PySpark, apoiando a atualização das informações de negócio.",
-    "Modelagem relacional e dimensional para estruturar dados destinados a relatórios e análises.",
+    "Atuação com Databricks em projetos de dados de clientes.",
+    "Modelagem relacional e dimensional (modelo estrela) em projetos com AWS e Azure.",
     "Reconciliação de dados e monitoramento de processos com logs e alertas para identificar divergências e falhas.",
     "Documentação técnica e atuação com segurança de dados nas soluções analíticas.",
     "Desenvolvimento de dashboards em Power BI para clientes, abrangendo finanças, comercial, marketing, RH e DRE.",
     "Análises estatísticas em Excel e criação de aplicações em Power Apps para melhoria de processos internos."]},
+  "maxs_dba": {"cab": ("Maxs Tecnologia | São Paulo, SP", "DBA Pleno | 03/2023 - Atual"), "bullets": [
+    "Instalação, configuração e administração de bancos de dados SQL Server para clientes da empresa.",
+    "Desenvolvimento de scripts T-SQL (triggers, views, procedures e functions) e tuning de queries para melhorar o desempenho.",
+    "Modelagem de dados, normalização e otimização de bancos de dados.",
+    "Rotinas de movimentação de dados, como backup e restore, e criação de usuários e permissões conforme solicitado.",
+    "Desenvolvimento, implementação e manutenção de soluções de ETL e automação de tarefas com scripts (Shell, PL/SQL, Python); atuação também com Databricks.",
+    "Documentação de processos, procedimentos e especificações técnicas; versionamento de scripts com Git.",
+    "Desenvolvimento de dashboards em Power BI para clientes, conforme as requisições solicitadas."]},
   "ctj": {"cab": ("Casa Thomas Jefferson | Brasília, DF", "Engenheiro de Dados | 04/2024 - Atual"), "bullets": [
     "Automação da geração e atualização de relatórios com Microsoft Fabric e notebooks PySpark, eliminando o levantamento manual de dados durante reuniões executivas.",
+    "Extração de dados do ERP TOTVS por meio de scripts e consumo de API para alimentar os projetos de dados no Microsoft Fabric.",
     "Ajuste de consultas SQL para reduzir o tempo de carregamento dos dados no Microsoft Fabric e apoiar a disponibilização de informações para análise.",
     "Desenvolvimento de dashboards em Power BI para a liderança, com indicadores de DRE, fluxo de alunos, vendas, faturamento, inadimplência e NPS de cancelamento.",
     "Criação de indicadores de participação dos vendedores nas vendas e no lucro, apoiando a análise de desempenho comercial."]},
   "suporte": {"cab": ("Casa Thomas Jefferson | Brasília, DF", "Suporte Técnico de TI N2 | 02/2022 - 04/2024"), "bullets": [
-    "Suporte a hardware, software e telefonia IP; manutenção de infraestrutura de rede e contas de usuários em ambientes Cloud e Active Directory."]},
+    "Suporte técnico N2: monitoramento e manutenção da rede local, Wi-Fi e cabeamento estruturado; configuração de e-mail, web, FTP e VPN; telefonia IP, VOIP e videoconferência.",
+    "Criação, alteração e exclusão de acessos de usuários em ambientes Cloud e Active Directory; instalação e configuração de software e hardware, com orientação aos usuários.",
+    "Documentação técnica da rede, gestão de chamados e suporte ao ERP TOTVS."]},
   "estagio": {"cab": ("Casa Thomas Jefferson | Brasília, DF", "Estagiário de TI | 07/2021 - 02/2022"), "bullets": [
-    "Apoio ao suporte técnico e às atividades de infraestrutura de TI."]},
+    "Atendimento ao cliente, abertura e acompanhamento de chamados com fornecedores de TI e manutenção de hardware."]},
   "formacao": ("Bacharelado em Ciência da Computação", "Centro Universitário Estácio de Brasília | 2018 - 2022"),
   "cursos": [("Power Tuning", "Performance SQL Server Part 1; Dia a Dia de DBA."),
     ("Xperiun", "Power BI Specialist; DAX Master; Data Expert; Storytelling e Visualização de Dados 2.0."),
@@ -65,29 +79,43 @@ BASE = {
   "secoes": ["PROFESSIONAL SUMMARY", "TECHNICAL SKILLS", "PROFESSIONAL EXPERIENCE", "EDUCATION", "COURSES AND CERTIFICATIONS"],
   "competencias": [
     ("Data engineering", "SQL Server, T-SQL, Python, PySpark, ETL/ELT, pipelines and notebooks."),
-    ("Platform and modeling", "Microsoft Fabric, Data Factory, Lakehouse, Azure, relational and dimensional modeling."),
+    ("Databases (DBA)", "SQL Server administration, T-SQL scripts (triggers, views, procedures, functions), query tuning, backup and restore, users and permissions."),
+    ("Platform and modeling", "Microsoft Fabric, Databricks, Data Factory, Lakehouse, AWS, Azure, relational and dimensional modeling (star schema)."),
     ("Business Intelligence", "Power BI, DAX, Power Query (M), KPIs, data visualization and advanced Excel."),
     ("Quality and operations", "reconciliation, monitoring, logs, alerts, governance, data security and technical documentation."),
-    ("Tools", "Git, Power Apps and Scrum."),
+    ("Tools and methods", "Git, Power Apps, Scrum and agile methods; task automation with scripts (Shell, PL/SQL, Python)."),
   ],
-  "extras": [("Integrations", "experience consuming APIs."), ("Language", "intermediate English; native Portuguese.")],
+  "extras": [("Integrations", "API consumption, including data extraction from the TOTVS ERP via API."), ("Language", "intermediate English; native Portuguese.")],
   "maxs": {"cab": ("Maxs Tecnologia | São Paulo, Brazil", "Mid-level Data Analyst | 03/2023 - Present"), "bullets": [
+    "Led client data projects from request to delivery, using agile methods and Scrum.",
     "Extraction, transformation and loading of data in SQL Server, with attention to data quality and governance when preparing information for reports and analyses.",
     "Automation of client reports with pipelines and PySpark notebooks, supporting the refresh of business information.",
-    "Relational and dimensional modeling to structure data for reports and analyses.",
+    "Worked with Databricks on client data projects.",
+    "Relational and dimensional modeling (star schema) in projects on AWS and Azure.",
     "Data reconciliation and process monitoring with logs and alerts to identify discrepancies and failures.",
     "Technical documentation and data security practices in analytics solutions.",
     "Development of Power BI dashboards for clients covering finance, sales, marketing, HR and income statement (P&L).",
     "Statistical analyses in Excel and Power Apps applications to improve internal processes."]},
+  "maxs_dba": {"cab": ("Maxs Tecnologia | São Paulo, Brazil", "Mid-level DBA | 03/2023 - Present"), "bullets": [
+    "Installation, configuration and administration of SQL Server databases for the company's clients.",
+    "Development of T-SQL scripts (triggers, views, procedures and functions) and query tuning to improve performance.",
+    "Data modeling, normalization and database optimization.",
+    "Data movement routines such as backup and restore, and creation of users and permissions as requested.",
+    "Development, implementation and maintenance of ETL solutions and task automation with scripts (Shell, PL/SQL, Python); also worked with Databricks.",
+    "Documentation of processes, procedures and technical specifications; script versioning with Git.",
+    "Development of Power BI dashboards for clients according to their requests."]},
   "ctj": {"cab": ("Casa Thomas Jefferson | Brasília, Brazil", "Data Engineer | 04/2024 - Present"), "bullets": [
     "Automated report generation and refresh with Microsoft Fabric and PySpark notebooks, eliminating manual data gathering during executive meetings.",
+    "Extracted data from the TOTVS ERP through scripts and API calls to feed data projects in Microsoft Fabric.",
     "Tuned SQL queries to reduce data load time in Microsoft Fabric and speed up data availability for analysis.",
     "Developed Power BI dashboards for leadership with P&L, student flow, sales, revenue, delinquency and cancellation NPS indicators.",
     "Built indicators of each salesperson's share of sales and profit, supporting sales performance analysis."]},
   "suporte": {"cab": ("Casa Thomas Jefferson | Brasília, Brazil", "IT Support Technician (Tier 2) | 02/2022 - 04/2024"), "bullets": [
-    "Hardware, software and IP telephony support; maintenance of network infrastructure and user accounts in Cloud and Active Directory environments."]},
+    "Tier 2 support: monitoring and maintenance of the local network, Wi-Fi and structured cabling; email, web, FTP and VPN setup; IP telephony, VoIP and videoconferencing.",
+    "Creation, change and removal of user access in Cloud and Active Directory environments; software and hardware installation and configuration, guiding users.",
+    "Network technical documentation, ticket management and TOTVS ERP support."]},
   "estagio": {"cab": ("Casa Thomas Jefferson | Brasília, Brazil", "IT Intern | 07/2021 - 02/2022"), "bullets": [
-    "Supported technical support and IT infrastructure activities."]},
+    "Customer service, opening and following up tickets with IT vendors, and hardware maintenance."]},
   "formacao": ("Bachelor's Degree in Computer Science", "Centro Universitário Estácio de Brasília | 2018 - 2022"),
   "cursos": [("Power Tuning", "SQL Server Performance Part 1; DBA Day to Day."),
     ("Xperiun", "Power BI Specialist; DAX Master; Data Expert; Data Storytelling and Visualization 2.0."),
@@ -109,7 +137,7 @@ def gerar(v, saida):
     story.append(Spacer(1, 6))
     story += [Paragraph(f"<b>{k}:</b> {t}", linha) for k, t in B["extras"]]
     story.append(Paragraph(B["secoes"][2], secao))
-    ordem = ["ctj", "maxs"] if v["ordem"] == "engenheiro" else ["maxs", "ctj"]
+    ordem = {"engenheiro": ["ctj", "maxs"], "dba": ["maxs_dba", "ctj"]}.get(v["ordem"], ["maxs", "ctj"])
     for chave in ordem + ["suporte", "estagio"]:
         exp = B[chave]
         bullets = v.get("bullets", {}).get(chave) or exp["bullets"]
