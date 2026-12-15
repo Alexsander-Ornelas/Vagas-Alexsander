@@ -1,229 +1,5 @@
 [
  {
-  "id": "indeed-5dee6859ec090ebd",
-  "src": [
-   "Indeed"
-  ],
-  "tit": "[Job - 32666] Specialist, AWS Data Developer, Brasil",
-  "emp": "CI&T",
-  "dia": "2026-12-07",
-  "loc_txt": "Remoto",
-  "remoto": true,
-  "sal": "",
-  "link": "https://br.indeed.com/viewjob?jk=5dee6859ec090ebd",
-  "desc": "&lt;ul style=\"list-style-type:circle;Margin-top: 0px;Margin-bottom: 0px;padding-left:20px;\"&gt; &lt;li style=\"Margin-bottom:0px;\"&gt;O candidato será responsável por projetar e otimizar pipelines de dados.&lt;/li&gt;&lt;li&gt;Orquestração e Bancos de Dados: Prática com Apache Airflow e sólida experiência em…&lt;/li&gt;&lt;/ul&gt;"
- },
- {
-  "id": "indeed-45b7c769c067cd23",
-  "src": [
-   "Indeed"
-  ],
-  "tit": "Especialista de Governança e Qualidade de Informações Regulatórias",
-  "emp": "Asaas",
-  "dia": "2026-12-07",
-  "loc_txt": "Remoto",
-  "remoto": true,
-  "sal": "",
-  "link": "https://br.indeed.com/viewjob?jk=45b7c769c067cd23",
-  "desc": "&lt;ul style=\"list-style-type:circle;Margin-top: 0px;Margin-bottom: 0px;padding-left:20px;\"&gt; &lt;li style=\"Margin-bottom:0px;\"&gt;Não tem problema, possibilitamos o trabalho remoto/home office.&lt;/li&gt;&lt;li&gt;Experiência com Databricks, Power BI ou ferramentas similares.&lt;/li&gt;&lt;/ul&gt;"
- },
- {
-  "id": "indeed-a03b5fcd83b038ff",
-  "src": [
-   "Indeed"
-  ],
-  "tit": "Pessoa Engenheira de Dados - Foco em Power Platform",
-  "emp": "BIP Brasil",
-  "dia": "2026-12-07",
-  "loc_txt": "Remoto",
-  "remoto": true,
-  "sal": "",
-  "link": "https://br.indeed.com/viewjob?jk=a03b5fcd83b038ff",
-  "desc": "&lt;ul style=\"list-style-type:circle;Margin-top: 0px;Margin-bottom: 0px;padding-left:20px;\"&gt; &lt;li&gt;Cada BIPer assume o protagonismo na construção de um futuro melhor, reconhecendo que, juntos, somos capazes de conquistar muito mais.&lt;/li&gt;&lt;/ul&gt;"
- },
- {
-  "id": "indeed-6db86e12fba433b1",
-  "src": [
-   "Indeed"
-  ],
-  "tit": "Profissional Analista de PI System",
-  "emp": "Radix Engenharia e Software",
-  "dia": "2026-12-07",
-  "loc_txt": "Remoto",
-  "remoto": true,
-  "sal": "",
-  "link": "https://br.indeed.com/viewjob?jk=6db86e12fba433b1",
-  "desc": "&lt;ul style=\"list-style-type:circle;Margin-top: 0px;Margin-bottom: 0px;padding-left:20px;\"&gt; &lt;li style=\"Margin-bottom:0px;\"&gt;Parceria com empresas de coworking no Brasil.&lt;/li&gt;&lt;li style=\"Margin-bottom:0px;\"&gt;Clube de vantagens com descontos em diversos parceiros.&lt;/li&gt;&lt;li&gt;Experiência em projetos offshore ou no setor de óleo e gás…&lt;/li&gt;&lt;/ul&gt;"
- },
- {
-  "id": "indeed-f520a49d6f31d15b",
-  "src": [
-   "Indeed"
-  ],
-  "tit": "Analista Sênior de Segurança da Informação - CSIRT / Incident Response",
-  "emp": "Agtech Soluções em Tecnologia",
-  "dia": "2026-12-07",
-  "loc_txt": "Remoto",
-  "remoto": true,
-  "sal": "",
-  "link": "https://br.indeed.com/viewjob?jk=f520a49d6f31d15b",
-  "desc": "&lt;ul style=\"list-style-type:circle;Margin-top: 0px;Margin-bottom: 0px;padding-left:20px;\"&gt; &lt;li&gt;Conhecimento sólido em ambientes Windows Server e Linux, incluindo análise de logs, serviços, processos, autenticação e mecanismos de persistência;&lt;/li&gt;&lt;/ul&gt;"
- },
- {
-  "id": "indeed-28883dd038a3dc27",
-  "src": [
-   "Indeed"
-  ],
-  "tit": "Analista de Projetos | Innovation & Ventures | Belo Horizonte",
-  "emp": "Deloitte",
-  "dia": "2026-12-07",
-  "loc_txt": "Remoto",
-  "remoto": true,
-  "sal": "",
-  "link": "https://br.indeed.com/viewjob?jk=28883dd038a3dc27",
-  "desc": "&lt;ul style=\"list-style-type:circle;Margin-top: 0px;Margin-bottom: 0px;padding-left:20px;\"&gt; &lt;li style=\"Margin-bottom:0px;\"&gt;Conhecimento intermediário/avançado em Excel e Power Point.&lt;/li&gt;&lt;li&gt;Experiência em Venture Capital, Corporate Venture Capital, M&A ou mercado financeiro;&lt;/li&gt;&lt;/ul&gt;"
- },
- {
-  "id": "indeed-90fe570f968b236f",
-  "src": [
-   "Indeed"
-  ],
-  "tit": "Pessoa Analista de Serviços Pl – Migração de Sistemas (Remoto) - 3804",
-  "emp": "Starian",
-  "dia": "2026-12-07",
-  "loc_txt": "Remoto",
-  "remoto": true,
-  "sal": "",
-  "link": "https://br.indeed.com/viewjob?jk=90fe570f968b236f",
-  "desc": "&lt;ul style=\"list-style-type:circle;Margin-top: 0px;Margin-bottom: 0px;padding-left:20px;\"&gt; &lt;li style=\"Margin-bottom:0px;\"&gt;Conhecimento intermediário em SQL, manipulação de dados e Excel/Planilhas.&lt;/li&gt;&lt;li&gt;Tratar, validar e transformar dados, garantindo qualidade e consistência nas…&lt;/li&gt;&lt;/ul&gt;"
- },
- {
-  "id": "indeed-322c159a432cf726",
-  "src": [
-   "Indeed"
-  ],
-  "tit": "Pessoa Analista de Dados Júnior",
-  "emp": "AMcom",
-  "dia": "2026-12-07",
-  "loc_txt": "Remoto",
-  "remoto": true,
-  "sal": "",
-  "link": "https://br.indeed.com/viewjob?jk=322c159a432cf726",
-  "desc": "&lt;ul style=\"list-style-type:circle;Margin-top: 0px;Margin-bottom: 0px;padding-left:20px;\"&gt; &lt;li style=\"Margin-bottom:0px;\"&gt;Conhecimentos básicos em Python aplicado à análise de dados.&lt;/li&gt;&lt;li&gt;Por isso, precisamos de pessoas apaixonados por desafios e com sede de aprendizado contínuo.&lt;/li&gt;&lt;/ul&gt;"
- },
- {
-  "id": "indeed-83ff7196642f2db2",
-  "src": [
-   "Indeed"
-  ],
-  "tit": "Analista de Requisitos Pleno",
-  "emp": "Unisys",
-  "dia": "2026-12-07",
-  "loc_txt": "Remoto",
-  "remoto": true,
-  "sal": "",
-  "link": "https://br.indeed.com/viewjob?jk=83ff7196642f2db2",
-  "desc": "&lt;ul style=\"list-style-type:circle;Margin-top: 0px;Margin-bottom: 0px;padding-left:20px;\"&gt; &lt;li style=\"Margin-bottom:0px;\"&gt;D) Ser proativo e capaz de tomar decisões tempestivas no seu contexto de atuação.&lt;/li&gt;&lt;li&gt;Mestrado ou doutorado) na área de Tecnologia da Informação de, no mínimo, 360…&lt;/li&gt;&lt;/ul&gt;"
- },
- {
-  "id": "indeed-e2335156667cb605",
-  "src": [
-   "Indeed"
-  ],
-  "tit": "Analista Desenvolvedor | ASP Clássico",
-  "emp": "ENVOLTI SISTEMAS DE INFORMACAOENVOLTI SISTEMAS DE INFORMACAO",
-  "dia": "2026-12-07",
-  "loc_txt": "Remoto",
-  "remoto": true,
-  "sal": "",
-  "link": "https://br.indeed.com/viewjob?jk=e2335156667cb605",
-  "desc": "&lt;ul style=\"list-style-type:circle;Margin-top: 0px;Margin-bottom: 0px;padding-left:20px;\"&gt; &lt;li style=\"Margin-bottom:0px;\"&gt;Conhecimento de boas práticas de segurança em aplicações web.&lt;/li&gt;&lt;li&gt;Conhecimento em ADO (ActiveX Data Objects) para acesso a banco de dados.&lt;/li&gt;&lt;/ul&gt;"
- },
- {
-  "id": "indeed-8e38574f3d3726a6",
-  "src": [
-   "Indeed"
-  ],
-  "tit": "Analista de Sourcing Internacional",
-  "emp": "W.Brazil Trader",
-  "dia": "2026-12-07",
-  "loc_txt": "Remoto",
-  "remoto": true,
-  "sal": "R$ 3.362 – R$ 5.476/mês",
-  "link": "https://br.indeed.com/viewjob?jk=8e38574f3d3726a6",
-  "desc": "&lt;ul style=\"list-style-type:circle;Margin-top: 0px;Margin-bottom: 0px;padding-left:20px;\"&gt; &lt;li style=\"Margin-bottom:0px;\"&gt;Pagamento de 50% de mensalidade de atividade física;&lt;/li&gt;&lt;li style=\"Margin-bottom:0px;\"&gt;Elaborar simulações de operação de importação;&lt;/li&gt;&lt;li&gt;Ações de endomarketing e programas de bem-estar.&lt;/li&gt;&lt;/ul&gt;"
- },
- {
-  "id": "indeed-a568925985874657",
-  "src": [
-   "Indeed"
-  ],
-  "tit": "Analista de Segurança da Informação Júnior (SOC)",
-  "emp": "Skyone",
-  "dia": "2026-12-07",
-  "loc_txt": "Remoto",
-  "remoto": true,
-  "sal": "",
-  "link": "https://br.indeed.com/viewjob?jk=a568925985874657",
-  "desc": "&lt;ul style=\"list-style-type:circle;Margin-top: 0px;Margin-bottom: 0px;padding-left:20px;\"&gt; &lt;li&gt;Desempenhar atividades rotineiras como atendimento de chamados, verificação de monitoração e aprender novas tecnologias;&lt;/li&gt;&lt;/ul&gt;"
- },
- {
-  "id": "indeed-0f6480340b3335f5",
-  "src": [
-   "Indeed"
-  ],
-  "tit": "Analista de Testes",
-  "emp": "CRP Tech",
-  "dia": "2026-12-07",
-  "loc_txt": "Remoto",
-  "remoto": true,
-  "sal": "",
-  "link": "https://br.indeed.com/viewjob?jk=0f6480340b3335f5",
-  "desc": "&lt;ul style=\"list-style-type:circle;Margin-top: 0px;Margin-bottom: 0px;padding-left:20px;\"&gt; &lt;li style=\"Margin-bottom:0px;\"&gt;Testes de segurança de aplicações, incluindo análise estática (SAST) e dinâmica (DAST).&lt;/li&gt;&lt;li&gt;Princípios e práticas de desenvolvimento ágil de software, incluindo…&lt;/li&gt;&lt;/ul&gt;"
- },
- {
-  "id": "indeed-6f1d257bba698f15",
-  "src": [
-   "Indeed"
-  ],
-  "tit": "Analista SOC (Security Operations Center) Pleno",
-  "emp": "Asaas",
-  "dia": "2026-12-07",
-  "loc_txt": "Remoto",
-  "remoto": true,
-  "sal": "",
-  "link": "https://br.indeed.com/viewjob?jk=6f1d257bba698f15",
-  "desc": "&lt;ul style=\"list-style-type:circle;Margin-top: 0px;Margin-bottom: 0px;padding-left:20px;\"&gt; &lt;li&gt;Identificar lacunas de monitoramento e propor ativamente novos casos de uso para o SIEM, com base no framework MITRE ATT&CK, em TTPs relevantes ao negócio,…&lt;/li&gt;&lt;/ul&gt;"
- },
- {
-  "id": "indeed-92314d3c40b95b09",
-  "src": [
-   "Indeed"
-  ],
-  "tit": "Analista de Mídia Pleno (On & Off)",
-  "emp": "Brivia",
-  "dia": "2026-12-07",
-  "loc_txt": "Remoto",
-  "remoto": true,
-  "sal": "",
-  "link": "https://br.indeed.com/viewjob?jk=92314d3c40b95b09",
-  "desc": "&lt;ul style=\"list-style-type:circle;Margin-top: 0px;Margin-bottom: 0px;padding-left:20px;\"&gt; &lt;li style=\"Margin-bottom:0px;\"&gt;Atuar no relacionamento direto com o cliente, participando de reuniões de alinhamento e apresentação de resultados;&lt;/li&gt;&lt;li&gt;Experiência prévia com o sistema VBS;&lt;/li&gt;&lt;/ul&gt;"
- },
- {
-  "id": "indeed-75033cb7789bb504",
-  "src": [
-   "Indeed"
-  ],
-  "tit": "ANALISTA DE EXPERIENCIA DO CLIENTE JUNIOR",
-  "emp": "Qive",
-  "dia": "2026-12-07",
-  "loc_txt": "Remoto",
-  "remoto": true,
-  "sal": "",
-  "link": "https://br.indeed.com/viewjob?jk=75033cb7789bb504",
-  "desc": "&lt;ul style=\"list-style-type:circle;Margin-top: 0px;Margin-bottom: 0px;padding-left:20px;\"&gt; &lt;li style=\"Margin-bottom:0px;\"&gt;Auxílio creche ou babá para filhos de até 06 anos de idade;&lt;/li&gt;&lt;li&gt;Nossa trajetória é marcada por um propósito simples:‍ redefinir todo o ciclo de contas a pagar das…&lt;/li&gt;&lt;/ul&gt;"
- },
- {
   "id": "indeed-c46af356916144d1",
   "src": [
    "Indeed"
@@ -350,20 +126,6 @@
   "desc": "&lt;ul style=\"list-style-type:circle;Margin-top: 0px;Margin-bottom: 0px;padding-left:20px;\"&gt; &lt;li style=\"Margin-bottom:0px;\"&gt;Organizar e enviar dados completos para fechamento da folha;&lt;/li&gt;&lt;li&gt;Manter organização documental de RH/DP;&lt;/li&gt;&lt;/ul&gt;"
  },
  {
-  "id": "indeed-e5cbcb7c16de7f0e",
-  "src": [
-   "Indeed"
-  ],
-  "tit": "Educador",
-  "emp": "COMSENSO DESENVOLVIMENTO PROFISSIONAL",
-  "dia": "2026-12-07",
-  "loc_txt": "Brasília, DF",
-  "remoto": false,
-  "sal": "",
-  "link": "https://br.indeed.com/viewjob?jk=e5cbcb7c16de7f0e",
-  "desc": "A partir de R$ 2.124 por mês &lt;ul style=\"list-style-type:circle;Margin-top: 0px;Margin-bottom: 0px;padding-left:20px;\"&gt; &lt;li style=\"Margin-bottom:0px;\"&gt;Vagas nas unidades - Lago Norte*.&lt;/li&gt;&lt;li style=\"Margin-bottom:0px;\"&gt;Ministrar aulas seguindo a metodologia do Método Supera;&lt;/li&gt;&lt;li&gt;Estimular habilidades cognitivas, como memória, atenção, raciocínio…&lt;/li&gt;&lt;/ul&gt;"
- },
- {
   "id": "indeed-991db3d3a160978a",
   "src": [
    "Indeed"
@@ -392,20 +154,6 @@
   "desc": "&lt;ul style=\"list-style-type:circle;Margin-top: 0px;Margin-bottom: 0px;padding-left:20px;\"&gt; &lt;li style=\"Margin-bottom:0px;\"&gt;Conhecimento em arquitetura de dados, especialmente no modelo Medalhão;&lt;/li&gt;&lt;li&gt;Atuar como referência técnica do time de Engenharia de Dados;&lt;/li&gt;&lt;/ul&gt;"
  },
  {
-  "id": "indeed-bc4fbc94e67b1871",
-  "src": [
-   "Indeed"
-  ],
-  "tit": "Staff Security Engineer",
-  "emp": "Alice",
-  "dia": "2026-12-07",
-  "loc_txt": "Remoto",
-  "remoto": true,
-  "sal": "",
-  "link": "https://br.indeed.com/viewjob?jk=bc4fbc94e67b1871",
-  "desc": "&lt;ul style=\"list-style-type:circle;Margin-top: 0px;Margin-bottom: 0px;padding-left:20px;\"&gt; &lt;li&gt;Experiência com dados sensíveis (saúde, financeiro etc.) e com LGPD aplicada a dados de saúde, incluindo resposta a incidentes junto de Jurídico e Privacidade.&lt;/li&gt;&lt;/ul&gt;"
- },
- {
   "id": "indeed-7920b6f6f77eb730",
   "src": [
    "Indeed"
@@ -418,20 +166,6 @@
   "sal": "",
   "link": "https://br.indeed.com/viewjob?jk=7920b6f6f77eb730",
   "desc": "&lt;ul style=\"list-style-type:circle;Margin-top: 0px;Margin-bottom: 0px;padding-left:20px;\"&gt; &lt;li&gt;Somos a Vortigo - nascemos com o propósito de criar aplicativos mobile para um mundo em constante movimento, mas não paramos por aí.&lt;/li&gt;&lt;/ul&gt;"
- },
- {
-  "id": "indeed-aef9bda67956d85a",
-  "src": [
-   "Indeed"
-  ],
-  "tit": "Pessoa Engenheira de Dados - Foco em Automação SAP",
-  "emp": "BIP Brasil",
-  "dia": "2026-12-07",
-  "loc_txt": "Remoto",
-  "remoto": true,
-  "sal": "",
-  "link": "https://br.indeed.com/viewjob?jk=aef9bda67956d85a",
-  "desc": "&lt;ul style=\"list-style-type:circle;Margin-top: 0px;Margin-bottom: 0px;padding-left:20px;\"&gt; &lt;li&gt;Cada BIPer assume o protagonismo na construção de um futuro melhor, reconhecendo que, juntos, somos capazes de conquistar muito mais.&lt;/li&gt;&lt;/ul&gt;"
  },
  {
   "id": "indeed-e17f221c5daf5510",
@@ -474,20 +208,6 @@
   "sal": "",
   "link": "https://br.indeed.com/viewjob?jk=e74ffbf17e05af4c",
   "desc": "&lt;ul style=\"list-style-type:circle;Margin-top: 0px;Margin-bottom: 0px;padding-left:20px;\"&gt; &lt;li&gt;A Clicksign busca um Head de Segurança da Informação para liderar o time de segurança da informação e gerir o sistema de gestão de SI da Companhia.&lt;/li&gt;&lt;/ul&gt;"
- },
- {
-  "id": "indeed-7ccdeee7fec353b1",
-  "src": [
-   "Indeed"
-  ],
-  "tit": "Analista Segurança Informação Sr",
-  "emp": "VR",
-  "dia": "2026-12-07",
-  "loc_txt": "Remoto",
-  "remoto": true,
-  "sal": "",
-  "link": "https://br.indeed.com/viewjob?jk=7ccdeee7fec353b1",
-  "desc": "&lt;ul style=\"list-style-type:circle;Margin-top: 0px;Margin-bottom: 0px;padding-left:20px;\"&gt; &lt;li style=\"Margin-bottom:0px;\"&gt;Estamos buscando Analista Segurança Informação Sr para integrar nosso time VR.&lt;/li&gt;&lt;li&gt;Pós-graduação, MBA ou especialização em Segurança da Informação, Cyber Security,…&lt;/li&gt;&lt;/ul&gt;"
  },
  {
   "id": "indeed-30d8fcf0b756cb1b",
@@ -2098,5 +1818,103 @@
   "sal": "",
   "link": "https://br.indeed.com/viewjob?jk=c53a3ba2d9bf9c5f",
   "desc": "Competência no monitoramento de contratos, SLAs e KPIs, bem como na gestão de indicadores; Fornecer devolutivas resolutivas e proativas, mantendo os…"
+ },
+ {
+  "id": "indeed-5dbd0dee1cd23e15",
+  "src": [
+   "Indeed"
+  ],
+  "tit": "Engenheiro de Planejamento",
+  "emp": "VINCI Energies e suas marcas de atuação: Actemium, Axians e Omexom",
+  "dia": "2026-12-14",
+  "loc_txt": "Remoto",
+  "remoto": true,
+  "sal": "",
+  "link": "https://br.indeed.com/viewjob?jk=5dbd0dee1cd23e15",
+  "desc": "Empresa com alta taxa de resposta Desejável experiência no desenvolvimento de soluções de Business Intelligence (BI), análise de dados e automação de processos."
+ },
+ {
+  "id": "indeed-448291265f79220c",
+  "src": [
+   "Indeed"
+  ],
+  "tit": "COORDENADOR(A) DE ARQUITETURA, ENGENHARIA e PLATAFORMA DE DADOS - MATRIZ",
+  "emp": "Azul Linhas Aéreas Brasileiras",
+  "dia": "2026-12-14",
+  "loc_txt": "Remoto",
+  "remoto": true,
+  "sal": "",
+  "link": "https://br.indeed.com/viewjob?jk=448291265f79220c",
+  "desc": "Capacidade de traduzir necessidades de negócio em soluções técnicas de dados. Governança da arquitetura de dados (RBAC de infraestrutura, Hub & Spoke, Data…"
+ },
+ {
+  "id": "indeed-a2486b324e992f63",
+  "src": [
+   "Indeed"
+  ],
+  "tit": "AI Engineer (Generative AI & LLMOps) | MID | (Remote)",
+  "emp": "Air Company",
+  "dia": "2026-12-14",
+  "loc_txt": "Remoto",
+  "remoto": true,
+  "sal": "",
+  "link": "https://br.indeed.com/viewjob?jk=a2486b324e992f63",
+  "desc": "A AI/R é uma empresa de tecnologia que leva Agentic AI para o centro das operações de grandes players do mercado. Vivência com Git e versionamento de código."
+ },
+ {
+  "id": "indeed-0f57ff34a01820e1",
+  "src": [
+   "Indeed"
+  ],
+  "tit": "Pessoa Engenheira de Analytics Sênior",
+  "emp": "Banco BV",
+  "dia": "2026-12-14",
+  "loc_txt": "Remoto",
+  "remoto": true,
+  "sal": "",
+  "link": "https://br.indeed.com/viewjob?jk=0f57ff34a01820e1",
+  "desc": "Atuar na modelagem de dados e no desenvolvimento de pipelines e processos de ETL/ELT; Conhecimento em orquestração de dados, como Airflow ou Cloud Composer;"
+ },
+ {
+  "id": "indeed-f084a0ef29c03058",
+  "src": [
+   "Indeed"
+  ],
+  "tit": "Digital Insights Analista SR",
+  "emp": "Cadastra",
+  "dia": "2026-12-14",
+  "loc_txt": "Remoto",
+  "remoto": true,
+  "sal": "",
+  "link": "https://br.indeed.com/viewjob?jk=f084a0ef29c03058",
+  "desc": "Sólida experiência em Analytics Digital focado em insights para diagnósticos de funil, conversão de e-commerce, produtos digitais ou canais de aquisição,…"
+ },
+ {
+  "id": "indeed-eea6db3932673589",
+  "src": [
+   "Indeed"
+  ],
+  "tit": "CAS | Arquitetura de Solução",
+  "emp": "Sicredi",
+  "dia": "2026-12-14",
+  "loc_txt": "Remoto",
+  "remoto": true,
+  "sal": "",
+  "link": "https://br.indeed.com/viewjob?jk=eea6db3932673589",
+  "desc": "Definir e acompanhar requisitos não funcionais (performance, escalabilidade, segurança, disponibilidade e resiliência);"
+ },
+ {
+  "id": "indeed-9530048bf65838ce",
+  "src": [
+   "Indeed"
+  ],
+  "tit": "ENGENHEIRO DE SOFTWARE FULL STACK MOBILE (SODITECH Engineering & Technology)",
+  "emp": "Jobbol",
+  "dia": "2026-12-13",
+  "loc_txt": "Remoto",
+  "remoto": true,
+  "sal": "",
+  "link": "https://br.indeed.com/viewjob?jk=9530048bf65838ce",
+  "desc": "Atuar de forma integrada em todo o ciclo de sustentação dos serviços de conectividade. Atuar no desenvolvimento, sustentação e evolução dos serviços de…"
  }
 ]
