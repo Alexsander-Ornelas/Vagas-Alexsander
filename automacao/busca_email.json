@@ -1972,5 +1972,131 @@
   "sal": "R$ 1.828 – R$ 1.829/mês",
   "link": "https://br.indeed.com/viewjob?jk=46b1eb4877ac863b",
   "desc": "Ensino médio completo (desejável curso técnico ou superior em andamento em Administração ou áreas afins); Dar suporte no agendamento de reuniões e compromissos;"
+ },
+ {
+  "id": "indeed-e5a7ffa1068bd635",
+  "src": [
+   "Indeed"
+  ],
+  "tit": "Data Engineer (Databricks) | Mid/SR (Remote)",
+  "emp": "Air Company",
+  "dia": "2026-12-15",
+  "loc_txt": "Remoto",
+  "remoto": true,
+  "sal": "",
+  "link": "https://br.indeed.com/viewjob?jk=e5a7ffa1068bd635",
+  "desc": "Construir e manter pipelines de dados escaláveis e confiáveis, utilizando tecnologias de processamento distribuído para garantir a ingestão, transformação e…"
+ },
+ {
+  "id": "indeed-e8312c3b6a1f5b15",
+  "src": [
+   "Indeed"
+  ],
+  "tit": "ENGENHEIRO DE DADOS SÊNIOR (Blessed IT Consulting)",
+  "emp": "Jobbol",
+  "dia": "2026-12-15",
+  "loc_txt": "Remoto",
+  "remoto": true,
+  "sal": "",
+  "link": "https://br.indeed.com/viewjob?jk=e8312c3b6a1f5b15",
+  "desc": "Empresa de Recrutamento e Seleção busca profissional Engenheiro de Dados Sênior em Salvador. É uma empresa de recrutamento, seleção e consultoria de…"
+ },
+ {
+  "id": "indeed-213a623ea915c3a3",
+  "src": [
+   "Indeed"
+  ],
+  "tit": "Assistente de Data Science",
+  "emp": "Cortex",
+  "dia": "2026-12-15",
+  "loc_txt": "Remoto",
+  "remoto": true,
+  "sal": "",
+  "link": "https://br.indeed.com/viewjob?jk=213a623ea915c3a3",
+  "desc": "Como Assistente de Data Science , você trabalhará na nossa oferta de inteligência de localização, atuando na construção de modelos de Machine Learning diversos."
+ },
+ {
+  "id": "indeed-ff40ba2c6fedc70e",
+  "src": [
+   "Indeed"
+  ],
+  "tit": "IA Data Scientist | Mid (Remote)",
+  "emp": "Air Company",
+  "dia": "2026-12-15",
+  "loc_txt": "Remoto",
+  "remoto": true,
+  "sal": "",
+  "link": "https://br.indeed.com/viewjob?jk=ff40ba2c6fedc70e",
+  "desc": "Experiência no desenvolvimento de APIs e versionamento de código com Git. A AI/R é uma empresa de tecnologia que leva Agentic AI para o centro das operações de…"
+ },
+ {
+  "id": "indeed-3e78d3f480b0d747",
+  "src": [
+   "Indeed"
+  ],
+  "tit": "ANALISTA DE PLANEJAMENTO E ABASTECIMENTO SENIOR",
+  "emp": "Grupo Comolatti",
+  "dia": "2026-12-15",
+  "loc_txt": "Remoto",
+  "remoto": true,
+  "sal": "",
+  "link": "https://br.indeed.com/viewjob?jk=3e78d3f480b0d747",
+  "desc": "Referência nacional no aftermarket da indústria automotiva brasileira, o Grupo Comolatti possui uma trajetória de mais de 65 anos de tradição."
+ },
+ {
+  "id": "indeed-7042f313c36e24a7",
+  "src": [
+   "Indeed"
+  ],
+  "tit": "Product Designer (foco em IA e Inovação)",
+  "emp": "Clicksign",
+  "dia": "2026-12-14",
+  "loc_txt": "Remoto",
+  "remoto": true,
+  "sal": "",
+  "link": "https://br.indeed.com/viewjob?jk=7042f313c36e24a7",
+  "desc": "Mais de 6 anos de experiência na área de Design de Produto, atuando em times multidisciplinares de tecnologia em empresas de produtos digitais."
+ },
+ {
+  "id": "indeed-407fd90c5750225d",
+  "src": [
+   "Indeed"
+  ],
+  "tit": "[Dados] Ciência de Dados e IA Sênior | Corporativo (Remoto)",
+  "emp": "TOTVS",
+  "dia": "2026-12-15",
+  "loc_txt": "Remoto",
+  "remoto": true,
+  "sal": "",
+  "link": "https://br.indeed.com/viewjob?jk=407fd90c5750225d",
+  "desc": "Como Engenheiro(a) de Inteligência Artificial no Squad de Inovação, seu papel será pesquisar, experimentar, treinar e colocar em funcionamento soluções baseadas…"
+ },
+ {
+  "id": "indeed-ebf36bf55850261f",
+  "src": [
+   "Indeed"
+  ],
+  "tit": "Profissional Analista de Validação de Sistemas Computadorizados Pleno (CSV)",
+  "emp": "Radix Engenharia e Software",
+  "dia": "2026-12-15",
+  "loc_txt": "Remoto",
+  "remoto": true,
+  "sal": "",
+  "link": "https://br.indeed.com/viewjob?jk=ebf36bf55850261f",
+  "desc": "Parceria com empresa de coworkings no Brasil. Clube de Vantagens com descontos em diversos parceiros. Experiência em Validação de Sistemas Computadorizados (CSV…"
+ },
+ {
+  "id": "indeed-41349c504f2e7964",
+  "src": [
+   "Indeed"
+  ],
+  "tit": "Profissional Analista Sênior de Validação de Sistemas Computadorizados (CSV)",
+  "emp": "Radix Engenharia e Software",
+  "dia": "2026-12-15",
+  "loc_txt": "Remoto",
+  "remoto": true,
+  "sal": "",
+  "link": "https://br.indeed.com/viewjob?jk=41349c504f2e7964",
+  "desc": "Experiência no gerenciamento de atividades de validação de sistemas computadorizados de ponta a ponta. Parceria com empresa de coworkings no Brasil."
  }
 ]
