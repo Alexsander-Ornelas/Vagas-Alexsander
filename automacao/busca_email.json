@@ -1832,5 +1832,19 @@
   "sal": "",
   "link": "https://br.indeed.com/viewjob?jk=1eda2c17aba1c9f4",
   "desc": "Um ambiente de trabalho aberto, transparente, que inspira confiança e autodesenvolvimento. Realizar atendimento consultivo, identificando as necessidades dos…"
+ },
+ {
+  "id": "indeed-0ff76004252e3fb3",
+  "src": [
+   "Indeed"
+  ],
+  "tit": "ANALISTA DE DADOS JÚNIOR (200DEV)",
+  "emp": "Jobbol",
+  "dia": "2026-12-14",
+  "loc_txt": "Remoto",
+  "remoto": true,
+  "sal": "R$ 5.000/mês",
+  "link": "https://br.indeed.com/viewjob?jk=0ff76004252e3fb3",
+  "desc": "Análise exploratória de dados e identificação de tendências. Atua na criação de aplicações web e mobile, automação de processos, análise de dados, computação em…"
  }
 ]
