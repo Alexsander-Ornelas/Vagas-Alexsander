@@ -4863,6 +4863,21 @@ window.STATUS_DADOS = {
    "link": "https://stefaninilatam.gupy.io/job/eyJqb2JJZCI6MTMwMjI5MjgsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=",
    "automatica": true,
    "aplicada_em": "2026-12-13T15:53:08-03:00"
+  },
+  {
+   "titulo": "Analista I (Inovação) – Inteligência Operacional",
+   "empresa": "EMBRAPII (via B2HR)",
+   "local": "",
+   "plataforma": "B2HR / Empregare",
+   "candidatura": "",
+   "data_aprox": "16/12/2026",
+   "status": "Aguardando retorno",
+   "etapa": "Candidatura enviada; aguardando retorno",
+   "etapa_atual": null,
+   "etapas_total": null,
+   "observacao": "Vaga recebida pelo WhatsApp. CLT, híbrido, Brasília/DF.",
+   "link": "https://b2hr.empregare.com/v187326",
+   "fonte_email": true
   }
  ],
  "plataformas": [
