@@ -3,32 +3,6 @@ window.VAGAS_DADOS = {
  "atualizado_em": "2026-12-15T11:39:39-03:00",
  "vagas": [
   {
-   "id": "indeed-e0024f11ebbbae9d",
-   "dia": "2026-12-14",
-   "titulo": "ANALISTA DE DADOS JÚNIOR (200DEV)",
-   "empresa": "Jobbol",
-   "contrato": "Não informado",
-   "local": "Brasil",
-   "modalidade": "Remoto",
-   "plataformas": [
-    "Indeed"
-   ],
-   "link": "https://br.indeed.com/viewjob?jk=e0024f11ebbbae9d",
-   "links": {
-    "Indeed": "https://br.indeed.com/viewjob?jk=e0024f11ebbbae9d"
-   },
-   "descricao": "Empresa de Tecnologia busca profissional Analista de Dados Júnior em Recife. A 200DEV é uma empresa brasileira de tecnologia da informação, com sede em…\n\nDescrição completa no link da vaga (Indeed).",
-   "tipo": "analista",
-   "internacional": false,
-   "salario": {
-    "valor": "R$ 5.000/mês",
-    "origem": "divulgado",
-    "fonte_nome": "Descrição da vaga",
-    "fonte_url": ""
-   },
-   "curriculo": "curriculos/indeed-e0024f11ebbbae9d.pdf"
-  },
-  {
    "id": "gupy-13031363",
    "dia": "2026-12-14",
    "titulo": "Analista de BI.",

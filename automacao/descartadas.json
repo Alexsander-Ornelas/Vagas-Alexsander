@@ -940,5 +940,11 @@
   "chave": "datum software|pessoa analista de dados junior",
   "motivo": "Vaga expirada; inscrição não concluída",
   "em": "2026-12-15"
+ },
+ {
+  "id": "indeed-e0024f11ebbbae9d",
+  "chave": "jobbol|analista de dados junior 200dev",
+  "motivo": "Descrição cita Recife e não confirma vaga remota",
+  "em": "2026-12-15"
  }
 ]
