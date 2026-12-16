@@ -4871,8 +4871,8 @@ window.STATUS_DADOS = {
    "plataforma": "B2HR / Empregare",
    "candidatura": "",
    "data_aprox": "16/12/2026",
-   "status": "Aguardando retorno",
-   "etapa": "Candidatura enviada; aguardando retorno",
+   "status": "Encerrada sem retorno",
+   "etapa": "Sem retorno há mais de 30 dias",
    "etapa_atual": null,
    "etapas_total": null,
    "observacao": "Vaga recebida pelo WhatsApp. CLT, híbrido, Brasília/DF.",
@@ -4914,5 +4914,5 @@ window.STATUS_DADOS = {
    "conectada": true
   }
  ],
- "email_lido_em": "Gmail, lido em 14/12/2026 às 16:15"
+ "email_lido_em": "Gmail, lido em 16/12/2026 às 12:15"
 };
