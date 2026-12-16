@@ -1,7 +1,33 @@
 // Arquivo reescrito pela automação a cada rodada. Não editar à mão.
 window.VAGAS_DADOS = {
- "atualizado_em": "2026-12-16T00:15:27-03:00",
+ "atualizado_em": "2026-12-16T04:15:37-03:00",
  "vagas": [
+  {
+   "id": "indeed-b9e0a3d9de4f5bdd",
+   "dia": "2026-12-16",
+   "titulo": "22525-DBA Baixa Plataforma",
+   "empresa": "Hitss Brasil",
+   "contrato": "Não informado",
+   "local": "Brasília, DF",
+   "modalidade": "Não informado",
+   "plataformas": [
+    "Indeed"
+   ],
+   "link": "https://br.indeed.com/viewjob?jk=b9e0a3d9de4f5bdd",
+   "links": {
+    "Indeed": "https://br.indeed.com/viewjob?jk=b9e0a3d9de4f5bdd"
+   },
+   "descricao": "Administrar, sustentar e manter bases de dados em ambientes multiplataforma; Troubleshooting e resolução de incidentes e problemas relacionados a bancos de…\n\nDescrição completa no link da vaga (Indeed).",
+   "tipo": "dba",
+   "internacional": false,
+   "salario": {
+    "valor": "R$ 7.000 – R$ 10.000/mês",
+    "origem": "pesquisado",
+    "fonte_nome": "Estimativa de mercado por cargo e nível (JobRise 2026 / Jooble); a empresa não divulga faixa",
+    "fonte_url": "https://jobrise.io/pt/blog/tabela-de-salarios-tech-brasil-2026/"
+   },
+   "curriculo": "curriculos/indeed-b9e0a3d9de4f5bdd.pdf"
+  },
   {
    "id": "gupy-13031363",
    "dia": "2026-12-14",
@@ -2355,7 +2381,8 @@ window.VAGAS_DADOS = {
     "data": "2026-11-25",
     "obs": "Enviada no LinkedIn e por e-mail (careers@42datalabs.com)",
     "aplicada_em": "2026-11-25T11:01:28-03:00"
-   }
+   },
+   "li_ap": "indefinida"
   },
   {
    "id": "linkedin-4494085506",
@@ -2387,7 +2414,8 @@ window.VAGAS_DADOS = {
     "data": "2026-11-25",
     "obs": "Enviada na Gupy (link do LinkedIn), com o currículo do perfil da Gupy",
     "aplicada_em": "2026-11-25T13:24:13-03:00"
-   }
+   },
+   "li_ap": "indefinida"
   },
   {
    "id": "linkedin-4483573521",

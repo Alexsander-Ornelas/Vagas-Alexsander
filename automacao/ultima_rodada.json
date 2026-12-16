@@ -1,6 +1,13 @@
 {
- "quando": "2026-12-16T00:15:27-03:00",
- "novas": [],
+ "quando": "2026-12-16T04:15:37-03:00",
+ "novas": [
+  {
+   "id": "indeed-b9e0a3d9de4f5bdd",
+   "titulo": "22525-DBA Baixa Plataforma",
+   "empresa": "Hitss Brasil",
+   "plataforma": "Indeed"
+  }
+ ],
  "buscas": [
   "busca_publicas.json",
   "busca_email_ok.json"
