@@ -1,6 +1,6 @@
 // Arquivo reescrito pela automação a cada rodada. Não editar à mão.
 window.VAGAS_DADOS = {
- "atualizado_em": "2026-12-16T17:21:08-03:00",
+ "atualizado_em": "2026-12-16T20:15:29-03:00",
  "vagas": [
   {
    "id": "gupy-13040368",
@@ -2529,7 +2529,8 @@ window.VAGAS_DADOS = {
     "status": "enviada",
     "data": "2026-11-29",
     "aplicada_em": "2026-11-29T17:40:24-03:00"
-   }
+   },
+   "li_ap": "externa"
   },
   {
    "id": "gupy-12916489",
