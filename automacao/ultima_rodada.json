@@ -1,6 +1,19 @@
 {
- "quando": "2026-12-16T04:22:22-03:00",
- "novas": [],
+ "quando": "2026-12-16T17:21:09-03:00",
+ "novas": [
+  {
+   "id": "gupy-13040368",
+   "titulo": "Analista DBA/ATG Oracle – Pleno",
+   "empresa": "Oportunidades EBS-IT",
+   "plataforma": "Gupy"
+  },
+  {
+   "id": "gupy-13043394",
+   "titulo": "ADMINISTRADOR DE DADOS",
+   "empresa": "Globalweb",
+   "plataforma": "Gupy"
+  }
+ ],
  "buscas": [
   "busca_publicas.json",
   "busca_email_ok.json"

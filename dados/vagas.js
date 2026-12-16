@@ -1,7 +1,33 @@
 // Arquivo reescrito pela automação a cada rodada. Não editar à mão.
 window.VAGAS_DADOS = {
- "atualizado_em": "2026-12-16T04:22:22-03:00",
+ "atualizado_em": "2026-12-16T17:21:08-03:00",
  "vagas": [
+  {
+   "id": "gupy-13040368",
+   "dia": "2026-12-16",
+   "titulo": "Analista DBA/ATG Oracle – Pleno",
+   "empresa": "Oportunidades EBS-IT",
+   "contrato": "PJ",
+   "local": "Brasil",
+   "modalidade": "Remoto",
+   "plataformas": [
+    "Gupy"
+   ],
+   "link": "https://ebs-itservices.gupy.io/job/eyJqb2JJZCI6MTMwNDAzNjgsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=",
+   "links": {
+    "Gupy": "https://ebs-itservices.gupy.io/job/eyJqb2JJZCI6MTMwNDAzNjgsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0="
+   },
+   "descricao": "Se você possui experiência em Administração de Banco de Dados Oracle e busca novos desafios em ambientes de alta disponibilidade e missão crítica, essa oportunidade pode ser para você!Venha fazer parte da EBS-IT e atuar em projetos e operações estratégicas, contribuindo com soluções tecnológicas inovadoras, excelência técnica e qualidade nas entregas aos nossos clientes.\nResponsabilidades e atribuiçõesAdministrar e sustentar ambientes de banco de dados Oracle on-premise, realizando atividades de instalação, configuração, patching, backup, atualizações, upgrades e migrações;Administrar e gerenciar ambientes de banco de dados em nuvem, incluindo Oracle DBaaS, Amazon RDS e Microsoft Azure;Planejar, executar e acompanhar projetos de implementação, migração e modernização de ambientes de banco de dados on-premise e cloud;Monitorar e atuar na sustentação de ambientes de grande porte, garantindo disponibilidade, desempenho, segurança e estabilidade dos serviços;Analisar e solucionar incidentes e problemas técnicos, atuando na identificação de causas-raiz e implementação de melhorias;Participar de salas de crise e atividades de recuperação de desastres, em conjunto com clientes e equipes técnicas envolvidas;Realizar atendimento, análise e direcionamento de chamados, assegurando o cumprimento dos níveis de serviço estabelecidos;Contribuir com melhorias contínuas nos processos e na infraestrutura de banco de dados.\nRequisitos e qualificaçõesExperiência em administração e sustentação de ambientes de banco de dados de grande porte, missão crítica e alta disponibilidade, com conhecimentos nas seguintes tecnologias:Oracle Database;Oracle Exadata Database;Oracle E-Business Suite (EBS);Oracle RAC (Real Application Clusters);Oracle RMAN Backup e Recovery;Oracle Cloud Infrastructure (OCI);Oracle GoldenGate (OGG) e OGG4BD.Conhecimento desejável:Inglês avançado.\nInformações adicionaisHabilidades e Competências Essenciais:Capacidade analítica e habilidade para resolução de problemas complexos;Autonomia e senso de responsabilidade na condução das atividades;Organização e capacidade de priorização de demandas;Boa comunicação e relacionamento interpessoal;Proatividade e iniciativa na identificação de melhorias;Capacidade de atuação colaborativa com equipes técnicas e clientes;Comprometimento com prazos, qualidade e disponibilidade dos serviços.Informações adicionais:Modelo de contratação: Pessoa Jurídica (PJ).Modelo de trabalho: Remoto.Horário de atuação: A combinar, conforme ali",
+   "tipo": "dba",
+   "internacional": false,
+   "salario": {
+    "valor": "R$ 7.000 – R$ 10.000/mês",
+    "origem": "pesquisado",
+    "fonte_nome": "Estimativa de mercado por cargo e nível (JobRise 2026 / Jooble); a empresa não divulga faixa",
+    "fonte_url": "https://jobrise.io/pt/blog/tabela-de-salarios-tech-brasil-2026/"
+   },
+   "curriculo": "curriculos/gupy-13040368.pdf"
+  },
   {
    "id": "indeed-b9e0a3d9de4f5bdd",
    "dia": "2026-12-16",
@@ -27,6 +53,32 @@ window.VAGAS_DADOS = {
     "fonte_url": "https://jobrise.io/pt/blog/tabela-de-salarios-tech-brasil-2026/"
    },
    "curriculo": "curriculos/indeed-b9e0a3d9de4f5bdd.pdf"
+  },
+  {
+   "id": "gupy-13043394",
+   "dia": "2026-12-16",
+   "titulo": "ADMINISTRADOR DE DADOS",
+   "empresa": "Globalweb",
+   "contrato": "Não informado",
+   "local": "Brasil",
+   "modalidade": "Remoto",
+   "plataformas": [
+    "Gupy"
+   ],
+   "link": "https://sejaglobalweb.gupy.io/job/eyJqb2JJZCI6MTMwNDMzOTQsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=",
+   "links": {
+    "Gupy": "https://sejaglobalweb.gupy.io/job/eyJqb2JJZCI6MTMwNDMzOTQsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0="
+   },
+   "descricao": "Nosso time é formado por excelentes profissionais da área da tecnologia.Colaboração e comprometimento fazem parte do nosso dia-a-dia, quando desenvolvemos novas funcionalidades, construindo um produto robusto e escalável.Fazendo parte de nossa equipe, seu trabalho irá impactar em milhares de usuários, de algumas das maiores empresas do país, que utilizam nossa solução diariamente.Responsabilidades e atribuiçõesRealizar a modelagem dos dados de forma cooperativa, modular as necessidades negocias na forma de modelo de dados, utilizar ferramentas de modelagem lógica e física, utilizar os padrões corporativos de nomenclaturas de atributos, tabelas relacionamentos e associativasRequisitos e qualificaçõesFormação:Graduação em curso de nível superior na área de Tecnologia da Informação, ou conclusão de qualquer curso de nível superior acompanhado de certificado de curso de pós-graduação (especialização, mestrado ou doutorado) na área de Tecnologia da Informação de, no mínimo, 360 horas.Informações adicionaisNossos benefícios:\nPlano de Saúde;Plano Odontológico;Seguro de Vida – Porto SeguroVale Refeição ou Vale Alimentação;Vale Transporte: é concedido ao colaborador, para uso no trajeto residência – trabalho – residência, e será descontado mensalmente o percentual de 6% sob o valor do salário, limitado ao valor do benefício (opcional);Day off: será concedido ao colaborador folga em virtude do dia do aniversário, devendo este ser usufruído na mesma data e/ou no mês do aniversário;Wellhub / Totalpass;Convênio PetLove;Zenklub;Convênios e Parcerias (Instituições de Ensino, Academias, Cursos de Idiomas entre outros);",
+   "tipo": "dba",
+   "internacional": false,
+   "salario": {
+    "valor": "R$ 7.000 – R$ 10.000/mês",
+    "origem": "pesquisado",
+    "fonte_nome": "Estimativa de mercado por cargo e nível (JobRise 2026 / Jooble); a empresa não divulga faixa",
+    "fonte_url": "https://jobrise.io/pt/blog/tabela-de-salarios-tech-brasil-2026/"
+   },
+   "curriculo": "curriculos/gupy-13043394.pdf"
   },
   {
    "id": "gupy-13031363",
@@ -2426,11 +2478,11 @@ window.VAGAS_DADOS = {
    "local": "Brasil",
    "modalidade": "Remoto",
    "plataformas": [
-    "LinkedIn"
+    "LinkedIn (Simplificada)"
    ],
    "link": "https://www.linkedin.com/jobs/view/4483573521/",
    "links": {
-    "LinkedIn": "https://www.linkedin.com/jobs/view/4483573521/"
+    "LinkedIn (Simplificada)": "https://www.linkedin.com/jobs/view/4483573521/"
    },
    "descricao": "We are looking for Power BI Developer who wants to learn and transform his career.\nKey responsibilities:\n- Lead the development and evolution of analytical solutions using Power BI, SQL, and Databricks.\n- Translate business requirements into scalable, high-quality technical solutions.\n- Design and maintain data models, pipelines, and analytical architectures.\n- Automate processes and optimize reporting workflows, reducing manual activities.\n- Ensure data governance, quality, performance, and security.\n- Lead implementations, User Acceptance Testing (UAT), deployments, and technical documentation.\n- Serve as a technical point of reference between Business, Finance, and Technology teams.\nMandatory Skills: Advanced English; Power BI; SQL Advanced; Databricks; Python / PySpark; Technical Leadership.\nBenefits (Brazil): health and dental insurance, life insurance, meal voucher, Totalpass, certification reimbursement.",
    "tipo": "analista",
@@ -2446,7 +2498,8 @@ window.VAGAS_DADOS = {
     "status": "enviada",
     "data": "2026-12-08",
     "aplicada_em": "2026-12-08T14:44:09-03:00"
-   }
+   },
+   "li_ap": "simplificada"
   },
   {
    "id": "linkedin-4493663490",
