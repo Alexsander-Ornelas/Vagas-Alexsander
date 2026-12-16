@@ -8,7 +8,7 @@
   },
   "Sólides": {
    "ok": true,
-   "requisicoes": 38,
+   "requisicoes": 47,
    "aprovadas": 0
   },
   "Trampos": {
@@ -19,31 +19,31 @@
  },
  "brutas": {
   "Gupy": {
-   "n": 324,
+   "n": 320,
    "mais_recente": "2026-12-15"
   }
  },
- "total_aprovadas": 1,
- "ultima_ok": "2026-12-15",
+ "total_aprovadas": 0,
+ "ultima_ok": "2026-12-16",
  "descartes": {
   "local": {
-   "n": 10,
+   "n": 15,
    "ex": [
+    "Analista de Dados Júnior",
     "Analista de Engenharia de Dados Júnior",
     "Pessoa Analista de Dados",
     "Pessoa Analista de Dados",
-    "Pessoa Analista de Dados",
-    "Analista de Dados"
+    "Pessoa Analista de Dados"
    ]
   },
   "cargo/nível": {
-   "n": 32,
+   "n": 91,
    "ex": [
     "Engenheiro(a) de Confiabilidade de Dados (DBRE III)",
     "Data Engineer (Databricks) | Mid/SR (Remote)",
     "Data Engineer, Expert",
-    "Assistente Suporte TI - Power BI ",
-    "COORDENADOR(A) DE ARQUITETURA, ENGENHARIA e PLATAFORMA DE DA"
+    "Especialista em Power BI - Foco em People Analytics",
+    "Assistente Suporte TI - Power BI "
    ]
   }
  }
