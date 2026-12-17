@@ -21,10 +21,10 @@ window.VAGAS_DADOS = {
    "tipo": "analista",
    "internacional": false,
    "salario": {
-    "valor": "R$ 6.000 – R$ 9.000/mês",
+    "valor": "R$ 3.000 – R$ 7.075/mês",
     "origem": "pesquisado",
-    "fonte_nome": "Estimativa de mercado por cargo e nível (JobRise 2026 / Jooble); a empresa não divulga faixa",
-    "fonte_url": "https://jobrise.io/pt/blog/tabela-de-salarios-tech-brasil-2026/"
+    "fonte_nome": "Salario.com.br/CAGED: cargo Analista de BI no Brasil, todos os níveis (102.370 profissionais; faixa típica P25–P75, CLT)",
+    "fonte_url": "https://www.salario.com.br/profissao/analista-de-bi-business-intelligence/"
    },
    "curriculo": "curriculos/gupy-13044249.pdf"
   },
@@ -47,10 +47,10 @@ window.VAGAS_DADOS = {
    "tipo": "analista",
    "internacional": false,
    "salario": {
-    "valor": "R$ 6.000 – R$ 9.000/mês",
+    "valor": "R$ 5.400 – R$ 10.400/mês",
     "origem": "pesquisado",
-    "fonte_nome": "Estimativa de mercado por cargo e nível (JobRise 2026 / Jooble); a empresa não divulga faixa",
-    "fonte_url": "https://jobrise.io/pt/blog/tabela-de-salarios-tech-brasil-2026/"
+    "fonte_nome": "Vagas.com: cargo Consultor de BI no Brasil, todos os níveis (amostra não informada; faixa típica)",
+    "fonte_url": "https://www.vagas.com.br/mapa-de-carreiras/cargos/consultor-de-business-intelligence"
    },
    "curriculo": "curriculos/gupy-13044157.pdf"
   },
@@ -73,10 +73,10 @@ window.VAGAS_DADOS = {
    "tipo": "dba",
    "internacional": false,
    "salario": {
-    "valor": "R$ 7.000 – R$ 10.000/mês",
+    "valor": "R$ 6.367 – R$ 15.960/mês",
     "origem": "pesquisado",
-    "fonte_nome": "Estimativa de mercado por cargo e nível (JobRise 2026 / Jooble); a empresa não divulga faixa",
-    "fonte_url": "https://jobrise.io/pt/blog/tabela-de-salarios-tech-brasil-2026/"
+    "fonte_nome": "Salario.com.br/CAGED: cargo Administrador de Banco de Dados no Brasil, todos os níveis (média R$ 9.464; piso–teto, CLT)",
+    "fonte_url": "https://www.salario.com.br/profissao/administrador-de-banco-de-dados-cbo-212305"
    },
    "curriculo": "curriculos/gupy-13040368.pdf"
   },
@@ -99,10 +99,10 @@ window.VAGAS_DADOS = {
    "tipo": "dba",
    "internacional": false,
    "salario": {
-    "valor": "R$ 7.000 – R$ 10.000/mês",
+    "valor": "R$ 9.089/mês (média)",
     "origem": "pesquisado",
-    "fonte_nome": "Estimativa de mercado por cargo e nível (JobRise 2026 / Jooble); a empresa não divulga faixa",
-    "fonte_url": "https://jobrise.io/pt/blog/tabela-de-salarios-tech-brasil-2026/"
+    "fonte_nome": "Salario.com.br/CAGED: cargo Administrador de Banco de Dados em Brasília/DF, todos os níveis (média; amostra não informada)",
+    "fonte_url": "https://www.salario.com.br/profissao/administrador-de-banco-de-dados-cbo-212305/df/"
    },
    "curriculo": "curriculos/indeed-b9e0a3d9de4f5bdd.pdf"
   },
@@ -125,10 +125,10 @@ window.VAGAS_DADOS = {
    "tipo": "dba",
    "internacional": false,
    "salario": {
-    "valor": "R$ 7.000 – R$ 10.000/mês",
+    "valor": "R$ 6.367 – R$ 15.960/mês",
     "origem": "pesquisado",
-    "fonte_nome": "Estimativa de mercado por cargo e nível (JobRise 2026 / Jooble); a empresa não divulga faixa",
-    "fonte_url": "https://jobrise.io/pt/blog/tabela-de-salarios-tech-brasil-2026/"
+    "fonte_nome": "Salario.com.br/CAGED: cargo Administrador de Banco de Dados no Brasil, todos os níveis (média R$ 9.464; piso–teto, CLT)",
+    "fonte_url": "https://www.salario.com.br/profissao/administrador-de-banco-de-dados-cbo-212305"
    },
    "curriculo": "curriculos/gupy-13043394.pdf"
   },
