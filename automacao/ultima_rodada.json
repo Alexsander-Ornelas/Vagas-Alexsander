@@ -1,6 +1,19 @@
 {
- "quando": "2026-12-16T20:15:29-03:00",
- "novas": [],
+ "quando": "2026-12-16T21:28:07-03:00",
+ "novas": [
+  {
+   "id": "gupy-13044249",
+   "titulo": "Analista de BI – Gestão e Curadoria de Dashboards",
+   "empresa": "VENHA SER #SANGUELARANJA 🧡🚀",
+   "plataforma": "Gupy"
+  },
+  {
+   "id": "gupy-13044157",
+   "titulo": "Consultor(a) de BI – Power BI e Databricks",
+   "empresa": "VENHA SER #SANGUELARANJA 🧡🚀",
+   "plataforma": "Gupy"
+  }
+ ],
  "buscas": [
   "busca_publicas.json",
   "busca_email_ok.json"

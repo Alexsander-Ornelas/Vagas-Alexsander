@@ -1,7 +1,59 @@
 // Arquivo reescrito pela automação a cada rodada. Não editar à mão.
 window.VAGAS_DADOS = {
- "atualizado_em": "2026-12-16T20:15:29-03:00",
+ "atualizado_em": "2026-12-16T21:28:07-03:00",
  "vagas": [
+  {
+   "id": "gupy-13044249",
+   "dia": "2026-12-16",
+   "titulo": "Analista de BI – Gestão e Curadoria de Dashboards",
+   "empresa": "VENHA SER #SANGUELARANJA 🧡🚀",
+   "contrato": "PJ",
+   "local": "Brasil",
+   "modalidade": "Remoto",
+   "plataformas": [
+    "Gupy"
+   ],
+   "link": "https://fcamara.gupy.io/job/eyJqb2JJZCI6MTMwNDQyNDksInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=",
+   "links": {
+    "Gupy": "https://fcamara.gupy.io/job/eyJqb2JJZCI6MTMwNDQyNDksInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0="
+   },
+   "descricao": "Nosso cliente tem uma plataforma\nprópria para criação de dashboards, usada por várias áreas da empresa. Com o\ntempo, os relatórios se multiplicaram e hoje há duplicidades, indicadores\ndivergentes e painéis que ninguém usa. Buscamos um(a) profissional para\norganizar esse acervo, conversar com as áreas para entender o que elas\nrealmente precisam e propor melhorias: manter, ajustar, unificar, descontinuar\nou criar novos relatórios.\nResponsabilidades e atribuições\n• \nMapear os relatórios existentes na plataforma: área\ndona, objetivo, indicadores, fontes de dados, frequência de uso e público.\n• \nIdentificar duplicidades, indicadores com definições\ndiferentes e relatórios sem uso, e propor um plano de racionalização.\n• \nConduzir conversas com as áreas clientes para entender\nas decisões que cada relatório apoia e avaliar se ele ainda faz sentido.\n• \nSugerir novos relatórios ou ajustes nos atuais, com\nfoco em clareza, usabilidade e boas práticas de visualização de dados.\n• \nCriar e manter um catálogo de relatórios e um glossário\nde indicadores (definição, fórmula, fonte e responsável).\n• \nConstruir ou ajustar dashboards na plataforma do\ncliente, aprendendo a ferramenta interna.\n• \nAcompanhar a adoção dos relatórios e coletar feedback\ndos usuários de forma contínua.\nInformações adicionaisRequisitos obrigatórios\n• \nExperiência com Power BI ou outra ferramenta de\nvisualização de dados (Tableau, Looker, Qlik, Metabase, Superset ou similares).\n• \nBoas práticas de visualização: escolha de gráficos,\nhierarquia de informação, layout e foco no usuário.\n• \nSQL intermediário para entender e validar os dados por\ntrás dos relatórios.\n• \nComunicação clara com áreas de negócio: conduzir\nentrevistas, fazer boas perguntas, apresentar propostas e dizer \"não\"\ncom argumentos.\n• \nOrganização e capacidade de documentar.\nDesejáveis\n• \nExperiência com levantamento de requisitos ou atuação\ncomo analista de negócios / product owner de dados.\n• \nExperiência com governança de BI: catálogo de\nrelatórios, glossário de indicadores, definição de responsáveis.\n• \nFacilidade para aprender ferramentas novas ou\nproprietárias.\n• \nNoções de modelagem de dados (fato e dimensão).\nPerfil comportamental\n• \nCurioso(a) sobre o negócio, não só sobre a ferramenta.\n• \nQuestiona com respeito e propõe alternativas.\n• \nAutonomia para conduzir conversas com gestores e\nconsolidar opiniões diferentes.",
+   "tipo": "analista",
+   "internacional": false,
+   "salario": {
+    "valor": "R$ 6.000 – R$ 9.000/mês",
+    "origem": "pesquisado",
+    "fonte_nome": "Estimativa de mercado por cargo e nível (JobRise 2026 / Jooble); a empresa não divulga faixa",
+    "fonte_url": "https://jobrise.io/pt/blog/tabela-de-salarios-tech-brasil-2026/"
+   },
+   "curriculo": "curriculos/gupy-13044249.pdf"
+  },
+  {
+   "id": "gupy-13044157",
+   "dia": "2026-12-16",
+   "titulo": "Consultor(a) de BI – Power BI e Databricks",
+   "empresa": "VENHA SER #SANGUELARANJA 🧡🚀",
+   "contrato": "PJ",
+   "local": "Brasil",
+   "modalidade": "Remoto",
+   "plataformas": [
+    "Gupy"
+   ],
+   "link": "https://fcamara.gupy.io/job/eyJqb2JJZCI6MTMwNDQxNTcsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=",
+   "links": {
+    "Gupy": "https://fcamara.gupy.io/job/eyJqb2JJZCI6MTMwNDQxNTcsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0="
+   },
+   "descricao": "Estamos em busca de um consultor com experiencia de migração de relatórios de Power BI para o Databricks, usando o AI/BI Dashboards (a\nferramenta de dashboards nativa da plataforma) e o Unity Catalog como camada de\ndados governada. Buscamos um(a) profissional para conduzir a migração de ponta\na ponta: levantar o que existe hoje, recriar modelos e indicadores, reconstruir\nos dashboards e garantir que os números batem com os relatórios atuais.\nResponsabilidades e atribuições• \nFazer o inventário dos relatórios, modelos semânticos e\nfontes de dados existentes no Power BI, e definir com o cliente o que migrar,\nconsolidar ou descontinuar.\n• \nTraduzir medidas DAX, colunas calculadas e\ntransformações do Power Query para SQL, tabelas no Unity Catalog e metric\nviews.\n• \nConstruir os dashboards no Databricks AI/BI, usando a\nimportação automática (Genie Code /importBI) quando fizer sentido e ajustando\nmanualmente o que não for convertido.\n• \nRecriar as regras de segurança (RLS e permissões de\nacesso) usando os recursos do Unity Catalog.\n• \nValidar os números entre o relatório antigo e o novo,\ndocumentando e explicando eventuais diferenças.\n• \nApoiar a carga de fontes de dados que ainda não estão\nno Databricks, junto com a equipe de engenharia de dados.\n• \nDocumentar a solução e treinar os usuários-chave do\ncliente na nova ferramenta.Requisitos e qualificaçõesRequisitos obrigatórios\n• \nExperiência sólida com Power BI: modelagem dimensional,\nDAX intermediário/avançado, Power Query e publicação no Power BI Service.\n• \nExperiência prática com Databricks: Databricks SQL, SQL\nWarehouses e Unity Catalog.\n• \nSQL avançado (CTEs, window functions, otimização de\nconsultas).\n• \nVivência em pelo menos um projeto de migração de BI ou\nde dados.\n• \nBoa comunicação com áreas de negócio, inclusive para\nexplicar limitações e negociar escopo.\nDesejáveis\n• \nExperiência com Databricks AI/BI Dashboards e Genie\n(salas de perguntas em linguagem natural).\n• \nConhecimento de metric views ou outras camadas\nsemânticas (dbt Semantic Layer, Cube, etc.).\n• \nPySpark e construção de pipelines (Delta Live Tables /\nLakeflow, Jobs).\n• \nConhecimento de Azure (Data Factory, ADLS, Entra ID).\n• \nCertificação Databricks Data Analyst Associate ou Data\nEngineer Associate; certificação Microsoft PL-300.",
+   "tipo": "analista",
+   "internacional": false,
+   "salario": {
+    "valor": "R$ 6.000 – R$ 9.000/mês",
+    "origem": "pesquisado",
+    "fonte_nome": "Estimativa de mercado por cargo e nível (JobRise 2026 / Jooble); a empresa não divulga faixa",
+    "fonte_url": "https://jobrise.io/pt/blog/tabela-de-salarios-tech-brasil-2026/"
+   },
+   "curriculo": "curriculos/gupy-13044157.pdf"
+  },
   {
    "id": "gupy-13040368",
    "dia": "2026-12-16",
@@ -2592,7 +2644,8 @@ window.VAGAS_DADOS = {
     "data": "2026-11-25",
     "obs": "Enviada na Empregare (link do LinkedIn), com o currículo do perfil da Empregare",
     "aplicada_em": "2026-11-25T13:22:08-03:00"
-   }
+   },
+   "li_ap": "externa"
   },
   {
    "id": "linkedin-4492638742",
