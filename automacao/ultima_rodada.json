@@ -1,8 +1,62 @@
 {
- "quando": "2026-12-17T11:14:31-03:00",
- "novas": [],
+ "quando": "2026-12-17T13:46:37-03:00",
+ "novas": [
+  {
+   "id": "linkedin-4432233676",
+   "titulo": "Analista Rede Com Dados Jr",
+   "empresa": "Lenatec",
+   "plataforma": "LinkedIn (Simplificada)"
+  },
+  {
+   "id": "linkedin-4502326236",
+   "titulo": "Chief Data Analyst",
+   "empresa": "Jobgether",
+   "plataforma": "LinkedIn (Simplificada)"
+  },
+  {
+   "id": "linkedin-post-996dac0e84e7",
+   "titulo": "Vaga: \"Engenheiro (a) de Dados Cloud Pleno\" · Brasília/DF",
+   "empresa": "Summit Inc.",
+   "plataforma": "LinkedIn (post)"
+  },
+  {
+   "id": "linkedin-post-158636789f86",
+   "titulo": "Analista de BI com R$ 1.000,00 de VA/VR e +Remotas",
+   "empresa": "Vagas Remotas",
+   "plataforma": "LinkedIn (post)"
+  },
+  {
+   "id": "linkedin-post-ccfae6e9f4c7",
+   "titulo": "Vaga: \"Profissional Analista de Dados Industriais Pleno\" · Remoto · CLT",
+   "empresa": "Summit Inc.",
+   "plataforma": "LinkedIn (post)"
+  },
+  {
+   "id": "linkedin-post-c1db1469f955",
+   "titulo": "Vaga remota: Analista de Dados Global na 3M",
+   "empresa": "GuiaManeiro Vagas Remotas",
+   "plataforma": "LinkedIn (post)"
+  },
+  {
+   "id": "linkedin-post-0da953046f72",
+   "titulo": "Analista de Dados",
+   "empresa": "MeuHome",
+   "plataforma": "LinkedIn (post)"
+  },
+  {
+   "id": "linkedin-post-963644906069",
+   "titulo": "Vaga: Analista de Banco de Dados Pleno - SQL Server",
+   "empresa": "Leonardo Miralles",
+   "plataforma": "LinkedIn (post)"
+  },
+  {
+   "id": "linkedin-post-a080db828c8d",
+   "titulo": "Vaga: \"Data Analyst\" · Remoto",
+   "empresa": "Summit Inc.",
+   "plataforma": "LinkedIn (post)"
+  }
+ ],
  "buscas": [
-  "busca_publicas.json",
-  "busca_email_ok.json"
+  "busca_local.json"
  ]
 }

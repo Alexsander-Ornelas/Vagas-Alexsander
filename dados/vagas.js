@@ -1,6 +1,6 @@
 // Arquivo reescrito pela automação a cada rodada. Não editar à mão.
 window.VAGAS_DADOS = {
- "atualizado_em": "2026-12-17T11:14:31-03:00",
+ "atualizado_em": "2026-12-17T13:46:37-03:00",
  "vagas": [
   {
    "id": "linkedin-post-331c87e2575c",
@@ -55,6 +55,110 @@ window.VAGAS_DADOS = {
    "curriculo": "curriculos/linkedin-post-0a30139e9f90.pdf"
   },
   {
+   "id": "linkedin-post-158636789f86",
+   "dia": "2026-12-17",
+   "titulo": "Analista de BI com R$ 1.000,00 de VA/VR e +Remotas",
+   "empresa": "Vagas Remotas",
+   "contrato": "Não informado",
+   "local": "Brasil",
+   "modalidade": "Remoto",
+   "plataformas": [
+    "LinkedIn (post)"
+   ],
+   "link": "https://www.linkedin.com/feed/",
+   "links": {
+    "LinkedIn (post)": "https://www.linkedin.com/feed/"
+   },
+   "descricao": "Vagas Remotas\n1 h • \nSeguir\nHome Office com R$ 1.000,00 de VA/VR para Analistas de Relacionamento Júnior, Analista de BI e Analista Jurídico \nConfira nesta matéria, clique na imagem abaixo. https://lnkd.in/eRgFzPUp\nConhece alguém que está em busca de uma nova vaga de emprego? Compartilhe!\nAcompanhe +vagas no Telegram ou Whatsapp https://lnkd.in/dxWiR88S\nOBS: NÃO contratamos, nós verificamos os anúncios e as REAIS são publicadas e divulgadas, sempre com contato do contratante. Responsabilidade das ofertas é por parte dos contratantes.\n#HomeOffice\n#Híbrido\n#Remoto\n#vagasdeemprego\n#oportunidades\n#vagas\n… mais\nAnalista de BI com R$ 1.000,00 de VA/VR e +Remotas\nAnalista de BI com R$ 1.000,00 de VA/VR e +Remotas\nvagasremotas.net\nGostar\nComentar\nCompartilhar\nEnviar",
+   "tipo": "analista",
+   "internacional": false,
+   "salario": {
+    "valor": "R$ 6.000 – R$ 9.000/mês",
+    "origem": "pesquisado",
+    "fonte_nome": "Estimativa de mercado por cargo e nível (JobRise 2026 / Jooble); a empresa não divulga faixa",
+    "fonte_url": "https://jobrise.io/pt/blog/tabela-de-salarios-tech-brasil-2026/"
+   },
+   "curriculo": "curriculos/linkedin-post-158636789f86.pdf"
+  },
+  {
+   "id": "linkedin-post-996dac0e84e7",
+   "dia": "2026-12-17",
+   "titulo": "Vaga: \"Engenheiro (a) de Dados Cloud Pleno\" · Brasília/DF",
+   "empresa": "Summit Inc.",
+   "contrato": "Não informado",
+   "local": "Brasília, DF",
+   "modalidade": "Não informado",
+   "plataformas": [
+    "LinkedIn (post)"
+   ],
+   "link": "https://www.linkedin.com/feed/",
+   "links": {
+    "LinkedIn (post)": "https://www.linkedin.com/feed/"
+   },
+   "descricao": "Summit Inc.\n11 min • \nSeguir\nVaga: \"Engenheiro (a) de Dados Cloud Pleno\" · Brasília/DF\nCandidate-se: https://lnkd.in/gdPZPJge\nA vaga é para atuar em projetos de modernização de dados e migração de workloads como Hive, Teradata e SAS, transformando ambientes legados em plataformas modernas baseadas em Databricks. O profissional será responsável por apoiar iniciativas de engenharia de dados, atuando em nuvem (Azure, AWS ou GCP) e utilizando ferramentas como Unity Catalog para governança e segurança.\nRequisitos:\n• Formação superior em Tecnologia da Informação, Engenharia de Software, Ciência da Computação ou campo relacionado.\n• Experiência em Engenharia de Dados com Python, PySpark, SQL, DataBricks, armazenamento de dados em nuvem (blob storage) e Teradata.\n• Experiência em projetos de migração de campanhas de CRM de ambientes legados para plataformas cloud.\nBenefícios: Assistência médica · Assistência odontológica · Auxílio creche · Plataforma de benefícios e descontos\nSiga o LinkedIn da Summit para mais oportunidades!\n… mais\nGostar\nComentar\nCompartilhar\nEnviar",
+   "tipo": "engenheiro",
+   "internacional": false,
+   "salario": {
+    "valor": "R$ 9.000 – R$ 13.000/mês",
+    "origem": "pesquisado",
+    "fonte_nome": "Estimativa de mercado por cargo e nível (JobRise 2026 / Jooble); a empresa não divulga faixa",
+    "fonte_url": "https://jobrise.io/pt/blog/tabela-de-salarios-tech-brasil-2026/"
+   },
+   "curriculo": "curriculos/linkedin-post-996dac0e84e7.pdf"
+  },
+  {
+   "id": "linkedin-post-ccfae6e9f4c7",
+   "dia": "2026-12-17",
+   "titulo": "Vaga: \"Profissional Analista de Dados Industriais Pleno\" · Remoto · CLT",
+   "empresa": "Summit Inc.",
+   "contrato": "CLT",
+   "local": "Brasil",
+   "modalidade": "Remoto",
+   "plataformas": [
+    "LinkedIn (post)"
+   ],
+   "link": "https://www.linkedin.com/feed/",
+   "links": {
+    "LinkedIn (post)": "https://www.linkedin.com/feed/"
+   },
+   "descricao": "Summit Inc.\n42 min • \nSeguir\nVaga: \"Profissional Analista de Dados Industriais Pleno\" · Remoto · CLT\nCandidate-se: https://lnkd.in/gRt4z2-M\nA vaga para Profissional Analista de Dados Industriais Pleno integra uma consultoria que desenvolve soluções tecnológicas para clientes de diversos setores e indústrias. A atuação envolve o envolvimento em múltiplos projetos com diferentes tecnologias, soluções e cronogramas, proporcionando a experimentação de variados desafios técnicos.\nRequisitos:\n• Formação superior em Engenharia, Automação, Controle e Automação, Computação ou áreas correlatas.\n• Experiência prévia com processos industriais e análise de variáveis de processo.\n• Conhecimento em sistemas PIMS, com preferência por ferramentas como PI System, Aspen IP.21 ou similares.\nBenefícios: Assistência médica · Assistência odontológica · Vale-refeição ou alimentação flexível · Auxílio home office\nSiga o LinkedIn da Summit para mais oportunidades!\n… mais\nGostar\nComentar\nCompartilhar\nEnviar",
+   "tipo": "analista",
+   "internacional": false,
+   "salario": {
+    "valor": "R$ 6.000 – R$ 9.000/mês",
+    "origem": "pesquisado",
+    "fonte_nome": "Estimativa de mercado por cargo e nível (JobRise 2026 / Jooble); a empresa não divulga faixa",
+    "fonte_url": "https://jobrise.io/pt/blog/tabela-de-salarios-tech-brasil-2026/"
+   },
+   "curriculo": "curriculos/linkedin-post-ccfae6e9f4c7.pdf"
+  },
+  {
+   "id": "linkedin-post-a080db828c8d",
+   "dia": "2026-12-17",
+   "titulo": "Vaga: \"Data Analyst\" · Remoto",
+   "empresa": "Summit Inc.",
+   "contrato": "Não informado",
+   "local": "Brasil",
+   "modalidade": "Remoto",
+   "plataformas": [
+    "LinkedIn (post)"
+   ],
+   "link": "https://www.linkedin.com/feed/",
+   "links": {
+    "LinkedIn (post)": "https://www.linkedin.com/feed/"
+   },
+   "descricao": "Summit Inc.\n1 h • \nSeguir\nVaga: \"Data Analyst\" · Remoto\nCandidate-se: https://lnkd.in/g7N4psXj\nA vaga é para atuar na garantia da qualidade de soluções digitais, com o objetivo de assegurar entregas confiáveis, eficientes e alinhadas às necessidades de negócio. O profissional ocupará uma posição sênior, focada em análise de dados, modelagem e governança, com ênfase em dados do consumidor.\nRequisitos:\n• Experiência consistente como Analista de Dados Sênior, atuando em projetos complexos de análise de dados.\n• Experiência sólida em modelagem de dados relacional e dimensional.\n• Domínio de SQL, especialmente em ambientes SQL Server e BigQuery.\nBenefícios: Plano de saúde · Vale-refeição · Participação nos resultados\nSiga o LinkedIn da Summit para mais oportunidades!\n… mais\nGostar\nComentar\nCompartilhar\nEnviar",
+   "tipo": "analista",
+   "internacional": false,
+   "salario": {
+    "valor": "R$ 6.000 – R$ 9.000/mês",
+    "origem": "pesquisado",
+    "fonte_nome": "Estimativa de mercado por cargo e nível (JobRise 2026 / Jooble); a empresa não divulga faixa",
+    "fonte_url": "https://jobrise.io/pt/blog/tabela-de-salarios-tech-brasil-2026/"
+   },
+   "curriculo": "curriculos/linkedin-post-a080db828c8d.pdf"
+  },
+  {
    "id": "linkedin-post-d69027f4ae06",
    "dia": "2026-12-17",
    "titulo": "Analista de banco de dados (Remoto)",
@@ -107,6 +211,85 @@ window.VAGAS_DADOS = {
    "curriculo": "curriculos/linkedin-post-e2340a2a8aec.pdf"
   },
   {
+   "id": "linkedin-post-0da953046f72",
+   "dia": "2026-12-17",
+   "titulo": "Analista de Dados",
+   "empresa": "MeuHome",
+   "contrato": "Não informado",
+   "local": "Brasil",
+   "modalidade": "Remoto",
+   "plataformas": [
+    "LinkedIn (post)"
+   ],
+   "link": "https://www.linkedin.com/feed/",
+   "links": {
+    "LinkedIn (post)": "https://www.linkedin.com/feed/"
+   },
+   "descricao": "MeuHome\n1 h • \nSeguir\n💻 Stack aberta. Escritório, não.\nVagas 100% remotas em dev, dados, IA, produto, design, infra e engenharia. Cada link vai direto pra fonte oficial — conferida, sem intermediário.\n✅ 100% remotas · ✅ Verificadas · ✅ Link direto pra fonte oficial\n📋 Abertas hoje:\n1. Arquiteto de Soluções Sênior\n🏢 Vertigo Tecnologia · 🌐 100% remoto\n🔗 https://lnkd.in/diYz7d2r\n2. Dev. FullStack Java e Angular Júnior | Financeiro [Remoto]\n🏢 Outsera · 🌐 100% remoto\n🔗 https://lnkd.in/gff-4Uvy\n3. Profissional SRE/DevOps (AWS) Sênior - Remoto\n🏢 Luby · 🌐 100% remoto\n🔗 https://lnkd.in/g7Gf7GYS\n4. ASSISTENTE JR. DE IMPLEMENTAÇÃO DE IA E AUTOMAÇÃO - EMPRESA CONFIDENCIAL\n🏢 Grupo FN · 🌐 100% remoto\n🔗 https://lnkd.in/ghniN3Dh\n5. Analista de Dados\n🏢 GEX · 🌐 100% remoto\n🔗 https://lnkd.in/gy9Q-D4f\nVagas remotas verificadas todo dia 👉 https://lnkd.in/eXQPFuCy\n📲 Receba as vagas no seu Telegram: https://t.me/meuhomevagas\n#VagasTI #TrabalhoRemoto #Tecnologia #Dados #VagasRemotas\n… mais\nGostar\nComentar\nCompartilhar\nEnviar",
+   "tipo": "analista",
+   "internacional": false,
+   "salario": {
+    "valor": "R$ 6.000 – R$ 9.000/mês",
+    "origem": "pesquisado",
+    "fonte_nome": "Estimativa de mercado por cargo e nível (JobRise 2026 / Jooble); a empresa não divulga faixa",
+    "fonte_url": "https://jobrise.io/pt/blog/tabela-de-salarios-tech-brasil-2026/"
+   },
+   "curriculo": "curriculos/linkedin-post-0da953046f72.pdf"
+  },
+  {
+   "id": "linkedin-post-963644906069",
+   "dia": "2026-12-17",
+   "titulo": "Vaga: Analista de Banco de Dados Pleno - SQL Server",
+   "empresa": "Leonardo Miralles",
+   "contrato": "CLT",
+   "local": "Brasil",
+   "modalidade": "Remoto",
+   "plataformas": [
+    "LinkedIn (post)"
+   ],
+   "link": "https://www.linkedin.com/feed/",
+   "links": {
+    "LinkedIn (post)": "https://www.linkedin.com/feed/"
+   },
+   "descricao": "Leonardo Miralles\n • 2º\nAnalista de BI @ Digi | Vagas todo dia | Mentora Dados | VBA | Excel | PowerBI | SQL | ETL | SAP | Provas de Conceito (POC) | Prompt Engineering\n2 h • \nSeguir\n🎯 Vaga: Analista de Banco de Dados Pleno - SQL Server\n📍 Local: Remoto\n🏢 Sobre a empresa:\nA oportunidade é divulgada pela ACT Digital para atuação em projetos focados no desenvolvimento, sustentação, integração de dados e otimização de performance em ambientes em nuvem.\n📋 Descrição e Requisitos:\n🚀 Atuação com desenvolvimento, sustentação, integração de dados e otimização de performance em ambientes AWS/RDS\n🔹 Experiência comprovada com SQL Server\n🔸 Desenvolvimento de Stored Procedures, Views, Functions e Triggers\n📊 Análise de Execution Plans e otimização de consultas\n⚡ Conhecimento em Performance Tuning, índices, estatísticas e troubleshooting\n🔄 Vivência com integração de sistemas, processos ETL e grandes volumes de dados\n⭐ Diferenciais incluem SQL Server Integration Services (SSIS), modelagem de dados, PowerDesigner e administração/governança de dados\n✅ Perfil analítico, proativo, com boa comunicação e capacidade de resolução de problemas\n📄 Modelo de contratação CLT\n🔗 Candidate-se aqui: https://lnkd.in/deg55naa\n-----\nPare de garimpar vaga às 22h, depois do expediente: no Mentora Dados PRO ela chega filtrada no seu WhatsApp.\n📌 https://lnkd.in/d9uEjPXE\n#VagasDeDados #DBA #SQLServer #BancoDeDados #VagaRemota\n… mais\nAnalista de Banco de Dados Pleno – SQL Server\nAnalista de Banco de Dados Pleno – SQL Server\nmentoradados.com\n5 reações\n5\n1 comentário\n1 comentário\nGostar\nComentar\nCompartilhar\nEnviar",
+   "tipo": "dba",
+   "internacional": false,
+   "salario": {
+    "valor": "R$ 7.000 – R$ 10.000/mês",
+    "origem": "pesquisado",
+    "fonte_nome": "Estimativa de mercado por cargo e nível (JobRise 2026 / Jooble); a empresa não divulga faixa",
+    "fonte_url": "https://jobrise.io/pt/blog/tabela-de-salarios-tech-brasil-2026/"
+   },
+   "curriculo": "curriculos/linkedin-post-963644906069.pdf"
+  },
+  {
+   "id": "linkedin-4432233676",
+   "dia": "2026-12-17",
+   "titulo": "Analista Rede Com Dados Jr",
+   "empresa": "Lenatec",
+   "contrato": "Não informado",
+   "local": "Brasília, DF",
+   "modalidade": "Não informado",
+   "plataformas": [
+    "LinkedIn (Simplificada)"
+   ],
+   "link": "https://www.linkedin.com/jobs/view/4432233676/",
+   "links": {
+    "LinkedIn (Simplificada)": "https://www.linkedin.com/jobs/view/4432233676/"
+   },
+   "descricao": "DESCRIÇÃO DA VAGA \n Analista Rede Jr\n Nosso time é formado por excelentes profissionais da área da tecnologia. Colaboração e comprometimento fazem parte do nosso dia-a-dia, quando desenvolvemos novas funcionalidades, construindo um produto robusto e escalável. Fazendo parte de nossa equipe, seu trabalho irá impactar em milhares de usuários, de algumas das maiores empresas do país, que utilizam nossa solução diariamente. Estamos em busca de um “Analista de Redes e Comunicação de Dados Júnior” (N3) com perfil que inclua habilidades técnicas e de suporte, além de uma boa comunicação e capacidade de resolver problemas. As responsabilidades incluem a configuração e manutenção de redes, suporte técnico, e a implementação de soluções de rede.\n RESPONSABILIDADES E ATRIBUIÇÕES \n Atividades :\n • Realiza pesquisa de padrões, técnicas e ferramentas disponíveis no mercado, utilizando estratégias e métodos apropriados, a fim de obter subsídios para projetos e outras atividades relacionadas às redes de computadores e comunicação de dados computacionais (redes e comunicação de dados). Avalia novas tecnologias e compara alternativas tecnológicas. Analisa funcionalidades e avalia desempenho de produtos já existentes. Interage com áreas afins.\n • Concebe redes e comunicação de dados, consultando documentação técnica e fontes alternativas de informação. Define alternativas físicas de implantação.\n • Planeja redes e comunicação de dados, elaborando estudos de viabilidade técnica e econômica. Participa do processo de aprovação de infraestrutura e das definições de níveis de segurança. Define requisitos técnicos para contratação de produtos e serviços. Escolhe ferramentas de testes. Dimensiona requisitos e funcionalidades e especifica a arquitetura de redes. Avalia propostas de fornecedores.\n • Projeta redes e comunicação de dados, detalhando objetivos, arquitetura e topologia de redes, definindo protocolos de comunicação, e descrevendo etapas operacionais requeridas. Atua adaptando soluções à necessidade do cliente ou apresentando alternativas de solução. Elabora propostas técnicas referentes às soluções adotadas.\n • Implementa redes e comunicação de dados, utilizando estações de trabalho, “softwares” e outros recursos tecnológicos específicos. Aplica conhecimentos de arquitetura de sistemas de computação, sistemas distribuídos, ambiente operacional de rede e segurança da informação, dentre outros dos campos de ciências da computação, de tecnologia da informação e comunicação e",
+   "tipo": "analista",
+   "li_ap": "simplificada",
+   "internacional": false,
+   "salario": {
+    "valor": "R$ 4.000 – R$ 6.000/mês",
+    "origem": "pesquisado",
+    "fonte_nome": "Estimativa de mercado por cargo e nível (JobRise 2026 / Jooble); a empresa não divulga faixa",
+    "fonte_url": "https://jobrise.io/pt/blog/tabela-de-salarios-tech-brasil-2026/"
+   },
+   "curriculo": "curriculos/linkedin-4432233676.pdf"
+  },
+  {
    "id": "linkedin-4502331276",
    "dia": "2026-12-17",
    "titulo": "Analista DBA/ATG Oracle – Pleno",
@@ -132,6 +315,59 @@ window.VAGAS_DADOS = {
     "fonte_url": "https://www.linkedin.com/jobs/view/4487945636/"
    },
    "curriculo": "curriculos/linkedin-4502331276.pdf"
+  },
+  {
+   "id": "linkedin-4502326236",
+   "dia": "2026-12-17",
+   "titulo": "Chief Data Analyst",
+   "empresa": "Jobgether",
+   "contrato": "Não informado",
+   "local": "Brasil",
+   "modalidade": "Remoto",
+   "plataformas": [
+    "LinkedIn (Simplificada)"
+   ],
+   "link": "https://www.linkedin.com/jobs/view/4502326236/",
+   "links": {
+    "LinkedIn (Simplificada)": "https://www.linkedin.com/jobs/view/4502326236/"
+   },
+   "descricao": "This position is listed on behalf of a partner company, who manages all applications and next steps. Our partner is looking for a Chief Data Analyst based in Brazil.\n We are seeking an experienced Chief Data Analyst to lead enterprise data assessment and analytics initiatives within the US pharmaceutical commercial domain. In this role, you will guide the evaluation and modernization of complex data platforms, helping define the requirements, models, and mappings needed to support future-state data capabilities. You will work closely with business, technical, and management stakeholders, as well as external vendors, to align priorities and ensure a consistent approach to data analysis. As the leader of the analysis workstream, you will oversee delivery while remaining hands-on with critical project documentation and artifacts. The position offers the opportunity to contribute to international projects, collaborate with globally distributed teams, and influence data strategy in a complex enterprise environment.\nAccountabilities\n - Assess the current state of enterprise data platforms, including data product requirements, data models, and data mappings. \n- Document assessment findings and translate them into clear target-state requirements and recommendations. \n- Collaborate with client stakeholders and external vendors across business, technical, and management functions to align on analysis scope, requirements, and assessment outcomes. \n- Lead and coordinate the data analysis workstream, directing the activities and delivery of the project team. \n- Contribute hands-on to essential project deliverables, documentation, and analytical artifacts. \n- Support the assessment and modernization of data platforms by ensuring alignment between business needs, data architecture, and data quality expectations. \n Requirements\n - At least 7 years of professional experience in the US Pharma Commercial domain. \n- Strong expertise in data profiling, data analysis, data quality best practices, and data governance. \n- Hands-on experience with modern cloud-based Data Lake, Lakehouse, and Data Warehouse platforms, such as Databricks. \n- Deep understanding of data modeling, data quality management, and data warehouse testing. \n- Practical proficiency in Python, SQL, and Snowflake. \n- Strong stakeholder management and communication skills, with the ability to coordinate business, technical, and management teams. \n- English proficiency at B2 level or above (Upper-Intermediate). \n-",
+   "tipo": "analista",
+   "li_ap": "simplificada",
+   "internacional": true,
+   "salario": {
+    "valor": "US$ 2.500 – US$ 4.500/mês (vaga internacional, faixa não divulgada)",
+    "origem": "pesquisado",
+    "fonte_nome": "Referência: vaga remota de Data Engineer da Sezzle no Brasil divulga US$ 2.800–4.500/mês",
+    "fonte_url": "https://www.linkedin.com/jobs/view/4487945636/"
+   },
+   "curriculo": "curriculos/linkedin-4502326236.pdf"
+  },
+  {
+   "id": "linkedin-post-c1db1469f955",
+   "dia": "2026-12-17",
+   "titulo": "Vaga remota: Analista de Dados Global na 3M",
+   "empresa": "GuiaManeiro Vagas Remotas",
+   "contrato": "Não informado",
+   "local": "Brasil",
+   "modalidade": "Remoto",
+   "plataformas": [
+    "LinkedIn (post)"
+   ],
+   "link": "https://www.linkedin.com/feed/",
+   "links": {
+    "LinkedIn (post)": "https://www.linkedin.com/feed/"
+   },
+   "descricao": "GuiaManeiro Vagas Remotas\nTiago Vasconcelos • 2º\n1 h • \nParticipar\n💼 Vaga remota: Analista de Dados Global na 3M\nTrabalho 100% remoto no Brasil, em tempo integral.\nAtuação com análise de dados de comércio eletrônico, relatórios, painéis e indicadores para equipes globais.\nVeja os detalhes e candidate-se: https://lnkd.in/gN2TJGMZ\n#VagaRemota #HomeOffice #Dados\n… mais\nAnalista de Dados Global: Tecnologia e Soluções de Comércio Eletrônico - GuiaManeiro Vagas\nAnalista de Dados Global: Tecnologia e Soluções de Comércio Eletrônico - GuiaManeiro Vagas\nguiamaneiro.com.br\n1 reação\n1\n1 comentário\n1 comentário\nGostar\nComentar\nCompartilhar\nEnviar",
+   "tipo": "analista",
+   "internacional": false,
+   "salario": {
+    "valor": "R$ 6.000 – R$ 9.000/mês",
+    "origem": "pesquisado",
+    "fonte_nome": "Estimativa de mercado por cargo e nível (JobRise 2026 / Jooble); a empresa não divulga faixa",
+    "fonte_url": "https://jobrise.io/pt/blog/tabela-de-salarios-tech-brasil-2026/"
+   },
+   "curriculo": "curriculos/linkedin-post-c1db1469f955.pdf"
   },
   {
    "id": "linkedin-post-1bf47abcd19e",
