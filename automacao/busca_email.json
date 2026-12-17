@@ -1440,5 +1440,47 @@
   "sal": "R$ 3.000/mês",
   "link": "https://br.indeed.com/viewjob?jk=d12381bad188a90a",
   "desc": "Descrição e Responsabilidades: Horário: Segunda a Sexta-feira das 8h às 18h, com 1h de almoço Nível: Profissional Regime de contratação: Efetivo – CLT Coletar…"
+ },
+ {
+  "id": "indeed-08c9baa8eea2a513",
+  "src": [
+   "Indeed"
+  ],
+  "tit": "ANALISTA DE DADOS JÚNIOR (200DEV)",
+  "emp": "Jobbol",
+  "dia": "2026-12-14",
+  "loc_txt": "Remoto",
+  "remoto": true,
+  "sal": "R$ 5.000/mês",
+  "link": "https://br.indeed.com/viewjob?jk=08c9baa8eea2a513",
+  "desc": "Empresa de Tecnologia busca profissional Analista de Dados Júnior em Manaus. A 200DEV é uma empresa brasileira de tecnologia da informação, com sede em…"
+ },
+ {
+  "id": "indeed-4e26dd1cbee38494",
+  "src": [
+   "Indeed"
+  ],
+  "tit": "ENGENHEIRO DE DADOS SÊNIOR (Blessed IT Consulting)",
+  "emp": "Jobbol",
+  "dia": "2026-12-15",
+  "loc_txt": "Remoto",
+  "remoto": true,
+  "sal": "",
+  "link": "https://br.indeed.com/viewjob?jk=4e26dd1cbee38494",
+  "desc": "Empresa de Recrutamento e Seleção busca profissional Engenheiro de Dados Sênior em Manaus. É uma empresa de recrutamento, seleção e consultoria de…"
+ },
+ {
+  "id": "indeed-34af5e0930252790",
+  "src": [
+   "Indeed"
+  ],
+  "tit": "Pessoa Analista de Governança (RMO) Pl (Remoto) - 4635",
+  "emp": "Softplan",
+  "dia": "2026-12-15",
+  "loc_txt": "Remoto",
+  "remoto": true,
+  "sal": "",
+  "link": "https://br.indeed.com/viewjob?jk=34af5e0930252790",
+  "desc": "Vivência com Jira, Jira Service Management (JSM) e processos de registro de horas (timesheet); Conhecimento ou experiência em Capacity Planning, Workforce…"
  }
 ]
