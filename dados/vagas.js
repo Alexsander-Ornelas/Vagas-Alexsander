@@ -1,6 +1,6 @@
 // Arquivo reescrito pela automação a cada rodada. Não editar à mão.
 window.VAGAS_DADOS = {
- "atualizado_em": "2026-12-16T21:28:07-03:00",
+ "atualizado_em": "2026-12-16T21:29:34-03:00",
  "vagas": [
   {
    "id": "gupy-13044249",
@@ -2656,7 +2656,7 @@ window.VAGAS_DADOS = {
    "local": "Brasil",
    "modalidade": "Remoto",
    "plataformas": [
-    "LinkedIn"
+    "LinkedIn (Simplificada)"
    ],
    "link": "https://www.linkedin.com/jobs/view/4492638742/",
    "salario": {
@@ -2669,14 +2669,15 @@ window.VAGAS_DADOS = {
    "curriculo": "curriculos/linkedin-4492638742.pdf",
    "tipo": "analista",
    "links": {
-    "LinkedIn": "https://www.linkedin.com/jobs/view/4492638742/"
+    "LinkedIn (Simplificada)": "https://www.linkedin.com/jobs/view/4492638742/"
    },
    "internacional": true,
    "candidatura": {
     "status": "enviada",
     "data": "2026-12-08",
     "aplicada_em": "2026-12-08T14:36:43-03:00"
-   }
+   },
+   "li_ap": "simplificada"
   },
   {
    "id": "linkedin-4459393718",
@@ -2707,7 +2708,8 @@ window.VAGAS_DADOS = {
     "status": "enviada",
     "data": "2026-12-08",
     "aplicada_em": "2026-12-08T14:44:09-03:00"
-   }
+   },
+   "li_ap": "externa"
   },
   {
    "id": "linkedin-4488892527",
