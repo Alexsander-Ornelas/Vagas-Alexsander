@@ -8,7 +8,7 @@
   },
   "Sólides": {
    "ok": true,
-   "requisicoes": 40,
+   "requisicoes": 41,
    "aprovadas": 0
   },
   "Trampos": {
@@ -20,35 +20,36 @@
  "brutas": {
   "Gupy": {
    "n": 328,
-   "mais_recente": "2026-12-16"
+   "mais_recente": "2026-12-17"
   }
  },
  "total_aprovadas": 0,
  "ultima_ok": "2026-12-17",
  "descartes": {
+  "cargo/nível": {
+   "n": 52,
+   "ex": [
+    "ANALISTA DE DADOS E PROCESSOS DE REGULARIZAÇÃO SÊNIOR | BELO",
+    "Analista de Int. de Dados Sr.",
+    "Engenheiro de Dados Sênior (Governança e Arquitetura de Dado",
+    "Data Analyst - Especialista ",
+    "Coordenador(a) de Engenharia de Dados (Híbrido RJ, SP ou BH)"
+   ]
+  },
+  "local": {
+   "n": 7,
+   "ex": [
+    "Analista de Dados e Excelência Operacional | Pleno",
+    "AZZAS F&L | Analista de Dados e AI | Banco de Talentos",
+    "Pessoa Engenheira de Dados",
+    "Analista de Business Intelligence Júnior",
+    "Analista de Pesquisa e Indicadores Sociais - Instituto Via d"
+   ]
+  },
   "pcd": {
    "n": 1,
    "ex": [
     "Analista de Dados Júnior, Pleno ou Sênior. - Vagas Afirmativ"
-   ]
-  },
-  "local": {
-   "n": 4,
-   "ex": [
-    "AZZAS F&L | Analista de Dados e AI | Banco de Talentos",
-    "Pessoa Engenheira de Dados",
-    "Analista de Controladoria Jr (Reporting)  - Indaiatuba/SP   ",
-    "Administrador de Banco de Dados Pleno "
-   ]
-  },
-  "cargo/nível": {
-   "n": 26,
-   "ex": [
-    "Engenheiro de Dados Sênior (Governança e Arquitetura de Dado",
-    "Data Analyst - Especialista ",
-    "Coordenador(a) de Engenharia de Dados (Híbrido RJ, SP ou BH)",
-    "Gerente de Engenharia de Dados (Hibrido RJ, SP ou BH) ",
-    "Analista de Informações Gerenciais Sênior"
    ]
   }
  }
