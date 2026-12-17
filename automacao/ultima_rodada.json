@@ -1,13 +1,6 @@
 {
- "quando": "2026-12-16T22:15:30-03:00",
- "novas": [
-  {
-   "id": "indeed-6df6917932240e58",
-   "titulo": "Engenheiro de Dados e IA",
-   "empresa": "CredAluga",
-   "plataforma": "Indeed"
-  }
- ],
+ "quando": "2026-12-17T00:12:32-03:00",
+ "novas": [],
  "buscas": [
   "busca_publicas.json",
   "busca_email_ok.json"

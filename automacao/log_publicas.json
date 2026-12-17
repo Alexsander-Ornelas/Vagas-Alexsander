@@ -1,5 +1,5 @@
 {
- "desde": "2026-12-16",
+ "desde": "2026-12-15",
  "plataformas": {
   "Gupy": {
    "ok": true,
@@ -8,7 +8,7 @@
   },
   "Sólides": {
    "ok": true,
-   "requisicoes": 29,
+   "requisicoes": 48,
    "aprovadas": 0
   },
   "Trampos": {
@@ -24,7 +24,7 @@
   }
  },
  "total_aprovadas": 0,
- "ultima_ok": "2026-12-16",
+ "ultima_ok": "2026-12-17",
  "descartes": {
   "pcd": {
    "n": 1,
@@ -33,22 +33,23 @@
    ]
   },
   "local": {
-   "n": 4,
+   "n": 15,
    "ex": [
     "AZZAS F&L | Analista de Dados e AI | Banco de Talentos",
-    "Pessoa Engenheira de Dados",
-    "Analista de Controladoria Jr (Reporting)  - Indaiatuba/SP   ",
-    "Administrador de Banco de Dados Pleno "
+    "Analista de Dados Júnior",
+    "Analista de Engenharia de Dados Júnior",
+    "Pessoa Analista de Dados",
+    "Pessoa Analista de Dados"
    ]
   },
   "cargo/nível": {
-   "n": 9,
+   "n": 78,
    "ex": [
     "Engenheiro de Dados Sênior (Governança e Arquitetura de Dado",
     "Data Analyst - Especialista ",
+    "Especialista em Power BI - Foco em People Analytics",
     "Coordenador(a) de Engenharia de Dados (Híbrido RJ, SP ou BH)",
-    "Gerente de Engenharia de Dados (Hibrido RJ, SP ou BH) ",
-    "Analista de Informações Gerenciais Sênior"
+    "Gerente de Engenharia de Dados (Hibrido RJ, SP ou BH) "
    ]
   }
  }
