@@ -1846,5 +1846,47 @@
   "sal": "R$ 5.000/mês",
   "link": "https://br.indeed.com/viewjob?jk=0ff76004252e3fb3",
   "desc": "Análise exploratória de dados e identificação de tendências. Atua na criação de aplicações web e mobile, automação de processos, análise de dados, computação em…"
+ },
+ {
+  "id": "indeed-f8f704c7dc7c45a8",
+  "src": [
+   "Indeed"
+  ],
+  "tit": "Analista de Business Intelligence Sr.",
+  "emp": "iFood",
+  "dia": "2026-12-16",
+  "loc_txt": "Remoto",
+  "remoto": true,
+  "sal": "",
+  "link": "https://br.indeed.com/viewjob?jk=f8f704c7dc7c45a8",
+  "desc": "Perfil híbrido e analítico: Sólida experiência em SQL e Python, arquitetura/modelagem de dados e desenvolvimento prático com IA (prompt engineering, criação de…"
+ },
+ {
+  "id": "indeed-6df6917932240e58",
+  "src": [
+   "Indeed"
+  ],
+  "tit": "Engenheiro de Dados e IA",
+  "emp": "CredAluga",
+  "dia": "2026-12-16",
+  "loc_txt": "Remoto",
+  "remoto": true,
+  "sal": "",
+  "link": "https://br.indeed.com/viewjob?jk=6df6917932240e58",
+  "desc": "Apoiar a operação diária de engenharia de dados, garantindo o monitoramento, a manutenção e a ingestão e transformação básica de fontes de dados, enquanto…"
+ },
+ {
+  "id": "indeed-da06c248604374da",
+  "src": [
+   "Indeed"
+  ],
+  "tit": "Engenheiro(a) de Dados Sênior - AI & GenAI",
+  "emp": "Magazine Luiza",
+  "dia": "2026-12-16",
+  "loc_txt": "Remoto",
+  "remoto": true,
+  "sal": "",
+  "link": "https://br.indeed.com/viewjob?jk=da06c248604374da",
+  "desc": "Empresa com alta taxa de resposta Experiência sólida em Engenharia de Dados e arquitetura de soluções. Experiência com Google Cloud Platform (GCP), especialmente BigQuery."
  }
 ]
