@@ -154,6 +154,20 @@ def gerar(v, saida):
     doc = SimpleDocTemplate(saida, pagesize=A4, leftMargin=48, rightMargin=48, topMargin=36, bottomMargin=40,
                             title="Currículo Alexsander Ornelas", author="Alexsander Ornelas")
     doc.build(story)
+    limpar_metadados(saida)
+
+
+def limpar_metadados(arq):
+    """Tira do PDF o nome da biblioteca geradora (Producer/Creator); fica só título e autor."""
+    try:
+        from pypdf import PdfReader, PdfWriter
+        w = PdfWriter(clone_from=PdfReader(arq))
+        w.add_metadata({"/Title": "Currículo Alexsander Ornelas", "/Author": "Alexsander Ornelas",
+                        "/Producer": "", "/Creator": "", "/Subject": "", "/Keywords": ""})
+        with open(arq, "wb") as f:
+            w.write(f)
+    except Exception as ex:
+        print("aviso: metadados não limpos:", ex)
 
 
 if __name__ == "__main__":
