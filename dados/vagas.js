@@ -1,6 +1,6 @@
 // Arquivo reescrito pela automação a cada rodada. Não editar à mão.
 window.VAGAS_DADOS = {
- "atualizado_em": "2026-12-17T16:41:33-03:00",
+ "atualizado_em": "2026-12-17T17:17:46-03:00",
  "vagas": [
   {
    "id": "linkedin-post-331c87e2575c",
@@ -81,6 +81,32 @@ window.VAGAS_DADOS = {
    "curriculo": "curriculos/linkedin-post-158636789f86.pdf"
   },
   {
+   "id": "linkedin-post-4f4f8850998c",
+   "dia": "2026-12-17",
+   "titulo": "Vaga: Digital Analytics Developer | Remoto ou Lisboa (Campo Grande)",
+   "empresa": "Tatiana Müller",
+   "contrato": "Não informado",
+   "local": "Brasil",
+   "modalidade": "Remoto",
+   "plataformas": [
+    "LinkedIn (post)"
+   ],
+   "link": "https://www.linkedin.com/feed/",
+   "links": {
+    "LinkedIn (post)": "https://www.linkedin.com/feed/"
+   },
+   "descricao": "Tatiana Müller\n • 2º\nHR Manager | HR Business Partner | Connecting LatAm IT Talent with US Companies\n23 min • \nConectar\n🔎 Vaga: Digital Analytics Developer | Remoto ou Lisboa (Campo Grande) \n- Necessário: Português de Portugal nativo + Inglês avançado\n Vais desenhar, implementar e manter soluções de medição digital para clientes de finanças, saúde e serviços críticos. Nestes setores, uma tag partida não é um detalhe: é um risco.\nO que torna esta função diferente:\n→ O TMS é tratado como código de produção, com convenções, documentação, revisão por pares e ambientes de teste\n→ Nenhuma implementação arranca sem plano de medição aprovado\n→ Cada erro recorrente passa a ser uma verificação automática\n→ Tens meio dia a um dia por semana reservado para o nosso produto SaaS de deployment automatizado de analytics, que está a ser preparado para o mercado europeu\n→ Participas nas decisões de arquitetura\nO que procuramos:\n✅ 1 a 2 anos de experiência com GTM, Tealium iQ ou Adobe Launch\n✅ JavaScript em produção, HTML5 e manipulação do DOM\n✅ Português nativo e inglês avançado\nPontos extra: DevTools e leitura de pedidos de rede, TypeScript ou Python, React ou Node.js, BigQuery, Redshift ou Synapse, ferramentas de governança de tags.\nO que oferecemos:\n📚 Mentoria direta e formação intensiva desde o primeiro mês, incluindo cloud computing e technical marketing\n🏢 Trabalho com arquiteturas reais de grandes marcas portuguesas\n📈 Percurso de crescimento claro: Analytics Developer → Senior → Tech Lead de implementação ou engenheiro no produto SaaS\n🤝 Cultura informal e sem burocracia desnecessária\n👉 Candidatura: https://lnkd.in/dj25T-Qx\nConheces alguém que se incomoda com dados que quase batem certo? Marca essa pessoa nos comentários. 👇\n#DigitalAnalytics #GoogleTagManager #Tealium #AdobeLaunch #JavaScript #VagaTI #Lisboa #TrabalhoRemoto\n… mais\nDigital Analytics Developer · Vetted\nDigital Analytics Developer · Vetted\nvettedhr.app\n1 reação\n1\n1 compartilhamento\n1 compartilhamento\nGostar\nComentar\nCompartilhar\nEnviar",
+   "tipo": "analista",
+   "internacional": false,
+   "salario": {
+    "valor": "R$ 6.000 – R$ 9.000/mês",
+    "origem": "pesquisado",
+    "fonte_nome": "Estimativa de mercado por cargo e nível (JobRise 2026 / Jooble); a empresa não divulga faixa",
+    "fonte_url": "https://jobrise.io/pt/blog/tabela-de-salarios-tech-brasil-2026/"
+   },
+   "curriculo": "curriculos/linkedin-post-4f4f8850998c.pdf"
+  },
+  {
    "id": "linkedin-post-996dac0e84e7",
    "dia": "2026-12-17",
    "titulo": "Vaga: \"Engenheiro (a) de Dados Cloud Pleno\" · Brasília/DF",
@@ -157,6 +183,32 @@ window.VAGAS_DADOS = {
     "fonte_url": "https://jobrise.io/pt/blog/tabela-de-salarios-tech-brasil-2026/"
    },
    "curriculo": "curriculos/linkedin-post-a080db828c8d.pdf"
+  },
+  {
+   "id": "linkedin-post-3f7ec2679303",
+   "dia": "2026-12-17",
+   "titulo": "Vaga: \"Pessoa Analista de Dados e Migração de Sistemas\" · Remoto · CLT",
+   "empresa": "Summit Inc.",
+   "contrato": "CLT",
+   "local": "Brasil",
+   "modalidade": "Remoto",
+   "plataformas": [
+    "LinkedIn (post)"
+   ],
+   "link": "https://www.linkedin.com/feed/",
+   "links": {
+    "LinkedIn (post)": "https://www.linkedin.com/feed/"
+   },
+   "descricao": "Summit Inc.\n3 h • \nSeguir\nVaga: \"Pessoa Analista de Dados e Migração de Sistemas\" · Remoto · CLT\nCandidate-se: https://lnkd.in/gewqnZGF\nA vaga é para atuar em uma empresa que desenvolve e incorpora soluções SaaS (Software as a Service) voltadas para verticais como indústria da construção, inteligência legal, eficiência operacional e governança e compliance. A organização aplica inteligência artificial em diversos processos internos e busca profissionais para integrar equipes que desenvolvem soluções tecnológicas para guiar negócios.\nRequisitos:\n• Conhecimento intermediário em SQL, manipulação de dados e Excel/Planilhas.\n• Raciocínio lógico e capacidade analítica para investigar e resolver problemas.\n• Boa comunicação para conduzir alinhamentos técnicos e funcionais com clientes.\nBenefícios: Vale-alimentação ou vale-refeição · Plano de saúde e odontológico · Auxílio home office · Participação nos lucros e resultados (PLR)\nSiga o LinkedIn da Summit para mais oportunidades!\n… mais\nGostar\nComentar\nCompartilhar\nEnviar",
+   "tipo": "analista",
+   "internacional": false,
+   "salario": {
+    "valor": "R$ 6.000 – R$ 9.000/mês",
+    "origem": "pesquisado",
+    "fonte_nome": "Estimativa de mercado por cargo e nível (JobRise 2026 / Jooble); a empresa não divulga faixa",
+    "fonte_url": "https://jobrise.io/pt/blog/tabela-de-salarios-tech-brasil-2026/"
+   },
+   "curriculo": "curriculos/linkedin-post-3f7ec2679303.pdf"
   },
   {
    "id": "linkedin-post-d69027f4ae06",
@@ -344,6 +396,33 @@ window.VAGAS_DADOS = {
    "curriculo": "curriculos/linkedin-4502326236.pdf"
   },
   {
+   "id": "linkedin-4502008770",
+   "dia": "2026-12-17",
+   "titulo": "Analista de Governança e Qualidade de Dados II",
+   "empresa": "Insi",
+   "contrato": "Não informado",
+   "local": "Brasil",
+   "modalidade": "Remoto",
+   "plataformas": [
+    "LinkedIn"
+   ],
+   "link": "https://www.linkedin.com/jobs/view/4502008770/",
+   "links": {
+    "LinkedIn": "https://www.linkedin.com/jobs/view/4502008770/"
+   },
+   "descricao": "O que procuramos?\n Atribuições Principais\n Analista de Governança / Qualidade de Dados \n Analista de Governança / Qualidade de Dados para atuar na construção da camada de ontologia e da base de governança do ambiente Databricks do Banco Fibra. O banco está iniciando um projeto de agentes de IA e AI Gateway para levar o uso de inteligência artificial a mais pessoas, e, para que os agentes respondam com confiança, os dados precisam ter significado definido, dono, qualidade e nomes consistentes.\nEssa pessoa atuará ao lado da responsável pela frente de governança de dados. O profissional ideal terá experiência sólida em SQL, Python e PySpark, com domínio de Databricks (Unity Catalog) e conhecimento de DAMA-DMBOK, qualidade de dados e linhagem.\n Responsabilidades\n - Apoiar a construção da ontologia corporativa: dicionário de termos, mapeamento de conceitos de negócio para tabelas e colunas oficiais, e tags e comentários no catálogo.\n- Criar consultas e rotinas em SQL e PySpark que medem cobertura de documentação, conformidade de nomes e tipos e qualidade dos dados.\n- Usar o lineage para acompanhar a correção de tabelas fora do padrão de arquitetura medalhão e analisar o impacto das mudanças.\n- Implementar regras e monitoramento de qualidade de dados e acompanhar os resultados.\n- Apoiar a definição de padrão de nomenclatura e mnemônicos para as camadas silver e gold.\n- Levantar, junto com Arquitetura e Segurança, requisitos de governança para os agentes e montar perguntas de referência para medir a precisão das respostas.\n- Manter a rotina de governança: cobertura de comentários, tags e donos, triagem de demandas e documentação.\n Requisitos obrigatórios\n - Experiência sólida em SQL (CTEs, window functions, information_schema e system tables).\n- Experiência em Python e PySpark para medir cobertura, nomes e qualidade em escala.\n- Domínio de Databricks (Unity Catalog, Delta Lake, notebooks e Workflows).\n- Conhecimento de DAMA-DMBOK (metadados, qualidade, arquitetura e modelagem).\n- Experiência com qualidade de dados (regras, métricas e monitoramento).\n- Experiência com linhagem (lineage de tabela e coluna e análise de impacto).\n- Conhecimento de modelagem (arquitetura medalhão e modelagem dimensional).\n- Git e noções de CI/CD.\n Localidade da posição: hibrida 3x\n Quem é a Insi?\n Somos uma consultoria especializada em evolução digital. Mas, acima de tudo, somos uma empresa de gente. Gente que ouve antes de propor. Que vai ao essencial antes de apresentar solução. Que",
+   "tipo": "analista",
+   "li_ap": "externa",
+   "internacional": false,
+   "salario": {
+    "valor": "R$ 6.000 – R$ 9.000/mês",
+    "origem": "pesquisado",
+    "fonte_nome": "Estimativa de mercado por cargo e nível (JobRise 2026 / Jooble); a empresa não divulga faixa",
+    "fonte_url": "https://jobrise.io/pt/blog/tabela-de-salarios-tech-brasil-2026/"
+   },
+   "curriculo": "curriculos/linkedin-4502008770.pdf"
+  },
+  {
    "id": "linkedin-post-c1db1469f955",
    "dia": "2026-12-17",
    "titulo": "Vaga remota: Analista de Dados Global na 3M",
@@ -420,6 +499,33 @@ window.VAGAS_DADOS = {
     "fonte_url": "https://jobrise.io/pt/blog/tabela-de-salarios-tech-brasil-2026/"
    },
    "curriculo": "curriculos/linkedin-post-3d1ffac38072.pdf"
+  },
+  {
+   "id": "linkedin-4503487264",
+   "dia": "2026-12-17",
+   "titulo": "SQL Engineer (Remote)",
+   "empresa": "Crewlia",
+   "contrato": "Não informado",
+   "local": "Brasil",
+   "modalidade": "Remoto",
+   "plataformas": [
+    "LinkedIn (Simplificada)"
+   ],
+   "link": "https://www.linkedin.com/jobs/view/4503487264/",
+   "links": {
+    "LinkedIn (Simplificada)": "https://www.linkedin.com/jobs/view/4503487264/"
+   },
+   "descricao": "Role: SQL Engineer\nLocation: Remote (eligible applicants in supported countries)\nType: Contract\n Overview\n Review AI-generated SQL and database designs for both correct results and reliable performance at production scale. Qualified applicants will be considered as projects become available.\nRole Responsibilities\n - Write reference queries, database design examples, and step-by-step explanations for realistic data problems.\n- Compare AI-generated queries for logic, aggregation correctness, and reasonable execution plans.\n- Explain issues with indexing, locking, warehouse models, and data transformation assumptions.\n Requirements\n - Bachelor s degree or higher in mathematics, computer science, information systems, engineering, or a related technical field.\n- Professional experience using SQL in production database engineering, development, data engineering, or similar work.\n- Expertise in complex joins, window functions, aggregation, query plans, indexing, and tuning concurrency or locking.\n- Experience with relational models, star and snowflake schemas, and ETL or ELT on large cloud or on-premises data platforms.\n- Comfort with version control, CI/CD, and shared workflows for database changes.\n- Written and spoken English at C1 or above, with clear technical writing.\n Application Process\n - Easy Apply on LinkedIn.\n- Check your email for next steps.\n Apply Now!",
+   "tipo": "engenheiro",
+   "li_ap": "simplificada",
+   "internacional": true,
+   "salario": {
+    "valor": "US$ 2.500 – US$ 4.500/mês (vaga internacional, faixa não divulgada)",
+    "origem": "pesquisado",
+    "fonte_nome": "Referência: vaga remota de Data Engineer da Sezzle no Brasil divulga US$ 2.800–4.500/mês",
+    "fonte_url": "https://www.linkedin.com/jobs/view/4487945636/"
+   },
+   "curriculo": "curriculos/linkedin-4503487264.pdf"
   },
   {
    "id": "gupy-13044249",

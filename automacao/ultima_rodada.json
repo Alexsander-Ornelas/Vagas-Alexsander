@@ -1,8 +1,32 @@
 {
- "quando": "2026-12-17T16:41:33-03:00",
- "novas": [],
+ "quando": "2026-12-17T17:17:46-03:00",
+ "novas": [
+  {
+   "id": "linkedin-4503487264",
+   "titulo": "SQL Engineer (Remote)",
+   "empresa": "Crewlia",
+   "plataforma": "LinkedIn (Simplificada)"
+  },
+  {
+   "id": "linkedin-4502008770",
+   "titulo": "Analista de Governança e Qualidade de Dados II",
+   "empresa": "Insi",
+   "plataforma": "LinkedIn"
+  },
+  {
+   "id": "linkedin-post-4f4f8850998c",
+   "titulo": "Vaga: Digital Analytics Developer | Remoto ou Lisboa (Campo Grande)",
+   "empresa": "Tatiana Müller",
+   "plataforma": "LinkedIn (post)"
+  },
+  {
+   "id": "linkedin-post-3f7ec2679303",
+   "titulo": "Vaga: \"Pessoa Analista de Dados e Migração de Sistemas\" · Remoto · CLT",
+   "empresa": "Summit Inc.",
+   "plataforma": "LinkedIn (post)"
+  }
+ ],
  "buscas": [
-  "busca_publicas.json",
-  "busca_email_ok.json"
+  "busca_local.json"
  ]
 }
