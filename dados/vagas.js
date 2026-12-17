@@ -1,6 +1,6 @@
 // Arquivo reescrito pela automação a cada rodada. Não editar à mão.
 window.VAGAS_DADOS = {
- "atualizado_em": "2026-12-17T17:17:46-03:00",
+ "atualizado_em": "2026-12-17T20:15:29-03:00",
  "vagas": [
   {
    "id": "linkedin-post-331c87e2575c",
@@ -3405,13 +3405,13 @@ window.VAGAS_DADOS = {
    "local": "Brasil",
    "modalidade": "Remoto",
    "plataformas": [
-    "LinkedIn"
+    "LinkedIn (Simplificada)"
    ],
    "link": "https://www.linkedin.com/jobs/view/4488892527/",
    "descricao": "Data Engineer (Java / SQL) para empresa britânica de mídia esportiva; integração de dados esportivos.\n\nDescrição completa no link da vaga (LinkedIn).",
    "tipo": "engenheiro",
    "links": {
-    "LinkedIn": "https://www.linkedin.com/jobs/view/4488892527/"
+    "LinkedIn (Simplificada)": "https://www.linkedin.com/jobs/view/4488892527/"
    },
    "internacional": true,
    "salario": {
@@ -3425,7 +3425,8 @@ window.VAGAS_DADOS = {
     "status": "enviada",
     "data": "2026-12-08",
     "aplicada_em": "2026-12-08T14:36:43-03:00"
-   }
+   },
+   "li_ap": "simplificada"
   },
   {
    "id": "linkedin-4492824149",
