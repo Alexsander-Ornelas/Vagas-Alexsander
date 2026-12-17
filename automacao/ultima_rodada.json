@@ -1,8 +1,80 @@
 {
- "quando": "2026-12-17T04:15:33-03:00",
- "novas": [],
+ "quando": "2026-12-17T09:37:27-03:00",
+ "novas": [
+  {
+   "id": "linkedin-4501533052",
+   "titulo": "Oracle Pl/SQL EBS Developer",
+   "empresa": "AGM Tech Solutions - A Woman and Latina-owned IT Staffing Firm-an Inc. 5000 company",
+   "plataforma": "LinkedIn (Simplificada)"
+  },
+  {
+   "id": "linkedin-4502121481",
+   "titulo": "Denodo Data Engineer",
+   "empresa": "Jobgether",
+   "plataforma": "LinkedIn (Simplificada)"
+  },
+  {
+   "id": "linkedin-4501198593",
+   "titulo": "Analista DBA/ATG Oracle – Pleno",
+   "empresa": "EBS-IT",
+   "plataforma": "LinkedIn"
+  },
+  {
+   "id": "linkedin-4502331276",
+   "titulo": "Analista DBA/ATG Oracle – Pleno",
+   "empresa": "Jobgether",
+   "plataforma": "LinkedIn (Simplificada)"
+  },
+  {
+   "id": "linkedin-4493053730",
+   "titulo": "Database SRE",
+   "empresa": "Concentrix",
+   "plataforma": "LinkedIn"
+  },
+  {
+   "id": "linkedin-post-3d1ffac38072",
+   "titulo": "Engenheiro de Dados, Analytics e Automação (100% HOME OFFICE)",
+   "empresa": "Glauco Coreixas",
+   "plataforma": "LinkedIn (post)"
+  },
+  {
+   "id": "linkedin-post-0a30139e9f90",
+   "titulo": "Analista de Dados Pleno (CLT) - Vaga 100% Remota",
+   "empresa": "Vagas Remotas",
+   "plataforma": "LinkedIn (post)"
+  },
+  {
+   "id": "linkedin-post-331c87e2575c",
+   "titulo": "Administrador(a) de Dados – Globalweb",
+   "empresa": "Vanessa Brito",
+   "plataforma": "LinkedIn (post)"
+  },
+  {
+   "id": "linkedin-post-1bf47abcd19e",
+   "titulo": "Administrador de Dados home office na Globalweb",
+   "empresa": "Go Jobs Brasil",
+   "plataforma": "LinkedIn (post)"
+  },
+  {
+   "id": "linkedin-post-e2340a2a8aec",
+   "titulo": "VAGA REMOTA — HITSS ADMINISTRADOR DE BANCO DE DADOS – TERADATA VANTAGE",
+   "empresa": "RDV - Robo de Vagas",
+   "plataforma": "LinkedIn (post)"
+  },
+  {
+   "id": "linkedin-post-d69027f4ae06",
+   "titulo": "Analista de banco de dados (Remoto)",
+   "empresa": "SP Vagas",
+   "plataforma": "LinkedIn (post)"
+  },
+  {
+   "id": "whatsapp-dadosbsb-20261216-b5f92c66",
+   "titulo": "OPORTUNIDADE | ANALISTA DE BANCO DE DADOS PLENO SQL SERVER",
+   "empresa": "Grupo Dados BSB",
+   "plataforma": "WhatsApp"
+  }
+ ],
  "buscas": [
-  "busca_publicas.json",
-  "busca_email_ok.json"
+  "busca_local.json"
  ]
 }

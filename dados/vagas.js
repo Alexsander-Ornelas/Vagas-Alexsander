@@ -1,7 +1,190 @@
 // Arquivo reescrito pela automação a cada rodada. Não editar à mão.
 window.VAGAS_DADOS = {
- "atualizado_em": "2026-12-17T04:15:33-03:00",
+ "atualizado_em": "2026-12-17T09:37:26-03:00",
  "vagas": [
+  {
+   "id": "linkedin-post-331c87e2575c",
+   "dia": "2026-12-17",
+   "titulo": "Administrador(a) de Dados – Globalweb",
+   "empresa": "Vanessa Brito",
+   "contrato": "CLT",
+   "local": "Brasil",
+   "modalidade": "Remoto",
+   "plataformas": [
+    "LinkedIn (post)"
+   ],
+   "link": "https://www.linkedin.com/feed/",
+   "links": {
+    "LinkedIn (post)": "https://www.linkedin.com/feed/"
+   },
+   "descricao": "Vanessa Brito\n • 2º\nTalent Acquisition | Parceira B2B em Recrutamento Brasil & Europa | R&S • RPO • Hunting\n1 h • \nSeguir\n🌎 OPORTUNIDADES HOME OFFICE | VAGAS REMOTAS EM DIVERSAS ÁREAS! 💻\nVocê está procurando uma oportunidade para trabalhar de casa, ter mais flexibilidade e desenvolver sua carreira profissional?\nReuni algumas oportunidades remotas recentemente divulgadas para profissionais de diferentes áreas. Há vagas CLT, PJ e oportunidades freelancer.\nConfira os cargos e os links para candidatura:\n💼 ADMINISTRATIVO E TECNOLOGIA\n1. Administrador(a) de Dados – Globalweb\n📍 100% remoto | Banco de talentos | CLT\n🔗 Candidatura:\nhttps://lnkd.in/eiyJ9jJR\n2. Full Stack Developer – Stefanini Latam\n📍 100% remoto | CLT\nRequisitos técnicos: experiência em desenvolvimento Full Stack, Java, Angular, APIs e microserviços. Experiência mínima de 5 anos.\n🔗 Candidatura:\nhttps://lnkd.in/e9678nhB\n📊 FINANCEIRO E NEGÓCIOS\n3. Financial Business Analyst | Mid – Air Company (AI/R)\n📍 100% remoto | CLT\nAtuação com análise de negócios, requisitos de sistemas, processos e conciliação financeira.\n🔗 Candidatura:\nhttps://lnkd.in/emain43w\n👥 RECURSOS HUMANOS\n4. HR Business Partner – Pravaler\n📍 100% remoto | CLT\nOportunidade para profissionais de RH com atuação estratégica junto às lideranças e equipes.\n🔗 Informações e candidatura:\nhttps://lnkd.in/eqmKZzAC\n5. Assistente de Recrutamento e Seleção – BM Vagas\n📍 Remoto | PJ | Todo o Brasil\nAtividades: hunting, divulgação de vagas, triagem curricular, entrevistas online e elaboração de pareceres.\nRequisitos: MEI ativo, computador, internet e experiência ou conhecimento em recrutamento.\n🔗 Informações da oportunidade:\nhttps://lnkd.in/eeFcDyBr\n📞 COMERCIAL E VENDAS\n6. Pessoa Executiva de Vendas – Contajá\n📍 100% remoto | CLT\nAtuação com vendas, atendimento, gestão de funil comercial e relacionamento com clientes.\n🔗 Candidatura:\nhttps://lnkd.in/e8HPKyjD\n🎨 MARKETING, DESIGN E CRIATIVIDADE\n7. Especialista em SEO e Operações com IA – Nuvemshop\n📍 100% remoto | CLT\nAtuação com SEO, conteúdo digital, inteligência artificial, automação e análise de dados.\n🔗 Candidatura:\nhttps://lnkd.in/ec_2K_Q8\n8. Designer Gráfico – Agência Mint\n📍 Remoto | Freelancer / Prestação de serviços\nCriação de peças digitais, campanhas, vídeos curtos, edição de imagens e motion graphics.\n🔗 Informações da oportunidade:\nhttps://lnkd.in/eN7gzFug\n🎧 ATENDIMENTO E SUPORTE\n9. Analista de Suporte – PontoTel\n📍 Remoto | CLT\nAtendimento ao cliente por chat, e-mail e WhatsApp, acompanhamento de c",
+   "tipo": "analista",
+   "internacional": false,
+   "salario": {
+    "valor": "R$ 6.000 – R$ 9.000/mês",
+    "origem": "pesquisado",
+    "fonte_nome": "Estimativa de mercado por cargo e nível (JobRise 2026 / Jooble); a empresa não divulga faixa",
+    "fonte_url": "https://jobrise.io/pt/blog/tabela-de-salarios-tech-brasil-2026/"
+   },
+   "curriculo": "curriculos/linkedin-post-331c87e2575c.pdf"
+  },
+  {
+   "id": "linkedin-post-0a30139e9f90",
+   "dia": "2026-12-17",
+   "titulo": "Analista de Dados Pleno (CLT) - Vaga 100% Remota",
+   "empresa": "Vagas Remotas",
+   "contrato": "CLT",
+   "local": "Brasil",
+   "modalidade": "Remoto",
+   "plataformas": [
+    "LinkedIn (post)"
+   ],
+   "link": "https://www.linkedin.com/feed/",
+   "links": {
+    "LinkedIn (post)": "https://www.linkedin.com/feed/"
+   },
+   "descricao": "Vagas Remotas\n3 min • \nSeguir\n📣 Analista de Dados Pleno (CLT) - Vaga 100% Remota\n✅ Benefícios (em geral):\n🍽️ R$ 832,50 de Benefício flexível no cartão Caju (Alimentação/Refeição)\n🩺 Plano de saúde \n😁 Plano odontológico \n💪 Wellhub para dar aquela turbinada na vida fitness\n🩷 Seguro de vida\n🛜 Auxílio home office\n✅ Requisitos: \n- SQL intermediário;\n- Experiência com ferramentas de BI;\n- Experiência com análise de dados. \n➡️ Mais informações nesta notícia https://lnkd.in/edyth994\nAcompanhe mais vagas remotas no Telegram ou Whatsapp: https://lnkd.in/dxWiR88S\nEm todas as notícias há o espaço dedicado sobre o recrutamento de contratante e demais detalhes, tal qual informado ao longo dos textos, para seguir na leitura.\nDesde já, que logo estejas no emprego desejado 🙏\n… mais\nGostar\nComentar\nCompartilhar\nEnviar",
+   "tipo": "analista",
+   "internacional": false,
+   "salario": {
+    "valor": "R$ 6.000 – R$ 9.000/mês",
+    "origem": "pesquisado",
+    "fonte_nome": "Estimativa de mercado por cargo e nível (JobRise 2026 / Jooble); a empresa não divulga faixa",
+    "fonte_url": "https://jobrise.io/pt/blog/tabela-de-salarios-tech-brasil-2026/"
+   },
+   "curriculo": "curriculos/linkedin-post-0a30139e9f90.pdf"
+  },
+  {
+   "id": "linkedin-post-d69027f4ae06",
+   "dia": "2026-12-17",
+   "titulo": "Analista de banco de dados (Remoto)",
+   "empresa": "SP Vagas",
+   "contrato": "Não informado",
+   "local": "Brasil",
+   "modalidade": "Remoto",
+   "plataformas": [
+    "LinkedIn (post)"
+   ],
+   "link": "https://www.linkedin.com/feed/",
+   "links": {
+    "LinkedIn (post)": "https://www.linkedin.com/feed/"
+   },
+   "descricao": "SP Vagas\n10 h • \nSeguir\nAnalista de banco de dados (Remoto) - https://lnkd.in/dQf2uhGy - SP Vagas - #vagadeemprego #spvagas #vagassp\nAnalista de banco de dados (Remoto)\nAnalista de banco de dados (Remoto)\nspvagas.com\nGostar\nComentar\nCompartilhar\nEnviar",
+   "tipo": "dba",
+   "internacional": false,
+   "salario": {
+    "valor": "R$ 7.000 – R$ 10.000/mês",
+    "origem": "pesquisado",
+    "fonte_nome": "Estimativa de mercado por cargo e nível (JobRise 2026 / Jooble); a empresa não divulga faixa",
+    "fonte_url": "https://jobrise.io/pt/blog/tabela-de-salarios-tech-brasil-2026/"
+   },
+   "curriculo": "curriculos/linkedin-post-d69027f4ae06.pdf"
+  },
+  {
+   "id": "linkedin-post-e2340a2a8aec",
+   "dia": "2026-12-17",
+   "titulo": "VAGA REMOTA — HITSS ADMINISTRADOR DE BANCO DE DADOS – TERADATA VANTAGE",
+   "empresa": "RDV - Robo de Vagas",
+   "contrato": "Não informado",
+   "local": "Brasil",
+   "modalidade": "Remoto",
+   "plataformas": [
+    "LinkedIn (post)"
+   ],
+   "link": "https://www.linkedin.com/feed/",
+   "links": {
+    "LinkedIn (post)": "https://www.linkedin.com/feed/"
+   },
+   "descricao": "RDV - Robo de Vagas\n23 h • \nSeguir\n💻 VAGA REMOTA — HITSS ADMINISTRADOR DE BANCO DE DADOS – TERADATA VANTAGE\n🏢 Empresa: Hitss Brasil\n🌎 100% Remoto · Brasil\nConfira os requisitos, detalhes e candidate-se pelo Robô de Vagas:\nhttps://lnkd.in/dSt6Z_tW\n#Vagas #HomeOffice #TrabalhoRemoto #VagasRemotas #Emprego #Brasil #RoboDeVagas #RDV\nPara mais vagas acesse https://lnkd.in/eencFZYz\n… mais\nGostar\nComentar\nCompartilhar\nEnviar",
+   "tipo": "dba",
+   "internacional": false,
+   "salario": {
+    "valor": "R$ 7.000 – R$ 10.000/mês",
+    "origem": "pesquisado",
+    "fonte_nome": "Estimativa de mercado por cargo e nível (JobRise 2026 / Jooble); a empresa não divulga faixa",
+    "fonte_url": "https://jobrise.io/pt/blog/tabela-de-salarios-tech-brasil-2026/"
+   },
+   "curriculo": "curriculos/linkedin-post-e2340a2a8aec.pdf"
+  },
+  {
+   "id": "linkedin-4502331276",
+   "dia": "2026-12-17",
+   "titulo": "Analista DBA/ATG Oracle – Pleno",
+   "empresa": "Jobgether",
+   "contrato": "Não informado",
+   "local": "Brasil",
+   "modalidade": "Remoto",
+   "plataformas": [
+    "LinkedIn (Simplificada)"
+   ],
+   "link": "https://www.linkedin.com/jobs/view/4502331276/",
+   "links": {
+    "LinkedIn (Simplificada)": "https://www.linkedin.com/jobs/view/4502331276/"
+   },
+   "descricao": "This position is listed on behalf of a partner company, who manages all applications and next steps. Our partner is looking for an Analista DBA/ATG Oracle – Pleno based in Brazil.\n In this role, you will be responsible for administering and maintaining large-scale Oracle database environments, ensuring high availability, performance, security, and operational stability. You will work across on-premise and cloud infrastructures, supporting mission-critical systems and strategic technology projects. The position involves database implementation, migration, modernization, and continuous improvement initiatives. You will collaborate with technical teams and clients to resolve complex incidents and maintain service excellence. This opportunity is ideal for an experienced database professional who enjoys technical challenges, takes ownership of critical environments, and contributes to reliable and innovative infrastructure solutions.\nAccountabilities\n - Administer and maintain on-premise Oracle database environments, including installation, configuration, patching, backups, updates, upgrades, and migrations.\n- Manage cloud database environments, including Oracle DBaaS, Amazon RDS, and Microsoft Azure.\n- Plan, execute, and monitor database implementation, migration, and modernization projects across on-premise and cloud infrastructures.\n- Monitor large-scale database environments to ensure high availability, performance, security, and service stability.\n- Investigate and resolve technical incidents and problems, identifying root causes and implementing effective improvements.\n- Participate in crisis management activities and disaster recovery operations in collaboration with clients and technical teams.\n- Handle, analyze, and coordinate technical support requests while ensuring compliance with established service-level agreements.\n- Identify opportunities for continuous improvement in database infrastructure, operational processes, and service delivery.\n Requirements\n - Proven experience administering and maintaining large-scale, mission-critical, and high-availability database environments.\n- Strong technical knowledge of Oracle Database and Oracle Exadata Database.\n- Experience with Oracle E-Business Suite (EBS) and Oracle RAC (Real Application Clusters).\n- Practical expertise in Oracle RMAN Backup and Recovery.\n- Knowledge of Oracle Cloud Infrastructure (OCI).\n- Experience with Oracle GoldenGate (OGG) and OGG4BD.\n- Advanced English proficiency is considered a",
+   "tipo": "dba",
+   "li_ap": "simplificada",
+   "internacional": true,
+   "salario": {
+    "valor": "US$ 2.500 – US$ 4.500/mês (vaga internacional, faixa não divulgada)",
+    "origem": "pesquisado",
+    "fonte_nome": "Referência: vaga remota de Data Engineer da Sezzle no Brasil divulga US$ 2.800–4.500/mês",
+    "fonte_url": "https://www.linkedin.com/jobs/view/4487945636/"
+   },
+   "curriculo": "curriculos/linkedin-4502331276.pdf"
+  },
+  {
+   "id": "linkedin-post-1bf47abcd19e",
+   "dia": "2026-12-17",
+   "titulo": "Administrador de Dados home office na Globalweb",
+   "empresa": "Go Jobs Brasil",
+   "contrato": "Não informado",
+   "local": "Brasil",
+   "modalidade": "Remoto",
+   "plataformas": [
+    "LinkedIn (post)"
+   ],
+   "link": "https://www.linkedin.com/feed/",
+   "links": {
+    "LinkedIn (post)": "https://www.linkedin.com/feed/"
+   },
+   "descricao": "Go Jobs Brasil\n4 h • \nSeguir\n🏠✅ Nova Vaga Remota Encontrada!\nAdministrador de Dados na Globalweb: trabalho 100% remoto, Banco de talentos. Veja atividades, requisitos e como se candidatar.\n👉🏻 https://lnkd.in/d5bnb5xJ\n#homeoffice #vagaremota\n… mais\nAdministrador de Dados home office na Globalweb\nAdministrador de Dados home office na Globalweb\nquerohome.com.br\nGostar\nComentar\nCompartilhar\nEnviar",
+   "tipo": "dba",
+   "internacional": false,
+   "salario": {
+    "valor": "R$ 7.000 – R$ 10.000/mês",
+    "origem": "pesquisado",
+    "fonte_nome": "Estimativa de mercado por cargo e nível (JobRise 2026 / Jooble); a empresa não divulga faixa",
+    "fonte_url": "https://jobrise.io/pt/blog/tabela-de-salarios-tech-brasil-2026/"
+   },
+   "curriculo": "curriculos/linkedin-post-1bf47abcd19e.pdf"
+  },
+  {
+   "id": "linkedin-post-3d1ffac38072",
+   "dia": "2026-12-17",
+   "titulo": "Engenheiro de Dados, Analytics e Automação (100% HOME OFFICE)",
+   "empresa": "Glauco Coreixas",
+   "contrato": "CLT",
+   "local": "Brasil",
+   "modalidade": "Remoto",
+   "plataformas": [
+    "LinkedIn (post)"
+   ],
+   "link": "mailto:curriculocoreixas@gmail.com",
+   "links": {
+    "LinkedIn (post)": "mailto:curriculocoreixas@gmail.com"
+   },
+   "descricao": "Glauco Coreixas\n • 2º\nTécnico de Planejamento Offshore | Técnico de Segurança do Trabalho | Maintenance Planner | Planner | Safety Officer HSE | TECOP | Técnico de Operações | Especialista em Gestão de Projetos.\n30 min • \nSeguir\n💻 VAGA 100% HOME OFFICE (ENGENHARIA): Engenheiro de Dados, Analytics e Automação — Núcleo Engenharia Consultiva S.A.\nA Núcleo Engenharia Consultiva S.A. está com vaga efetiva (CLT) aberta em modelo 100% Home Office para Engenheiro(a) de Dados, Analytics e Automação.\nDestaques da oportunidade:\n• Contratação efetiva (CLT) com atuação 100% remota;\n• Foco em engenharia de dados, analytics e automação em consultoria de engenharia de grande porte;\n• Inscrições abertas até 01/02/2027.\n🔗 Candidatura oficial:\nhttps://lnkd.in/djbtpfid\n🔍 Vai se candidatar? Seu currículo precisa passar pelos filtros ATS antes de chegar ao recrutador.\nEnvie seu currículo para análise gratuita com foco em ATS:\n📧 (contato no post)\n📌 Assunto: ANÁLISE GRATUITA\nGlauco Coreixas | Consultoria de Carreira\nAnálise independente, sem vínculo com a empresa contratante.\n#VagaRemota #HomeOffice #EngenhariaDeDados #Analytics #Automacao #NucleoEngenharia #TechBrasil\n… mais\nEngenheiro de Dados, Analytics e Automação (100% HOME OFFICE)\nEngenheiro de Dados, Analytics e Automação (100% HOME OFFICE)\nnucleoengenharia.gupy.io\nGostar\nComentar\nCompartilhar\nEnviar",
+   "tipo": "engenheiro",
+   "internacional": false,
+   "salario": {
+    "valor": "R$ 9.000 – R$ 13.000/mês",
+    "origem": "pesquisado",
+    "fonte_nome": "Estimativa de mercado por cargo e nível (JobRise 2026 / Jooble); a empresa não divulga faixa",
+    "fonte_url": "https://jobrise.io/pt/blog/tabela-de-salarios-tech-brasil-2026/"
+   },
+   "curriculo": "curriculos/linkedin-post-3d1ffac38072.pdf"
+  },
   {
    "id": "gupy-13044249",
    "dia": "2026-12-16",
@@ -81,6 +264,33 @@ window.VAGAS_DADOS = {
    "curriculo": "curriculos/gupy-13040368.pdf"
   },
   {
+   "id": "linkedin-4502121481",
+   "dia": "2026-12-16",
+   "titulo": "Denodo Data Engineer",
+   "empresa": "Jobgether",
+   "contrato": "Não informado",
+   "local": "Brasil",
+   "modalidade": "Remoto",
+   "plataformas": [
+    "LinkedIn (Simplificada)"
+   ],
+   "link": "https://www.linkedin.com/jobs/view/4502121481/",
+   "links": {
+    "LinkedIn (Simplificada)": "https://www.linkedin.com/jobs/view/4502121481/"
+   },
+   "descricao": "This position is listed on behalf of a partner company, who manages all applications and next steps. Our partner is looking for a Denodo Data Engineer based in Brazil.\n Join a data engineering team focused on making complex enterprise data more accessible, reliable, and valuable to business users. In this role, you will design, develop, administer, and optimize data virtualization solutions using the Denodo platform. You will build logical data models and reusable semantic data products that enable governed self-service analytics without duplicating data modeling efforts. Working with AWS and Oracle data sources, you will help ensure trusted information is efficiently available to BI tools and business stakeholders. You will also contribute to platform performance, environment management, and data governance across development, testing, and production environments. This fully remote opportunity offers a 12-month contract, with potential for extension, and collaboration across Latin America.\n Accountabilities\n As a Denodo Data Engineer, you will be responsible for developing and maintaining scalable data virtualization solutions, ensuring that data assets are governed, reusable, and optimized for business consumption. Your key responsibilities will include:\n - Design, develop, and maintain Denodo base views, derived views, and interface views. \n- Implement logical data modeling strategies that separate source, integration, and business or semantic layers. \n- Develop business-friendly semantic models and reusable data products, including certified KPIs, metrics, associations, hierarchies, field descriptions, and business metadata. \n- Enable self-service data consumption by making trusted and well-documented data assets available without requiring users to rebuild existing models. \n- Install, configure, maintain, and update Denodo servers and manage virtual databases and project structures. \n- Administer Denodo environments across Development, QA, and Production, including server properties and JVM memory configuration. \n- Optimize data consumption for Power BI, Tableau, and other BI tools by managing live versus import strategies, aggregate awareness, result-set reduction, concurrency, and workloads. \n- Publish, tag, and categorize governed data assets through Denodo Data Catalog and Data Marketplace. \n- Connect and virtualize governed AWS and Oracle data sources. \n- Troubleshoot data connectivity, drivers, SQL performance, and incremental extraction process",
+   "tipo": "engenheiro",
+   "li_ap": "simplificada",
+   "internacional": true,
+   "salario": {
+    "valor": "US$ 2.500 – US$ 4.500/mês (vaga internacional, faixa não divulgada)",
+    "origem": "pesquisado",
+    "fonte_nome": "Referência: vaga remota de Data Engineer da Sezzle no Brasil divulga US$ 2.800–4.500/mês",
+    "fonte_url": "https://www.linkedin.com/jobs/view/4487945636/"
+   },
+   "curriculo": "curriculos/linkedin-4502121481.pdf"
+  },
+  {
    "id": "indeed-b9e0a3d9de4f5bdd",
    "dia": "2026-12-16",
    "titulo": "22525-DBA Baixa Plataforma",
@@ -105,6 +315,32 @@ window.VAGAS_DADOS = {
     "fonte_url": "https://www.salario.com.br/profissao/administrador-de-banco-de-dados-cbo-212305/df/"
    },
    "curriculo": "curriculos/indeed-b9e0a3d9de4f5bdd.pdf"
+  },
+  {
+   "id": "whatsapp-dadosbsb-20261216-b5f92c66",
+   "dia": "2026-12-16",
+   "titulo": "OPORTUNIDADE | ANALISTA DE BANCO DE DADOS PLENO SQL SERVER",
+   "empresa": "Grupo Dados BSB",
+   "contrato": "CLT",
+   "local": "Brasil",
+   "modalidade": "Remoto",
+   "plataformas": [
+    "WhatsApp"
+   ],
+   "link": "https://web.whatsapp.com/",
+   "links": {
+    "WhatsApp": "https://web.whatsapp.com/"
+   },
+   "descricao": " OPORTUNIDADE | ANALISTA DE BANCO DE DADOS PLENO – SQL SERVER\n\n Modelo de atuação: 100% remoto\n Contratação: CLT + Benefícios\n\nEstamos em busca de um(a) profissional com experiência em SQL Server para atuar no desenvolvimento, sustentação, integração de dados e otimização de performance em ambientes AWS/RDS.\n\n Requisitos:\n\nExperiência com SQL Server;\nDesenvolvimento de Stored Procedures, Views, Functions e Triggers;\nAnálise de Execution Plans e otimização de consultas;\nConhecimento em Performance Tuning, índices, estatísticas e troubleshooting;\nExperiência com integração de sistemas e processos ETL;\nVivência com grandes volumes de dados.\n\n Diferenciais:\n\nSQL Server Integration Services (SSIS);\nModelagem de dados;\nPowerDesigner;\nAdministração e governança de dados.\n\n Buscamos um profissional analítico, proativo, com boa comunicação e capacidade de resolução de problemas.\n\n Interessados devem encaminhar o currículo com a pretensão para:\n(contato no post do grupo)\nCompartilhe com quem possa ter interesse!\n#VagasDeTI #SQLServer #BancoDeDados #VagasRemotas #ACTDigital\n\n\n\n\n\n\n\n(contato no post do grupo)",
+   "tipo": "dba",
+   "internacional": false,
+   "salario": {
+    "valor": "R$ 7.000 – R$ 10.000/mês",
+    "origem": "pesquisado",
+    "fonte_nome": "Estimativa de mercado por cargo e nível (JobRise 2026 / Jooble); a empresa não divulga faixa",
+    "fonte_url": "https://jobrise.io/pt/blog/tabela-de-salarios-tech-brasil-2026/"
+   },
+   "curriculo": "curriculos/whatsapp-dadosbsb-20261216-b5f92c66.pdf"
   },
   {
    "id": "gupy-13043394",
@@ -133,6 +369,33 @@ window.VAGAS_DADOS = {
    "curriculo": "curriculos/gupy-13043394.pdf"
   },
   {
+   "id": "linkedin-4501198593",
+   "dia": "2026-12-16",
+   "titulo": "Analista DBA/ATG Oracle – Pleno",
+   "empresa": "EBS-IT",
+   "contrato": "Não informado",
+   "local": "Brasil",
+   "modalidade": "Remoto",
+   "plataformas": [
+    "LinkedIn"
+   ],
+   "link": "https://www.linkedin.com/jobs/view/4501198593/",
+   "links": {
+    "LinkedIn": "https://www.linkedin.com/jobs/view/4501198593/"
+   },
+   "descricao": "Se você possui experiência em Administração de Banco de Dados Oracle e busca novos desafios em ambientes de alta disponibilidade e missão crítica, essa oportunidade pode ser para você!\nVenha fazer parte da EBS-IT e atuar em projetos e operações estratégicas, contribuindo com soluções tecnológicas inovadoras, excelência técnica e qualidade nas entregas aos nossos clientes.\n Responsabilidades e atribuições\n - Administrar e sustentar ambientes de banco de dados Oracle on-premise, realizando atividades de instalação, configuração, patching, backup, atualizações, upgrades e migrações;\n- Administrar e gerenciar ambientes de banco de dados em nuvem, incluindo Oracle DBaaS, Amazon RDS e Microsoft Azure;\n- Planejar, executar e acompanhar projetos de implementação, migração e modernização de ambientes de banco de dados on-premise e cloud;\n- Monitorar e atuar na sustentação de ambientes de grande porte, garantindo disponibilidade, desempenho, segurança e estabilidade dos serviços;\n- Analisar e solucionar incidentes e problemas técnicos, atuando na identificação de causas-raiz e implementação de melhorias;\n- Participar de salas de crise e atividades de recuperação de desastres, em conjunto com clientes e equipes técnicas envolvidas;\n- Realizar atendimento, análise e direcionamento de chamados, assegurando o cumprimento dos níveis de serviço estabelecidos;\n- Contribuir com melhorias contínuas nos processos e na infraestrutura de banco de dados.\n Requisitos e qualificações\n Experiência em administração e sustentação de ambientes de banco de dados de grande porte, missão crítica e alta disponibilidade, com conhecimentos nas seguintes tecnologias:\n - Oracle Database;\n- Oracle Exadata Database;\n- Oracle E-Business Suite (EBS);\n- Oracle RAC (Real Application Clusters);\n- Oracle RMAN Backup e Recovery;\n- Oracle Cloud Infrastructure (OCI);\n- Oracle GoldenGate (OGG) e OGG4BD.\n Conhecimento desejável:\n - Inglês avançado.\n Informações adicionais\n Habilidades e Competências Essenciais:\n - Capacidade analítica e habilidade para resolução de problemas complexos;\n- Autonomia e senso de responsabilidade na condução das atividades;\n- Organização e capacidade de priorização de demandas;\n- Boa comunicação e relacionamento interpessoal;\n- Proatividade e iniciativa na identificação de melhorias;\n- Capacidade de atuação colaborativa com equipes técnicas e clientes;\n- Comprometimento com prazos, qualidade e disponibilidade dos serviços.\n Informações adicionais:\n Modelo de contratação: Pesso",
+   "tipo": "dba",
+   "li_ap": "externa",
+   "internacional": false,
+   "salario": {
+    "valor": "R$ 7.000 – R$ 10.000/mês",
+    "origem": "pesquisado",
+    "fonte_nome": "Estimativa de mercado por cargo e nível (JobRise 2026 / Jooble); a empresa não divulga faixa",
+    "fonte_url": "https://jobrise.io/pt/blog/tabela-de-salarios-tech-brasil-2026/"
+   },
+   "curriculo": "curriculos/linkedin-4501198593.pdf"
+  },
+  {
    "id": "indeed-6df6917932240e58",
    "dia": "2026-12-16",
    "titulo": "Engenheiro de Dados e IA",
@@ -157,6 +420,60 @@ window.VAGAS_DADOS = {
     "fonte_url": "https://jobrise.io/pt/blog/tabela-de-salarios-tech-brasil-2026/"
    },
    "curriculo": "curriculos/indeed-6df6917932240e58.pdf"
+  },
+  {
+   "id": "linkedin-4493053730",
+   "dia": "2026-12-16",
+   "titulo": "Database SRE",
+   "empresa": "Concentrix",
+   "contrato": "Não informado",
+   "local": "Brasil",
+   "modalidade": "Remoto",
+   "plataformas": [
+    "LinkedIn"
+   ],
+   "link": "https://www.linkedin.com/jobs/view/4493053730/",
+   "links": {
+    "LinkedIn": "https://www.linkedin.com/jobs/view/4493053730/"
+   },
+   "descricao": "Job Title\n Database SRE\n Job Description\n New position dedicated to AI development effort on the Infra team AI projects. Main focus is the infra automation (IaC) and AIOPS with auto-healing. Secondary focus is pipeline automation for cloud/infra and app deployment where gaps exist.\nWe're Concentrix. The intelligent transformation partner. Solution-focused. Tech-powered. Intelligence-fueled.\nThe global technology and services leader that powers the world’s best brands, today and into the future. We’re solution-focused, tech-powered, intelligence-fueled. With unique data and insights, deep industry expertise, and advanced technology solutions, we’re the intelligent transformation partner that powers a world that works, helping companies become refreshingly simple to work, interact, and transact with. We shape new game-changing careers in over 70 countries, attracting the best talent.\nIn our Information Technology and Global Security team, you will deliver the latest technology infrastructure, transformative software solutions and industry-leading global security for our staff and clients. You will work with the best in the world to design, implement and strategize IT, security, application development, innovation, and solutions in today’s hyperconnected world. You will be part of the technology team that is core to our vision of develop, build and run the future of Integrated Services.\nOur game-changers around the world have devoted their careers to ensuring every relationship is exceptional. And we’re proud to be recognized with awards such as \"World's Best Workplaces,\" “Best Companies for Career Growth,” and “Best Company Culture,” year after year.\nWe embrace our game-changers with open arms, people from diverse backgrounds, who are curious and willing to learn. Your natural talent to help others and go beyond WOW for our customers will fit right in with what we do and who we are.\nJoin us and be part of this journey towards greater opportunities and brighter futures.\nThe IT Production Engineering team is hiring three hands-on engineers to build, transition, and operate the multi-cloud production platform that supports GPO products.\nThe GPO team leads target architecture and platform planning. Our team works with GPO during design, brings production and operational requirements into those decisions, implements the agreed architecture, and runs the resulting platform. This is not a design-only or operations-only position. You will work across infrastructure ",
+   "tipo": "dba",
+   "li_ap": "externa",
+   "internacional": true,
+   "salario": {
+    "valor": "US$ 2.500 – US$ 4.500/mês (vaga internacional, faixa não divulgada)",
+    "origem": "pesquisado",
+    "fonte_nome": "Referência: vaga remota de Data Engineer da Sezzle no Brasil divulga US$ 2.800–4.500/mês",
+    "fonte_url": "https://www.linkedin.com/jobs/view/4487945636/"
+   },
+   "curriculo": "curriculos/linkedin-4493053730.pdf"
+  },
+  {
+   "id": "linkedin-4501533052",
+   "dia": "2026-12-15",
+   "titulo": "Oracle Pl/SQL EBS Developer",
+   "empresa": "AGM Tech Solutions - A Woman and Latina-owned IT Staffing Firm-an Inc. 5000 company",
+   "contrato": "Não informado",
+   "local": "Brasil",
+   "modalidade": "Remoto",
+   "plataformas": [
+    "LinkedIn (Simplificada)"
+   ],
+   "link": "https://www.linkedin.com/jobs/view/4501533052/",
+   "links": {
+    "LinkedIn (Simplificada)": "https://www.linkedin.com/jobs/view/4501533052/"
+   },
+   "descricao": "NOW HIRING: Oracle PL/SQL Performance Engineer (Nearshore) BRAZIL At AGM Tech Solutions, we partner with high-impact enterprise and mid-size clients to solve complex challenges through top-tier IT talent. Our direct client is hiring, and we'd love to connect you with the opportunity.\n Qualifications \n - 5+ years of Oracle SQL and PL/SQL with a strong performance-tuning focus\n Required Skills \n - 5+ years of Oracle SQL and PL/SQL with a strong performance-tuning focus\n- Execution plan analysis, AWR/ASH, tracing/TKPROF, indexing, and optimizer statistics\n- Oracle E-Business Suite (R12) technical experience\n- Git-based source control and change management\n #Hiring #OraclePLSQL #OracleEBS #PerformanceTuning #DatabaseEngineer #NearshoreJobs #ITStaffing #TechJobs #AGMTechSolutions",
+   "tipo": "analista",
+   "li_ap": "simplificada",
+   "internacional": true,
+   "salario": {
+    "valor": "US$ 2.500 – US$ 4.500/mês (vaga internacional, faixa não divulgada)",
+    "origem": "pesquisado",
+    "fonte_nome": "Referência: vaga remota de Data Engineer da Sezzle no Brasil divulga US$ 2.800–4.500/mês",
+    "fonte_url": "https://www.linkedin.com/jobs/view/4487945636/"
+   },
+   "curriculo": "curriculos/linkedin-4501533052.pdf"
   },
   {
    "id": "gupy-13031363",
