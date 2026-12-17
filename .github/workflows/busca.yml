@@ -44,7 +44,7 @@ jobs:
       - uses: actions/setup-python@v5
         with:
           python-version: "3.12"
-      - run: pip install requests reportlab
+      - run: pip install requests reportlab pypdf
       - name: Coletar
         if: github.event_name != 'push'
         run: python automacao/coletar_publicas.py --vagas dados/vagas.js --saida /tmp/busca_publicas.json --log /tmp/log_publicas.json --so "${{ github.event.inputs.so }}"
