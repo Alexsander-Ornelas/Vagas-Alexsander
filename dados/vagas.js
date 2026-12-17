@@ -1,6 +1,6 @@
 // Arquivo reescrito pela automação a cada rodada. Não editar à mão.
 window.VAGAS_DADOS = {
- "atualizado_em": "2026-12-16T21:29:34-03:00",
+ "atualizado_em": "2026-12-16T22:15:30-03:00",
  "vagas": [
   {
    "id": "gupy-13044249",
@@ -131,6 +131,32 @@ window.VAGAS_DADOS = {
     "fonte_url": "https://www.salario.com.br/profissao/administrador-de-banco-de-dados-cbo-212305"
    },
    "curriculo": "curriculos/gupy-13043394.pdf"
+  },
+  {
+   "id": "indeed-6df6917932240e58",
+   "dia": "2026-12-16",
+   "titulo": "Engenheiro de Dados e IA",
+   "empresa": "CredAluga",
+   "contrato": "Não informado",
+   "local": "Brasil",
+   "modalidade": "Remoto",
+   "plataformas": [
+    "Indeed"
+   ],
+   "link": "https://br.indeed.com/viewjob?jk=6df6917932240e58",
+   "links": {
+    "Indeed": "https://br.indeed.com/viewjob?jk=6df6917932240e58"
+   },
+   "descricao": "Apoiar a operação diária de engenharia de dados, garantindo o monitoramento, a manutenção e a ingestão e transformação básica de fontes de dados, enquanto…\n\nDescrição completa no link da vaga (Indeed).",
+   "tipo": "engenheiro",
+   "internacional": false,
+   "salario": {
+    "valor": "R$ 9.000 – R$ 13.000/mês",
+    "origem": "pesquisado",
+    "fonte_nome": "Estimativa de mercado por cargo e nível (JobRise 2026 / Jooble); a empresa não divulga faixa",
+    "fonte_url": "https://jobrise.io/pt/blog/tabela-de-salarios-tech-brasil-2026/"
+   },
+   "curriculo": "curriculos/indeed-6df6917932240e58.pdf"
   },
   {
    "id": "gupy-13031363",
