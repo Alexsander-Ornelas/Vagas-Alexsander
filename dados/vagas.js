@@ -1,6 +1,6 @@
 // Arquivo reescrito pela automação a cada rodada. Não editar à mão.
 window.VAGAS_DADOS = {
- "atualizado_em": "2026-12-18T09:24:53-03:00",
+ "atualizado_em": "2026-12-18T13:42:42-03:00",
  "vagas": [
   {
    "id": "linkedin-post-20f00ff365db",
@@ -29,6 +29,32 @@ window.VAGAS_DADOS = {
    "curriculo": "curriculos/linkedin-post-20f00ff365db.pdf"
   },
   {
+   "id": "linkedin-post-40d637a7192e",
+   "dia": "2026-12-18",
+   "titulo": "Vaga remota - Data Engineer (Azure Databricks) - (Mid-Level)",
+   "empresa": "Vagas Remotas - Brasil, Europa e EUA",
+   "contrato": "Não informado",
+   "local": "Brasil",
+   "modalidade": "Remoto",
+   "plataformas": [
+    "LinkedIn (post)"
+   ],
+   "link": "https://www.linkedin.com/feed/",
+   "links": {
+    "LinkedIn (post)": "https://www.linkedin.com/feed/"
+   },
+   "descricao": "Vagas Remotas - Brasil, Europa e EUA\n1 h • \nSeguir\nVaga remota - Data Engineer (Azure Databricks) - (Mid-Level)\nResponsabilidades e atribuições\nProjetar, desenvolver e manter pipelines de dados ETL/ELT.\nDesenvolver processos de ingestão, transformação e disponibilização de dados.\nIntegrar dados provenientes de sistemas legados, SAP e aplicações corporativas.\nConstruir e manter ambientes Data Lake e Lakehouse.\nParticipar da definição e evolução da arquitetura de dados.\nGarantir qualidade, segurança, governança e monitoramento dos dados.\nAtuar na sustentação e melhoria contínua de soluções em produção.\nTrabalhar em equipe ágil junto a Product Owners, Agile Masters, Analistas de BI e Cientistas de Dados.\nRequisitos e qualificações\nExperiência em Engenharia de Dados.\nSQL avançado.\nPython e PySpark.\nAzure Data Factory.\nAzure Data Lake.\nDatabricks.\nSAP Datasphere.\nExperiência com pipelines ETL/ELT.\nModelagem de Dados.\nGit.\nPráticas de CI/CD.\nConhecimentos desejáveis;\nIntegrações via APIs.\nOracle Database.\nSQL Server.\nPower BI.\nConhecimento em dados industriais ou do segmento de energia.\nCertificações Azure, Databricks ou SAP.\nLink: https://lnkd.in/d-FTJA3j\n… mais\nGostar\nComentar\nCompartilhar\nEnviar",
+   "tipo": "engenheiro",
+   "internacional": false,
+   "salario": {
+    "valor": "R$ 9.000 – R$ 13.000/mês",
+    "origem": "pesquisado",
+    "fonte_nome": "Estimativa de mercado por cargo e nível (JobRise 2026 / Jooble); a empresa não divulga faixa",
+    "fonte_url": "https://jobrise.io/pt/blog/tabela-de-salarios-tech-brasil-2026/"
+   },
+   "curriculo": "curriculos/linkedin-post-40d637a7192e.pdf"
+  },
+  {
    "id": "linkedin-post-8152cbfbdbfe",
    "dia": "2026-12-18",
    "titulo": "Agile Master Júnior, Analista de Dados e Desenvolvedor x-via https://lnkd.in/eQeFqSYY",
@@ -53,6 +79,32 @@ window.VAGAS_DADOS = {
     "fonte_url": "https://jobrise.io/pt/blog/tabela-de-salarios-tech-brasil-2026/"
    },
    "curriculo": "curriculos/linkedin-post-8152cbfbdbfe.pdf"
+  },
+  {
+   "id": "linkedin-post-850a864b567f",
+   "dia": "2026-12-18",
+   "titulo": "Analista de Dados (CLT) - Vaga 100% Remota",
+   "empresa": "Vagas Remotas",
+   "contrato": "CLT",
+   "local": "Brasil",
+   "modalidade": "Remoto",
+   "plataformas": [
+    "LinkedIn (post)"
+   ],
+   "link": "https://www.linkedin.com/feed/",
+   "links": {
+    "LinkedIn (post)": "https://www.linkedin.com/feed/"
+   },
+   "descricao": "Vagas Remotas\n24 min • \nSeguir\n📣 Analista de Dados (CLT) - Vaga 100% Remota\n✅ Benefícios (em geral):\n🍽️ R$ 890,00 Vale Refeição e/ou Vale alimentação\n💻 R$ 120,00 Auxílio home office\n💰 Previdência Privada; \n😁 Plano Odontológico; \n🩺 Plano de Saúde sem desconto para o colaborador e dependentes; \n💪 TotalPass\n📒 Reembolso de certificação; \ne mais!\n✅ Requisitos: \n- Formação acadêmica compatível a área;\n- Conhecimento em ferramentas de visualização como Power BI, Tableau ou Looker Studio;\n- Experiência em linguagem de programação (Python e SQL); \n➡️ Mais informações nesta notícia https://lnkd.in/edak2xdQ\nAcompanhe mais vagas remotas no Telegram ou Whatsapp: https://lnkd.in/dxWiR88S\nEm todas as notícias há o espaço dedicado sobre o recrutamento de contratante e demais detalhes, tal qual informado ao longo dos textos, para seguir na leitura.\nDesde já, que logo estejas no emprego desejado 🙏\n… mais\nGostar\nComentar\nCompartilhar\nEnviar",
+   "tipo": "analista",
+   "internacional": false,
+   "salario": {
+    "valor": "R$ 6.000 – R$ 9.000/mês",
+    "origem": "pesquisado",
+    "fonte_nome": "Estimativa de mercado por cargo e nível (JobRise 2026 / Jooble); a empresa não divulga faixa",
+    "fonte_url": "https://jobrise.io/pt/blog/tabela-de-salarios-tech-brasil-2026/"
+   },
+   "curriculo": "curriculos/linkedin-post-850a864b567f.pdf"
   },
   {
    "id": "linkedin-post-ae2340a4c842",
@@ -105,6 +157,58 @@ window.VAGAS_DADOS = {
     "fonte_url": "https://jobrise.io/pt/blog/tabela-de-salarios-tech-brasil-2026/"
    },
    "curriculo": "curriculos/linkedin-post-ac106418ceb5.pdf"
+  },
+  {
+   "id": "linkedin-post-c4a6cf09bcd4",
+   "dia": "2026-12-18",
+   "titulo": "Vaga: \"Data Engineer\" · Remoto · CLT",
+   "empresa": "Summit Inc.",
+   "contrato": "CLT",
+   "local": "Brasil",
+   "modalidade": "Remoto",
+   "plataformas": [
+    "LinkedIn (post)"
+   ],
+   "link": "https://www.linkedin.com/feed/",
+   "links": {
+    "LinkedIn (post)": "https://www.linkedin.com/feed/"
+   },
+   "descricao": "Summit Inc.\n24 min • \nSeguir\nVaga: \"Data Engineer\" · Remoto · CLT\nCandidate-se: https://lnkd.in/dzKSTrQU\nA vaga é para atuar como Engenheiro de Dados em um cliente externo de uma consultoria. O profissional será responsável por contribuir tecnicamente com a evolução de arquiteturas, processos e soluções de negócio através de uma engenharia de dados sólida, colaborativa e analítica.\nRequisitos:\n• Experiência comprovada em engenharia de dados, com ênfase em ambientes de grande escala e integração com Databricks.\n• Domínio de Power BI como ferramenta de visualização de dados, com capacidade de desenvolver dashboards e relatórios robustos.\n• Domínio de linguagens de programação e ferramentas de manipulação de dados, como SQL, Python e tecnologias de big data.\nBenefícios: Vale-alimentação e vale-refeição flexível · Plano de saúde · Plano odontológico · Programa de convênio com academias\nSiga o LinkedIn da Summit para mais oportunidades!\n… mais\nGostar\nComentar\nCompartilhar\nEnviar",
+   "tipo": "engenheiro",
+   "internacional": false,
+   "salario": {
+    "valor": "R$ 9.000 – R$ 13.000/mês",
+    "origem": "pesquisado",
+    "fonte_nome": "Estimativa de mercado por cargo e nível (JobRise 2026 / Jooble); a empresa não divulga faixa",
+    "fonte_url": "https://jobrise.io/pt/blog/tabela-de-salarios-tech-brasil-2026/"
+   },
+   "curriculo": "curriculos/linkedin-post-c4a6cf09bcd4.pdf"
+  },
+  {
+   "id": "linkedin-post-99327ac88281",
+   "dia": "2026-12-18",
+   "titulo": "DATA ENGINEER (AZURE DATABRICKS) - MID-LEVEL | AI/R",
+   "empresa": "Recruta | Vagas Home Office",
+   "contrato": "Não informado",
+   "local": "Brasil",
+   "modalidade": "Remoto",
+   "plataformas": [
+    "LinkedIn (post)"
+   ],
+   "link": "https://www.linkedin.com/feed/",
+   "links": {
+    "LinkedIn (post)": "https://www.linkedin.com/feed/"
+   },
+   "descricao": "Recruta | Vagas Home Office\n1 h • \nSeguir\nDATA ENGINEER (AZURE DATABRICKS) - MID-LEVEL | AI/R\nEmpresa: AI/R\nModalidade: Remoto\nContratação: Efetivo\nPublicação: 17/12/2026\nPrazo de inscrição: 15/02/2027\nVaga também para PcD.\nAtividades:\n* Desenvolver e manter pipelines de dados ETL/ELT.\n* Realizar ingestão, transformação e integração de dados.\n* Construir ambientes Data Lake e Lakehouse.\n* Atuar na arquitetura, qualidade, segurança e governança de dados.\n* Monitorar e aprimorar soluções em produção.\n Requisitos:\n* Experiência em Engenharia de Dados.\n* SQL avançado, Python e PySpark.\n* Conhecimento em Azure Data Factory, Azure Data Lake e Databricks.\n* Experiência com SAP Datasphere.\n* Conhecimento em ETL/ELT, modelagem de dados, Git e CI/CD.\n Diferenciais:\n* Integrações via APIs.\n* Oracle Database, SQL Server e Power BI.\n* Experiência com dados industriais ou do setor de energia.\n* Certificações Azure, Databricks ou SAP.\n Benefícios:\n* Vale-alimentação e/ou refeição.\n* Assistência médica e odontológica.\n* Plano de saúde pet e auxílio home office.\n* Seguro de vida, TotalPass e Zenklub.\n* Certificações e capacitação contínua.\n* Licenças maternidade e paternidade estendidas.\n* Kit de boas-vindas e kit maternidade.\n Inscreva-se: https://lnkd.in/gwWVdCNQ\n⚠️ Importante: apenas divulgamos as vagas. Inscrições e dúvidas devem ser tratadas diretamente com as empresas.\nSiga a página para mais vagas: Recruta | Vagas Home Office\n… mais\nData Engineer (Azure Databricks) - (Mid-Level) | (Remote\nData Engineer (Azure Databricks) - (Mid-Level) | (Remote\naircompany.gupy.io\nGostar\nComentar\nCompartilhar\nEnviar",
+   "tipo": "engenheiro",
+   "internacional": false,
+   "salario": {
+    "valor": "R$ 9.000 – R$ 13.000/mês",
+    "origem": "pesquisado",
+    "fonte_nome": "Estimativa de mercado por cargo e nível (JobRise 2026 / Jooble); a empresa não divulga faixa",
+    "fonte_url": "https://jobrise.io/pt/blog/tabela-de-salarios-tech-brasil-2026/"
+   },
+   "curriculo": "curriculos/linkedin-post-99327ac88281.pdf"
   },
   {
    "id": "linkedin-post-233a7b2d1fca",
