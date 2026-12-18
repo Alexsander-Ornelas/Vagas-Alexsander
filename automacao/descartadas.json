@@ -1036,5 +1036,17 @@
   "chave": "fcamara|analista de bi gestao e curadoria de dashboards",
   "motivo": "repetida: Analista de BI Curadoria de Dashboards FCamara (Gupy)",
   "em": "2026-12-17"
+ },
+ {
+  "id": "gupy-12948242",
+  "chave": "hitss brasil|22637 administrador de banco de dados teradata vantage",
+  "motivo": "Exige certificações Teradata/ITIL; descartada pelo usuário",
+  "em": "2026-12-17"
+ },
+ {
+  "id": "gupy-13040368",
+  "chave": "ebs it|analista dba atg oracle pleno",
+  "motivo": "DBA Oracle; descartada pelo usuário",
+  "em": "2026-12-17"
  }
 ]

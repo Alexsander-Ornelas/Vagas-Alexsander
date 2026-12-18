@@ -613,32 +613,6 @@ window.VAGAS_DADOS = {
    }
   },
   {
-   "id": "gupy-13040368",
-   "dia": "2026-12-16",
-   "titulo": "Analista DBA/ATG Oracle – Pleno",
-   "empresa": "EBS-IT",
-   "contrato": "PJ",
-   "local": "Brasil",
-   "modalidade": "Remoto",
-   "plataformas": [
-    "Gupy"
-   ],
-   "link": "https://ebs-itservices.gupy.io/job/eyJqb2JJZCI6MTMwNDAzNjgsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=",
-   "links": {
-    "Gupy": "https://ebs-itservices.gupy.io/job/eyJqb2JJZCI6MTMwNDAzNjgsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0="
-   },
-   "descricao": "Se você possui experiência em Administração de Banco de Dados Oracle e busca novos desafios em ambientes de alta disponibilidade e missão crítica, essa oportunidade pode ser para você!Venha fazer parte da EBS-IT e atuar em projetos e operações estratégicas, contribuindo com soluções tecnológicas inovadoras, excelência técnica e qualidade nas entregas aos nossos clientes.\nResponsabilidades e atribuiçõesAdministrar e sustentar ambientes de banco de dados Oracle on-premise, realizando atividades de instalação, configuração, patching, backup, atualizações, upgrades e migrações;Administrar e gerenciar ambientes de banco de dados em nuvem, incluindo Oracle DBaaS, Amazon RDS e Microsoft Azure;Planejar, executar e acompanhar projetos de implementação, migração e modernização de ambientes de banco de dados on-premise e cloud;Monitorar e atuar na sustentação de ambientes de grande porte, garantindo disponibilidade, desempenho, segurança e estabilidade dos serviços;Analisar e solucionar incidentes e problemas técnicos, atuando na identificação de causas-raiz e implementação de melhorias;Participar de salas de crise e atividades de recuperação de desastres, em conjunto com clientes e equipes técnicas envolvidas;Realizar atendimento, análise e direcionamento de chamados, assegurando o cumprimento dos níveis de serviço estabelecidos;Contribuir com melhorias contínuas nos processos e na infraestrutura de banco de dados.\nRequisitos e qualificaçõesExperiência em administração e sustentação de ambientes de banco de dados de grande porte, missão crítica e alta disponibilidade, com conhecimentos nas seguintes tecnologias:Oracle Database;Oracle Exadata Database;Oracle E-Business Suite (EBS);Oracle RAC (Real Application Clusters);Oracle RMAN Backup e Recovery;Oracle Cloud Infrastructure (OCI);Oracle GoldenGate (OGG) e OGG4BD.Conhecimento desejável:Inglês avançado.\nInformações adicionaisHabilidades e Competências Essenciais:Capacidade analítica e habilidade para resolução de problemas complexos;Autonomia e senso de responsabilidade na condução das atividades;Organização e capacidade de priorização de demandas;Boa comunicação e relacionamento interpessoal;Proatividade e iniciativa na identificação de melhorias;Capacidade de atuação colaborativa com equipes técnicas e clientes;Comprometimento com prazos, qualidade e disponibilidade dos serviços.Informações adicionais:Modelo de contratação: Pessoa Jurídica (PJ).Modelo de trabalho: Remoto.Horário de atuação: A combinar, conforme ali",
-   "tipo": "dba",
-   "internacional": false,
-   "salario": {
-    "valor": "R$ 6.367 – R$ 15.960/mês",
-    "origem": "pesquisado",
-    "fonte_nome": "Salario.com.br/CAGED: cargo Administrador de Banco de Dados no Brasil, todos os níveis (média R$ 9.464; piso–teto, CLT)",
-    "fonte_url": "https://www.salario.com.br/profissao/administrador-de-banco-de-dados-cbo-212305"
-   },
-   "curriculo": "curriculos/gupy-13040368.pdf"
-  },
-  {
    "id": "indeed-6df6917932240e58",
    "dia": "2026-12-16",
    "titulo": "Engenheiro de Dados e IA",
@@ -974,32 +948,6 @@ window.VAGAS_DADOS = {
     "data": "2026-12-13",
     "aplicada_em": "2026-12-13T14:56:16-03:00"
    }
-  },
-  {
-   "id": "gupy-12948242",
-   "dia": "2026-12-10",
-   "titulo": "22637-Administrador de Banco de Dados – Teradata Vantage",
-   "empresa": "Hitss Brasil",
-   "contrato": "CLT",
-   "local": "Brasil",
-   "modalidade": "Remoto",
-   "plataformas": [
-    "Gupy"
-   ],
-   "link": "https://globalhitss.gupy.io/job/eyJqb2JJZCI6MTI5NDgyNDIsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=",
-   "links": {
-    "Gupy": "https://globalhitss.gupy.io/job/eyJqb2JJZCI6MTI5NDgyNDIsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0="
-   },
-   "descricao": "Na Hitss, a inovação é o nosso combustível, a curiosidade é o nosso motor e o respeito pelo cliente é o nosso guia. Se você é movido pela paixão em criar soluções tecnológicas disruptivas, se busca constantemente desafios que ampliem os limites do possível e se acredita que colocar o cliente em primeiro lugar é a chave para o sucesso, então você está no lugar certo.Queremos pessoas que se destaquem, que pensem fora da caixa e estejam dispostas a desbravar novos horizontes. Aqui, cada ideia é valorizada, cada pergunta é incentivada e cada desafio é encarado como uma oportunidade de aprendizado e crescimento.Junte-se a nós e faça parte de uma cultura vibrante, onde a inovação é alimentada pela curiosidade incessante e onde o respeito pelo cliente permeia todas as nossas ações. Aqui, você terá a liberdade de explorar suas habilidades, colaborar com mentes brilhantes e transformar o futuro da tecnologia.Se você está pronto para fazer parte de uma empresa que acredita que o talento é a chave para o sucesso, envie seu currículo e junte-se à nossa equipe.Estamos ansiosos para conhecer você e impulsionar juntos a próxima geração de soluções tecnológicas.Venha ser um Hit!Responsabilidades e atribuições\nAdministrar, sustentar e monitorar bancos de dados analíticos em ambientes corporativos de grande porte e alta disponibilidade;Atuar na configuração e análise de ambientes baseados na arquitetura do Teradata Vantage Analytic Node e suas funções analíticas;Garantir a continuidade operacional das plataformas de dados analíticos na infraestrutura de Data Center;Realizar troubleshooting, diagnóstico, tratamento e resolução de incidentes e problemas relacionados aos bancos de dados, seguindo as boas práticas da ITIL;Realizar leitura de documentação técnica, abertura e acompanhamento de chamados junto aos fabricantes, incluindo comunicação escrita em inglês.\nRequisitos e qualificaçõesDiploma de graduação em Tecnologia da Informação ou outro curso de nível superior acrescido de pós-graduação na área de TI;Certificação ou treinamento comprovado em ITIL Foundation v3 ou superior, admitindo treinamentos equivalentes devidamente comprovados;Experiência comprovada em empresas de grande porte e ambientes de alta disponibilidade;Experiência prática na administração, sustentação e monitoramento de bancos de dados analíticos;Experiência prática com Teradata Vantage, incluindo arquitetura, administração e funcionalidades analíticas;Experiência com SQL, análise e otimização de consult",
-   "tipo": "dba",
-   "internacional": false,
-   "salario": {
-    "valor": "R$ 7.000 – R$ 10.000/mês",
-    "origem": "pesquisado",
-    "fonte_nome": "Estimativa de mercado por cargo e nível (JobRise 2026 / Jooble); a empresa não divulga faixa",
-    "fonte_url": "https://jobrise.io/pt/blog/tabela-de-salarios-tech-brasil-2026/"
-   },
-   "curriculo": "curriculos/gupy-12948242.pdf"
   },
   {
    "id": "linkedin-4361991873",
