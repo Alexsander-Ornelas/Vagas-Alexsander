@@ -1767,10 +1767,10 @@ window.STATUS_DADOS = {
    "candidatura": "08/12/2026",
    "data_aprox": "2026-12-08",
    "status": "Não avançou",
-   "etapa": "Devolutiva negativa (e-mail de 16/12/2026)",
+   "etapa": "Candidatura recusada",
    "etapa_atual": null,
    "etapas_total": null,
-   "observacao": "AB InBev seguiu com outros candidatos (e-mail via Greenhouse em 16/12/2026)",
+   "observacao": "E-mail de linkedin.com em 18/12/2026",
    "link": "https://www.linkedin.com/jobs/view/4495843484/",
    "automatica": true,
    "aplicada_em": "2026-12-08T15:01:25-03:00",
@@ -2840,5 +2840,5 @@ window.STATUS_DADOS = {
    "conectada": true
   }
  ],
- "email_lido_em": "Gmail, lido em 18/12/2026 às 00:15"
+ "email_lido_em": "Gmail, lido em 18/12/2026 às 12:15"
 };
