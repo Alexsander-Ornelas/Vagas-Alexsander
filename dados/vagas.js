@@ -3,84 +3,6 @@ window.VAGAS_DADOS = {
  "atualizado_em": "2026-12-17T23:08:48-03:00",
  "vagas": [
   {
-   "id": "linkedin-post-0a30139e9f90",
-   "dia": "2026-12-17",
-   "titulo": "Analista de Dados Pleno (CLT) - Vaga 100% Remota",
-   "empresa": "Vagas Remotas",
-   "contrato": "CLT",
-   "local": "Brasil",
-   "modalidade": "Remoto",
-   "plataformas": [
-    "LinkedIn (post)"
-   ],
-   "link": "https://www.linkedin.com/feed/",
-   "links": {
-    "LinkedIn (post)": "https://www.linkedin.com/feed/"
-   },
-   "descricao": "Vagas Remotas\n3 min • \nSeguir\n📣 Analista de Dados Pleno (CLT) - Vaga 100% Remota\n✅ Benefícios (em geral):\n🍽️ R$ 832,50 de Benefício flexível no cartão Caju (Alimentação/Refeição)\n🩺 Plano de saúde \n😁 Plano odontológico \n💪 Wellhub para dar aquela turbinada na vida fitness\n🩷 Seguro de vida\n🛜 Auxílio home office\n✅ Requisitos: \n- SQL intermediário;\n- Experiência com ferramentas de BI;\n- Experiência com análise de dados. \n➡️ Mais informações nesta notícia https://lnkd.in/edyth994\nAcompanhe mais vagas remotas no Telegram ou Whatsapp: https://lnkd.in/dxWiR88S\nEm todas as notícias há o espaço dedicado sobre o recrutamento de contratante e demais detalhes, tal qual informado ao longo dos textos, para seguir na leitura.\nDesde já, que logo estejas no emprego desejado 🙏\n… mais\nGostar\nComentar\nCompartilhar\nEnviar",
-   "tipo": "analista",
-   "internacional": false,
-   "salario": {
-    "valor": "R$ 6.764 – R$ 19.605/mês",
-    "origem": "pesquisado",
-    "fonte_nome": "Salario.com.br/CAGED: cargo Analista de Dados no Brasil (2.296 salários; piso–teto, mediana R$ 9.323)",
-    "fonte_url": "https://www.salario.com.br/profissao/analista-de-dados-cbo-211220/"
-   },
-   "curriculo": "curriculos/linkedin-post-0a30139e9f90.pdf"
-  },
-  {
-   "id": "linkedin-post-158636789f86",
-   "dia": "2026-12-17",
-   "titulo": "Analista de BI com R$ 1.000,00 de VA/VR e +Remotas",
-   "empresa": "Vagas Remotas",
-   "contrato": "Não informado",
-   "local": "Brasil",
-   "modalidade": "Remoto",
-   "plataformas": [
-    "LinkedIn (post)"
-   ],
-   "link": "https://www.linkedin.com/feed/",
-   "links": {
-    "LinkedIn (post)": "https://www.linkedin.com/feed/"
-   },
-   "descricao": "Vagas Remotas\n1 h • \nSeguir\nHome Office com R$ 1.000,00 de VA/VR para Analistas de Relacionamento Júnior, Analista de BI e Analista Jurídico \nConfira nesta matéria, clique na imagem abaixo. https://lnkd.in/eRgFzPUp\nConhece alguém que está em busca de uma nova vaga de emprego? Compartilhe!\nAcompanhe +vagas no Telegram ou Whatsapp https://lnkd.in/dxWiR88S\nOBS: NÃO contratamos, nós verificamos os anúncios e as REAIS são publicadas e divulgadas, sempre com contato do contratante. Responsabilidade das ofertas é por parte dos contratantes.\n#HomeOffice\n#Híbrido\n#Remoto\n#vagasdeemprego\n#oportunidades\n#vagas\n… mais\nAnalista de BI com R$ 1.000,00 de VA/VR e +Remotas\nAnalista de BI com R$ 1.000,00 de VA/VR e +Remotas\nvagasremotas.net\nGostar\nComentar\nCompartilhar\nEnviar",
-   "tipo": "analista",
-   "internacional": false,
-   "salario": {
-    "valor": "R$ 6.000 – R$ 9.000/mês",
-    "origem": "pesquisado",
-    "fonte_nome": "Estimativa de mercado por cargo e nível (JobRise 2026 / Jooble); a empresa não divulga faixa",
-    "fonte_url": "https://jobrise.io/pt/blog/tabela-de-salarios-tech-brasil-2026/"
-   },
-   "curriculo": "curriculos/linkedin-post-158636789f86.pdf"
-  },
-  {
-   "id": "indeed-00ccb59760913b17",
-   "dia": "2026-12-17",
-   "titulo": "Consultor(a) de BI – Power BI e Databricks",
-   "empresa": "VENHA SER #SANGUELARANJA",
-   "contrato": "Não informado",
-   "local": "Brasil",
-   "modalidade": "Remoto",
-   "plataformas": [
-    "Indeed"
-   ],
-   "link": "https://br.indeed.com/viewjob?jk=00ccb59760913b17",
-   "links": {
-    "Indeed": "https://br.indeed.com/viewjob?jk=00ccb59760913b17"
-   },
-   "descricao": "Apoiar a carga de fontes de dados que ainda não estão no Databricks, junto com a equipe de engenharia de dados.\n\nDescrição completa no link da vaga (Indeed).",
-   "tipo": "analista",
-   "internacional": false,
-   "salario": {
-    "valor": "R$ 6.000 – R$ 9.000/mês",
-    "origem": "pesquisado",
-    "fonte_nome": "Estimativa de mercado por cargo e nível (JobRise 2026 / Jooble); a empresa não divulga faixa",
-    "fonte_url": "https://jobrise.io/pt/blog/tabela-de-salarios-tech-brasil-2026/"
-   },
-   "curriculo": "curriculos/indeed-00ccb59760913b17.pdf"
-  },
-  {
    "id": "linkedin-post-996dac0e84e7",
    "dia": "2026-12-17",
    "titulo": "Engenheiro de Dados Cloud Pleno",
@@ -172,84 +94,6 @@ window.VAGAS_DADOS = {
     "data": "2026-12-17",
     "aplicada_em": "2026-12-17T23:30:45-03:00"
    }
-  },
-  {
-   "id": "linkedin-post-d69027f4ae06",
-   "dia": "2026-12-17",
-   "titulo": "Analista de banco de dados (Remoto)",
-   "empresa": "SP Vagas",
-   "contrato": "Não informado",
-   "local": "Brasil",
-   "modalidade": "Remoto",
-   "plataformas": [
-    "LinkedIn (post)"
-   ],
-   "link": "https://www.linkedin.com/feed/",
-   "links": {
-    "LinkedIn (post)": "https://www.linkedin.com/feed/"
-   },
-   "descricao": "SP Vagas\n10 h • \nSeguir\nAnalista de banco de dados (Remoto) - https://lnkd.in/dQf2uhGy - SP Vagas - #vagadeemprego #spvagas #vagassp\nAnalista de banco de dados (Remoto)\nAnalista de banco de dados (Remoto)\nspvagas.com\nGostar\nComentar\nCompartilhar\nEnviar",
-   "tipo": "dba",
-   "internacional": false,
-   "salario": {
-    "valor": "R$ 6.367 – R$ 15.960/mês",
-    "origem": "pesquisado",
-    "fonte_nome": "Salario.com.br/CAGED: cargo Administrador de Banco de Dados no Brasil (5.326 salários; piso–teto, mediana R$ 8.703)",
-    "fonte_url": "https://www.salario.com.br/profissao/dba-cbo-212305/"
-   },
-   "curriculo": "curriculos/linkedin-post-d69027f4ae06.pdf"
-  },
-  {
-   "id": "linkedin-post-b37f2a5b1cdf",
-   "dia": "2026-12-17",
-   "titulo": "VAGA: Analista de Dados - 100% REMOTO",
-   "empresa": "Remotin Vagas Home Office",
-   "contrato": "Não informado",
-   "local": "Brasil",
-   "modalidade": "Remoto",
-   "plataformas": [
-    "LinkedIn (post)"
-   ],
-   "link": "https://www.linkedin.com/feed/",
-   "links": {
-    "LinkedIn (post)": "https://www.linkedin.com/feed/"
-   },
-   "descricao": "Remotin Vagas Home Office\n19 min • \nSeguir\n💼 VAGA: Analista de Dados - 100% REMOTO\n- Skills:\nAtuar no desenvolvimento e evolução de soluções de engenharia de dados, conectando necessidades de negócio e soluções técnicas, garantindo dados confiáveis, disponíveis e adequados para análises e tomada de decisão.\nDesenvolver e otimizar pipelines e integrações utilizando SQL.\n👉 Confira: nerdin.com.br/vaga/100907\nVagas de TI? Nerdin!\n… mais\nGostar\nComentar\nCompartilhar\nEnviar",
-   "tipo": "analista",
-   "internacional": false,
-   "salario": {
-    "valor": "R$ 6.764 – R$ 19.605/mês",
-    "origem": "pesquisado",
-    "fonte_nome": "Salario.com.br/CAGED: cargo Analista de Dados no Brasil (2.296 salários; piso–teto, mediana R$ 9.323)",
-    "fonte_url": "https://www.salario.com.br/profissao/analista-de-dados-cbo-211220/"
-   },
-   "curriculo": "curriculos/linkedin-post-b37f2a5b1cdf.pdf"
-  },
-  {
-   "id": "linkedin-post-e2340a2a8aec",
-   "dia": "2026-12-17",
-   "titulo": "VAGA REMOTA — HITSS ADMINISTRADOR DE BANCO DE DADOS – TERADATA VANTAGE",
-   "empresa": "RDV - Robo de Vagas",
-   "contrato": "Não informado",
-   "local": "Brasil",
-   "modalidade": "Remoto",
-   "plataformas": [
-    "LinkedIn (post)"
-   ],
-   "link": "https://www.linkedin.com/feed/",
-   "links": {
-    "LinkedIn (post)": "https://www.linkedin.com/feed/"
-   },
-   "descricao": "RDV - Robo de Vagas\n23 h • \nSeguir\n💻 VAGA REMOTA — HITSS ADMINISTRADOR DE BANCO DE DADOS – TERADATA VANTAGE\n🏢 Empresa: Hitss Brasil\n🌎 100% Remoto · Brasil\nConfira os requisitos, detalhes e candidate-se pelo Robô de Vagas:\nhttps://lnkd.in/dSt6Z_tW\n#Vagas #HomeOffice #TrabalhoRemoto #VagasRemotas #Emprego #Brasil #RoboDeVagas #RDV\nPara mais vagas acesse https://lnkd.in/eencFZYz\n… mais\nGostar\nComentar\nCompartilhar\nEnviar",
-   "tipo": "dba",
-   "internacional": false,
-   "salario": {
-    "valor": "R$ 6.367 – R$ 15.960/mês",
-    "origem": "pesquisado",
-    "fonte_nome": "Salario.com.br/CAGED: cargo Administrador de Banco de Dados no Brasil (5.326 salários; piso–teto, mediana R$ 8.703)",
-    "fonte_url": "https://www.salario.com.br/profissao/dba-cbo-212305/"
-   },
-   "curriculo": "curriculos/linkedin-post-e2340a2a8aec.pdf"
   },
   {
    "id": "linkedin-post-3d1ffac38072",
@@ -346,32 +190,6 @@ window.VAGAS_DADOS = {
    }
   },
   {
-   "id": "linkedin-post-0da953046f72",
-   "dia": "2026-12-17",
-   "titulo": "Analista de Dados",
-   "empresa": "GEX",
-   "contrato": "Não informado",
-   "local": "Brasil",
-   "modalidade": "Remoto",
-   "plataformas": [
-    "LinkedIn (post)"
-   ],
-   "link": "https://www.linkedin.com/feed/",
-   "links": {
-    "LinkedIn (post)": "https://www.linkedin.com/feed/"
-   },
-   "descricao": "MeuHome\n1 h • \nSeguir\n💻 Stack aberta. Escritório, não.\nVagas 100% remotas em dev, dados, IA, produto, design, infra e engenharia. Cada link vai direto pra fonte oficial — conferida, sem intermediário.\n✅ 100% remotas · ✅ Verificadas · ✅ Link direto pra fonte oficial\n📋 Abertas hoje:\n1. Arquiteto de Soluções Sênior\n🏢 Vertigo Tecnologia · 🌐 100% remoto\n🔗 https://lnkd.in/diYz7d2r\n2. Dev. FullStack Java e Angular Júnior | Financeiro [Remoto]\n🏢 Outsera · 🌐 100% remoto\n🔗 https://lnkd.in/gff-4Uvy\n3. Profissional SRE/DevOps (AWS) Sênior - Remoto\n🏢 Luby · 🌐 100% remoto\n🔗 https://lnkd.in/g7Gf7GYS\n4. ASSISTENTE JR. DE IMPLEMENTAÇÃO DE IA E AUTOMAÇÃO - EMPRESA CONFIDENCIAL\n🏢 Grupo FN · 🌐 100% remoto\n🔗 https://lnkd.in/ghniN3Dh\n5. Analista de Dados\n🏢 GEX · 🌐 100% remoto\n🔗 https://lnkd.in/gy9Q-D4f\nVagas remotas verificadas todo dia 👉 https://lnkd.in/eXQPFuCy\n📲 Receba as vagas no seu Telegram: https://t.me/meuhomevagas\n#VagasTI #TrabalhoRemoto #Tecnologia #Dados #VagasRemotas\n… mais\nGostar\nComentar\nCompartilhar\nEnviar",
-   "tipo": "analista",
-   "internacional": false,
-   "salario": {
-    "valor": "R$ 6.764 – R$ 19.605/mês",
-    "origem": "pesquisado",
-    "fonte_nome": "Salario.com.br/CAGED: cargo Analista de Dados no Brasil (2.296 salários; piso–teto, mediana R$ 9.323)",
-    "fonte_url": "https://www.salario.com.br/profissao/analista-de-dados-cbo-211220/"
-   },
-   "curriculo": "curriculos/linkedin-post-0da953046f72.pdf"
-  },
-  {
    "id": "linkedin-4503487264",
    "dia": "2026-12-17",
    "titulo": "SQL Engineer (Remote)",
@@ -402,32 +220,6 @@ window.VAGAS_DADOS = {
     "data": "2026-12-17",
     "aplicada_em": "2026-12-17T23:41:24-03:00"
    }
-  },
-  {
-   "id": "linkedin-post-e39d57bb0c1b",
-   "dia": "2026-12-17",
-   "titulo": "Data Engineer (Azure Databricks) - Pleno",
-   "empresa": "Air Company",
-   "contrato": "Não informado",
-   "local": "Brasil",
-   "modalidade": "Remoto",
-   "plataformas": [
-    "LinkedIn (post)"
-   ],
-   "link": "https://www.linkedin.com/feed/",
-   "links": {
-    "LinkedIn (post)": "https://www.linkedin.com/feed/"
-   },
-   "descricao": "Todas as Vagas\n2 h • \nSeguir\n💼 AS MELHORES VAGAS DO DIA — Edição de Hoje (17/12/2026)\nCuradoria exclusiva com as principais posições abertas no mercado corporativo e de tecnologia (100% Remotas e Híbridas):\n1. 🔹 Pessoa Desenvolvedora Fullstack Java/React Especialista I - Tech Demanda, Operações e Fina\n🏢 Grupo Boticário · 100% Remoto\n🔗 https://lnkd.in/euVsJZZN\n2. 🔹 Data Product Manager (Home Office/Brasil)\n🏢 Programmers - AI, Data & Software · 100% Remoto\n🔗 https://lnkd.in/ecFwh--f\n3. 🔹 Pessoa Desenvolvedora IBM OpenPages\n🏢 MJV INNOVATION · 100% Remoto\n🔗 https://lnkd.in/eZGG4879\n4. 🔹 Desenvolvedor Full Stack .NET Core, Angular e Delphi Sênior\n🏢 Addvisor · 100% Remoto\n🔗 https://lnkd.in/epCiNYwy\n5. 🔹 🚀 | Full Stack Developer with Generative AI Experience | Senior\n🏢 Vem ser GX2 · 100% Remoto\n🔗 https://lnkd.in/eP4tpx-e\n6. 🔹 Arquiteto de Soluções - SR\n🏢 Zappts · 100% Remoto\n🔗 https://lnkd.in/e49ZdN-X\n7. 🔹 Engenheiro de Dados Sênior (4857)\n🏢 Keep Simple · 100% Remoto\n🔗 https://lnkd.in/eJve7d_D\n8. 🔹 Data Engineer (Azure Databricks) - (Mid-Level) | (Remote\n🏢 Air Company · 100% Remoto\n🔗 https://lnkd.in/ereh592V\n9. 🔹 AI Developer Fullstack - Pleno/Sênior\n🏢 FCamara · 100% Remoto\n🔗 https://lnkd.in/e4Jnj8P8\n10. 🔹 Engenheiro(a) de Dados & IA Sênior\n🏢 Semantix · 100% Remoto\n🔗 https://lnkd.in/eWvAENdJ\n11. 🔹 Analista Gestão de Incidentes\n🏢 Hitss Brasil · 100% Remoto\n🔗 https://lnkd.in/enAC5CeZ\n🔎 Explore e filtre mais de 78 mil vagas gratuitas em nosso portal:\nhttps://lnkd.in/ekRmB9Xz\n📲 Entre no Canal Oficial no WhatsApp para não perder novas vagas diárias:\nhttps://lnkd.in/eFGAS3KM\n#TodasAsVagas #MelhoresVagasDoDia #VagasRemotas #TrabalhoRemoto #HomeOffice #Emprego #Carreira #VagasTech\n… mais\nGostar\nComentar\nCompartilhar\nEnviar",
-   "tipo": "engenheiro",
-   "internacional": false,
-   "salario": {
-    "valor": "R$ 9.693 – R$ 26.886/mês",
-    "origem": "pesquisado",
-    "fonte_nome": "Salario.com.br/CAGED: cargo Engenheiro de Dados no Brasil (6.383 salários; piso–teto, mediana R$ 12.742)",
-    "fonte_url": "https://www.salario.com.br/profissao/engenheiro-de-dados-cbo-212205"
-   },
-   "curriculo": "curriculos/linkedin-post-e39d57bb0c1b.pdf"
   },
   {
    "id": "gupy-13049442",
@@ -484,7 +276,12 @@ window.VAGAS_DADOS = {
     "fonte_nome": "Salario.com.br/CAGED: cargo Engenheiro de Dados no Brasil (6.383 salários; piso–teto, mediana R$ 12.742)",
     "fonte_url": "https://www.salario.com.br/profissao/engenheiro-de-dados-cbo-212205"
    },
-   "curriculo": "curriculos/linkedin-4502134859.pdf"
+   "curriculo": "curriculos/linkedin-4502134859.pdf",
+   "candidatura": {
+    "status": "enviada",
+    "data": "2026-12-17",
+    "aplicada_em": "2026-12-17T23:48:26-03:00"
+   }
   },
   {
    "id": "linkedin-post-963644906069",
@@ -516,32 +313,6 @@ window.VAGAS_DADOS = {
     "data": "2026-12-17",
     "aplicada_em": "2026-12-17T23:41:24-03:00"
    }
-  },
-  {
-   "id": "linkedin-post-c1db1469f955",
-   "dia": "2026-12-17",
-   "titulo": "Analista de Dados Global",
-   "empresa": "3M",
-   "contrato": "Não informado",
-   "local": "Brasil",
-   "modalidade": "Remoto",
-   "plataformas": [
-    "LinkedIn (post)"
-   ],
-   "link": "https://www.linkedin.com/feed/",
-   "links": {
-    "LinkedIn (post)": "https://www.linkedin.com/feed/"
-   },
-   "descricao": "GuiaManeiro Vagas Remotas\nTiago Vasconcelos • 2º\n1 h • \nParticipar\n💼 Vaga remota: Analista de Dados Global na 3M\nTrabalho 100% remoto no Brasil, em tempo integral.\nAtuação com análise de dados de comércio eletrônico, relatórios, painéis e indicadores para equipes globais.\nVeja os detalhes e candidate-se: https://lnkd.in/gN2TJGMZ\n#VagaRemota #HomeOffice #Dados\n… mais\nAnalista de Dados Global: Tecnologia e Soluções de Comércio Eletrônico - GuiaManeiro Vagas\nAnalista de Dados Global: Tecnologia e Soluções de Comércio Eletrônico - GuiaManeiro Vagas\nguiamaneiro.com.br\n1 reação\n1\n1 comentário\n1 comentário\nGostar\nComentar\nCompartilhar\nEnviar",
-   "tipo": "analista",
-   "internacional": false,
-   "salario": {
-    "valor": "R$ 6.764 – R$ 19.605/mês",
-    "origem": "pesquisado",
-    "fonte_nome": "Salario.com.br/CAGED: cargo Analista de Dados no Brasil (2.296 salários; piso–teto, mediana R$ 9.323)",
-    "fonte_url": "https://www.salario.com.br/profissao/analista-de-dados-cbo-211220/"
-   },
-   "curriculo": "curriculos/linkedin-post-c1db1469f955.pdf"
   },
   {
    "id": "linkedin-4502121481",

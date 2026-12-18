@@ -1066,5 +1066,59 @@
   "chave": "supabase|finops data engineer",
   "motivo": "Supabase: global, exige AWS/GCP/dbt/Terraform e sem formulário",
   "em": "2026-12-17"
+ },
+ {
+  "id": "linkedin-post-0a30139e9f90",
+  "chave": "vagas remotas|analista de dados pleno clt vaga 100 remota",
+  "motivo": "Duplicada: Compass já candidatada em 13/12",
+  "em": "2026-12-17"
+ },
+ {
+  "id": "linkedin-post-e39d57bb0c1b",
+  "chave": "air company|data engineer azure databricks pleno",
+  "motivo": "Link do post abre vaga diferente (Fullstack Java, Boticário)",
+  "em": "2026-12-17"
+ },
+ {
+  "id": "linkedin-post-d69027f4ae06",
+  "chave": "sp vagas|analista de banco de dados remoto",
+  "motivo": "Vaga encerrada (link 404)",
+  "em": "2026-12-17"
+ },
+ {
+  "id": "linkedin-post-0da953046f72",
+  "chave": "gex|analista de dados",
+  "motivo": "Link do post abre Arquiteto de Soluções Sênior",
+  "em": "2026-12-17"
+ },
+ {
+  "id": "linkedin-post-b37f2a5b1cdf",
+  "chave": "remotin vagas home office|vaga analista de dados 100 remoto",
+  "motivo": "Vaga Sênior (Millenium)",
+  "em": "2026-12-17"
+ },
+ {
+  "id": "linkedin-post-158636789f86",
+  "chave": "vagas remotas|analista de bi com r 1 000 00 de va vr e remotas",
+  "motivo": "Anúncio é BI Sênior (Unicred)",
+  "em": "2026-12-17"
+ },
+ {
+  "id": "linkedin-post-e2340a2a8aec",
+  "chave": "rdv robo de vagas|vaga remota hitss administrador de banco de dados teradata vantage",
+  "motivo": "Exige Teradata; sem experiência",
+  "em": "2026-12-17"
+ },
+ {
+  "id": "linkedin-post-c1db1469f955",
+  "chave": "3m|analista de dados global",
+  "motivo": "Link exige seguir Instagram",
+  "em": "2026-12-17"
+ },
+ {
+  "id": "indeed-00ccb59760913b17",
+  "chave": "venha ser sanguelaranja|consultor a de bi power bi e databricks",
+  "motivo": "Duplicada: já enviada em 17/12 (FCamara)",
+  "em": "2026-12-17"
  }
 ]
