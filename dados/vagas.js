@@ -1,7 +1,137 @@
 // Arquivo reescrito pela automação a cada rodada. Não editar à mão.
 window.VAGAS_DADOS = {
- "atualizado_em": "2026-12-17T23:08:48-03:00",
+ "atualizado_em": "2026-12-18T01:15:27-03:00",
  "vagas": [
+  {
+   "id": "linkedin-post-ae2340a4c842",
+   "dia": "2026-12-18",
+   "titulo": "Data Engineer (Azure Databricks) - (Mid-Level) | (Remote",
+   "empresa": "Todas as Vagas",
+   "contrato": "Não informado",
+   "local": "Brasil",
+   "modalidade": "Remoto",
+   "plataformas": [
+    "LinkedIn (post)"
+   ],
+   "link": "https://www.linkedin.com/feed/",
+   "links": {
+    "LinkedIn (post)": "https://www.linkedin.com/feed/"
+   },
+   "descricao": "Todas as Vagas\n5 h • \nSeguir\n💼 AS MELHORES VAGAS DO DIA — Edição de Hoje (17/12/2026)\nCuradoria exclusiva com as principais posições abertas no mercado corporativo e de tecnologia (100% Remotas e Híbridas):\n1. 🔹 Pessoa Desenvolvedora Fullstack Java/React Especialista I - Tech Demanda, Operações e Fina\n🏢 Grupo Boticário · 100% Remoto\n🔗 https://lnkd.in/euVsJZZN\n2. 🔹 Data Product Manager (Home Office/Brasil)\n🏢 Programmers - AI, Data & Software · 100% Remoto\n🔗 https://lnkd.in/ecFwh--f\n3. 🔹 Pessoa Desenvolvedora IBM OpenPages\n🏢 MJV INNOVATION · 100% Remoto\n🔗 https://lnkd.in/eZGG4879\n4. 🔹 Desenvolvedor Full Stack .NET Core, Angular e Delphi Sênior\n🏢 Addvisor · 100% Remoto\n🔗 https://lnkd.in/epCiNYwy\n5. 🔹 🚀 | Full Stack Developer with Generative AI Experience | Senior\n🏢 Vem ser GX2 · 100% Remoto\n🔗 https://lnkd.in/eP4tpx-e\n6. 🔹 Arquiteto de Soluções - SR\n🏢 Zappts · 100% Remoto\n🔗 https://lnkd.in/e49ZdN-X\n7. 🔹 Engenheiro de Dados Sênior (4857)\n🏢 Keep Simple · 100% Remoto\n🔗 https://lnkd.in/eJve7d_D\n8. 🔹 Data Engineer (Azure Databricks) - (Mid-Level) | (Remote\n🏢 Air Company · 100% Remoto\n🔗 https://lnkd.in/ereh592V\n9. 🔹 AI Developer Fullstack - Pleno/Sênior\n🏢 FCamara · 100% Remoto\n🔗 https://lnkd.in/e4Jnj8P8\n10. 🔹 Engenheiro(a) de Dados & IA Sênior\n🏢 Semantix · 100% Remoto\n🔗 https://lnkd.in/eWvAENdJ\n11. 🔹 Analista Gestão de Incidentes\n🏢 Hitss Brasil · 100% Remoto\n🔗 https://lnkd.in/enAC5CeZ\n🔎 Explore e filtre mais de 78 mil vagas gratuitas em nosso portal:\nhttps://lnkd.in/ekRmB9Xz\n📲 Entre no Canal Oficial no WhatsApp para não perder novas vagas diárias:\nhttps://lnkd.in/eFGAS3KM\n#TodasAsVagas #MelhoresVagasDoDia #VagasRemotas #TrabalhoRemoto #HomeOffice #Emprego #Carreira #VagasTech\n… mais\nGostar\nComentar\nCompartilhar\nEnviar",
+   "tipo": "engenheiro",
+   "internacional": false,
+   "salario": {
+    "valor": "R$ 9.000 – R$ 13.000/mês",
+    "origem": "pesquisado",
+    "fonte_nome": "Estimativa de mercado por cargo e nível (JobRise 2026 / Jooble); a empresa não divulga faixa",
+    "fonte_url": "https://jobrise.io/pt/blog/tabela-de-salarios-tech-brasil-2026/"
+   },
+   "curriculo": "curriculos/linkedin-post-ae2340a4c842.pdf"
+  },
+  {
+   "id": "linkedin-post-233a7b2d1fca",
+   "dia": "2026-12-18",
+   "titulo": "VAGA: Analista de Dados - 100% REMOTO",
+   "empresa": "Nerdin Vagas de TI",
+   "contrato": "Não informado",
+   "local": "Brasil",
+   "modalidade": "Remoto",
+   "plataformas": [
+    "LinkedIn (post)"
+   ],
+   "link": "https://www.linkedin.com/feed/",
+   "links": {
+    "LinkedIn (post)": "https://www.linkedin.com/feed/"
+   },
+   "descricao": "Nerdin Vagas de TI\n4 h • \nSeguir\n💼 VAGA: Analista de Dados - 100% REMOTO\n- Skills:\nAtuar no desenvolvimento e evolução de soluções de engenharia de dados, conectando necessidades de negócio e soluções técnicas, garantindo dados confiáveis, disponíveis e adequados para análises e tomada de decisão.\nDesenvolver e otimizar pipelines e integrações utilizando SQL.\n👉 Confira: nerdin.com.br/vaga/100907\nVagas de TI? Nerdin!\n… mais\n9 reações\n9\n1 comentário\n1 comentário\nGostar\nComentar\nCompartilhar\nEnviar",
+   "tipo": "analista",
+   "internacional": false,
+   "salario": {
+    "valor": "R$ 6.000 – R$ 9.000/mês",
+    "origem": "pesquisado",
+    "fonte_nome": "Estimativa de mercado por cargo e nível (JobRise 2026 / Jooble); a empresa não divulga faixa",
+    "fonte_url": "https://jobrise.io/pt/blog/tabela-de-salarios-tech-brasil-2026/"
+   },
+   "curriculo": "curriculos/linkedin-post-233a7b2d1fca.pdf"
+  },
+  {
+   "id": "linkedin-post-ad02400f90fc",
+   "dia": "2026-12-18",
+   "titulo": "Vaga: Analista de Banco de Dados Pleno - SQL Server",
+   "empresa": "Leonardo Miralles",
+   "contrato": "CLT",
+   "local": "Brasil",
+   "modalidade": "Remoto",
+   "plataformas": [
+    "LinkedIn (post)"
+   ],
+   "link": "https://www.linkedin.com/feed/",
+   "links": {
+    "LinkedIn (post)": "https://www.linkedin.com/feed/"
+   },
+   "descricao": "Leonardo Miralles\n • 2º\nAnalista de BI @ Digi | Vagas todo dia | Mentora Dados | VBA | Excel | PowerBI | SQL | ETL | SAP | Provas de Conceito (POC) | Prompt Engineering\n13 h • \nSeguir\n🎯 Vaga: Analista de Banco de Dados Pleno - SQL Server\n📍 Local: Remoto\n🏢 Sobre a empresa:\nA oportunidade é divulgada pela ACT Digital para atuação em projetos focados no desenvolvimento, sustentação, integração de dados e otimização de performance em ambientes em nuvem.\n📋 Descrição e Requisitos:\n🚀 Atuação com desenvolvimento, sustentação, integração de dados e otimização de performance em ambientes AWS/RDS\n🔹 Experiência comprovada com SQL Server\n🔸 Desenvolvimento de Stored Procedures, Views, Functions e Triggers\n📊 Análise de Execution Plans e otimização de consultas\n⚡ Conhecimento em Performance Tuning, índices, estatísticas e troubleshooting\n🔄 Vivência com integração de sistemas, processos ETL e grandes volumes de dados\n⭐ Diferenciais incluem SQL Server Integration Services (SSIS), modelagem de dados, PowerDesigner e administração/governança de dados\n✅ Perfil analítico, proativo, com boa comunicação e capacidade de resolução de problemas\n📄 Modelo de contratação CLT\n🔗 Candidate-se aqui: https://lnkd.in/deg55naa\n-----\nPare de garimpar vaga às 22h, depois do expediente: no Mentora Dados PRO ela chega filtrada no seu WhatsApp.\n📌 https://lnkd.in/d9uEjPXE\n#VagasDeDados #DBA #SQLServer #BancoDeDados #VagaRemota\n… mais\nAnalista de Banco de Dados Pleno – SQL Server\nAnalista de Banco de Dados Pleno – SQL Server\nmentoradados.com\n11 reações\n11\n1 comentário\n1 comentário\nGostar\nComentar\nCompartilhar\nEnviar",
+   "tipo": "dba",
+   "internacional": false,
+   "salario": {
+    "valor": "R$ 7.000 – R$ 10.000/mês",
+    "origem": "pesquisado",
+    "fonte_nome": "Estimativa de mercado por cargo e nível (JobRise 2026 / Jooble); a empresa não divulga faixa",
+    "fonte_url": "https://jobrise.io/pt/blog/tabela-de-salarios-tech-brasil-2026/"
+   },
+   "curriculo": "curriculos/linkedin-post-ad02400f90fc.pdf"
+  },
+  {
+   "id": "linkedin-post-14f2d32b0f52",
+   "dia": "2026-12-18",
+   "titulo": "VAGA: Analista de Dados - 100% REMOTO",
+   "empresa": "Herbert Perazzelli",
+   "contrato": "Não informado",
+   "local": "Brasil",
+   "modalidade": "Remoto",
+   "plataformas": [
+    "LinkedIn (post)"
+   ],
+   "link": "https://www.linkedin.com/feed/",
+   "links": {
+    "LinkedIn (post)": "https://www.linkedin.com/feed/"
+   },
+   "descricao": "Herbert Perazzelli\n • 2º\nDivulgação de Vagas | Nerdin & Remotin\n4 h • \nSeguir\n💼 VAGA: Analista de Dados - 100% REMOTO\n- Skills:\nAtuar no desenvolvimento e evolução de soluções de engenharia de dados, conectando necessidades de negócio e soluções técnicas, garantindo dados confiáveis, disponíveis e adequados para análises e tomada de decisão.\nDesenvolver e otimizar pipelines e integrações utilizando SQL.\n👉 Confira: nerdin.com.br/vaga/100907\nVagas de TI? Nerdin!\n… mais\n3 reações\n3\nGostar\nComentar\nCompartilhar\nEnviar",
+   "tipo": "analista",
+   "internacional": false,
+   "salario": {
+    "valor": "R$ 6.000 – R$ 9.000/mês",
+    "origem": "pesquisado",
+    "fonte_nome": "Estimativa de mercado por cargo e nível (JobRise 2026 / Jooble); a empresa não divulga faixa",
+    "fonte_url": "https://jobrise.io/pt/blog/tabela-de-salarios-tech-brasil-2026/"
+   },
+   "curriculo": "curriculos/linkedin-post-14f2d32b0f52.pdf"
+  },
+  {
+   "id": "linkedin-post-eb38457c558e",
+   "dia": "2026-12-18",
+   "titulo": "Data Engineer, People Intelligence",
+   "empresa": "Bianca Fernandes",
+   "contrato": "Não informado",
+   "local": "Brasil",
+   "modalidade": "Remoto",
+   "plataformas": [
+    "LinkedIn (post)"
+   ],
+   "link": "https://www.linkedin.com/feed/",
+   "links": {
+    "LinkedIn (post)": "https://www.linkedin.com/feed/"
+   },
+   "descricao": "Bianca Fernandes\n • 2º\nTech Recruiter e Mentora de Carreira para profissionais de Tecnologia | Soft skills | LinkedIn | Currículo | Preparação para entrevistas | Posicionamento estratégico\n7 h • \nSeguir\n🔊 Vagas para Área de Dados! 🚀🚀(Compartilhando)\n📁 : Senior Data Engineer (Machine Learning)\n🏭 : Tata Consultancy Services\n🌎 : Remoto\n🔗 : https://lnkd.in/dPv7p_M7\n📁 : Senior Data Engineer\n🏭 : Peloton Consulting Group\n🌎 : Remoto\n🔗 : https://lnkd.in/dvX2BiKu\n📁 : Senior Data Engineer\n🏭 : Jobgether\n🌎 : Remoto\n🔗 : https://lnkd.in/dD7hyT2P\n📁 : Data Engineer, People Intelligence\n🏭 : Jobgether\n🌎 : Remoto\n🔗 : https://lnkd.in/dfNBtkkV\n📁 : Senior Data Engineer\n🏭 : AgileEngine\n🌎 : Remoto\n🔗 : https://lnkd.in/dkU4pKJ5\n📁 : Senior Data Engineer\n🏭 : UL Solutions\n🌎 : São Paulo, SP (Híbrido)\n🔗 : https://lnkd.in/dUzW59xA\n📁 : Engenheiro de Dados Databricks\n🏭 : Jobbol\n🌎 : São Paulo, SP (Híbrido)\n🔗 : https://lnkd.in/d2cp6bP7\n📁 : SENIOR DATA ENGINEER\n🏭 : Bosch Brasil\n🌎 : Campinas, SP (Híbrido)\n🔗 : https://lnkd.in/dUmepXEy\n📁 : Data Analyst\n🏭 : Capgemini\n🌎 : Remoto\n🔗 : https://lnkd.in/ddsVjaXA\n📁 : Data Analyst\n🏭 : Crewlia\n🌎 : Remoto\n🔗 : https://lnkd.in/dzw8gsuE\n📁 : Senior Data Analyst\n🏭 : Jobgether\n🌎 : Remoto\n🔗 : https://lnkd.in/d2P-WKB4\n📁 : Analista de BI Pleno\n🏭 : Natura\n🌎 : São Paulo, SP (Híbrido)\n🔗 : https://lnkd.in/duvAMb54\n📁 : Analista de Dados Pleno\n🏭 : Robert Half\n🌎 : São Paulo, SP (Híbrido)\n🔗 : https://lnkd.in/d6gmVvJW\n📁 : Engenheiro de IA\n🏭 : BIX Tecnologia\n🌎 : Remoto\n🔗 : https://lnkd.in/dNi3mrGw\n📁 : Senior ML Engineer\n🏭 : EPAM Systems\n🌎 : Remoto\n🔗 : https://lnkd.in/dSGhg2XP\n📁 : Senior AI Engineer\n🏭 : E-IT\n🌎 : Remoto\n🔗 : https://lnkd.in/dPtb44JK\n📁 : AI Engineer (Generative AI & LLMOps)\n🏭 : AI/R\n🌎 : Remoto\n🔗 : https://lnkd.in/d85BUTcn\n📁 : Analista de IA Pleno\n🏭 : Robert Half\n🌎 : São Paulo, SP (Híbrido)\n🔗 : https://lnkd.in/djckbWCY\n🚀🚀🚀\n… mais\nGostar\nComentar\nCompartilhar\nEnviar",
+   "tipo": "engenheiro",
+   "internacional": true,
+   "salario": {
+    "valor": "US$ 2.500 – US$ 4.500/mês (vaga internacional, faixa não divulgada)",
+    "origem": "pesquisado",
+    "fonte_nome": "Referência: vaga remota de Data Engineer da Sezzle no Brasil divulga US$ 2.800–4.500/mês",
+    "fonte_url": "https://www.linkedin.com/jobs/view/4487945636/"
+   },
+   "curriculo": "curriculos/linkedin-post-eb38457c558e.pdf"
+  },
   {
    "id": "linkedin-post-996dac0e84e7",
    "dia": "2026-12-17",

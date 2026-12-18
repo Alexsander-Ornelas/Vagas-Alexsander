@@ -1,15 +1,38 @@
 {
- "quando": "2026-12-17T23:08:49-03:00",
+ "quando": "2026-12-18T01:15:27-03:00",
  "novas": [
   {
-   "id": "gupy-13049442",
+   "id": "linkedin-post-ae2340a4c842",
    "titulo": "Data Engineer (Azure Databricks) - (Mid-Level) | (Remote",
-   "empresa": "Air Company",
-   "plataforma": "Gupy"
+   "empresa": "Todas as Vagas",
+   "plataforma": "LinkedIn (post)"
+  },
+  {
+   "id": "linkedin-post-eb38457c558e",
+   "titulo": "Data Engineer, People Intelligence",
+   "empresa": "Bianca Fernandes",
+   "plataforma": "LinkedIn (post)"
+  },
+  {
+   "id": "linkedin-post-233a7b2d1fca",
+   "titulo": "VAGA: Analista de Dados - 100% REMOTO",
+   "empresa": "Nerdin Vagas de TI",
+   "plataforma": "LinkedIn (post)"
+  },
+  {
+   "id": "linkedin-post-14f2d32b0f52",
+   "titulo": "VAGA: Analista de Dados - 100% REMOTO",
+   "empresa": "Herbert Perazzelli",
+   "plataforma": "LinkedIn (post)"
+  },
+  {
+   "id": "linkedin-post-ad02400f90fc",
+   "titulo": "Vaga: Analista de Banco de Dados Pleno - SQL Server",
+   "empresa": "Leonardo Miralles",
+   "plataforma": "LinkedIn (post)"
   }
  ],
  "buscas": [
-  "busca_publicas.json",
-  "busca_email_ok.json"
+  "busca_local.json"
  ]
 }
