@@ -1,8 +1,32 @@
 {
- "quando": "2026-12-18T06:26:11-03:00",
- "novas": [],
+ "quando": "2026-12-18T09:24:53-03:00",
+ "novas": [
+  {
+   "id": "linkedin-post-20f00ff365db",
+   "titulo": "Engenheiro de Dados AWS Pleno | Dataside",
+   "empresa": "vaguinhas",
+   "plataforma": "LinkedIn (post)"
+  },
+  {
+   "id": "linkedin-post-ac106418ceb5",
+   "titulo": "ANALISTA DE DADOS - HRMJ",
+   "empresa": "Todas as Vagas",
+   "plataforma": "LinkedIn (post)"
+  },
+  {
+   "id": "linkedin-post-8152cbfbdbfe",
+   "titulo": "Agile Master Júnior, Analista de Dados e Desenvolvedor x-via https://lnkd.in/eQeFqSYY",
+   "empresa": "Vagas Remotas",
+   "plataforma": "LinkedIn (post)"
+  },
+  {
+   "id": "linkedin-post-9243a7de870d",
+   "titulo": "Gestão Operacional | Tecnologia | Manutenção | Logística | Analista de dados | Power BI |",
+   "empresa": "Ingo Ferreira",
+   "plataforma": "LinkedIn (post)"
+  }
+ ],
  "buscas": [
-  "busca_publicas.json",
-  "busca_email_ok.json"
+  "busca_local.json"
  ]
 }

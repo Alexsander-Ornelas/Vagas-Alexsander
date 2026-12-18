@@ -1,7 +1,59 @@
 // Arquivo reescrito pela automação a cada rodada. Não editar à mão.
 window.VAGAS_DADOS = {
- "atualizado_em": "2026-12-18T06:26:11-03:00",
+ "atualizado_em": "2026-12-18T09:24:53-03:00",
  "vagas": [
+  {
+   "id": "linkedin-post-20f00ff365db",
+   "dia": "2026-12-18",
+   "titulo": "Engenheiro de Dados AWS Pleno | Dataside",
+   "empresa": "vaguinhas",
+   "contrato": "CLT",
+   "local": "Brasil",
+   "modalidade": "Remoto",
+   "plataformas": [
+    "LinkedIn (post)"
+   ],
+   "link": "https://www.linkedin.com/feed/",
+   "links": {
+    "LinkedIn (post)": "https://www.linkedin.com/feed/"
+   },
+   "descricao": "vaguinhas\n46 min • \nSeguir\nSexta-feira com 10 vagas remotas abertas, em dados, tecnologia, produto, jurídico, vendas, finanças e mais:\n1. Engenheiro de Dados AWS Pleno | Dataside\nDados · Pleno · PJ\nhttps://lnkd.in/ddBN63Tr\n2. Engenheiro de IA Pleno | Distrito\nTecnologia · Pleno · CLT\nhttps://lnkd.in/dys8rdnw\n3. Analista DevOps Sênior | V8 Tech\nTecnologia · Sênior · CLT\nhttps://lnkd.in/d9ZZSEEe\n4. Pessoa Product Manager Pl (3425) | Starian\nProduto · Pleno · CLT (até 23/12)\nhttps://lnkd.in/d-Vt_-y3\n5. Analista de Customer Success | Pleno | Moveon Consulting\nAtendimento · Pleno · PJ\nhttps://lnkd.in/ddgqcNZz\n6. Analista Jurídico Sênior - Contratos | Zenvia\nJurídico · Sênior · CLT (pede inglês avançado e espanhol; até 08/01)\nhttps://lnkd.in/dxgr9Ssh\n7. Comprador(a) Jr - Materiais | Serviços | BP - A Beneficência Portuguesa de São Paulo\nCompras · Júnior · CLT (até 15/01)\nhttps://lnkd.in/dqgafcdA\n8. BDR | Pré-Vendas | B2B | SLG - Sales Leaders Group\nVendas · PJ (fixo mais comissão)\nhttps://lnkd.in/d7fENeBN\n9. [Expert] - Consultor Fiscal Sênior de Relacionamento - Simples Nacional e Lucro Presumido | Contabilizei\nFinanceiro · Sênior · CLT\nhttps://lnkd.in/dJmmwuH8\n10. Analista de E-commerce SR | STLFLIX Produtos Digitais\nMarketing · Sênior · PJ (até 28/02)\nhttps://lnkd.in/dV_icBNk\nConhece alguém procurando? Compartilhe. Mais vagas no primeiro comentário.\n#vagasremotas #trabalhoremoto #homeoffice #vagas #vagasti\n… mais\n2 reações\n2\n1 comentário\n1 comentário\n•\n1 compartilhamento\n1 compartilhamento\nGostar\nComentar\nCompartilhar\nEnviar",
+   "tipo": "engenheiro",
+   "internacional": false,
+   "salario": {
+    "valor": "R$ 9.000 – R$ 13.000/mês",
+    "origem": "pesquisado",
+    "fonte_nome": "Estimativa de mercado por cargo e nível (JobRise 2026 / Jooble); a empresa não divulga faixa",
+    "fonte_url": "https://jobrise.io/pt/blog/tabela-de-salarios-tech-brasil-2026/"
+   },
+   "curriculo": "curriculos/linkedin-post-20f00ff365db.pdf"
+  },
+  {
+   "id": "linkedin-post-8152cbfbdbfe",
+   "dia": "2026-12-18",
+   "titulo": "Agile Master Júnior, Analista de Dados e Desenvolvedor x-via https://lnkd.in/eQeFqSYY",
+   "empresa": "Vagas Remotas",
+   "contrato": "Não informado",
+   "local": "Brasil",
+   "modalidade": "Remoto",
+   "plataformas": [
+    "LinkedIn (post)"
+   ],
+   "link": "https://www.linkedin.com/feed/",
+   "links": {
+    "LinkedIn (post)": "https://www.linkedin.com/feed/"
+   },
+   "descricao": "Vagas Remotas\n2 h • \nSeguir\n🩷 Lista de Vagas Home Office 18/12\n➡️ Assistente Financeiro, Assistente Tributário e Analista de Conciliação Financeira https://lnkd.in/ew9_AFiK\n➡️ Assistente de Compras, Assistente de Contas a Pagar, Assistente de Planejamento e Estágio https://lnkd.in/eHzHbnXs\n➡️ Analistas de Relacionamento Júnior, Analista de BI e Analista Jurídico https://lnkd.in/eRgFzPUp\n➡️ Agente de Recrutamento, Assistente de Benefícios e Analista de QA Júnior https://lnkd.in/gMa5ejud\n➡️ Analista de Suporte Júnior, Analista de Documentação Júnior e Desenvolvedor https://lnkd.in/e5F6xP-t\n➡️ Analista de Customer Success, Analista de Implementação (CS) e Desenvolvedor(a) https://lnkd.in/etxrxBGq\n➡️ Agile Master Júnior, Analista de Dados e Desenvolvedor x-via https://lnkd.in/eQeFqSYY\n➡️ Analista de Governança, Business Analyst e Especialista de FP&A https://lnkd.in/ej-R9mr5\n➡️ Analista de Contas a Pagar, Analista SOC e Analista de Employer Branding https://lnkd.in/gMhVpzW2\n➡️ Analista de CRO Júnior, Analista de Dados e Desenvolvedor https://lnkd.in/edyth994\nAcompanhe mais vagas remotas no Telegram ou Whatsapp: https://lnkd.in/dxWiR88S\nEm todas as notícias há o espaço dedicado sobre o recrutamento de contratante e demais detalhes, tal qual informado ao longo dos textos, para seguir na leitura.\nDesde já, que logo estejas no emprego desejado 🙏\n… mais\n2 reações\n2\nGostar\nComentar\nCompartilhar\nEnviar",
+   "tipo": "analista",
+   "internacional": false,
+   "salario": {
+    "valor": "R$ 4.000 – R$ 6.000/mês",
+    "origem": "pesquisado",
+    "fonte_nome": "Estimativa de mercado por cargo e nível (JobRise 2026 / Jooble); a empresa não divulga faixa",
+    "fonte_url": "https://jobrise.io/pt/blog/tabela-de-salarios-tech-brasil-2026/"
+   },
+   "curriculo": "curriculos/linkedin-post-8152cbfbdbfe.pdf"
+  },
   {
    "id": "linkedin-post-ae2340a4c842",
    "dia": "2026-12-18",
@@ -27,6 +79,32 @@ window.VAGAS_DADOS = {
     "fonte_url": "https://jobrise.io/pt/blog/tabela-de-salarios-tech-brasil-2026/"
    },
    "curriculo": "curriculos/linkedin-post-ae2340a4c842.pdf"
+  },
+  {
+   "id": "linkedin-post-ac106418ceb5",
+   "dia": "2026-12-18",
+   "titulo": "ANALISTA DE DADOS - HRMJ",
+   "empresa": "Todas as Vagas",
+   "contrato": "Não informado",
+   "local": "Brasil",
+   "modalidade": "Remoto",
+   "plataformas": [
+    "LinkedIn (post)"
+   ],
+   "link": "https://www.linkedin.com/feed/",
+   "links": {
+    "LinkedIn (post)": "https://www.linkedin.com/feed/"
+   },
+   "descricao": "Todas as Vagas\n1 h • \nSeguir\n☕ Desperta Vagas — Edição de Hoje \\(18/12/2026\\)\nSeu primeiro café com as melhores oportunidades abertas no mercado nacional. Separamos as posições mais buscadas do momento em diferentes áreas e formatos \\(Remotas, Híbridas e Presenciais\\):\n1. 🔹 GERENTE DE VENDAS SEMINOVOS I \\| SINOP \\| MT\n🏢 Localiza&Co · Presencial · Sinop\n🔗 https://lnkd.in/enmc_Nfd\n2. 🔹 Especialista II - Planejamento Comercial e BI \\(Truss Internacional\\)\n🏢 Grupo Boticário · Híbrido · São José dos Pinhais\n🔗 https://lnkd.in/eysDR97r\n3. 🔹 Assistente Administrativo – IPHAC Porto Alegre\n🏢 IPHAC - Instituto Promover · Presencial · Porto Alegre\n🔗 https://lnkd.in/eRdfVbqA\n4. 🔹 Auxiliar de Recursos Humanos\n🏢 Master Cargas Brasil · Presencial · São José dos Pinhais\n🔗 https://lnkd.in/e7kiC3-7\n5. 🔹 Estagiário em Engenharia \\(Suporte\\) - SOLENIS\n🏢 Michael Page \\| Enterprise Solutions 2 · Presencial · Sorocaba\n🔗 https://lnkd.in/eW2T8BFB\n6. 🔹 ANALISTA DE DADOS - HRMJ\n🏢 Instituto Social Mais Saúde · Presencial · São Paulo\n🔗 https://lnkd.in/er9h4Rg4\n7. 🔹 Estagiário - People Analytics \\| Diretoria RH\n🏢 Programa Super Talentos · Presencial · Três Lagoas\n🔗 https://lnkd.in/efP_t--U\n8. 🔹 Assistente de Relacionamento com Cliente I\n🏢 Unimed Porto Alegre · Presencial · Porto Alegre\n🔗 https://lnkd.in/euVJ8fzT\n☕💬 E para começarmos o dia alinhados: qual tipo de vaga, cargo ou área você mais quer ver por aqui nas próximas edições? Deixe nos comentários! 👇\n🔎 Explore e filtre mais de 78 mil vagas gratuitas em nosso portal:\nhttps://lnkd.in/eTpQh6FU\n📲 Entre no Canal Oficial no WhatsApp para não perder novas vagas ao longo do dia:\nhttps://lnkd.in/eFGAS3KM\n#DespertaVagas #TodasAsVagas #VagasDeEmprego #Emprego #Carreira #VagasAbertas #Trabalho #Oportunidades\n… mais\nGostar\nComentar\nCompartilhar\nEnviar",
+   "tipo": "analista",
+   "internacional": false,
+   "salario": {
+    "valor": "R$ 6.000 – R$ 9.000/mês",
+    "origem": "pesquisado",
+    "fonte_nome": "Estimativa de mercado por cargo e nível (JobRise 2026 / Jooble); a empresa não divulga faixa",
+    "fonte_url": "https://jobrise.io/pt/blog/tabela-de-salarios-tech-brasil-2026/"
+   },
+   "curriculo": "curriculos/linkedin-post-ac106418ceb5.pdf"
   },
   {
    "id": "linkedin-post-233a7b2d1fca",
@@ -79,6 +157,32 @@ window.VAGAS_DADOS = {
     "fonte_url": "https://jobrise.io/pt/blog/tabela-de-salarios-tech-brasil-2026/"
    },
    "curriculo": "curriculos/linkedin-post-ad02400f90fc.pdf"
+  },
+  {
+   "id": "linkedin-post-9243a7de870d",
+   "dia": "2026-12-18",
+   "titulo": "Gestão Operacional | Tecnologia | Manutenção | Logística | Analista de dados | Power BI |",
+   "empresa": "Ingo Ferreira",
+   "contrato": "Não informado",
+   "local": "Brasil",
+   "modalidade": "Remoto",
+   "plataformas": [
+    "LinkedIn (post)"
+   ],
+   "link": "https://www.linkedin.com/feed/",
+   "links": {
+    "LinkedIn (post)": "https://www.linkedin.com/feed/"
+   },
+   "descricao": "Ingo Ferreira\n • 2º\nGestão Operacional | Tecnologia | Manutenção | Logística | Analista de dados | Power BI |\n21 min • Editado • \nConectar\nOportunidades na INDT Innovation\nEstá em busca de novos desafios na área de Tecnologia? Temos oportunidades para diferentes especialidades e modalidades de trabalho!\nConfira nossas vagas:\n✅ Analista de Pricing Sênior | Produtos de Crédito (Presencial)\n✅ Agile Master Sênior (Híbrido)\n✅ Arquiteto de Dados e Soluções PL (Híbrido)\n✅ Product Owner Sênior | Produtos de Crédito (Presencial)\n✅ Arquiteto(a) de Soluções (Remoto)\n✅ Business Systems Analyst (BSA) Sênior (Remoto)\n✅ Tech Lead C#/.NET (Remoto)\n✅ Desenvolvedor(a) .NET Pleno (Remoto)\n📍 Localidade: São Paulo/SP\n🔗 Confira os detalhes e candidate-se:\nhttps://lnkd.in/d_M47t4u\n💙 Conhece alguém que combina com essas oportunidades? Compartilhe ou marque nos comentários!\nBruno Santos Rafael Sussumu Furutani Clarisse Volotão Liany Obando dos Santos Ingrid Santos Vera Neuza Pinto Cavalcante Cássio Campos\n#INDTInnovation #VagasTech #Oportunidades #Tecnologia #Carreira #agile #scrummaster #price\n… mais\nVagas abertas | Carreiras em INDT INNOVATION & TECH SERVICES\nVagas abertas | Carreiras em INDT INNOVATION & TECH SERVICES\njobs.quickin.io\nGostar\nComentar\nCompartilhar\nEnviar",
+   "tipo": "analista",
+   "internacional": false,
+   "salario": {
+    "valor": "R$ 6.000 – R$ 9.000/mês",
+    "origem": "pesquisado",
+    "fonte_nome": "Estimativa de mercado por cargo e nível (JobRise 2026 / Jooble); a empresa não divulga faixa",
+    "fonte_url": "https://jobrise.io/pt/blog/tabela-de-salarios-tech-brasil-2026/"
+   },
+   "curriculo": "curriculos/linkedin-post-9243a7de870d.pdf"
   },
   {
    "id": "linkedin-post-14f2d32b0f52",
