@@ -1571,14 +1571,15 @@ window.STATUS_DADOS = {
    "plataforma": "LinkedIn",
    "candidatura": "08/12/2026",
    "data_aprox": "2026-12-08",
-   "status": "Aguardando retorno",
-   "etapa": "Candidatura enviada pela automação (pedido pelo site)",
+   "status": "Vaga cancelada",
+   "etapa": "Vaga encerrada pela Wellhub (e-mail de 18/12/2026); currículo no banco de talentos",
    "etapa_atual": null,
    "etapas_total": null,
    "observacao": "",
    "link": "https://www.linkedin.com/jobs/view/4483695806/",
    "automatica": true,
-   "aplicada_em": "2026-12-08T14:13:59-03:00"
+   "aplicada_em": "2026-12-08T14:13:59-03:00",
+   "fonte_email": true
   },
   {
    "titulo": "Data Engineer ($2,000 signing bonus)",
@@ -2622,14 +2623,15 @@ window.STATUS_DADOS = {
    "plataforma": "Gupy",
    "candidatura": "17/12/2026",
    "data_aprox": "2026-12-17",
-   "status": "Aguardando retorno",
-   "etapa": "Candidatura enviada pela automação (pedido pelo site)",
+   "status": "Em andamento",
+   "etapa": "Fazer o Mapeamento de Stack: entrevista técnica com a IA Llia, dentro da Gupy (e-mail de 18/12/2026)",
    "etapa_atual": null,
    "etapas_total": null,
-   "observacao": "",
+   "observacao": "Avançou para a etapa 2; botão de teste na Gupy",
    "link": "https://aircompany.gupy.io/job/eyJqb2JJZCI6MTMwNDk0NDIsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=",
    "automatica": true,
-   "aplicada_em": "2026-12-17T23:25:20-03:00"
+   "aplicada_em": "2026-12-17T23:25:20-03:00",
+   "fonte_email": true
   },
   {
    "titulo": "ADMINISTRADOR DE DADOS",
@@ -2638,14 +2640,15 @@ window.STATUS_DADOS = {
    "plataforma": "Gupy",
    "candidatura": "17/12/2026",
    "data_aprox": "2026-12-17",
-   "status": "Aguardando retorno",
-   "etapa": "Candidatura enviada pela automação (pedido pelo site)",
+   "status": "Em andamento",
+   "etapa": "Fazer o Mapeamento Comportamental na Gupy (e-mail de 18/12/2026)",
    "etapa_atual": null,
    "etapas_total": null,
-   "observacao": "",
+   "observacao": "Nova etapa liberada pela Globalweb",
    "link": "https://sejaglobalweb.gupy.io/job/eyJqb2JJZCI6MTMwNDMzOTQsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=",
    "automatica": true,
-   "aplicada_em": "2026-12-17T23:25:20-03:00"
+   "aplicada_em": "2026-12-17T23:25:20-03:00",
+   "fonte_email": true
   },
   {
    "titulo": "Analista de Dados Industriais Pleno",
