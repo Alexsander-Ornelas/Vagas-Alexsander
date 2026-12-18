@@ -1,8 +1,44 @@
 {
- "quando": "2026-12-17T20:15:29-03:00",
- "novas": [],
+ "quando": "2026-12-17T21:37:29-03:00",
+ "novas": [
+  {
+   "id": "linkedin-4503287595",
+   "titulo": "Analista de BI – Gestão e Curadoria de Dashboards",
+   "empresa": "FCamara",
+   "plataforma": "LinkedIn"
+  },
+  {
+   "id": "linkedin-post-e39d57bb0c1b",
+   "titulo": "Data Engineer (Azure Databricks) - (Mid-Level) | (Remote",
+   "empresa": "Todas as Vagas",
+   "plataforma": "LinkedIn (post)"
+  },
+  {
+   "id": "linkedin-post-d15f6a738fc1",
+   "titulo": "Data Engineer, People Intelligence",
+   "empresa": "Bianca Fernandes",
+   "plataforma": "LinkedIn (post)"
+  },
+  {
+   "id": "linkedin-post-bc9b04235b40",
+   "titulo": "FAIXA SALARIAL NO LINK] Analista de Dados Pleno (Summit Inc.)",
+   "empresa": "DEVagas",
+   "plataforma": "LinkedIn (post)"
+  },
+  {
+   "id": "linkedin-post-b37f2a5b1cdf",
+   "titulo": "VAGA: Analista de Dados - 100% REMOTO",
+   "empresa": "Remotin Vagas Home Office",
+   "plataforma": "LinkedIn (post)"
+  },
+  {
+   "id": "linkedin-post-bae037304fb5",
+   "titulo": "VAGA: Analista de Dados - 100% REMOTO",
+   "empresa": "Herbert Durante Perazzelli",
+   "plataforma": "LinkedIn (post)"
+  }
+ ],
  "buscas": [
-  "busca_publicas.json",
-  "busca_email_ok.json"
+  "busca_local.json"
  ]
 }
