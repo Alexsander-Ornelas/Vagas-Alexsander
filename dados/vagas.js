@@ -522,7 +522,12 @@ window.VAGAS_DADOS = {
     "fonte_nome": "Salario.com.br/CAGED: cargo Administrador de Banco de Dados em Brasília/DF, todos os níveis (média; amostra não informada)",
     "fonte_url": "https://www.salario.com.br/profissao/administrador-de-banco-de-dados-cbo-212305/df/"
    },
-   "curriculo": "curriculos/indeed-b9e0a3d9de4f5bdd.pdf"
+   "curriculo": "curriculos/indeed-b9e0a3d9de4f5bdd.pdf",
+   "candidatura": {
+    "status": "enviada",
+    "data": "2026-12-17",
+    "aplicada_em": "2026-12-17T22:42:03-03:00"
+   }
   },
   {
    "id": "gupy-13043394",
@@ -636,7 +641,12 @@ window.VAGAS_DADOS = {
     "fonte_nome": "Salario.com.br/CAGED: cargo Engenheiro de Dados no Brasil (6.383 salários; piso–teto, mediana R$ 12.742)",
     "fonte_url": "https://www.salario.com.br/profissao/engenheiro-de-dados-cbo-212205"
    },
-   "curriculo": "curriculos/indeed-6df6917932240e58.pdf"
+   "curriculo": "curriculos/indeed-6df6917932240e58.pdf",
+   "candidatura": {
+    "status": "enviada",
+    "data": "2026-12-17",
+    "aplicada_em": "2026-12-17T22:42:03-03:00"
+   }
   },
   {
    "id": "gupy-13031363",

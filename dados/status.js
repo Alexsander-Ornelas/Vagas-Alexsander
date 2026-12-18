@@ -1,6 +1,6 @@
 // Arquivo reescrito pela automação. Não editar à mão.
 window.STATUS_DADOS = {
- "atualizado_em": "2026-12-17T22:32:56-03:00",
+ "atualizado_em": "2026-12-17T22:42:03-03:00",
  "candidaturas": [
   {
    "titulo": "Engenheiro de Dados SR (Integração SAP)",
@@ -2501,6 +2501,38 @@ window.STATUS_DADOS = {
    "link": "https://globalhitss.gupy.io/job/eyJqb2JJZCI6MTI5NDgyNTEsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=",
    "automatica": true,
    "aplicada_em": "2026-12-17T22:32:56-03:00"
+  },
+  {
+   "titulo": "22525-DBA Baixa Plataforma",
+   "empresa": "Hitss Brasil",
+   "local": "Brasília, DF · Não informado",
+   "plataforma": "Indeed",
+   "candidatura": "17/12/2026",
+   "data_aprox": "2026-12-17",
+   "status": "Aguardando retorno",
+   "etapa": "Candidatura enviada pela automação (pedido pelo site)",
+   "etapa_atual": null,
+   "etapas_total": null,
+   "observacao": "",
+   "link": "https://br.indeed.com/viewjob?jk=b9e0a3d9de4f5bdd",
+   "automatica": true,
+   "aplicada_em": "2026-12-17T22:42:03-03:00"
+  },
+  {
+   "titulo": "Engenheiro de Dados e IA",
+   "empresa": "CredAluga",
+   "local": "Brasil · Remoto",
+   "plataforma": "Indeed",
+   "candidatura": "17/12/2026",
+   "data_aprox": "2026-12-17",
+   "status": "Aguardando retorno",
+   "etapa": "Candidatura enviada pela automação (pedido pelo site)",
+   "etapa_atual": null,
+   "etapas_total": null,
+   "observacao": "",
+   "link": "https://br.indeed.com/viewjob?jk=6df6917932240e58",
+   "automatica": true,
+   "aplicada_em": "2026-12-17T22:42:03-03:00"
   }
  ],
  "plataformas": [
