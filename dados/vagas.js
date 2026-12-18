@@ -574,7 +574,12 @@ window.VAGAS_DADOS = {
     "fonte_nome": "Salario.com.br/CAGED: cargo Analista de BI no Brasil, todos os níveis (102.370 profissionais; faixa típica P25–P75, CLT)",
     "fonte_url": "https://www.salario.com.br/profissao/analista-de-bi-business-intelligence/"
    },
-   "curriculo": "curriculos/gupy-13044249.pdf"
+   "curriculo": "curriculos/gupy-13044249.pdf",
+   "candidatura": {
+    "status": "enviada",
+    "data": "2026-12-17",
+    "aplicada_em": "2026-12-17T22:32:56-03:00"
+   }
   },
   {
    "id": "gupy-13044157",
@@ -600,7 +605,12 @@ window.VAGAS_DADOS = {
     "fonte_nome": "Vagas.com: cargo Consultor de BI no Brasil, todos os níveis (amostra não informada; faixa típica)",
     "fonte_url": "https://www.vagas.com.br/mapa-de-carreiras/cargos/consultor-de-business-intelligence"
    },
-   "curriculo": "curriculos/gupy-13044157.pdf"
+   "curriculo": "curriculos/gupy-13044157.pdf",
+   "candidatura": {
+    "status": "enviada",
+    "data": "2026-12-17",
+    "aplicada_em": "2026-12-17T22:32:56-03:00"
+   }
   },
   {
    "id": "gupy-13040368",
@@ -678,7 +688,12 @@ window.VAGAS_DADOS = {
     "fonte_nome": "Estimativa de mercado por cargo e nível (JobRise 2026 / Jooble); a empresa não divulga faixa",
     "fonte_url": "https://jobrise.io/pt/blog/tabela-de-salarios-tech-brasil-2026/"
    },
-   "curriculo": "curriculos/gupy-13031363.pdf"
+   "curriculo": "curriculos/gupy-13031363.pdf",
+   "candidatura": {
+    "status": "enviada",
+    "data": "2026-12-17",
+    "aplicada_em": "2026-12-17T22:32:56-03:00"
+   }
   },
   {
    "id": "linkedin-post-44981ec1ff7d",
@@ -1849,7 +1864,12 @@ window.VAGAS_DADOS = {
     "fonte_nome": "Estimativa de mercado por cargo e nível (JobRise 2026 / Jooble); a empresa não divulga faixa",
     "fonte_url": "https://jobrise.io/pt/blog/tabela-de-salarios-tech-brasil-2026/"
    },
-   "curriculo": "curriculos/gupy-12948251.pdf"
+   "curriculo": "curriculos/gupy-12948251.pdf",
+   "candidatura": {
+    "status": "enviada",
+    "data": "2026-12-17",
+    "aplicada_em": "2026-12-17T22:32:56-03:00"
+   }
   },
   {
    "id": "linkedin-4488399599",

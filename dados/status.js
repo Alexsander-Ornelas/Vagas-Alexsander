@@ -1,6 +1,6 @@
 // Arquivo reescrito pela automação. Não editar à mão.
 window.STATUS_DADOS = {
- "atualizado_em": "2026-12-15T00:35:00-03:00",
+ "atualizado_em": "2026-12-17T22:32:56-03:00",
  "candidaturas": [
   {
    "titulo": "Engenheiro de Dados SR (Integração SAP)",
@@ -2437,6 +2437,70 @@ window.STATUS_DADOS = {
    "observacao": "Convite da B2HR em 16/12/2026; o link está no e-mail de felipe.baranov@b2hr.com. Vaga recebida pelo WhatsApp. CLT, híbrido, Brasília/DF.",
    "link": "https://mail.google.com/mail/?authuser=ornelasalexsander@gmail.com#all/thread-f:1884748806850337223",
    "fonte_email": true
+  },
+  {
+   "titulo": "Analista de BI – Gestão e Curadoria de Dashboards",
+   "empresa": "FCamara",
+   "local": "Brasil · Remoto",
+   "plataforma": "Gupy",
+   "candidatura": "17/12/2026",
+   "data_aprox": "2026-12-17",
+   "status": "Aguardando retorno",
+   "etapa": "Candidatura enviada pela automação (pedido pelo site)",
+   "etapa_atual": null,
+   "etapas_total": null,
+   "observacao": "",
+   "link": "https://fcamara.gupy.io/job/eyJqb2JJZCI6MTMwNDQyNDksInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=",
+   "automatica": true,
+   "aplicada_em": "2026-12-17T22:32:56-03:00"
+  },
+  {
+   "titulo": "Consultor(a) de BI – Power BI e Databricks",
+   "empresa": "FCamara",
+   "local": "Brasil · Remoto",
+   "plataforma": "Gupy",
+   "candidatura": "17/12/2026",
+   "data_aprox": "2026-12-17",
+   "status": "Aguardando retorno",
+   "etapa": "Candidatura enviada pela automação (pedido pelo site)",
+   "etapa_atual": null,
+   "etapas_total": null,
+   "observacao": "",
+   "link": "https://fcamara.gupy.io/job/eyJqb2JJZCI6MTMwNDQxNTcsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=",
+   "automatica": true,
+   "aplicada_em": "2026-12-17T22:32:56-03:00"
+  },
+  {
+   "titulo": "Analista de BI.",
+   "empresa": "Conexões Profissionais",
+   "local": "Brasília, DF · Híbrido",
+   "plataforma": "Gupy",
+   "candidatura": "17/12/2026",
+   "data_aprox": "2026-12-17",
+   "status": "Aguardando retorno",
+   "etapa": "Candidatura enviada pela automação (pedido pelo site)",
+   "etapa_atual": null,
+   "etapas_total": null,
+   "observacao": "",
+   "link": "https://carreiras360.gupy.io/job/eyJqb2JJZCI6MTMwMzEzNjMsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=",
+   "automatica": true,
+   "aplicada_em": "2026-12-17T22:32:56-03:00"
+  },
+  {
+   "titulo": "22608-Analista de Segurança de Banco de Dados JR",
+   "empresa": "Hitss Brasil",
+   "local": "Brasília, DF · Presencial",
+   "plataforma": "Gupy",
+   "candidatura": "17/12/2026",
+   "data_aprox": "2026-12-17",
+   "status": "Aguardando retorno",
+   "etapa": "Candidatura enviada pela automação (pedido pelo site)",
+   "etapa_atual": null,
+   "etapas_total": null,
+   "observacao": "",
+   "link": "https://globalhitss.gupy.io/job/eyJqb2JJZCI6MTI5NDgyNTEsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=",
+   "automatica": true,
+   "aplicada_em": "2026-12-17T22:32:56-03:00"
   }
  ],
  "plataformas": [
