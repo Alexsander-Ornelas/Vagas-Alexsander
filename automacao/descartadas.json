@@ -1048,5 +1048,23 @@
   "chave": "ebs it|analista dba atg oracle pleno",
   "motivo": "DBA Oracle; descartada pelo usuário",
   "em": "2026-12-17"
+ },
+ {
+  "id": "linkedin-post-0d1fb2dbbf45",
+  "chave": "stefanini group|analista de dados junior",
+  "motivo": "Stefanini Júnior: vaga encerrada no portal",
+  "em": "2026-12-17"
+ },
+ {
+  "id": "linkedin-post-0f1f5854e7b3",
+  "chave": "comunidade cafe bugado|analista de dados junior tecnologia",
+  "motivo": "Café Bugado: sem vaga de dados aplicável",
+  "em": "2026-12-17"
+ },
+ {
+  "id": "linkedin-post-44981ec1ff7d",
+  "chave": "supabase|finops data engineer",
+  "motivo": "Supabase: global, exige AWS/GCP/dbt/Terraform e sem formulário",
+  "em": "2026-12-17"
  }
 ]

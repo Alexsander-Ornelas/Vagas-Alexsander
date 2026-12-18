@@ -680,58 +680,6 @@ window.VAGAS_DADOS = {
    }
   },
   {
-   "id": "linkedin-post-44981ec1ff7d",
-   "dia": "2026-12-13",
-   "titulo": "FinOps Data Engineer",
-   "empresa": "Supabase",
-   "contrato": "Não informado",
-   "local": "Remoto (global)",
-   "modalidade": "Remoto",
-   "plataformas": [
-    "LinkedIn (post)"
-   ],
-   "link": "https://www.linkedin.com/feed/",
-   "links": {
-    "LinkedIn (post)": "https://www.linkedin.com/feed/"
-   },
-   "descricao": "Jaime Linhares Laibida Junior\n • 2º\nArquiteto de Soluções e Líder Técnico | IA, Cloud, Cybersecurity e Microsoft 365 | Desenvolvimento e Automação\n23 min • \nSeguir\nEngenheiro(a) de Dados FinOps — Supabase\nVaga global remota em FinOps na Supabase, com foco em atribuição de custos, previsões e governança de nuvem.\nhttps://lnkd.in/dSN77yiN\n#amazonwebservices #analisededados #finops\n… mais\nGostar\nComentar\nCompartilhar\nEnviar",
-   "tipo": "engenheiro",
-   "internacional": false,
-   "salario": {
-    "valor": "R$ 9.000 – R$ 13.000/mês",
-    "origem": "pesquisado",
-    "fonte_nome": "Estimativa de mercado por cargo e nível (JobRise 2026 / Jooble); a empresa não divulga faixa",
-    "fonte_url": "https://jobrise.io/pt/blog/tabela-de-salarios-tech-brasil-2026/"
-   },
-   "curriculo": "curriculos/linkedin-post-44981ec1ff7d.pdf"
-  },
-  {
-   "id": "linkedin-post-0d1fb2dbbf45",
-   "dia": "2026-12-13",
-   "titulo": "Analista de Dados Júnior",
-   "empresa": "Stefanini Group",
-   "contrato": "CLT",
-   "local": "Brasil",
-   "modalidade": "Remoto",
-   "plataformas": [
-    "LinkedIn (post)"
-   ],
-   "link": "https://www.linkedin.com/feed/",
-   "links": {
-    "LinkedIn (post)": "https://www.linkedin.com/feed/"
-   },
-   "descricao": "DEVagas\n2 h • \nSeguir\n📊 [DADOS REMOTO] Analista de Dados Júnior (Stefanini Group)\n👉 https://lnkd.in/dZQTXHmk\n📍 100% Remoto (Brasil) | 💰 Regime CLT + Benefícios\n🎁 100% Trabalho Remoto\n🎁 Candidatura Direta Sem Intermediários\n🛠️ Stack: Dados, SQL, Analytics, Python\n🚀 Candidate-se com link direto antes do encerramento:\n👉 https://lnkd.in/dZQTXHmk\n#vagasdev #programacao #tecnologia #remoto #dev\nPara mais vagas acesse: https://lnkd.in/dnVqKi5w\n… mais\n1 reação\n1\nGostar\nComentar\nCompartilhar\nEnviar\nOs comentários foram desabilitados nesta publicação. Você ainda pode reagir ou compartilhá-la.",
-   "tipo": "analista",
-   "internacional": false,
-   "salario": {
-    "valor": "R$ 3.500 – R$ 6.000/mês",
-    "origem": "pesquisado",
-    "fonte_nome": "Data Hire Club: analista de dados júnior (cargo) no Brasil (faixa de referência 2026, sem nº de salários)",
-    "fonte_url": "https://datahireclub.com.br/guias/salarios-dados-2026"
-   },
-   "curriculo": "curriculos/linkedin-post-0d1fb2dbbf45.pdf"
-  },
-  {
    "id": "linkedin-post-c353c6cd536a",
    "dia": "2026-12-13",
    "titulo": "Analista de Dados",
@@ -761,32 +709,6 @@ window.VAGAS_DADOS = {
     "data": "2026-12-17",
     "aplicada_em": "2026-12-17T22:51:20-03:00"
    }
-  },
-  {
-   "id": "linkedin-post-0f1f5854e7b3",
-   "dia": "2026-12-13",
-   "titulo": "Analista de Dados Júnior (Tecnologia)",
-   "empresa": "Comunidade Café Bugado",
-   "contrato": "CLT",
-   "local": "Brasil",
-   "modalidade": "Remoto",
-   "plataformas": [
-    "LinkedIn (post)"
-   ],
-   "link": "https://www.linkedin.com/feed/",
-   "links": {
-    "LinkedIn (post)": "https://www.linkedin.com/feed/"
-   },
-   "descricao": "DEVagas\n2 h • \nSeguir\n📊 [DADOS REMOTO] Analista de Dados Júnior (Tecnologia) (Comunidade Café Bugado)\n👉 https://lnkd.in/dTPA6yX8\n📍 100% Remoto (Brasil) | 💰 Regime CLT + Benefícios\n🎁 100% Trabalho Remoto\n🎁 Oportunidade de Entrada em Dados\n🛠️ Stack: SQL, Dados, BI, Excel, Python\n🚀 Candidate-se com link direto antes do encerramento:\n👉 https://lnkd.in/dTPA6yX8\n#vagasdev #programacao #tecnologia #remoto #dev\nPara mais vagas acesse: https://lnkd.in/dnVqKi5w\n… mais\n1 reação\n1\nGostar\nComentar\nCompartilhar\nEnviar\nOs comentários foram desabilitados nesta publicação. Você ainda pode reagir ou compartilhá-la.",
-   "tipo": "analista",
-   "internacional": false,
-   "salario": {
-    "valor": "R$ 3.500 – R$ 6.000/mês",
-    "origem": "pesquisado",
-    "fonte_nome": "Data Hire Club: analista de dados júnior (cargo) no Brasil (faixa de referência 2026, sem nº de salários)",
-    "fonte_url": "https://datahireclub.com.br/guias/salarios-dados-2026"
-   },
-   "curriculo": "curriculos/linkedin-post-0f1f5854e7b3.pdf"
   },
   {
    "id": "linkedin-post-04230842201e",
