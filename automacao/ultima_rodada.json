@@ -1,32 +1,15 @@
 {
- "quando": "2026-12-18T13:42:42-03:00",
+ "quando": "2026-12-18T13:46:51-03:00",
  "novas": [
   {
-   "id": "linkedin-post-c4a6cf09bcd4",
-   "titulo": "Vaga: \"Data Engineer\" · Remoto · CLT",
-   "empresa": "Summit Inc.",
-   "plataforma": "LinkedIn (post)"
-  },
-  {
-   "id": "linkedin-post-850a864b567f",
-   "titulo": "Analista de Dados (CLT) - Vaga 100% Remota",
-   "empresa": "Vagas Remotas",
-   "plataforma": "LinkedIn (post)"
-  },
-  {
-   "id": "linkedin-post-40d637a7192e",
-   "titulo": "Vaga remota - Data Engineer (Azure Databricks) - (Mid-Level)",
-   "empresa": "Vagas Remotas - Brasil, Europa e EUA",
-   "plataforma": "LinkedIn (post)"
-  },
-  {
-   "id": "linkedin-post-99327ac88281",
-   "titulo": "DATA ENGINEER (AZURE DATABRICKS) - MID-LEVEL | AI/R",
-   "empresa": "Recruta | Vagas Home Office",
-   "plataforma": "LinkedIn (post)"
+   "id": "solides-968662",
+   "titulo": "Engenheiro de Dados",
+   "empresa": "Rehagro - Recursos Humanos No Agronegocio Ltda",
+   "plataforma": "Sólides"
   }
  ],
  "buscas": [
-  "busca_local.json"
+  "busca_publicas.json",
+  "busca_email_ok.json"
  ]
 }

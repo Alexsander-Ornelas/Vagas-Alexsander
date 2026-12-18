@@ -1,6 +1,6 @@
 // Arquivo reescrito pela automação a cada rodada. Não editar à mão.
 window.VAGAS_DADOS = {
- "atualizado_em": "2026-12-18T13:42:42-03:00",
+ "atualizado_em": "2026-12-18T13:46:51-03:00",
  "vagas": [
   {
    "id": "linkedin-post-20f00ff365db",
@@ -434,6 +434,32 @@ window.VAGAS_DADOS = {
    }
   },
   {
+   "id": "solides-968662",
+   "dia": "2026-12-17",
+   "titulo": "Engenheiro de Dados",
+   "empresa": "Rehagro - Recursos Humanos No Agronegocio Ltda",
+   "contrato": "CLT",
+   "local": "Brasil",
+   "modalidade": "Remoto",
+   "plataformas": [
+    "Sólides"
+   ],
+   "link": "https://rehagro.vagas.solides.com.br/vaga/968662",
+   "links": {
+    "Sólides": "https://rehagro.vagas.solides.com.br/vaga/968662"
+   },
+   "descricao": "Há mais de 23 anos, o Rehagro atua com um propósito claro: transformar vidas por meio do agronegócio. Se você busca um ambiente desafiador, onde seu trabalho tenha impacto real e sua carreira possa crescer, você pode ser a peça que falta em nosso time.\n Nosso DNA é transformar. Alinhamos conhecimento científico e vivência de campo para oferecer soluções aplicáveis que transformam fazendas em negócios lucrativos.\n Estamos em busca de um(a) profissional para atuar como Engenheiro de Dados .\n Como parte da nossa equipe, você será responsável por: \n- Realizar manutenção e melhorias em dashboards e relatórios de BI.\n- Identificar e corrigir inconsistências em dados, indicadores e fontes de informação.\n- Ajustar filtros, gráficos, fórmulas e medidas.\n- Verificar falhas de atualização e desempenho dos dashboards.\n- Validar dados apresentados no BI com os sistemas de origem.\n- Apoiar as áreas de negócio na resolução de demandas relacionadas a dados e indicadores.\n Procuramos por profissionais que tenham: \n- Ensino superior cursando ou completo em áreas relacionadas à tecnologia, engenharia ou estatística.\n- Conhecimentos em Power BI, DAX, Power Query, SQL, modelagem de dados e processos de ETL.\n- Conhecimento em análise e validação de dados e Excel.\n- Perfil analítico, organização e atenção aos detalhes.\n- Boa comunicação, proatividade e facilidade para trabalhar em equipe.\n Você se destacará se tiver: \n- Interesse em desenvolvimento profissional e melhoria contínua.\n- Experiência com manutenção e sustentação de dashboards e relatórios de BI.\n Sabemos que nosso maior patrimônio são as pessoas. Por isso, investimos em um ambiente de crescimento mútuo e oferecemos um pacote de benefícios pensado para o seu bem-estar:\n Remuneração e Benefícios Flexíveis \n- VA e VR em um único cartão (bandeira Mastercard), para você utilizar com total autonomia.\n- VT ou Auxílio Combustível (sem o desconto de 6%).\n Saúde e Bem-Estar Integral \n- Plano de Saúde Unimed (Livre Adesão).\n- Seguro de Vida (Porto Seguro).\n- Vittude: plataforma de saúde mental com acesso a mais de 850 psicólogos para atendimento online.\n- TotalPass: acesso a mais de 5.000 academias no Brasil e plataformas de exercício online.\n Vantagens e Descontos \n- Swile Shop: mais de 1.100 parceiros com descontos de até 70% em produtos e serviços.\n Incentivo à Educação \n- Bolsa de Estudos Rehagro: apoio contínuo para seu desenvolvimento profissional.\n E aí, bora fechar com a gente?\n Para se inscrever é bem simples e rápido,",
+   "tipo": "engenheiro",
+   "internacional": false,
+   "salario": {
+    "valor": "R$ 9.000 – R$ 13.000/mês",
+    "origem": "pesquisado",
+    "fonte_nome": "Estimativa de mercado por cargo e nível (JobRise 2026 / Jooble); a empresa não divulga faixa",
+    "fonte_url": "https://jobrise.io/pt/blog/tabela-de-salarios-tech-brasil-2026/"
+   },
+   "curriculo": "curriculos/solides-968662.pdf"
+  },
+  {
    "id": "linkedin-post-3d1ffac38072",
    "dia": "2026-12-17",
    "titulo": "Engenheiro de Dados, Analytics e Automação",
@@ -599,11 +625,11 @@ window.VAGAS_DADOS = {
    "local": "Brasil",
    "modalidade": "Remoto",
    "plataformas": [
-    "LinkedIn"
+    "LinkedIn (Simplificada)"
    ],
    "link": "https://www.linkedin.com/jobs/view/4502134859/",
    "links": {
-    "LinkedIn": "https://www.linkedin.com/jobs/view/4502134859/"
+    "LinkedIn (Simplificada)": "https://www.linkedin.com/jobs/view/4502134859/"
    },
    "descricao": "Data Engineer (Databricks) Pleno, vaga remota. Recebida no alerta do LinkedIn; descrição completa no link da vaga.",
    "tipo": "",
@@ -619,7 +645,8 @@ window.VAGAS_DADOS = {
     "status": "enviada",
     "data": "2026-12-17",
     "aplicada_em": "2026-12-17T23:48:26-03:00"
-   }
+   },
+   "li_ap": "simplificada"
   },
   {
    "id": "linkedin-post-963644906069",
@@ -3404,7 +3431,8 @@ window.VAGAS_DADOS = {
     "status": "enviada",
     "data": "2026-12-01",
     "aplicada_em": "2026-12-01T12:20:39-03:00"
-   }
+   },
+   "li_ap": "externa"
   },
   {
    "id": "linkedin-4474968083",

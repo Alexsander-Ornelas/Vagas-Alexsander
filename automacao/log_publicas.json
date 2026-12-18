@@ -1,15 +1,15 @@
 {
- "desde": "2026-12-16",
+ "desde": "2026-12-17",
  "plataformas": {
   "Gupy": {
    "ok": true,
    "requisicoes": 64,
-   "aprovadas": 5
+   "aprovadas": 2
   },
   "Sólides": {
    "ok": true,
-   "requisicoes": 43,
-   "aprovadas": 0
+   "requisicoes": 40,
+   "aprovadas": 1
   },
   "Trampos": {
    "ok": true,
@@ -19,37 +19,37 @@
  },
  "brutas": {
   "Gupy": {
-   "n": 327,
-   "mais_recente": "2026-12-17"
+   "n": 329,
+   "mais_recente": "2026-12-18"
   }
  },
- "total_aprovadas": 1,
+ "total_aprovadas": 2,
  "ultima_ok": "2026-12-18",
  "descartes": {
   "local": {
-   "n": 9,
+   "n": 7,
    "ex": [
+    "Pessoa Analista de Dados Pleno ",
+    "Analista de Dados Jr. ",
     "ANALISTA DE DADOS - HRMJ ",
     "Analista de Dados I - Núcleo de Inovação e Melhoria | Grupo ",
-    "Analista de Dados e Excelência Operacional | Pleno",
-    "AZZAS F&L | Analista de Dados e AI | Banco de Talentos",
-    "Pessoa Engenheira de Dados"
+    "Analista de Dados e Excelência Operacional | Pleno"
    ]
   },
   "cargo/nível": {
-   "n": 69,
+   "n": 50,
    "ex": [
+    "ANALISTA DE DADOS SENIOR",
     "ANALISTA DE DADOS E PROCESSOS DE REGULARIZAÇÃO SÊNIOR | BELO",
     "Analista de Int. de Dados Sr.",
     "Analista de Dados Sênior – Data Intelligence",
-    "Engenheiro de Dados Sênior (4857)",
-    "Engenheiro de Dados Sênior (Governança e Arquitetura de Dado"
+    "Engenheiro de Dados Sênior (4857)"
    ]
   },
-  "pcd": {
+  "local no título": {
    "n": 1,
    "ex": [
-    "Analista de Dados Júnior, Pleno ou Sênior. - Vagas Afirmativ"
+    "Analista de BI - Inbetta Esteio / RS"
    ]
   }
  }
