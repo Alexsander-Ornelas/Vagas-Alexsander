@@ -1,6 +1,6 @@
 // Arquivo reescrito pela automação a cada rodada. Não editar à mão.
 window.VAGAS_DADOS = {
- "atualizado_em": "2026-12-17T22:12:22-03:00",
+ "atualizado_em": "2026-12-17T22:15:29-03:00",
  "vagas": [
   {
    "id": "linkedin-post-0a30139e9f90",
@@ -53,6 +53,32 @@ window.VAGAS_DADOS = {
     "fonte_url": "https://jobrise.io/pt/blog/tabela-de-salarios-tech-brasil-2026/"
    },
    "curriculo": "curriculos/linkedin-post-158636789f86.pdf"
+  },
+  {
+   "id": "indeed-00ccb59760913b17",
+   "dia": "2026-12-17",
+   "titulo": "Consultor(a) de BI – Power BI e Databricks",
+   "empresa": "VENHA SER #SANGUELARANJA",
+   "contrato": "Não informado",
+   "local": "Brasil",
+   "modalidade": "Remoto",
+   "plataformas": [
+    "Indeed"
+   ],
+   "link": "https://br.indeed.com/viewjob?jk=00ccb59760913b17",
+   "links": {
+    "Indeed": "https://br.indeed.com/viewjob?jk=00ccb59760913b17"
+   },
+   "descricao": "Apoiar a carga de fontes de dados que ainda não estão no Databricks, junto com a equipe de engenharia de dados.\n\nDescrição completa no link da vaga (Indeed).",
+   "tipo": "analista",
+   "internacional": false,
+   "salario": {
+    "valor": "R$ 6.000 – R$ 9.000/mês",
+    "origem": "pesquisado",
+    "fonte_nome": "Estimativa de mercado por cargo e nível (JobRise 2026 / Jooble); a empresa não divulga faixa",
+    "fonte_url": "https://jobrise.io/pt/blog/tabela-de-salarios-tech-brasil-2026/"
+   },
+   "curriculo": "curriculos/indeed-00ccb59760913b17.pdf"
   },
   {
    "id": "linkedin-post-996dac0e84e7",
