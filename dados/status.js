@@ -1,6 +1,6 @@
 // Arquivo reescrito pela automação. Não editar à mão.
 window.STATUS_DADOS = {
- "atualizado_em": "2026-12-17T22:42:03-03:00",
+ "atualizado_em": "2026-12-17T22:51:20-03:00",
  "candidaturas": [
   {
    "titulo": "Engenheiro de Dados SR (Integração SAP)",
@@ -2533,6 +2533,38 @@ window.STATUS_DADOS = {
    "link": "https://br.indeed.com/viewjob?jk=6df6917932240e58",
    "automatica": true,
    "aplicada_em": "2026-12-17T22:42:03-03:00"
+  },
+  {
+   "titulo": "Analista de Dados",
+   "empresa": "Não informada (via Vagas Remotas)",
+   "local": "Brasil · Remoto",
+   "plataforma": "LinkedIn (post)",
+   "candidatura": "17/12/2026",
+   "data_aprox": "2026-12-17",
+   "status": "Aguardando retorno",
+   "etapa": "Candidatura enviada pela automação (pedido pelo site)",
+   "etapa_atual": null,
+   "etapas_total": null,
+   "observacao": "",
+   "link": "https://www.linkedin.com/feed/",
+   "automatica": true,
+   "aplicada_em": "2026-12-17T22:51:20-03:00"
+  },
+  {
+   "titulo": "Analista de Dados Pleno",
+   "empresa": "Não informada (via Vagas Remotas)",
+   "local": "Brasil · Remoto",
+   "plataforma": "LinkedIn (post)",
+   "candidatura": "17/12/2026",
+   "data_aprox": "2026-12-17",
+   "status": "Aguardando retorno",
+   "etapa": "Candidatura enviada pela automação (pedido pelo site)",
+   "etapa_atual": null,
+   "etapas_total": null,
+   "observacao": "",
+   "link": "https://www.linkedin.com/feed/",
+   "automatica": true,
+   "aplicada_em": "2026-12-17T22:51:20-03:00"
   }
  ],
  "plataformas": [
