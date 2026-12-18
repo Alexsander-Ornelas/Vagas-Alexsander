@@ -812,7 +812,12 @@ window.VAGAS_DADOS = {
     "fonte_nome": "Data Hire Club: analista de dados júnior no Brasil (faixa de referência 2026, sem nº de salários)",
     "fonte_url": "https://datahireclub.com.br/guias/salarios-dados-2026"
    },
-   "curriculo": "curriculos/linkedin-post-04230842201e.pdf"
+   "curriculo": "curriculos/linkedin-post-04230842201e.pdf",
+   "candidatura": {
+    "status": "enviada",
+    "data": "2026-12-17",
+    "aplicada_em": "2026-12-17T22:53:27-03:00"
+   }
   },
   {
    "id": "linkedin-post-6960ca63c8b2",
@@ -869,7 +874,12 @@ window.VAGAS_DADOS = {
     "fonte_nome": "Divulgado na vaga (post do LinkedIn)",
     "fonte_url": ""
    },
-   "curriculo": "curriculos/linkedin-post-ffbe49e6063a.pdf"
+   "curriculo": "curriculos/linkedin-post-ffbe49e6063a.pdf",
+   "candidatura": {
+    "status": "enviada",
+    "data": "2026-12-17",
+    "aplicada_em": "2026-12-17T22:53:27-03:00"
+   }
   },
   {
    "id": "gupy-13022928",
