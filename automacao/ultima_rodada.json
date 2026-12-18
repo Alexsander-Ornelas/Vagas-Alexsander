@@ -1,15 +1,14 @@
 {
- "quando": "2026-12-18T13:46:51-03:00",
+ "quando": "2026-12-18T17:16:05-03:00",
  "novas": [
   {
-   "id": "solides-968662",
-   "titulo": "Engenheiro de Dados",
-   "empresa": "Rehagro - Recursos Humanos No Agronegocio Ltda",
-   "plataforma": "Sólides"
+   "id": "linkedin-4502026234",
+   "titulo": "FBS Data Analyst",
+   "empresa": "Capgemini",
+   "plataforma": "LinkedIn (Simplificada)"
   }
  ],
  "buscas": [
-  "busca_publicas.json",
-  "busca_email_ok.json"
+  "busca_local.json"
  ]
 }

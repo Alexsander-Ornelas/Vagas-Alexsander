@@ -1,6 +1,6 @@
 // Arquivo reescrito pela automação a cada rodada. Não editar à mão.
 window.VAGAS_DADOS = {
- "atualizado_em": "2026-12-18T13:46:51-03:00",
+ "atualizado_em": "2026-12-18T17:16:04-03:00",
  "vagas": [
   {
    "id": "linkedin-post-20f00ff365db",
@@ -584,6 +584,33 @@ window.VAGAS_DADOS = {
     "data": "2026-12-17",
     "aplicada_em": "2026-12-17T23:41:24-03:00"
    }
+  },
+  {
+   "id": "linkedin-4502026234",
+   "dia": "2026-12-17",
+   "titulo": "FBS Data Analyst",
+   "empresa": "Capgemini",
+   "contrato": "Não informado",
+   "local": "Brasil",
+   "modalidade": "Remoto",
+   "plataformas": [
+    "LinkedIn (Simplificada)"
+   ],
+   "link": "https://www.linkedin.com/jobs/view/4502026234/",
+   "links": {
+    "LinkedIn (Simplificada)": "https://www.linkedin.com/jobs/view/4502026234/"
+   },
+   "descricao": "Our Client is one of the United States' largest insurers, providing a wide range of insurance and financial services products with gross written premiums well over US$25 Billion (P&C). They proudly serve more than 10 million U.S. households with more than 19 million individual policies across all 50 states through the efforts of over 48,000 exclusive and independent agents and nearly 18,500 employees. Finally, our Client is part of one the largest Insurance Groups in the world. \n Overview: \n Responsible for the collection, preparation and reporting of statistical data including technical support for tools and/or other analytic processes used for specified lines of insurance.\n Key Responsibilities:\n - Collects and organizes statistical data for internal and/or external reporting purposes\n- Develops and prepares reports using data from various sources of information\n- Evaluates information being reported for consistency, completeness, accuracy and reasonableness\n- Maintains and provides support for existing tools and applications used in the analyses of information\n- Communicates with actuaries, accountants, product managers and I/T staff regarding data requirements and/or business requirements involving new reports or applications\n- Maintains and updates information necessary for data dictionary and other metadata requirements\n- Promotes safety at all times and complies with safety/ergonomic standards as outlined in relevant company published manuals\n- Performs other duties as assigned\n Requirements\n Technical & Business Skills: \n - Excel - Advanced (3 Years)\n- SQL - Advanced (3 Years)\n- PowerBI - Advanced (3 Years)\n- Python - Intermediate (2-3 Years)\n Benefits\n Competitive compensation and benefits package:\n - Competitive salary and performance-based bonuses \n- Comprehensive benefits package: Grocery vouchers, saving funds, SGMM, etc. \n- Career development and training opportunities \n- Dynamic and inclusive work culture within a globally renowned group \n- Private Health Insurance \n- Pension Plan \n- Paid Time Off \n- Training & Development \n Note: Benefits differ based on employee level.\n By applying for this position, candidates acknowledge and agree that:\n - Personal Data Processing: The personal data provided during the recruitment and selection process will be collected, processed, and retained for legitimate recruitment and compliance purposes, in accordance with applicable data protection and privacy laws and FBS internal policies\n- Legal Authorization",
+   "tipo": "analista",
+   "li_ap": "simplificada",
+   "internacional": true,
+   "salario": {
+    "valor": "US$ 2.500 – US$ 4.500/mês (vaga internacional, faixa não divulgada)",
+    "origem": "pesquisado",
+    "fonte_nome": "Referência: vaga remota de Data Engineer da Sezzle no Brasil divulga US$ 2.800–4.500/mês",
+    "fonte_url": "https://www.linkedin.com/jobs/view/4487945636/"
+   },
+   "curriculo": "curriculos/linkedin-4502026234.pdf"
   },
   {
    "id": "gupy-13049442",
