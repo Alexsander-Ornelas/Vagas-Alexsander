@@ -96,9 +96,10 @@
   // 3) aguardando retorno; 4) não avançou; 5) vaga cancelada; 6) encerrada sem retorno (banco de talentos fica depois de aguardando).
   const PESO = { "Em andamento": 1, "Aguardando retorno": 2, "Banco de talentos": 3, "Não avançou": 4, "Vaga cancelada": 5, "Encerrada sem retorno": 6 };
   const ATIVA = c => ["Em andamento", "Aguardando retorno", "Banco de talentos"].includes(c.status);
-  const PEDIU = /solicit|teste|entrevista|pendent|falta |responder|desafio|convite|agend|documento|assessment|case t[eé]cnico/i;
-  const atencao = c => ATIVA(c) && (c.acao || PEDIU.test((c.etapa || "") + " " + (c.observacao || "")));
-  const grupoSt = c => (c.status === "Em andamento" && c.etapas_total && !atencao(c)) ? 0 : atencao(c) ? 1 : 2 + (PESO[c.status] ?? 9);
+  // "Precisa de atenção" = a empresa pediu algo a ele (só pela etapa atual ou pelo campo acao; observações não contam)
+  const PEDIU = /^(fazer|responder|agendar|enviar|preencher|realizar|marcar)\b|acesso enviado|aguardando (seu|sua)|pendente de (voc[eê]|resposta sua)/i;
+  const atencao = c => ATIVA(c) && (c.acao || PEDIU.test(c.etapa || ""));
+  const grupoSt = c => (c.status === "Em andamento" && !atencao(c)) ? 0 : atencao(c) ? 1 : 2 + (PESO[c.status] ?? 9);
   const prog = c => c.etapas_total ? c.etapa_atual / c.etapas_total : -1;
   const quando = c => c.data_aprox || (c.candidatura && /\d{2}\/\d{2}\/\d{4}/.test(c.candidatura) ? c.candidatura.match(/(\d{2})\/(\d{2})\/(\d{4})/).slice(1).reverse().join("-") : "") || "";
   const ordem = (a, b) => (grupoSt(a) - grupoSt(b)) || (prog(b) - prog(a)) || ((b.etapa_atual || 0) - (a.etapa_atual || 0))
