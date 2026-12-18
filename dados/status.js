@@ -667,8 +667,8 @@ window.STATUS_DADOS = {
    "plataforma": "InHire",
    "candidatura": "",
    "data_aprox": "2026-11-17",
-   "status": "Aguardando retorno",
-   "etapa": "Inscrição confirmada, currículo em avaliação",
+   "status": "Encerrada sem retorno",
+   "etapa": "Sem retorno há mais de 30 dias",
    "etapa_atual": null,
    "etapas_total": null,
    "observacao": "Inscrições confirmadas em 30/10 e 17/11/2026",
@@ -1382,7 +1382,7 @@ window.STATUS_DADOS = {
    "etapa": "Candidatura confirmada",
    "etapa_atual": null,
    "etapas_total": null,
-   "observacao": "E-mail de gupy.com.br em 07/12/2026",
+   "observacao": "E-mail de gupy.com.br em 17/12/2026",
    "link": "https://globalhitss.gupy.io/job/eyJqb2JJZCI6MTI4Nzk3MDcsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=",
    "automatica": true,
    "aplicada_em": "2026-12-07T23:25:02-03:00",
@@ -2025,11 +2025,11 @@ window.STATUS_DADOS = {
    "plataforma": "LinkedIn (Simplificada)",
    "candidatura": "09/12/2026",
    "data_aprox": "2026-12-09",
-   "status": "Aguardando retorno",
-   "etapa": "Candidatura enviada pelo LinkedIn",
+   "status": "Em andamento",
+   "etapa": "Próxima etapa solicitado(a) (17/12/2026)",
    "etapa_atual": null,
    "etapas_total": null,
-   "observacao": "O e-mail da Jobgether de 09/12 era só sugestão de vaga parecida, sem próxima etapa",
+   "observacao": "E-mail de Jobgether em 17/12/2026",
    "link": "https://www.linkedin.com/jobs/view/4499074599/",
    "automatica": true,
    "aplicada_em": "2026-12-09T18:32:31-03:00",
@@ -2789,6 +2789,21 @@ window.STATUS_DADOS = {
    "link": "https://www.linkedin.com/jobs/view/4502134859/",
    "automatica": true,
    "aplicada_em": "2026-12-17T23:48:26-03:00"
+  },
+  {
+   "titulo": "take place directly on the official careers site",
+   "empresa": "Crewlia",
+   "local": "",
+   "plataforma": "ceipalmail.com",
+   "candidatura": "",
+   "data_aprox": "2026-12-17",
+   "status": "Em andamento",
+   "etapa": "Próxima etapa solicitado(a)",
+   "etapa_atual": null,
+   "etapas_total": null,
+   "observacao": "E-mail de Crewlia em 17/12/2026",
+   "link": "https://mail.google.com/mail/u/0/#search/Crewlia",
+   "fonte_email": true
   }
  ],
  "plataformas": [
@@ -2825,5 +2840,5 @@ window.STATUS_DADOS = {
    "conectada": true
   }
  ],
- "email_lido_em": "Gmail, lido em 16/12/2026 às 12:15"
+ "email_lido_em": "Gmail, lido em 18/12/2026 às 00:15"
 };
