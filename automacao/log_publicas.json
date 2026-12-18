@@ -8,7 +8,7 @@
   },
   "Sólides": {
    "ok": true,
-   "requisicoes": 40,
+   "requisicoes": 45,
    "aprovadas": 1
   },
   "Trampos": {
@@ -19,31 +19,38 @@
  },
  "brutas": {
   "Gupy": {
-   "n": 329,
+   "n": 322,
    "mais_recente": "2026-12-18"
   }
  },
- "total_aprovadas": 2,
+ "total_aprovadas": 1,
  "ultima_ok": "2026-12-18",
  "descartes": {
-  "local": {
-   "n": 7,
+  "pcd": {
+   "n": 2,
    "ex": [
+    "Analista de Dados Sênior",
+    "ANALISTA DE INFORMACOES GERENCIAIS JR- Exclusivo PCD (Fortal"
+   ]
+  },
+  "local": {
+   "n": 9,
+   "ex": [
+    "Analista de Experiência, dados e Processos Jr",
     "Pessoa Analista de Dados Pleno ",
     "Analista de Dados Jr. ",
     "ANALISTA DE DADOS - HRMJ ",
-    "Analista de Dados I - Núcleo de Inovação e Melhoria | Grupo ",
-    "Analista de Dados e Excelência Operacional | Pleno"
+    "Analista de Dados I - Núcleo de Inovação e Melhoria | Grupo "
    ]
   },
   "cargo/nível": {
-   "n": 50,
+   "n": 77,
    "ex": [
     "ANALISTA DE DADOS SENIOR",
     "ANALISTA DE DADOS E PROCESSOS DE REGULARIZAÇÃO SÊNIOR | BELO",
     "Analista de Int. de Dados Sr.",
     "Analista de Dados Sênior – Data Intelligence",
-    "Engenheiro de Dados Sênior (4857)"
+    "Engenheiro de Dados GCP - PL/SR"
    ]
   },
   "local no título": {

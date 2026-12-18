@@ -1,6 +1,6 @@
 // Arquivo reescrito pela automação a cada rodada. Não editar à mão.
 window.VAGAS_DADOS = {
- "atualizado_em": "2026-12-18T17:16:04-03:00",
+ "atualizado_em": "2026-12-18T19:42:40-03:00",
  "vagas": [
   {
    "id": "linkedin-post-20f00ff365db",
@@ -3490,7 +3490,8 @@ window.VAGAS_DADOS = {
     "status": "enviada",
     "data": "2026-12-08",
     "aplicada_em": "2026-12-08T14:44:09-03:00"
-   }
+   },
+   "li_ap": "externa"
   },
   {
    "id": "linkedin-4491636019",
@@ -3501,13 +3502,13 @@ window.VAGAS_DADOS = {
    "local": "Brasil",
    "modalidade": "Remoto",
    "plataformas": [
-    "LinkedIn"
+    "LinkedIn (Simplificada)"
    ],
    "link": "https://www.linkedin.com/jobs/view/4491636019/",
    "descricao": "Vaga da FBS (Farmers, EUA) com a Capgemini como empregadora no Brasil. Informatica PowerCenter. Em inglês.\n\nDescrição completa no link da vaga (LinkedIn).",
    "tipo": "engenheiro",
    "links": {
-    "LinkedIn": "https://www.linkedin.com/jobs/view/4491636019/"
+    "LinkedIn (Simplificada)": "https://www.linkedin.com/jobs/view/4491636019/"
    },
    "internacional": true,
    "salario": {
@@ -3521,7 +3522,8 @@ window.VAGAS_DADOS = {
     "status": "enviada",
     "data": "2026-12-08",
     "aplicada_em": "2026-12-08T14:36:43-03:00"
-   }
+   },
+   "li_ap": "simplificada"
   },
   {
    "id": "indeed-e701fb10777eb76a",
@@ -3553,7 +3555,8 @@ window.VAGAS_DADOS = {
     "status": "enviada",
     "data": "2026-12-01",
     "aplicada_em": "2026-12-01T12:20:39-03:00"
-   }
+   },
+   "li_ap": "indefinida"
   },
   {
    "id": "linkedin-4483695806",
@@ -3584,7 +3587,8 @@ window.VAGAS_DADOS = {
     "status": "enviada",
     "data": "2026-12-08",
     "aplicada_em": "2026-12-08T14:13:59-03:00"
-   }
+   },
+   "li_ap": "indefinida"
   },
   {
    "id": "linkedin-4491846208",
@@ -3615,7 +3619,8 @@ window.VAGAS_DADOS = {
     "status": "enviada",
     "data": "2026-12-08",
     "aplicada_em": "2026-12-08T14:13:59-03:00"
-   }
+   },
+   "li_ap": "indefinida"
   },
   {
    "id": "gupy-12908225",
@@ -3708,7 +3713,8 @@ window.VAGAS_DADOS = {
     "status": "enviada",
     "data": "2026-12-08",
     "aplicada_em": "2026-12-08T13:49:52-03:00"
-   }
+   },
+   "li_ap": "indefinida"
   },
   {
    "id": "indeed-147a0545f6a63f85",
@@ -3769,7 +3775,8 @@ window.VAGAS_DADOS = {
    "candidatura": {
     "status": "enviada",
     "data": "2026-12-07"
-   }
+   },
+   "li_ap": "indefinida"
   },
   {
    "id": "linkedin-4480707438",
@@ -3800,7 +3807,8 @@ window.VAGAS_DADOS = {
     "status": "enviada",
     "data": "2026-12-08",
     "aplicada_em": "2026-12-08T14:13:59-03:00"
-   }
+   },
+   "li_ap": "externa"
   },
   {
    "id": "linkedin-4478207011",
