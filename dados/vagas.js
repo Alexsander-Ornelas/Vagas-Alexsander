@@ -275,7 +275,12 @@ window.VAGAS_DADOS = {
     "fonte_nome": "Salario.com.br/CAGED: cargo Engenheiro de Dados no Brasil (6.383 salários; piso–teto, mediana R$ 12.742)",
     "fonte_url": "https://www.salario.com.br/profissao/engenheiro-de-dados-cbo-212205"
    },
-   "curriculo": "curriculos/linkedin-post-3d1ffac38072.pdf"
+   "curriculo": "curriculos/linkedin-post-3d1ffac38072.pdf",
+   "candidatura": {
+    "status": "enviada",
+    "data": "2026-12-17",
+    "aplicada_em": "2026-12-17T23:41:24-03:00"
+   }
   },
   {
    "id": "linkedin-post-d15f6a738fc1",
@@ -301,7 +306,12 @@ window.VAGAS_DADOS = {
     "fonte_nome": "Referência: vaga remota de Data Engineer da Sezzle no Brasil divulga US$ 2.800–4.500/mês",
     "fonte_url": "https://www.linkedin.com/jobs/view/4487945636/"
    },
-   "curriculo": "curriculos/linkedin-post-d15f6a738fc1.pdf"
+   "curriculo": "curriculos/linkedin-post-d15f6a738fc1.pdf",
+   "candidatura": {
+    "status": "enviada",
+    "data": "2026-12-17",
+    "aplicada_em": "2026-12-17T23:41:24-03:00"
+   }
   },
   {
    "id": "linkedin-4503218101",
@@ -328,7 +338,12 @@ window.VAGAS_DADOS = {
     "fonte_url": "https://www.linkedin.com/jobs/view/4487945636/"
    },
    "curriculo": "curriculos/linkedin-4503218101.pdf",
-   "li_ap": "simplificada"
+   "li_ap": "simplificada",
+   "candidatura": {
+    "status": "enviada",
+    "data": "2026-12-17",
+    "aplicada_em": "2026-12-17T23:41:24-03:00"
+   }
   },
   {
    "id": "linkedin-post-0da953046f72",
@@ -381,7 +396,12 @@ window.VAGAS_DADOS = {
     "fonte_nome": "Referência: vaga remota de Data Engineer da Sezzle no Brasil divulga US$ 2.800–4.500/mês",
     "fonte_url": "https://www.linkedin.com/jobs/view/4487945636/"
    },
-   "curriculo": "curriculos/linkedin-4503487264.pdf"
+   "curriculo": "curriculos/linkedin-4503487264.pdf",
+   "candidatura": {
+    "status": "enviada",
+    "data": "2026-12-17",
+    "aplicada_em": "2026-12-17T23:41:24-03:00"
+   }
   },
   {
    "id": "linkedin-post-e39d57bb0c1b",
@@ -490,7 +510,12 @@ window.VAGAS_DADOS = {
     "fonte_nome": "Salario.com.br/CAGED: cargo Administrador de Banco de Dados no Brasil (5.326 salários; piso–teto, mediana R$ 8.703)",
     "fonte_url": "https://www.salario.com.br/profissao/dba-cbo-212305/"
    },
-   "curriculo": "curriculos/linkedin-post-963644906069.pdf"
+   "curriculo": "curriculos/linkedin-post-963644906069.pdf",
+   "candidatura": {
+    "status": "enviada",
+    "data": "2026-12-17",
+    "aplicada_em": "2026-12-17T23:41:24-03:00"
+   }
   },
   {
    "id": "linkedin-post-c1db1469f955",
@@ -543,7 +568,12 @@ window.VAGAS_DADOS = {
     "fonte_nome": "Referência: vaga remota de Data Engineer da Sezzle no Brasil divulga US$ 2.800–4.500/mês",
     "fonte_url": "https://www.linkedin.com/jobs/view/4487945636/"
    },
-   "curriculo": "curriculos/linkedin-4502121481.pdf"
+   "curriculo": "curriculos/linkedin-4502121481.pdf",
+   "candidatura": {
+    "status": "enviada",
+    "data": "2026-12-17",
+    "aplicada_em": "2026-12-17T23:41:24-03:00"
+   }
   },
   {
    "id": "indeed-b9e0a3d9de4f5bdd",
