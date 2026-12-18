@@ -1,6 +1,6 @@
 // Arquivo reescrito pela automação a cada rodada. Não editar à mão.
 window.VAGAS_DADOS = {
- "atualizado_em": "2026-12-18T19:42:40-03:00",
+ "atualizado_em": "2026-12-18T20:55:51-03:00",
  "vagas": [
   {
    "id": "linkedin-post-20f00ff365db",
@@ -27,6 +27,59 @@ window.VAGAS_DADOS = {
     "fonte_url": "https://jobrise.io/pt/blog/tabela-de-salarios-tech-brasil-2026/"
    },
    "curriculo": "curriculos/linkedin-post-20f00ff365db.pdf"
+  },
+  {
+   "id": "linkedin-4502559968",
+   "dia": "2026-12-18",
+   "titulo": "Automation & Data Engineer",
+   "empresa": "Virtustant",
+   "contrato": "Não informado",
+   "local": "Brasil",
+   "modalidade": "Remoto",
+   "plataformas": [
+    "LinkedIn"
+   ],
+   "link": "https://www.linkedin.com/jobs/view/4502559968/",
+   "links": {
+    "LinkedIn": "https://www.linkedin.com/jobs/view/4502559968/"
+   },
+   "descricao": "To apply, you will only have to fill a short form on our website that will take you less than 5 minutes.\n Job Title: Senior Healthcare Automation & Data Engineer (Revenue Cycle & Billing)\n About The Company\n - The company’s first in-house technical hire: a senior developer who embeds in operations, learns the workflows, and builds automation and data tools for revenue cycle and billing\n Role snapshot\n - Title: Senior Healthcare Automation & Data Engineer (Revenue Cycle & Billing)\n- Company: US occupational health company based in Hawaii (confidential)\n- Reports to: Head of Operations; works closely with the Director of Revenue Cycle Management (pharmaceutical billing)\n- Engagement: full-time, remote\n- Seniority: mid-level\n- Core hours: the team works 8am to 5pm Hawaii time (HST, UTC-10)\n- Required overlap: at least 3 to 4 hours with the Hawaii morning; about 7 hours is ideal\n- Team: works alongside the company’s outsourced IT provider, which keeps infrastructure, support and hardware\n- Growth path: first of a small dev team; will later guide and review junior developers\n About The Role\n - \n- The company is a US occupational health provider; its revenue cycle and pharmaceutical billing teams sit in Hawaii, the US mainland and offshore\n- \n- An outsourced provider handles infrastructure and day-to-day IT, but nobody is close enough to the work to automate it\n- \n- First 3 to 6 months: work inside operations to learn how billing, collections and reporting actually run\n- \n- After that: build tools that remove manual steps, aiming for steady practical wins, not one large platform rebuild\n- \n- Starts with a data and reporting engine for pharmaceutical billing, then grows into revenue cycle automation, spreadsheet consolidation and AI agents\n- \n- Everything must meet HIPAA requirements; compliance comes before speed\n What You’ll Do\n - \n- Embed with the operations, billing and revenue cycle teams for the first 3 to 6 months; map workflows, find the manual steps and gaps\n- \n- Build a data and reporting engine for pharmaceutical billing: payment posting data from 2015 forward, automated reports and Tableau-style dashboards\n- \n- Turn the billing lead’s existing business model and specs into a working build, and say clearly what is and isn’t feasible\n- \n- Automate revenue cycle management (RCM) steps across US and offshore teams; enhance the current process, keep a human in the loop where needed\n- \n- Extract usable data from EHR/EMR systems (including Epic) that offer l",
+   "tipo": "engenheiro",
+   "li_ap": "externa",
+   "internacional": true,
+   "salario": {
+    "valor": "US$ 2.500 – US$ 4.500/mês (vaga internacional, faixa não divulgada)",
+    "origem": "pesquisado",
+    "fonte_nome": "Referência: vaga remota de Data Engineer da Sezzle no Brasil divulga US$ 2.800–4.500/mês",
+    "fonte_url": "https://www.linkedin.com/jobs/view/4487945636/"
+   },
+   "curriculo": "curriculos/linkedin-4502559968.pdf"
+  },
+  {
+   "id": "linkedin-post-2905d60267ad",
+   "dia": "2026-12-18",
+   "titulo": "NOVA VAGA | Engenheiro(a) de Dados Pleno – Remoto (Brasil)",
+   "empresa": "ViUmaVaga Tech Hub",
+   "contrato": "Não informado",
+   "local": "Brasil",
+   "modalidade": "Remoto",
+   "plataformas": [
+    "LinkedIn (post)"
+   ],
+   "link": "https://www.linkedin.com/feed/",
+   "links": {
+    "LinkedIn (post)": "https://www.linkedin.com/feed/"
+   },
+   "descricao": "ViUmaVaga Tech Hub\n7 min • \nSeguir\nNOVA VAGA | Engenheiro(a) de Dados Pleno – Remoto (Brasil)\n🧰 Pede Databricks, Azure, Python. Mais informações abaixo 👇\nRemoto (Brasil) / Engenheiro de Dados Pleno / Databricks, Azure, Python, PySpark, Airflow e SQL. Campinas para RMC.\nVeja a vaga completa e confira outras oportunidades recentes, além das ferramentas gratuitas disponíveis para você no Conecta:\nhttps://lnkd.in/dmBbhwnT\n… mais\nGostar\nComentar\nCompartilhar\nEnviar",
+   "tipo": "engenheiro",
+   "internacional": false,
+   "salario": {
+    "valor": "R$ 9.000 – R$ 13.000/mês",
+    "origem": "pesquisado",
+    "fonte_nome": "Estimativa de mercado por cargo e nível (JobRise 2026 / Jooble); a empresa não divulga faixa",
+    "fonte_url": "https://jobrise.io/pt/blog/tabela-de-salarios-tech-brasil-2026/"
+   },
+   "curriculo": "curriculos/linkedin-post-2905d60267ad.pdf"
   },
   {
    "id": "linkedin-post-40d637a7192e",
@@ -157,6 +210,33 @@ window.VAGAS_DADOS = {
     "fonte_url": "https://jobrise.io/pt/blog/tabela-de-salarios-tech-brasil-2026/"
    },
    "curriculo": "curriculos/linkedin-post-ac106418ceb5.pdf"
+  },
+  {
+   "id": "linkedin-4504151821",
+   "dia": "2026-12-18",
+   "titulo": "Data Analyst",
+   "empresa": "Tata Consultancy Services",
+   "contrato": "Não informado",
+   "local": "Brasil",
+   "modalidade": "Remoto",
+   "plataformas": [
+    "LinkedIn (Simplificada)"
+   ],
+   "link": "https://www.linkedin.com/jobs/view/4504151821/",
+   "links": {
+    "LinkedIn (Simplificada)": "https://www.linkedin.com/jobs/view/4504151821/"
+   },
+   "descricao": "Come to one of the biggest IT Services companies in the world!! Here you can transform your career! \n Why to join TCS? Here at TCS we believe that people make the difference, that's why we live a culture of unlimited learning full of opportunities for improvement and mutual development. The ideal scenario to expand ideas through the right tools, contributing to our success in a collaborative environment. \n We are looking for Data Analyst who wants to learn and transform his career. \n Key Responsibilities \n • Analyze and interpret manufacturing, quality, supply-chain and regulatory data to surface trends, anomalies and opportunities.\n • Build and maintain dashboards, reports and visualisations that give PT leadership data-backed decision support.\n • Profile source data during Diagnose, assessing quality, volume and latency, and flagging gaps against requirements.\n • Automate recurring analytics (e.g., CPP/CQA trending for APQR) to reduce manual effort and human error.\n • Ensure reporting adheres to governance standards and traceable, validated data sources. \n Mandatory Skills \n - Transforms curated data into actionable insight for PT stakeholders, \n- building the analytics, dashboards and trending that power use cases such as DPM, E2E Lead Time and APQR. \n- Bridges raw data and business decisions through clear, accurate and compliant reporting. \n What can you expect from us? \n • Professional development and constant evolution of your skills, always in line with your interests. \n • Opportunities to work outside Brazil \n • A collaborative, diverse and innovative environment that encourages teamwork. \n What do we offer? \n - TCS Benefits – Brazil: \n- Health insurance \n- Dental Plan \n- Life insurance \n- Transportation vouchers \n- Meal/Food Voucher \n- Childcare assistance \n- Totalpass \n- TCS Cares – free 0800 that provides psychological assistance (24 hrs/day), legal, social and financial assistance to associates \n- Partnership with SESC \n- Reimbursement of Certifications \n- Free TCS Learning Portal – Online courses and live training \n- International experience opportunity \n- Discount Partnership with Universities and Language Schools \n- Bring Your Buddy – By referring people you become eligible to receive a bonus for each hire \n- TCS Gems – Recognition for performance \n- Xcelerate – Free Mentoring Career Platform \n At TATA Consultancy Services we promote an inclusive culture, we always work for equity. This applies to Gender, People with Disabilities, LGBTQIA+, ",
+   "tipo": "analista",
+   "li_ap": "simplificada",
+   "internacional": true,
+   "salario": {
+    "valor": "US$ 2.500 – US$ 4.500/mês (vaga internacional, faixa não divulgada)",
+    "origem": "pesquisado",
+    "fonte_nome": "Referência: vaga remota de Data Engineer da Sezzle no Brasil divulga US$ 2.800–4.500/mês",
+    "fonte_url": "https://www.linkedin.com/jobs/view/4487945636/"
+   },
+   "curriculo": "curriculos/linkedin-4504151821.pdf"
   },
   {
    "id": "linkedin-post-c4a6cf09bcd4",
@@ -313,6 +393,32 @@ window.VAGAS_DADOS = {
     "fonte_url": "https://jobrise.io/pt/blog/tabela-de-salarios-tech-brasil-2026/"
    },
    "curriculo": "curriculos/linkedin-post-14f2d32b0f52.pdf"
+  },
+  {
+   "id": "linkedin-post-a865a07a127d",
+   "dia": "2026-12-18",
+   "titulo": "Engenheiro(a) de Dados Pleno – Python/IA",
+   "empresa": "Francisco Calçolli",
+   "contrato": "Não informado",
+   "local": "Brasil",
+   "modalidade": "Remoto",
+   "plataformas": [
+    "LinkedIn (post)"
+   ],
+   "link": "https://www.linkedin.com/feed/",
+   "links": {
+    "LinkedIn (post)": "https://www.linkedin.com/feed/"
+   },
+   "descricao": "Francisco Calçolli\n • 2º\nGerente de Dados e IA | Data Strategy & Governance | Business Intelligence & Analytics | Cloud Data Architecture | AI Agents & Automation | Digital Transformation\n2 h • \nSeguir\n🚀 Estamos contratando! Venha construir o futuro dos Dados e da Inteligência Artificial com a gente!\nEstou em busca de novos talentos para fortalecer nosso time de Engenharia de Dados na TOTVS!\nTemos duas oportunidades abertas para profissionais que queiram participar de desafios relevantes, trabalhar com tecnologias modernas e contribuir para a evolução da nossa plataforma de dados.\n🔹 Engenheiro(a) de Dados Sênior – Python/IA\nBuscamos alguém com experiência sólida em Engenharia de Dados, visão arquitetural e capacidade de atuar como referência técnica, contribuindo para a evolução das nossas soluções e apoiando o desenvolvimento do time.\n👉 Inscreva-se: https://lnkd.in/d59FCUbQ\n🔹 Engenheiro(a) de Dados Pleno – Python/IA\nBuscamos profissionais com experiência em desenvolvimento de pipelines, processos de ingestão e transformação de dados, SQL e Python, com vontade de aprender, evoluir e construir soluções de impacto.\n👉 Inscreva-se: https://lnkd.in/d_vUAg5g\n💡 O que temos pela frente?\nDesafios envolvendo Engenharia de Dados, Cloud, BigQuery, Python, Inteligência Artificial, automação, qualidade e arquitetura de dados.\nAs duas oportunidades são remotas.\nMais do que preencher posições, queremos encontrar pessoas que gostem de desafios, tenham espírito colaborativo, curiosidade para aprender e vontade de fazer a diferença.\n📢 Conhece alguém com esse perfil? Compartilhe esta publicação ou marque essa pessoa nos comentários!\nVamos juntos construir o próximo capítulo da nossa jornada de Dados e IA! 🚀\n#Vagas #Contratando #EngenhariaDeDados #Python #InteligenciaArtificial #DataEngineering #TOTVS #Linx\n… mais\n[Dados] Engenharia de Dados Sênior - Python/IA | Corporativo (Remoto) - Linx\n[Dados] Engenharia de Dados Sênior - Python/IA | Corporativo (Remoto) - Linx\natracaodetalentos.totvs.app\nBruno Cerqueira Gianotti e mais 7 pessoas reagiram\nBruno Cerqueira Gianotti e mais 7 pessoas\n2 compartilhamentos\n2 compartilhamentos\nGostar\nComentar\nCompartilhar\nEnviar",
+   "tipo": "engenheiro",
+   "internacional": false,
+   "salario": {
+    "valor": "R$ 9.000 – R$ 13.000/mês",
+    "origem": "pesquisado",
+    "fonte_nome": "Estimativa de mercado por cargo e nível (JobRise 2026 / Jooble); a empresa não divulga faixa",
+    "fonte_url": "https://jobrise.io/pt/blog/tabela-de-salarios-tech-brasil-2026/"
+   },
+   "curriculo": "curriculos/linkedin-post-a865a07a127d.pdf"
   },
   {
    "id": "linkedin-post-eb38457c558e",
