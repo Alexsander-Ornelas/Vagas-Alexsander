@@ -4,11 +4,11 @@
   "Gupy": {
    "ok": true,
    "requisicoes": 64,
-   "aprovadas": 4
+   "aprovadas": 5
   },
   "Sólides": {
    "ok": true,
-   "requisicoes": 41,
+   "requisicoes": 43,
    "aprovadas": 0
   },
   "Trampos": {
@@ -19,31 +19,31 @@
  },
  "brutas": {
   "Gupy": {
-   "n": 328,
+   "n": 327,
    "mais_recente": "2026-12-17"
   }
  },
- "total_aprovadas": 0,
+ "total_aprovadas": 2,
  "ultima_ok": "2026-12-17",
  "descartes": {
+  "local": {
+   "n": 9,
+   "ex": [
+    "ANALISTA DE DADOS - HRMJ ",
+    "Analista de Dados I - Núcleo de Inovação e Melhoria | Grupo ",
+    "Analista de Dados e Excelência Operacional | Pleno",
+    "AZZAS F&L | Analista de Dados e AI | Banco de Talentos",
+    "Pessoa Engenheira de Dados"
+   ]
+  },
   "cargo/nível": {
-   "n": 52,
+   "n": 68,
    "ex": [
     "ANALISTA DE DADOS E PROCESSOS DE REGULARIZAÇÃO SÊNIOR | BELO",
     "Analista de Int. de Dados Sr.",
-    "Engenheiro de Dados Sênior (Governança e Arquitetura de Dado",
-    "Data Analyst - Especialista ",
-    "Coordenador(a) de Engenharia de Dados (Híbrido RJ, SP ou BH)"
-   ]
-  },
-  "local": {
-   "n": 7,
-   "ex": [
-    "Analista de Dados e Excelência Operacional | Pleno",
-    "AZZAS F&L | Analista de Dados e AI | Banco de Talentos",
-    "Pessoa Engenheira de Dados",
-    "Analista de Business Intelligence Júnior",
-    "Analista de Pesquisa e Indicadores Sociais - Instituto Via d"
+    "Analista de Dados Sênior – Data Intelligence",
+    "Engenheiro de Dados Sênior (4857)",
+    "Engenheiro de Dados Sênior (Governança e Arquitetura de Dado"
    ]
   },
   "pcd": {

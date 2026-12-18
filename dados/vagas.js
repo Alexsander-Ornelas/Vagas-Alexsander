@@ -1,6 +1,6 @@
 // Arquivo reescrito pela automação a cada rodada. Não editar à mão.
 window.VAGAS_DADOS = {
- "atualizado_em": "2026-12-17T22:15:29-03:00",
+ "atualizado_em": "2026-12-17T23:08:48-03:00",
  "vagas": [
   {
    "id": "linkedin-post-0a30139e9f90",
@@ -297,11 +297,11 @@ window.VAGAS_DADOS = {
    "local": "Brasil",
    "modalidade": "Remoto",
    "plataformas": [
-    "LinkedIn"
+    "LinkedIn (Simplificada)"
    ],
    "link": "https://www.linkedin.com/jobs/view/4503218101/",
    "links": {
-    "LinkedIn": "https://www.linkedin.com/jobs/view/4503218101/"
+    "LinkedIn (Simplificada)": "https://www.linkedin.com/jobs/view/4503218101/"
    },
    "descricao": "Power BI Developer, trabalho remoto. Recebida no alerta do LinkedIn; descrição completa no link da vaga.",
    "tipo": "",
@@ -312,7 +312,8 @@ window.VAGAS_DADOS = {
     "fonte_nome": "Referência: vaga remota de Data Engineer da Sezzle no Brasil divulga US$ 2.800–4.500/mês",
     "fonte_url": "https://www.linkedin.com/jobs/view/4487945636/"
    },
-   "curriculo": "curriculos/linkedin-4503218101.pdf"
+   "curriculo": "curriculos/linkedin-4503218101.pdf",
+   "li_ap": "simplificada"
   },
   {
    "id": "linkedin-post-0da953046f72",
@@ -392,6 +393,32 @@ window.VAGAS_DADOS = {
     "fonte_url": "https://www.salario.com.br/profissao/engenheiro-de-dados-cbo-212205"
    },
    "curriculo": "curriculos/linkedin-post-e39d57bb0c1b.pdf"
+  },
+  {
+   "id": "gupy-13049442",
+   "dia": "2026-12-17",
+   "titulo": "Data Engineer (Azure Databricks) - (Mid-Level) | (Remote",
+   "empresa": "Air Company",
+   "contrato": "CLT",
+   "local": "Brasil",
+   "modalidade": "Remoto",
+   "plataformas": [
+    "Gupy"
+   ],
+   "link": "https://aircompany.gupy.io/job/eyJqb2JJZCI6MTMwNDk0NDIsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=",
+   "links": {
+    "Gupy": "https://aircompany.gupy.io/job/eyJqb2JJZCI6MTMwNDk0NDIsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0="
+   },
+   "descricao": "SOMOS A AI/R, ESPECIALISTAS EM AGENTIC AIA AI/R é uma empresa de tecnologia que leva Agentic AI para o centro das operações de grandes players do mercado. Somos mais de 5.000 profissionais e unimos profundidade técnica e estratégia de negócio para entregar resultados mensuráveis em mais de 16 setores.Aqui, desenvolvimento faz parte do trabalho de todo dia. Cada profissional tem acesso a trilhas de aprendizado, certificações pagas pela empresa, mentoria e oportunidades de carreira internacional. Boa parte desse crescimento acontece ao lado dos nossos parceiros, como AWS, Salesforce, Databricks, Google Cloud, Microsoft, Adobe, ServiceNow, Zendesk, Oracle e GitHub. Com eles, nossos times usam ferramentas avançadas, conquistam certificações exclusivas e enfrentam desafios técnicos em escala global.Cuidamos de quem faz a AI/R acontecer. Nossos benefícios apoiam a saúde, o bem-estar e a qualidade de vida, e o modelo remoto dá liberdade para trabalhar de onde você rende mais.Buscamos talentos que queiram construir com a gente o que vem a seguir em Agentic AI.\nResponsabilidades e atribuiçõesProjetar, desenvolver e manter pipelines de dados ETL/ELT.Desenvolver processos de ingestão, transformação e disponibilização de dados.Integrar dados provenientes de sistemas legados, SAP e aplicações corporativas.Construir e manter ambientes Data Lake e Lakehouse.Participar da definição e evolução da arquitetura de dados.Garantir qualidade, segurança, governança e monitoramento dos dados.Atuar na sustentação e melhoria contínua de soluções em produção.Trabalhar em equipe ágil junto a Product Owners, Agile Masters, Analistas de BI e Cientistas de Dados.\nRequisitos e qualificações\nExperiência em Engenharia de Dados.SQL avançado.Python e PySpark.Azure Data Factory.Azure Data Lake.Databricks.SAP Datasphere.Experiência com pipelines ETL/ELT.Modelagem de Dados.Git.Práticas de CI/CD.Conhecimentos desejáveis;Integrações via APIs.Oracle Database.SQL Server.Power BI.Conhecimento em dados industriais ou do segmento de energia.Certificações Azure, Databricks ou SAP.\nInformações adicionaisBenefíciosVale-alimentação e/ou vale-refeição;Plano de saúde e plano odontológico;Plano de saúde para o seu pet;Auxílio home office (para vagas remotas);Kit de boas-vindas no onboarding;Seguro de vida;Zenklub, com acompanhamento psicológico e nutricional;TotalPass;Programa de Certificações e Capacitação Contínua com parceiros (Adobe, Anthropic, AWS, Google, Microsoft, Salesforce);Parcerias e descontos par",
+   "tipo": "engenheiro",
+   "internacional": false,
+   "salario": {
+    "valor": "R$ 9.000 – R$ 13.000/mês",
+    "origem": "pesquisado",
+    "fonte_nome": "Estimativa de mercado por cargo e nível (JobRise 2026 / Jooble); a empresa não divulga faixa",
+    "fonte_url": "https://jobrise.io/pt/blog/tabela-de-salarios-tech-brasil-2026/"
+   },
+   "curriculo": "curriculos/gupy-13049442.pdf"
   },
   {
    "id": "linkedin-4502134859",
