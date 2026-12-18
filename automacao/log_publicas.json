@@ -23,8 +23,8 @@
    "mais_recente": "2026-12-17"
   }
  },
- "total_aprovadas": 2,
- "ultima_ok": "2026-12-17",
+ "total_aprovadas": 1,
+ "ultima_ok": "2026-12-18",
  "descartes": {
   "local": {
    "n": 9,
@@ -37,7 +37,7 @@
    ]
   },
   "cargo/nível": {
-   "n": 68,
+   "n": 69,
    "ex": [
     "ANALISTA DE DADOS E PROCESSOS DE REGULARIZAÇÃO SÊNIOR | BELO",
     "Analista de Int. de Dados Sr.",
