@@ -1,6 +1,6 @@
 // Arquivo reescrito pela automação. Não editar à mão.
 window.STATUS_DADOS = {
- "atualizado_em": "2026-12-17T22:53:27-03:00",
+ "atualizado_em": "2026-12-17T23:25:20-03:00",
  "candidaturas": [
   {
    "titulo": "Engenheiro de Dados SR (Integração SAP)",
@@ -2597,6 +2597,54 @@ window.STATUS_DADOS = {
    "link": "mailto:aline.silva@200dev.com",
    "automatica": true,
    "aplicada_em": "2026-12-17T22:53:27-03:00"
+  },
+  {
+   "titulo": "Engenheiro de Dados Cloud Pleno",
+   "empresa": "Summit Inc.",
+   "local": "Brasília, DF · Não informado",
+   "plataforma": "LinkedIn (post)",
+   "candidatura": "17/12/2026",
+   "data_aprox": "2026-12-17",
+   "status": "Aguardando retorno",
+   "etapa": "Candidatura enviada pela automação (pedido pelo site)",
+   "etapa_atual": null,
+   "etapas_total": null,
+   "observacao": "",
+   "link": "https://www.linkedin.com/feed/",
+   "automatica": true,
+   "aplicada_em": "2026-12-17T23:25:20-03:00"
+  },
+  {
+   "titulo": "Data Engineer (Azure Databricks) - (Mid-Level) | (Remote",
+   "empresa": "Air Company",
+   "local": "Brasil · Remoto",
+   "plataforma": "Gupy",
+   "candidatura": "17/12/2026",
+   "data_aprox": "2026-12-17",
+   "status": "Aguardando retorno",
+   "etapa": "Candidatura enviada pela automação (pedido pelo site)",
+   "etapa_atual": null,
+   "etapas_total": null,
+   "observacao": "",
+   "link": "https://aircompany.gupy.io/job/eyJqb2JJZCI6MTMwNDk0NDIsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=",
+   "automatica": true,
+   "aplicada_em": "2026-12-17T23:25:20-03:00"
+  },
+  {
+   "titulo": "ADMINISTRADOR DE DADOS",
+   "empresa": "Globalweb",
+   "local": "Brasil · Remoto",
+   "plataforma": "Gupy",
+   "candidatura": "17/12/2026",
+   "data_aprox": "2026-12-17",
+   "status": "Aguardando retorno",
+   "etapa": "Candidatura enviada pela automação (pedido pelo site)",
+   "etapa_atual": null,
+   "etapas_total": null,
+   "observacao": "",
+   "link": "https://sejaglobalweb.gupy.io/job/eyJqb2JJZCI6MTMwNDMzOTQsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=",
+   "automatica": true,
+   "aplicada_em": "2026-12-17T23:25:20-03:00"
   }
  ],
  "plataformas": [
