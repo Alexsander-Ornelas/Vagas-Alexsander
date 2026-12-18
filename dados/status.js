@@ -2805,6 +2805,21 @@ window.STATUS_DADOS = {
    "observacao": "E-mail de Crewlia em 17/12/2026",
    "link": "https://mail.google.com/mail/u/0/#search/Crewlia",
    "fonte_email": true
+  },
+  {
+   "titulo": "Analista de Growth (Business Analytics) - Pleno",
+   "empresa": "Neon",
+   "local": "",
+   "plataforma": "linkedin.com",
+   "candidatura": "",
+   "data_aprox": "2026-12-18",
+   "status": "Não avançou",
+   "etapa": "Candidatura recusada",
+   "etapa_atual": null,
+   "etapas_total": null,
+   "observacao": "E-mail de linkedin.com em 18/12/2026",
+   "link": "https://mail.google.com/mail/u/0/#search/Neon",
+   "fonte_email": true
   }
  ],
  "plataformas": [
@@ -2841,5 +2856,5 @@ window.STATUS_DADOS = {
    "conectada": true
   }
  ],
- "email_lido_em": "Gmail, lido em 18/12/2026 às 18:15"
+ "email_lido_em": "Gmail, lido em 18/12/2026 às 20:15"
 };
