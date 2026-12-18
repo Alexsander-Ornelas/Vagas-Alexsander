@@ -1,33 +1,7 @@
 // Arquivo reescrito pela automação a cada rodada. Não editar à mão.
 window.VAGAS_DADOS = {
- "atualizado_em": "2026-12-17T21:37:29-03:00",
+ "atualizado_em": "2026-12-17T22:12:22-03:00",
  "vagas": [
-  {
-   "id": "linkedin-post-331c87e2575c",
-   "dia": "2026-12-17",
-   "titulo": "Administrador(a) de Dados – Globalweb",
-   "empresa": "Vanessa Brito",
-   "contrato": "CLT",
-   "local": "Brasil",
-   "modalidade": "Remoto",
-   "plataformas": [
-    "LinkedIn (post)"
-   ],
-   "link": "https://www.linkedin.com/feed/",
-   "links": {
-    "LinkedIn (post)": "https://www.linkedin.com/feed/"
-   },
-   "descricao": "Vanessa Brito\n • 2º\nTalent Acquisition | Parceira B2B em Recrutamento Brasil & Europa | R&S • RPO • Hunting\n1 h • \nSeguir\n🌎 OPORTUNIDADES HOME OFFICE | VAGAS REMOTAS EM DIVERSAS ÁREAS! 💻\nVocê está procurando uma oportunidade para trabalhar de casa, ter mais flexibilidade e desenvolver sua carreira profissional?\nReuni algumas oportunidades remotas recentemente divulgadas para profissionais de diferentes áreas. Há vagas CLT, PJ e oportunidades freelancer.\nConfira os cargos e os links para candidatura:\n💼 ADMINISTRATIVO E TECNOLOGIA\n1. Administrador(a) de Dados – Globalweb\n📍 100% remoto | Banco de talentos | CLT\n🔗 Candidatura:\nhttps://lnkd.in/eiyJ9jJR\n2. Full Stack Developer – Stefanini Latam\n📍 100% remoto | CLT\nRequisitos técnicos: experiência em desenvolvimento Full Stack, Java, Angular, APIs e microserviços. Experiência mínima de 5 anos.\n🔗 Candidatura:\nhttps://lnkd.in/e9678nhB\n📊 FINANCEIRO E NEGÓCIOS\n3. Financial Business Analyst | Mid – Air Company (AI/R)\n📍 100% remoto | CLT\nAtuação com análise de negócios, requisitos de sistemas, processos e conciliação financeira.\n🔗 Candidatura:\nhttps://lnkd.in/emain43w\n👥 RECURSOS HUMANOS\n4. HR Business Partner – Pravaler\n📍 100% remoto | CLT\nOportunidade para profissionais de RH com atuação estratégica junto às lideranças e equipes.\n🔗 Informações e candidatura:\nhttps://lnkd.in/eqmKZzAC\n5. Assistente de Recrutamento e Seleção – BM Vagas\n📍 Remoto | PJ | Todo o Brasil\nAtividades: hunting, divulgação de vagas, triagem curricular, entrevistas online e elaboração de pareceres.\nRequisitos: MEI ativo, computador, internet e experiência ou conhecimento em recrutamento.\n🔗 Informações da oportunidade:\nhttps://lnkd.in/eeFcDyBr\n📞 COMERCIAL E VENDAS\n6. Pessoa Executiva de Vendas – Contajá\n📍 100% remoto | CLT\nAtuação com vendas, atendimento, gestão de funil comercial e relacionamento com clientes.\n🔗 Candidatura:\nhttps://lnkd.in/e8HPKyjD\n🎨 MARKETING, DESIGN E CRIATIVIDADE\n7. Especialista em SEO e Operações com IA – Nuvemshop\n📍 100% remoto | CLT\nAtuação com SEO, conteúdo digital, inteligência artificial, automação e análise de dados.\n🔗 Candidatura:\nhttps://lnkd.in/ec_2K_Q8\n8. Designer Gráfico – Agência Mint\n📍 Remoto | Freelancer / Prestação de serviços\nCriação de peças digitais, campanhas, vídeos curtos, edição de imagens e motion graphics.\n🔗 Informações da oportunidade:\nhttps://lnkd.in/eN7gzFug\n🎧 ATENDIMENTO E SUPORTE\n9. Analista de Suporte – PontoTel\n📍 Remoto | CLT\nAtendimento ao cliente por chat, e-mail e WhatsApp, acompanhamento de c",
-   "tipo": "analista",
-   "internacional": false,
-   "salario": {
-    "valor": "R$ 6.000 – R$ 9.000/mês",
-    "origem": "pesquisado",
-    "fonte_nome": "Estimativa de mercado por cargo e nível (JobRise 2026 / Jooble); a empresa não divulga faixa",
-    "fonte_url": "https://jobrise.io/pt/blog/tabela-de-salarios-tech-brasil-2026/"
-   },
-   "curriculo": "curriculos/linkedin-post-331c87e2575c.pdf"
-  },
   {
    "id": "linkedin-post-0a30139e9f90",
    "dia": "2026-12-17",
@@ -47,10 +21,10 @@ window.VAGAS_DADOS = {
    "tipo": "analista",
    "internacional": false,
    "salario": {
-    "valor": "R$ 6.000 – R$ 9.000/mês",
+    "valor": "R$ 6.764 – R$ 19.605/mês",
     "origem": "pesquisado",
-    "fonte_nome": "Estimativa de mercado por cargo e nível (JobRise 2026 / Jooble); a empresa não divulga faixa",
-    "fonte_url": "https://jobrise.io/pt/blog/tabela-de-salarios-tech-brasil-2026/"
+    "fonte_nome": "Salario.com.br/CAGED: cargo Analista de Dados no Brasil (2.296 salários; piso–teto, mediana R$ 9.323)",
+    "fonte_url": "https://www.salario.com.br/profissao/analista-de-dados-cbo-211220/"
    },
    "curriculo": "curriculos/linkedin-post-0a30139e9f90.pdf"
   },
@@ -81,61 +55,9 @@ window.VAGAS_DADOS = {
    "curriculo": "curriculos/linkedin-post-158636789f86.pdf"
   },
   {
-   "id": "linkedin-post-e39d57bb0c1b",
-   "dia": "2026-12-17",
-   "titulo": "Data Engineer (Azure Databricks) - (Mid-Level) | (Remote",
-   "empresa": "Todas as Vagas",
-   "contrato": "Não informado",
-   "local": "Brasil",
-   "modalidade": "Remoto",
-   "plataformas": [
-    "LinkedIn (post)"
-   ],
-   "link": "https://www.linkedin.com/feed/",
-   "links": {
-    "LinkedIn (post)": "https://www.linkedin.com/feed/"
-   },
-   "descricao": "Todas as Vagas\n2 h • \nSeguir\n💼 AS MELHORES VAGAS DO DIA — Edição de Hoje (17/12/2026)\nCuradoria exclusiva com as principais posições abertas no mercado corporativo e de tecnologia (100% Remotas e Híbridas):\n1. 🔹 Pessoa Desenvolvedora Fullstack Java/React Especialista I - Tech Demanda, Operações e Fina\n🏢 Grupo Boticário · 100% Remoto\n🔗 https://lnkd.in/euVsJZZN\n2. 🔹 Data Product Manager (Home Office/Brasil)\n🏢 Programmers - AI, Data & Software · 100% Remoto\n🔗 https://lnkd.in/ecFwh--f\n3. 🔹 Pessoa Desenvolvedora IBM OpenPages\n🏢 MJV INNOVATION · 100% Remoto\n🔗 https://lnkd.in/eZGG4879\n4. 🔹 Desenvolvedor Full Stack .NET Core, Angular e Delphi Sênior\n🏢 Addvisor · 100% Remoto\n🔗 https://lnkd.in/epCiNYwy\n5. 🔹 🚀 | Full Stack Developer with Generative AI Experience | Senior\n🏢 Vem ser GX2 · 100% Remoto\n🔗 https://lnkd.in/eP4tpx-e\n6. 🔹 Arquiteto de Soluções - SR\n🏢 Zappts · 100% Remoto\n🔗 https://lnkd.in/e49ZdN-X\n7. 🔹 Engenheiro de Dados Sênior (4857)\n🏢 Keep Simple · 100% Remoto\n🔗 https://lnkd.in/eJve7d_D\n8. 🔹 Data Engineer (Azure Databricks) - (Mid-Level) | (Remote\n🏢 Air Company · 100% Remoto\n🔗 https://lnkd.in/ereh592V\n9. 🔹 AI Developer Fullstack - Pleno/Sênior\n🏢 FCamara · 100% Remoto\n🔗 https://lnkd.in/e4Jnj8P8\n10. 🔹 Engenheiro(a) de Dados & IA Sênior\n🏢 Semantix · 100% Remoto\n🔗 https://lnkd.in/eWvAENdJ\n11. 🔹 Analista Gestão de Incidentes\n🏢 Hitss Brasil · 100% Remoto\n🔗 https://lnkd.in/enAC5CeZ\n🔎 Explore e filtre mais de 78 mil vagas gratuitas em nosso portal:\nhttps://lnkd.in/ekRmB9Xz\n📲 Entre no Canal Oficial no WhatsApp para não perder novas vagas diárias:\nhttps://lnkd.in/eFGAS3KM\n#TodasAsVagas #MelhoresVagasDoDia #VagasRemotas #TrabalhoRemoto #HomeOffice #Emprego #Carreira #VagasTech\n… mais\nGostar\nComentar\nCompartilhar\nEnviar",
-   "tipo": "engenheiro",
-   "internacional": false,
-   "salario": {
-    "valor": "R$ 9.000 – R$ 13.000/mês",
-    "origem": "pesquisado",
-    "fonte_nome": "Estimativa de mercado por cargo e nível (JobRise 2026 / Jooble); a empresa não divulga faixa",
-    "fonte_url": "https://jobrise.io/pt/blog/tabela-de-salarios-tech-brasil-2026/"
-   },
-   "curriculo": "curriculos/linkedin-post-e39d57bb0c1b.pdf"
-  },
-  {
-   "id": "linkedin-post-4f4f8850998c",
-   "dia": "2026-12-17",
-   "titulo": "Vaga: Digital Analytics Developer | Remoto ou Lisboa (Campo Grande)",
-   "empresa": "Tatiana Müller",
-   "contrato": "Não informado",
-   "local": "Brasil",
-   "modalidade": "Remoto",
-   "plataformas": [
-    "LinkedIn (post)"
-   ],
-   "link": "https://www.linkedin.com/feed/",
-   "links": {
-    "LinkedIn (post)": "https://www.linkedin.com/feed/"
-   },
-   "descricao": "Tatiana Müller\n • 2º\nHR Manager | HR Business Partner | Connecting LatAm IT Talent with US Companies\n23 min • \nConectar\n🔎 Vaga: Digital Analytics Developer | Remoto ou Lisboa (Campo Grande) \n- Necessário: Português de Portugal nativo + Inglês avançado\n Vais desenhar, implementar e manter soluções de medição digital para clientes de finanças, saúde e serviços críticos. Nestes setores, uma tag partida não é um detalhe: é um risco.\nO que torna esta função diferente:\n→ O TMS é tratado como código de produção, com convenções, documentação, revisão por pares e ambientes de teste\n→ Nenhuma implementação arranca sem plano de medição aprovado\n→ Cada erro recorrente passa a ser uma verificação automática\n→ Tens meio dia a um dia por semana reservado para o nosso produto SaaS de deployment automatizado de analytics, que está a ser preparado para o mercado europeu\n→ Participas nas decisões de arquitetura\nO que procuramos:\n✅ 1 a 2 anos de experiência com GTM, Tealium iQ ou Adobe Launch\n✅ JavaScript em produção, HTML5 e manipulação do DOM\n✅ Português nativo e inglês avançado\nPontos extra: DevTools e leitura de pedidos de rede, TypeScript ou Python, React ou Node.js, BigQuery, Redshift ou Synapse, ferramentas de governança de tags.\nO que oferecemos:\n📚 Mentoria direta e formação intensiva desde o primeiro mês, incluindo cloud computing e technical marketing\n🏢 Trabalho com arquiteturas reais de grandes marcas portuguesas\n📈 Percurso de crescimento claro: Analytics Developer → Senior → Tech Lead de implementação ou engenheiro no produto SaaS\n🤝 Cultura informal e sem burocracia desnecessária\n👉 Candidatura: https://lnkd.in/dj25T-Qx\nConheces alguém que se incomoda com dados que quase batem certo? Marca essa pessoa nos comentários. 👇\n#DigitalAnalytics #GoogleTagManager #Tealium #AdobeLaunch #JavaScript #VagaTI #Lisboa #TrabalhoRemoto\n… mais\nDigital Analytics Developer · Vetted\nDigital Analytics Developer · Vetted\nvettedhr.app\n1 reação\n1\n1 compartilhamento\n1 compartilhamento\nGostar\nComentar\nCompartilhar\nEnviar",
-   "tipo": "analista",
-   "internacional": false,
-   "salario": {
-    "valor": "R$ 6.000 – R$ 9.000/mês",
-    "origem": "pesquisado",
-    "fonte_nome": "Estimativa de mercado por cargo e nível (JobRise 2026 / Jooble); a empresa não divulga faixa",
-    "fonte_url": "https://jobrise.io/pt/blog/tabela-de-salarios-tech-brasil-2026/"
-   },
-   "curriculo": "curriculos/linkedin-post-4f4f8850998c.pdf"
-  },
-  {
    "id": "linkedin-post-996dac0e84e7",
    "dia": "2026-12-17",
-   "titulo": "Vaga: \"Engenheiro (a) de Dados Cloud Pleno\" · Brasília/DF",
+   "titulo": "Engenheiro de Dados Cloud Pleno",
    "empresa": "Summit Inc.",
    "contrato": "Não informado",
    "local": "Brasília, DF",
@@ -151,17 +73,17 @@ window.VAGAS_DADOS = {
    "tipo": "engenheiro",
    "internacional": false,
    "salario": {
-    "valor": "R$ 9.000 – R$ 13.000/mês",
+    "valor": "R$ 13.036/mês (média)",
     "origem": "pesquisado",
-    "fonte_nome": "Estimativa de mercado por cargo e nível (JobRise 2026 / Jooble); a empresa não divulga faixa",
-    "fonte_url": "https://jobrise.io/pt/blog/tabela-de-salarios-tech-brasil-2026/"
+    "fonte_nome": "Salario.com.br/CAGED: cargo Engenheiro de Dados em Brasília/DF (média; faixa não exibida)",
+    "fonte_url": "https://www.salario.com.br/profissao/engenheiro-de-dados-cbo-212205/brasilia-df/"
    },
    "curriculo": "curriculos/linkedin-post-996dac0e84e7.pdf"
   },
   {
    "id": "linkedin-post-ccfae6e9f4c7",
    "dia": "2026-12-17",
-   "titulo": "Vaga: \"Profissional Analista de Dados Industriais Pleno\" · Remoto · CLT",
+   "titulo": "Analista de Dados Industriais Pleno",
    "empresa": "Summit Inc.",
    "contrato": "CLT",
    "local": "Brasil",
@@ -177,43 +99,17 @@ window.VAGAS_DADOS = {
    "tipo": "analista",
    "internacional": false,
    "salario": {
-    "valor": "R$ 6.000 – R$ 9.000/mês",
+    "valor": "R$ 6.764 – R$ 19.605/mês",
     "origem": "pesquisado",
-    "fonte_nome": "Estimativa de mercado por cargo e nível (JobRise 2026 / Jooble); a empresa não divulga faixa",
-    "fonte_url": "https://jobrise.io/pt/blog/tabela-de-salarios-tech-brasil-2026/"
+    "fonte_nome": "Salario.com.br/CAGED: cargo Analista de Dados no Brasil (2.296 salários; piso–teto, mediana R$ 9.323)",
+    "fonte_url": "https://www.salario.com.br/profissao/analista-de-dados-cbo-211220/"
    },
    "curriculo": "curriculos/linkedin-post-ccfae6e9f4c7.pdf"
   },
   {
-   "id": "linkedin-post-a080db828c8d",
-   "dia": "2026-12-17",
-   "titulo": "Vaga: \"Data Analyst\" · Remoto",
-   "empresa": "Summit Inc.",
-   "contrato": "Não informado",
-   "local": "Brasil",
-   "modalidade": "Remoto",
-   "plataformas": [
-    "LinkedIn (post)"
-   ],
-   "link": "https://www.linkedin.com/feed/",
-   "links": {
-    "LinkedIn (post)": "https://www.linkedin.com/feed/"
-   },
-   "descricao": "Summit Inc.\n1 h • \nSeguir\nVaga: \"Data Analyst\" · Remoto\nCandidate-se: https://lnkd.in/g7N4psXj\nA vaga é para atuar na garantia da qualidade de soluções digitais, com o objetivo de assegurar entregas confiáveis, eficientes e alinhadas às necessidades de negócio. O profissional ocupará uma posição sênior, focada em análise de dados, modelagem e governança, com ênfase em dados do consumidor.\nRequisitos:\n• Experiência consistente como Analista de Dados Sênior, atuando em projetos complexos de análise de dados.\n• Experiência sólida em modelagem de dados relacional e dimensional.\n• Domínio de SQL, especialmente em ambientes SQL Server e BigQuery.\nBenefícios: Plano de saúde · Vale-refeição · Participação nos resultados\nSiga o LinkedIn da Summit para mais oportunidades!\n… mais\nGostar\nComentar\nCompartilhar\nEnviar",
-   "tipo": "analista",
-   "internacional": false,
-   "salario": {
-    "valor": "R$ 6.000 – R$ 9.000/mês",
-    "origem": "pesquisado",
-    "fonte_nome": "Estimativa de mercado por cargo e nível (JobRise 2026 / Jooble); a empresa não divulga faixa",
-    "fonte_url": "https://jobrise.io/pt/blog/tabela-de-salarios-tech-brasil-2026/"
-   },
-   "curriculo": "curriculos/linkedin-post-a080db828c8d.pdf"
-  },
-  {
    "id": "linkedin-post-3f7ec2679303",
    "dia": "2026-12-17",
-   "titulo": "Vaga: \"Pessoa Analista de Dados e Migração de Sistemas\" · Remoto · CLT",
+   "titulo": "Analista de Dados e Migração de Sistemas",
    "empresa": "Summit Inc.",
    "contrato": "CLT",
    "local": "Brasil",
@@ -229,10 +125,10 @@ window.VAGAS_DADOS = {
    "tipo": "analista",
    "internacional": false,
    "salario": {
-    "valor": "R$ 6.000 – R$ 9.000/mês",
+    "valor": "R$ 6.764 – R$ 19.605/mês",
     "origem": "pesquisado",
-    "fonte_nome": "Estimativa de mercado por cargo e nível (JobRise 2026 / Jooble); a empresa não divulga faixa",
-    "fonte_url": "https://jobrise.io/pt/blog/tabela-de-salarios-tech-brasil-2026/"
+    "fonte_nome": "Salario.com.br/CAGED: cargo Analista de Dados no Brasil (2.296 salários; piso–teto, mediana R$ 9.323)",
+    "fonte_url": "https://www.salario.com.br/profissao/analista-de-dados-cbo-211220/"
    },
    "curriculo": "curriculos/linkedin-post-3f7ec2679303.pdf"
   },
@@ -255,10 +151,10 @@ window.VAGAS_DADOS = {
    "tipo": "dba",
    "internacional": false,
    "salario": {
-    "valor": "R$ 7.000 – R$ 10.000/mês",
+    "valor": "R$ 6.367 – R$ 15.960/mês",
     "origem": "pesquisado",
-    "fonte_nome": "Estimativa de mercado por cargo e nível (JobRise 2026 / Jooble); a empresa não divulga faixa",
-    "fonte_url": "https://jobrise.io/pt/blog/tabela-de-salarios-tech-brasil-2026/"
+    "fonte_nome": "Salario.com.br/CAGED: cargo Administrador de Banco de Dados no Brasil (5.326 salários; piso–teto, mediana R$ 8.703)",
+    "fonte_url": "https://www.salario.com.br/profissao/dba-cbo-212305/"
    },
    "curriculo": "curriculos/linkedin-post-d69027f4ae06.pdf"
   },
@@ -281,10 +177,10 @@ window.VAGAS_DADOS = {
    "tipo": "analista",
    "internacional": false,
    "salario": {
-    "valor": "R$ 6.000 – R$ 9.000/mês",
+    "valor": "R$ 6.764 – R$ 19.605/mês",
     "origem": "pesquisado",
-    "fonte_nome": "Estimativa de mercado por cargo e nível (JobRise 2026 / Jooble); a empresa não divulga faixa",
-    "fonte_url": "https://jobrise.io/pt/blog/tabela-de-salarios-tech-brasil-2026/"
+    "fonte_nome": "Salario.com.br/CAGED: cargo Analista de Dados no Brasil (2.296 salários; piso–teto, mediana R$ 9.323)",
+    "fonte_url": "https://www.salario.com.br/profissao/analista-de-dados-cbo-211220/"
    },
    "curriculo": "curriculos/linkedin-post-b37f2a5b1cdf.pdf"
   },
@@ -307,256 +203,18 @@ window.VAGAS_DADOS = {
    "tipo": "dba",
    "internacional": false,
    "salario": {
-    "valor": "R$ 7.000 – R$ 10.000/mês",
+    "valor": "R$ 6.367 – R$ 15.960/mês",
     "origem": "pesquisado",
-    "fonte_nome": "Estimativa de mercado por cargo e nível (JobRise 2026 / Jooble); a empresa não divulga faixa",
-    "fonte_url": "https://jobrise.io/pt/blog/tabela-de-salarios-tech-brasil-2026/"
+    "fonte_nome": "Salario.com.br/CAGED: cargo Administrador de Banco de Dados no Brasil (5.326 salários; piso–teto, mediana R$ 8.703)",
+    "fonte_url": "https://www.salario.com.br/profissao/dba-cbo-212305/"
    },
    "curriculo": "curriculos/linkedin-post-e2340a2a8aec.pdf"
   },
   {
-   "id": "linkedin-post-0da953046f72",
-   "dia": "2026-12-17",
-   "titulo": "Analista de Dados",
-   "empresa": "MeuHome",
-   "contrato": "Não informado",
-   "local": "Brasil",
-   "modalidade": "Remoto",
-   "plataformas": [
-    "LinkedIn (post)"
-   ],
-   "link": "https://www.linkedin.com/feed/",
-   "links": {
-    "LinkedIn (post)": "https://www.linkedin.com/feed/"
-   },
-   "descricao": "MeuHome\n1 h • \nSeguir\n💻 Stack aberta. Escritório, não.\nVagas 100% remotas em dev, dados, IA, produto, design, infra e engenharia. Cada link vai direto pra fonte oficial — conferida, sem intermediário.\n✅ 100% remotas · ✅ Verificadas · ✅ Link direto pra fonte oficial\n📋 Abertas hoje:\n1. Arquiteto de Soluções Sênior\n🏢 Vertigo Tecnologia · 🌐 100% remoto\n🔗 https://lnkd.in/diYz7d2r\n2. Dev. FullStack Java e Angular Júnior | Financeiro [Remoto]\n🏢 Outsera · 🌐 100% remoto\n🔗 https://lnkd.in/gff-4Uvy\n3. Profissional SRE/DevOps (AWS) Sênior - Remoto\n🏢 Luby · 🌐 100% remoto\n🔗 https://lnkd.in/g7Gf7GYS\n4. ASSISTENTE JR. DE IMPLEMENTAÇÃO DE IA E AUTOMAÇÃO - EMPRESA CONFIDENCIAL\n🏢 Grupo FN · 🌐 100% remoto\n🔗 https://lnkd.in/ghniN3Dh\n5. Analista de Dados\n🏢 GEX · 🌐 100% remoto\n🔗 https://lnkd.in/gy9Q-D4f\nVagas remotas verificadas todo dia 👉 https://lnkd.in/eXQPFuCy\n📲 Receba as vagas no seu Telegram: https://t.me/meuhomevagas\n#VagasTI #TrabalhoRemoto #Tecnologia #Dados #VagasRemotas\n… mais\nGostar\nComentar\nCompartilhar\nEnviar",
-   "tipo": "analista",
-   "internacional": false,
-   "salario": {
-    "valor": "R$ 6.000 – R$ 9.000/mês",
-    "origem": "pesquisado",
-    "fonte_nome": "Estimativa de mercado por cargo e nível (JobRise 2026 / Jooble); a empresa não divulga faixa",
-    "fonte_url": "https://jobrise.io/pt/blog/tabela-de-salarios-tech-brasil-2026/"
-   },
-   "curriculo": "curriculos/linkedin-post-0da953046f72.pdf"
-  },
-  {
-   "id": "linkedin-post-963644906069",
-   "dia": "2026-12-17",
-   "titulo": "Vaga: Analista de Banco de Dados Pleno - SQL Server",
-   "empresa": "Leonardo Miralles",
-   "contrato": "CLT",
-   "local": "Brasil",
-   "modalidade": "Remoto",
-   "plataformas": [
-    "LinkedIn (post)"
-   ],
-   "link": "https://www.linkedin.com/feed/",
-   "links": {
-    "LinkedIn (post)": "https://www.linkedin.com/feed/"
-   },
-   "descricao": "Leonardo Miralles\n • 2º\nAnalista de BI @ Digi | Vagas todo dia | Mentora Dados | VBA | Excel | PowerBI | SQL | ETL | SAP | Provas de Conceito (POC) | Prompt Engineering\n2 h • \nSeguir\n🎯 Vaga: Analista de Banco de Dados Pleno - SQL Server\n📍 Local: Remoto\n🏢 Sobre a empresa:\nA oportunidade é divulgada pela ACT Digital para atuação em projetos focados no desenvolvimento, sustentação, integração de dados e otimização de performance em ambientes em nuvem.\n📋 Descrição e Requisitos:\n🚀 Atuação com desenvolvimento, sustentação, integração de dados e otimização de performance em ambientes AWS/RDS\n🔹 Experiência comprovada com SQL Server\n🔸 Desenvolvimento de Stored Procedures, Views, Functions e Triggers\n📊 Análise de Execution Plans e otimização de consultas\n⚡ Conhecimento em Performance Tuning, índices, estatísticas e troubleshooting\n🔄 Vivência com integração de sistemas, processos ETL e grandes volumes de dados\n⭐ Diferenciais incluem SQL Server Integration Services (SSIS), modelagem de dados, PowerDesigner e administração/governança de dados\n✅ Perfil analítico, proativo, com boa comunicação e capacidade de resolução de problemas\n📄 Modelo de contratação CLT\n🔗 Candidate-se aqui: https://lnkd.in/deg55naa\n-----\nPare de garimpar vaga às 22h, depois do expediente: no Mentora Dados PRO ela chega filtrada no seu WhatsApp.\n📌 https://lnkd.in/d9uEjPXE\n#VagasDeDados #DBA #SQLServer #BancoDeDados #VagaRemota\n… mais\nAnalista de Banco de Dados Pleno – SQL Server\nAnalista de Banco de Dados Pleno – SQL Server\nmentoradados.com\n5 reações\n5\n1 comentário\n1 comentário\nGostar\nComentar\nCompartilhar\nEnviar",
-   "tipo": "dba",
-   "internacional": false,
-   "salario": {
-    "valor": "R$ 7.000 – R$ 10.000/mês",
-    "origem": "pesquisado",
-    "fonte_nome": "Estimativa de mercado por cargo e nível (JobRise 2026 / Jooble); a empresa não divulga faixa",
-    "fonte_url": "https://jobrise.io/pt/blog/tabela-de-salarios-tech-brasil-2026/"
-   },
-   "curriculo": "curriculos/linkedin-post-963644906069.pdf"
-  },
-  {
-   "id": "linkedin-4432233676",
-   "dia": "2026-12-17",
-   "titulo": "Analista Rede Com Dados Jr",
-   "empresa": "Lenatec",
-   "contrato": "Não informado",
-   "local": "Brasília, DF",
-   "modalidade": "Não informado",
-   "plataformas": [
-    "LinkedIn (Simplificada)"
-   ],
-   "link": "https://www.linkedin.com/jobs/view/4432233676/",
-   "links": {
-    "LinkedIn (Simplificada)": "https://www.linkedin.com/jobs/view/4432233676/"
-   },
-   "descricao": "DESCRIÇÃO DA VAGA \n Analista Rede Jr\n Nosso time é formado por excelentes profissionais da área da tecnologia. Colaboração e comprometimento fazem parte do nosso dia-a-dia, quando desenvolvemos novas funcionalidades, construindo um produto robusto e escalável. Fazendo parte de nossa equipe, seu trabalho irá impactar em milhares de usuários, de algumas das maiores empresas do país, que utilizam nossa solução diariamente. Estamos em busca de um “Analista de Redes e Comunicação de Dados Júnior” (N3) com perfil que inclua habilidades técnicas e de suporte, além de uma boa comunicação e capacidade de resolver problemas. As responsabilidades incluem a configuração e manutenção de redes, suporte técnico, e a implementação de soluções de rede.\n RESPONSABILIDADES E ATRIBUIÇÕES \n Atividades :\n • Realiza pesquisa de padrões, técnicas e ferramentas disponíveis no mercado, utilizando estratégias e métodos apropriados, a fim de obter subsídios para projetos e outras atividades relacionadas às redes de computadores e comunicação de dados computacionais (redes e comunicação de dados). Avalia novas tecnologias e compara alternativas tecnológicas. Analisa funcionalidades e avalia desempenho de produtos já existentes. Interage com áreas afins.\n • Concebe redes e comunicação de dados, consultando documentação técnica e fontes alternativas de informação. Define alternativas físicas de implantação.\n • Planeja redes e comunicação de dados, elaborando estudos de viabilidade técnica e econômica. Participa do processo de aprovação de infraestrutura e das definições de níveis de segurança. Define requisitos técnicos para contratação de produtos e serviços. Escolhe ferramentas de testes. Dimensiona requisitos e funcionalidades e especifica a arquitetura de redes. Avalia propostas de fornecedores.\n • Projeta redes e comunicação de dados, detalhando objetivos, arquitetura e topologia de redes, definindo protocolos de comunicação, e descrevendo etapas operacionais requeridas. Atua adaptando soluções à necessidade do cliente ou apresentando alternativas de solução. Elabora propostas técnicas referentes às soluções adotadas.\n • Implementa redes e comunicação de dados, utilizando estações de trabalho, “softwares” e outros recursos tecnológicos específicos. Aplica conhecimentos de arquitetura de sistemas de computação, sistemas distribuídos, ambiente operacional de rede e segurança da informação, dentre outros dos campos de ciências da computação, de tecnologia da informação e comunicação e",
-   "tipo": "analista",
-   "li_ap": "simplificada",
-   "internacional": false,
-   "salario": {
-    "valor": "R$ 4.000 – R$ 6.000/mês",
-    "origem": "pesquisado",
-    "fonte_nome": "Estimativa de mercado por cargo e nível (JobRise 2026 / Jooble); a empresa não divulga faixa",
-    "fonte_url": "https://jobrise.io/pt/blog/tabela-de-salarios-tech-brasil-2026/"
-   },
-   "curriculo": "curriculos/linkedin-4432233676.pdf"
-  },
-  {
-   "id": "linkedin-4502331276",
-   "dia": "2026-12-17",
-   "titulo": "Analista DBA/ATG Oracle – Pleno",
-   "empresa": "Jobgether",
-   "contrato": "Não informado",
-   "local": "Brasil",
-   "modalidade": "Remoto",
-   "plataformas": [
-    "LinkedIn (Simplificada)"
-   ],
-   "link": "https://www.linkedin.com/jobs/view/4502331276/",
-   "links": {
-    "LinkedIn (Simplificada)": "https://www.linkedin.com/jobs/view/4502331276/"
-   },
-   "descricao": "This position is listed on behalf of a partner company, who manages all applications and next steps. Our partner is looking for an Analista DBA/ATG Oracle – Pleno based in Brazil.\n In this role, you will be responsible for administering and maintaining large-scale Oracle database environments, ensuring high availability, performance, security, and operational stability. You will work across on-premise and cloud infrastructures, supporting mission-critical systems and strategic technology projects. The position involves database implementation, migration, modernization, and continuous improvement initiatives. You will collaborate with technical teams and clients to resolve complex incidents and maintain service excellence. This opportunity is ideal for an experienced database professional who enjoys technical challenges, takes ownership of critical environments, and contributes to reliable and innovative infrastructure solutions.\nAccountabilities\n - Administer and maintain on-premise Oracle database environments, including installation, configuration, patching, backups, updates, upgrades, and migrations.\n- Manage cloud database environments, including Oracle DBaaS, Amazon RDS, and Microsoft Azure.\n- Plan, execute, and monitor database implementation, migration, and modernization projects across on-premise and cloud infrastructures.\n- Monitor large-scale database environments to ensure high availability, performance, security, and service stability.\n- Investigate and resolve technical incidents and problems, identifying root causes and implementing effective improvements.\n- Participate in crisis management activities and disaster recovery operations in collaboration with clients and technical teams.\n- Handle, analyze, and coordinate technical support requests while ensuring compliance with established service-level agreements.\n- Identify opportunities for continuous improvement in database infrastructure, operational processes, and service delivery.\n Requirements\n - Proven experience administering and maintaining large-scale, mission-critical, and high-availability database environments.\n- Strong technical knowledge of Oracle Database and Oracle Exadata Database.\n- Experience with Oracle E-Business Suite (EBS) and Oracle RAC (Real Application Clusters).\n- Practical expertise in Oracle RMAN Backup and Recovery.\n- Knowledge of Oracle Cloud Infrastructure (OCI).\n- Experience with Oracle GoldenGate (OGG) and OGG4BD.\n- Advanced English proficiency is considered a",
-   "tipo": "dba",
-   "li_ap": "simplificada",
-   "internacional": true,
-   "salario": {
-    "valor": "US$ 2.500 – US$ 4.500/mês (vaga internacional, faixa não divulgada)",
-    "origem": "pesquisado",
-    "fonte_nome": "Referência: vaga remota de Data Engineer da Sezzle no Brasil divulga US$ 2.800–4.500/mês",
-    "fonte_url": "https://www.linkedin.com/jobs/view/4487945636/"
-   },
-   "curriculo": "curriculos/linkedin-4502331276.pdf"
-  },
-  {
-   "id": "linkedin-4502326236",
-   "dia": "2026-12-17",
-   "titulo": "Chief Data Analyst",
-   "empresa": "Jobgether",
-   "contrato": "Não informado",
-   "local": "Brasil",
-   "modalidade": "Remoto",
-   "plataformas": [
-    "LinkedIn (Simplificada)"
-   ],
-   "link": "https://www.linkedin.com/jobs/view/4502326236/",
-   "links": {
-    "LinkedIn (Simplificada)": "https://www.linkedin.com/jobs/view/4502326236/"
-   },
-   "descricao": "This position is listed on behalf of a partner company, who manages all applications and next steps. Our partner is looking for a Chief Data Analyst based in Brazil.\n We are seeking an experienced Chief Data Analyst to lead enterprise data assessment and analytics initiatives within the US pharmaceutical commercial domain. In this role, you will guide the evaluation and modernization of complex data platforms, helping define the requirements, models, and mappings needed to support future-state data capabilities. You will work closely with business, technical, and management stakeholders, as well as external vendors, to align priorities and ensure a consistent approach to data analysis. As the leader of the analysis workstream, you will oversee delivery while remaining hands-on with critical project documentation and artifacts. The position offers the opportunity to contribute to international projects, collaborate with globally distributed teams, and influence data strategy in a complex enterprise environment.\nAccountabilities\n - Assess the current state of enterprise data platforms, including data product requirements, data models, and data mappings. \n- Document assessment findings and translate them into clear target-state requirements and recommendations. \n- Collaborate with client stakeholders and external vendors across business, technical, and management functions to align on analysis scope, requirements, and assessment outcomes. \n- Lead and coordinate the data analysis workstream, directing the activities and delivery of the project team. \n- Contribute hands-on to essential project deliverables, documentation, and analytical artifacts. \n- Support the assessment and modernization of data platforms by ensuring alignment between business needs, data architecture, and data quality expectations. \n Requirements\n - At least 7 years of professional experience in the US Pharma Commercial domain. \n- Strong expertise in data profiling, data analysis, data quality best practices, and data governance. \n- Hands-on experience with modern cloud-based Data Lake, Lakehouse, and Data Warehouse platforms, such as Databricks. \n- Deep understanding of data modeling, data quality management, and data warehouse testing. \n- Practical proficiency in Python, SQL, and Snowflake. \n- Strong stakeholder management and communication skills, with the ability to coordinate business, technical, and management teams. \n- English proficiency at B2 level or above (Upper-Intermediate). \n-",
-   "tipo": "analista",
-   "li_ap": "simplificada",
-   "internacional": true,
-   "salario": {
-    "valor": "US$ 2.500 – US$ 4.500/mês (vaga internacional, faixa não divulgada)",
-    "origem": "pesquisado",
-    "fonte_nome": "Referência: vaga remota de Data Engineer da Sezzle no Brasil divulga US$ 2.800–4.500/mês",
-    "fonte_url": "https://www.linkedin.com/jobs/view/4487945636/"
-   },
-   "curriculo": "curriculos/linkedin-4502326236.pdf"
-  },
-  {
-   "id": "linkedin-4502008770",
-   "dia": "2026-12-17",
-   "titulo": "Analista de Governança e Qualidade de Dados II",
-   "empresa": "Insi",
-   "contrato": "Não informado",
-   "local": "Brasil",
-   "modalidade": "Remoto",
-   "plataformas": [
-    "LinkedIn"
-   ],
-   "link": "https://www.linkedin.com/jobs/view/4502008770/",
-   "links": {
-    "LinkedIn": "https://www.linkedin.com/jobs/view/4502008770/"
-   },
-   "descricao": "O que procuramos?\n Atribuições Principais\n Analista de Governança / Qualidade de Dados \n Analista de Governança / Qualidade de Dados para atuar na construção da camada de ontologia e da base de governança do ambiente Databricks do Banco Fibra. O banco está iniciando um projeto de agentes de IA e AI Gateway para levar o uso de inteligência artificial a mais pessoas, e, para que os agentes respondam com confiança, os dados precisam ter significado definido, dono, qualidade e nomes consistentes.\nEssa pessoa atuará ao lado da responsável pela frente de governança de dados. O profissional ideal terá experiência sólida em SQL, Python e PySpark, com domínio de Databricks (Unity Catalog) e conhecimento de DAMA-DMBOK, qualidade de dados e linhagem.\n Responsabilidades\n - Apoiar a construção da ontologia corporativa: dicionário de termos, mapeamento de conceitos de negócio para tabelas e colunas oficiais, e tags e comentários no catálogo.\n- Criar consultas e rotinas em SQL e PySpark que medem cobertura de documentação, conformidade de nomes e tipos e qualidade dos dados.\n- Usar o lineage para acompanhar a correção de tabelas fora do padrão de arquitetura medalhão e analisar o impacto das mudanças.\n- Implementar regras e monitoramento de qualidade de dados e acompanhar os resultados.\n- Apoiar a definição de padrão de nomenclatura e mnemônicos para as camadas silver e gold.\n- Levantar, junto com Arquitetura e Segurança, requisitos de governança para os agentes e montar perguntas de referência para medir a precisão das respostas.\n- Manter a rotina de governança: cobertura de comentários, tags e donos, triagem de demandas e documentação.\n Requisitos obrigatórios\n - Experiência sólida em SQL (CTEs, window functions, information_schema e system tables).\n- Experiência em Python e PySpark para medir cobertura, nomes e qualidade em escala.\n- Domínio de Databricks (Unity Catalog, Delta Lake, notebooks e Workflows).\n- Conhecimento de DAMA-DMBOK (metadados, qualidade, arquitetura e modelagem).\n- Experiência com qualidade de dados (regras, métricas e monitoramento).\n- Experiência com linhagem (lineage de tabela e coluna e análise de impacto).\n- Conhecimento de modelagem (arquitetura medalhão e modelagem dimensional).\n- Git e noções de CI/CD.\n Localidade da posição: hibrida 3x\n Quem é a Insi?\n Somos uma consultoria especializada em evolução digital. Mas, acima de tudo, somos uma empresa de gente. Gente que ouve antes de propor. Que vai ao essencial antes de apresentar solução. Que",
-   "tipo": "analista",
-   "li_ap": "externa",
-   "internacional": false,
-   "salario": {
-    "valor": "R$ 6.000 – R$ 9.000/mês",
-    "origem": "pesquisado",
-    "fonte_nome": "Estimativa de mercado por cargo e nível (JobRise 2026 / Jooble); a empresa não divulga faixa",
-    "fonte_url": "https://jobrise.io/pt/blog/tabela-de-salarios-tech-brasil-2026/"
-   },
-   "curriculo": "curriculos/linkedin-4502008770.pdf"
-  },
-  {
-   "id": "linkedin-post-bae037304fb5",
-   "dia": "2026-12-17",
-   "titulo": "VAGA: Analista de Dados - 100% REMOTO",
-   "empresa": "Herbert Durante Perazzelli",
-   "contrato": "Não informado",
-   "local": "Brasil",
-   "modalidade": "Remoto",
-   "plataformas": [
-    "LinkedIn (post)"
-   ],
-   "link": "https://www.linkedin.com/feed/",
-   "links": {
-    "LinkedIn (post)": "https://www.linkedin.com/feed/"
-   },
-   "descricao": "Herbert Durante Perazzelli\n • 2º\nDBA SQL Server MCSA - Analista Desenvolvedor T-SQL\n34 min • \nSeguir\n💼 VAGA: Analista de Dados - 100% REMOTO\n- Skills:\nAtuar no desenvolvimento e evolução de soluções de engenharia de dados, conectando necessidades de negócio e soluções técnicas, garantindo dados confiáveis, disponíveis e adequados para análises e tomada de decisão.\nDesenvolver e otimizar pipelines e integrações utilizando SQL.\n👉 Confira: nerdin.com.br/vaga/100907\nVagas de TI? Nerdin!\n… mais\nGostar\nComentar\nCompartilhar\nEnviar\nSomente suas conexões podem comentar esta publicação. Você ainda pode reagir ou compartilhá-la.",
-   "tipo": "analista",
-   "internacional": false,
-   "salario": {
-    "valor": "R$ 6.000 – R$ 9.000/mês",
-    "origem": "pesquisado",
-    "fonte_nome": "Estimativa de mercado por cargo e nível (JobRise 2026 / Jooble); a empresa não divulga faixa",
-    "fonte_url": "https://jobrise.io/pt/blog/tabela-de-salarios-tech-brasil-2026/"
-   },
-   "curriculo": "curriculos/linkedin-post-bae037304fb5.pdf"
-  },
-  {
-   "id": "linkedin-post-c1db1469f955",
-   "dia": "2026-12-17",
-   "titulo": "Vaga remota: Analista de Dados Global na 3M",
-   "empresa": "GuiaManeiro Vagas Remotas",
-   "contrato": "Não informado",
-   "local": "Brasil",
-   "modalidade": "Remoto",
-   "plataformas": [
-    "LinkedIn (post)"
-   ],
-   "link": "https://www.linkedin.com/feed/",
-   "links": {
-    "LinkedIn (post)": "https://www.linkedin.com/feed/"
-   },
-   "descricao": "GuiaManeiro Vagas Remotas\nTiago Vasconcelos • 2º\n1 h • \nParticipar\n💼 Vaga remota: Analista de Dados Global na 3M\nTrabalho 100% remoto no Brasil, em tempo integral.\nAtuação com análise de dados de comércio eletrônico, relatórios, painéis e indicadores para equipes globais.\nVeja os detalhes e candidate-se: https://lnkd.in/gN2TJGMZ\n#VagaRemota #HomeOffice #Dados\n… mais\nAnalista de Dados Global: Tecnologia e Soluções de Comércio Eletrônico - GuiaManeiro Vagas\nAnalista de Dados Global: Tecnologia e Soluções de Comércio Eletrônico - GuiaManeiro Vagas\nguiamaneiro.com.br\n1 reação\n1\n1 comentário\n1 comentário\nGostar\nComentar\nCompartilhar\nEnviar",
-   "tipo": "analista",
-   "internacional": false,
-   "salario": {
-    "valor": "R$ 6.000 – R$ 9.000/mês",
-    "origem": "pesquisado",
-    "fonte_nome": "Estimativa de mercado por cargo e nível (JobRise 2026 / Jooble); a empresa não divulga faixa",
-    "fonte_url": "https://jobrise.io/pt/blog/tabela-de-salarios-tech-brasil-2026/"
-   },
-   "curriculo": "curriculos/linkedin-post-c1db1469f955.pdf"
-  },
-  {
-   "id": "linkedin-post-1bf47abcd19e",
-   "dia": "2026-12-17",
-   "titulo": "Administrador de Dados home office na Globalweb",
-   "empresa": "Go Jobs Brasil",
-   "contrato": "Não informado",
-   "local": "Brasil",
-   "modalidade": "Remoto",
-   "plataformas": [
-    "LinkedIn (post)"
-   ],
-   "link": "https://www.linkedin.com/feed/",
-   "links": {
-    "LinkedIn (post)": "https://www.linkedin.com/feed/"
-   },
-   "descricao": "Go Jobs Brasil\n4 h • \nSeguir\n🏠✅ Nova Vaga Remota Encontrada!\nAdministrador de Dados na Globalweb: trabalho 100% remoto, Banco de talentos. Veja atividades, requisitos e como se candidatar.\n👉🏻 https://lnkd.in/d5bnb5xJ\n#homeoffice #vagaremota\n… mais\nAdministrador de Dados home office na Globalweb\nAdministrador de Dados home office na Globalweb\nquerohome.com.br\nGostar\nComentar\nCompartilhar\nEnviar",
-   "tipo": "dba",
-   "internacional": false,
-   "salario": {
-    "valor": "R$ 7.000 – R$ 10.000/mês",
-    "origem": "pesquisado",
-    "fonte_nome": "Estimativa de mercado por cargo e nível (JobRise 2026 / Jooble); a empresa não divulga faixa",
-    "fonte_url": "https://jobrise.io/pt/blog/tabela-de-salarios-tech-brasil-2026/"
-   },
-   "curriculo": "curriculos/linkedin-post-1bf47abcd19e.pdf"
-  },
-  {
    "id": "linkedin-post-3d1ffac38072",
    "dia": "2026-12-17",
-   "titulo": "Engenheiro de Dados, Analytics e Automação (100% HOME OFFICE)",
-   "empresa": "Glauco Coreixas",
+   "titulo": "Engenheiro de Dados, Analytics e Automação",
+   "empresa": "Núcleo Engenharia Consultiva",
    "contrato": "CLT",
    "local": "Brasil",
    "modalidade": "Remoto",
@@ -571,45 +229,18 @@ window.VAGAS_DADOS = {
    "tipo": "engenheiro",
    "internacional": false,
    "salario": {
-    "valor": "R$ 9.000 – R$ 13.000/mês",
+    "valor": "R$ 9.693 – R$ 26.886/mês",
     "origem": "pesquisado",
-    "fonte_nome": "Estimativa de mercado por cargo e nível (JobRise 2026 / Jooble); a empresa não divulga faixa",
-    "fonte_url": "https://jobrise.io/pt/blog/tabela-de-salarios-tech-brasil-2026/"
+    "fonte_nome": "Salario.com.br/CAGED: cargo Engenheiro de Dados no Brasil (6.383 salários; piso–teto, mediana R$ 12.742)",
+    "fonte_url": "https://www.salario.com.br/profissao/engenheiro-de-dados-cbo-212205"
    },
    "curriculo": "curriculos/linkedin-post-3d1ffac38072.pdf"
   },
   {
-   "id": "linkedin-4503287595",
+   "id": "linkedin-post-d15f6a738fc1",
    "dia": "2026-12-17",
-   "titulo": "Analista de BI – Gestão e Curadoria de Dashboards",
-   "empresa": "FCamara",
-   "contrato": "Não informado",
-   "local": "Brasil",
-   "modalidade": "Remoto",
-   "plataformas": [
-    "LinkedIn"
-   ],
-   "link": "https://www.linkedin.com/jobs/view/4503287595/",
-   "links": {
-    "LinkedIn": "https://www.linkedin.com/jobs/view/4503287595/"
-   },
-   "descricao": "Descrição da vaga\n Nosso cliente tem uma plataforma própria para criação de dashboards, usada por várias áreas da empresa. Com o tempo, os relatórios se multiplicaram e hoje há duplicidades, indicadores divergentes e painéis que ninguém usa. Buscamos um(a) profissional para organizar esse acervo, conversar com as áreas para entender o que elas realmente precisam e propor melhorias: manter, ajustar, unificar, descontinuar ou criar novos relatórios.\n Responsabilidades e atribuições\n - Mapear os relatórios existentes na plataforma: área dona, objetivo, indicadores, fontes de dados, frequência de uso e público.\n- Identificar duplicidades, indicadores com definições diferentes e relatórios sem uso, e propor um plano de racionalização.\n- Conduzir conversas com as áreas clientes para entender as decisões que cada relatório apoia e avaliar se ele ainda faz sentido.\n- Sugerir novos relatórios ou ajustes nos atuais, com foco em clareza, usabilidade e boas práticas de visualização de dados.\n- Criar e manter um catálogo de relatórios e um glossário de indicadores (definição, fórmula, fonte e responsável).\n- Construir ou ajustar dashboards na plataforma do cliente, aprendendo a ferramenta interna.\n- Acompanhar a adoção dos relatórios e coletar feedback dos usuários de forma contínua.\n Informações adicionais\n Requisitos obrigatórios\n - Experiência com Power BI ou outra ferramenta de visualização de dados (Tableau, Looker, Qlik, Metabase, Superset ou similares).\n- Boas práticas de visualização: escolha de gráficos, hierarquia de informação, layout e foco no usuário.\n- SQL intermediário para entender e validar os dados por trás dos relatórios.\n- Comunicação clara com áreas de negócio: conduzir entrevistas, fazer boas perguntas, apresentar propostas e dizer \"não\" com argumentos.\n- Organização e capacidade de documentar.\n Desejáveis\n - Experiência com levantamento de requisitos ou atuação como analista de negócios / product owner de dados.\n- Experiência com governança de BI: catálogo de relatórios, glossário de indicadores, definição de responsáveis.\n- Facilidade para aprender ferramentas novas ou proprietárias.\n- Noções de modelagem de dados (fato e dimensão).\n Perfil comportamental\n - Curioso(a) sobre o negócio, não só sobre a ferramenta.\n- Questiona com respeito e propõe alternativas.\n- Autonomia para conduzir conversas com gestores e consolidar opiniões diferentes.\n Transformamos mundos sonhados em trajetórias reais.🧡🚀\n Aqui somos #SangueLaranja!\n Estamos há 17 anos no ",
-   "tipo": "analista",
-   "li_ap": "externa",
-   "internacional": false,
-   "salario": {
-    "valor": "R$ 6.000 – R$ 9.000/mês",
-    "origem": "pesquisado",
-    "fonte_nome": "Estimativa de mercado por cargo e nível (JobRise 2026 / Jooble); a empresa não divulga faixa",
-    "fonte_url": "https://jobrise.io/pt/blog/tabela-de-salarios-tech-brasil-2026/"
-   },
-   "curriculo": "curriculos/linkedin-4503287595.pdf"
-  },
-  {
-   "id": "linkedin-post-bc9b04235b40",
-   "dia": "2026-12-17",
-   "titulo": "FAIXA SALARIAL NO LINK] Analista de Dados Pleno (Summit Inc.)",
-   "empresa": "DEVagas",
+   "titulo": "Data Engineer, People Intelligence",
+   "empresa": "Jobgether",
    "contrato": "Não informado",
    "local": "Brasil",
    "modalidade": "Remoto",
@@ -620,16 +251,68 @@ window.VAGAS_DADOS = {
    "links": {
     "LinkedIn (post)": "https://www.linkedin.com/feed/"
    },
-   "descricao": "DEVagas\n4 min • \nSeguir\n💰 [FAIXA SALARIAL NO LINK] Analista de Dados Pleno (Summit Inc.)\n👉 Ver detalhes e aplicar: https://lnkd.in/dxdb5-g6\n📍 Híbrido (São Paulo - SP) | 💼 Contratação Imediata\n🛠️ Stack: SQL, Python, Power BI, Análise de Dados\n🚀 Candidatura rápida no portal: https://lnkd.in/dxdb5-g6\n#vagasdev #programacao #tecnologia #remoto #dev\nPara mais vagas acesse: https://lnkd.in/dnVqKi5w\n… mais\nGostar\nComentar\nCompartilhar\nEnviar\nOs comentários foram desabilitados nesta publicação. Você ainda pode reagir ou compartilhá-la.",
+   "descricao": "Bianca Fernandes\n • 2º\nTech Recruiter e Mentora de Carreira para profissionais de Tecnologia | Soft skills | LinkedIn | Currículo | Preparação para entrevistas | Posicionamento estratégico\n3 h • \nSeguir\n🔊 Vagas para Área de Dados! 🚀🚀(Compartilhando)\n📁 : Senior Data Engineer (Machine Learning)\n🏭 : Tata Consultancy Services\n🌎 : Remoto\n🔗 : https://lnkd.in/dPv7p_M7\n📁 : Senior Data Engineer\n🏭 : Peloton Consulting Group\n🌎 : Remoto\n🔗 : https://lnkd.in/dvX2BiKu\n📁 : Senior Data Engineer\n🏭 : Jobgether\n🌎 : Remoto\n🔗 : https://lnkd.in/dD7hyT2P\n📁 : Data Engineer, People Intelligence\n🏭 : Jobgether\n🌎 : Remoto\n🔗 : https://lnkd.in/dfNBtkkV\n📁 : Senior Data Engineer\n🏭 : AgileEngine\n🌎 : Remoto\n🔗 : https://lnkd.in/dkU4pKJ5\n📁 : Senior Data Engineer\n🏭 : UL Solutions\n🌎 : São Paulo, SP (Híbrido)\n🔗 : https://lnkd.in/dUzW59xA\n📁 : Engenheiro de Dados Databricks\n🏭 : Jobbol\n🌎 : São Paulo, SP (Híbrido)\n🔗 : https://lnkd.in/d2cp6bP7\n📁 : SENIOR DATA ENGINEER\n🏭 : Bosch Brasil\n🌎 : Campinas, SP (Híbrido)\n🔗 : https://lnkd.in/dUmepXEy\n📁 : Data Analyst\n🏭 : Capgemini\n🌎 : Remoto\n🔗 : https://lnkd.in/ddsVjaXA\n📁 : Data Analyst\n🏭 : Crewlia\n🌎 : Remoto\n🔗 : https://lnkd.in/dzw8gsuE\n📁 : Senior Data Analyst\n🏭 : Jobgether\n🌎 : Remoto\n🔗 : https://lnkd.in/d2P-WKB4\n📁 : Analista de BI Pleno\n🏭 : Natura\n🌎 : São Paulo, SP (Híbrido)\n🔗 : https://lnkd.in/duvAMb54\n📁 : Analista de Dados Pleno\n🏭 : Robert Half\n🌎 : São Paulo, SP (Híbrido)\n🔗 : https://lnkd.in/d6gmVvJW\n📁 : Engenheiro de IA\n🏭 : BIX Tecnologia\n🌎 : Remoto\n🔗 : https://lnkd.in/dNi3mrGw\n📁 : Senior ML Engineer\n🏭 : EPAM Systems\n🌎 : Remoto\n🔗 : https://lnkd.in/dSGhg2XP\n📁 : Senior AI Engineer\n🏭 : E-IT\n🌎 : Remoto\n🔗 : https://lnkd.in/dPtb44JK\n📁 : AI Engineer (Generative AI & LLMOps)\n🏭 : AI/R\n🌎 : Remoto\n🔗 : https://lnkd.in/d85BUTcn\n📁 : Analista de IA Pleno\n🏭 : Robert Half\n🌎 : São Paulo, SP (Híbrido)\n🔗 : https://lnkd.in/djckbWCY\n🚀🚀🚀\n… mais\nGostar\nComentar\nCompartilhar\nEnviar",
+   "tipo": "engenheiro",
+   "internacional": true,
+   "salario": {
+    "valor": "US$ 2.500 – US$ 4.500/mês (vaga internacional, faixa não divulgada)",
+    "origem": "pesquisado",
+    "fonte_nome": "Referência: vaga remota de Data Engineer da Sezzle no Brasil divulga US$ 2.800–4.500/mês",
+    "fonte_url": "https://www.linkedin.com/jobs/view/4487945636/"
+   },
+   "curriculo": "curriculos/linkedin-post-d15f6a738fc1.pdf"
+  },
+  {
+   "id": "linkedin-4503218101",
+   "dia": "2026-12-17",
+   "titulo": "Power BI Developer - Remote Work",
+   "empresa": "INDI Staffing Services",
+   "contrato": "Não informado",
+   "local": "Brasil",
+   "modalidade": "Remoto",
+   "plataformas": [
+    "LinkedIn"
+   ],
+   "link": "https://www.linkedin.com/jobs/view/4503218101/",
+   "links": {
+    "LinkedIn": "https://www.linkedin.com/jobs/view/4503218101/"
+   },
+   "descricao": "Power BI Developer, trabalho remoto. Recebida no alerta do LinkedIn; descrição completa no link da vaga.",
+   "tipo": "",
+   "internacional": true,
+   "salario": {
+    "valor": "US$ 2.500 – US$ 4.500/mês (vaga internacional, faixa não divulgada)",
+    "origem": "pesquisado",
+    "fonte_nome": "Referência: vaga remota de Data Engineer da Sezzle no Brasil divulga US$ 2.800–4.500/mês",
+    "fonte_url": "https://www.linkedin.com/jobs/view/4487945636/"
+   },
+   "curriculo": "curriculos/linkedin-4503218101.pdf"
+  },
+  {
+   "id": "linkedin-post-0da953046f72",
+   "dia": "2026-12-17",
+   "titulo": "Analista de Dados",
+   "empresa": "GEX",
+   "contrato": "Não informado",
+   "local": "Brasil",
+   "modalidade": "Remoto",
+   "plataformas": [
+    "LinkedIn (post)"
+   ],
+   "link": "https://www.linkedin.com/feed/",
+   "links": {
+    "LinkedIn (post)": "https://www.linkedin.com/feed/"
+   },
+   "descricao": "MeuHome\n1 h • \nSeguir\n💻 Stack aberta. Escritório, não.\nVagas 100% remotas em dev, dados, IA, produto, design, infra e engenharia. Cada link vai direto pra fonte oficial — conferida, sem intermediário.\n✅ 100% remotas · ✅ Verificadas · ✅ Link direto pra fonte oficial\n📋 Abertas hoje:\n1. Arquiteto de Soluções Sênior\n🏢 Vertigo Tecnologia · 🌐 100% remoto\n🔗 https://lnkd.in/diYz7d2r\n2. Dev. FullStack Java e Angular Júnior | Financeiro [Remoto]\n🏢 Outsera · 🌐 100% remoto\n🔗 https://lnkd.in/gff-4Uvy\n3. Profissional SRE/DevOps (AWS) Sênior - Remoto\n🏢 Luby · 🌐 100% remoto\n🔗 https://lnkd.in/g7Gf7GYS\n4. ASSISTENTE JR. DE IMPLEMENTAÇÃO DE IA E AUTOMAÇÃO - EMPRESA CONFIDENCIAL\n🏢 Grupo FN · 🌐 100% remoto\n🔗 https://lnkd.in/ghniN3Dh\n5. Analista de Dados\n🏢 GEX · 🌐 100% remoto\n🔗 https://lnkd.in/gy9Q-D4f\nVagas remotas verificadas todo dia 👉 https://lnkd.in/eXQPFuCy\n📲 Receba as vagas no seu Telegram: https://t.me/meuhomevagas\n#VagasTI #TrabalhoRemoto #Tecnologia #Dados #VagasRemotas\n… mais\nGostar\nComentar\nCompartilhar\nEnviar",
    "tipo": "analista",
    "internacional": false,
    "salario": {
-    "valor": "R$ 6.000 – R$ 9.000/mês",
+    "valor": "R$ 6.764 – R$ 19.605/mês",
     "origem": "pesquisado",
-    "fonte_nome": "Estimativa de mercado por cargo e nível (JobRise 2026 / Jooble); a empresa não divulga faixa",
-    "fonte_url": "https://jobrise.io/pt/blog/tabela-de-salarios-tech-brasil-2026/"
+    "fonte_nome": "Salario.com.br/CAGED: cargo Analista de Dados no Brasil (2.296 salários; piso–teto, mediana R$ 9.323)",
+    "fonte_url": "https://www.salario.com.br/profissao/analista-de-dados-cbo-211220/"
    },
-   "curriculo": "curriculos/linkedin-post-bc9b04235b40.pdf"
+   "curriculo": "curriculos/linkedin-post-0da953046f72.pdf"
   },
   {
    "id": "linkedin-4503487264",
@@ -659,10 +342,10 @@ window.VAGAS_DADOS = {
    "curriculo": "curriculos/linkedin-4503487264.pdf"
   },
   {
-   "id": "linkedin-post-d15f6a738fc1",
+   "id": "linkedin-post-e39d57bb0c1b",
    "dia": "2026-12-17",
-   "titulo": "Data Engineer, People Intelligence",
-   "empresa": "Bianca Fernandes",
+   "titulo": "Data Engineer (Azure Databricks) - Pleno",
+   "empresa": "Air Company",
    "contrato": "Não informado",
    "local": "Brasil",
    "modalidade": "Remoto",
@@ -673,94 +356,94 @@ window.VAGAS_DADOS = {
    "links": {
     "LinkedIn (post)": "https://www.linkedin.com/feed/"
    },
-   "descricao": "Bianca Fernandes\n • 2º\nTech Recruiter e Mentora de Carreira para profissionais de Tecnologia | Soft skills | LinkedIn | Currículo | Preparação para entrevistas | Posicionamento estratégico\n3 h • \nSeguir\n🔊 Vagas para Área de Dados! 🚀🚀(Compartilhando)\n📁 : Senior Data Engineer (Machine Learning)\n🏭 : Tata Consultancy Services\n🌎 : Remoto\n🔗 : https://lnkd.in/dPv7p_M7\n📁 : Senior Data Engineer\n🏭 : Peloton Consulting Group\n🌎 : Remoto\n🔗 : https://lnkd.in/dvX2BiKu\n📁 : Senior Data Engineer\n🏭 : Jobgether\n🌎 : Remoto\n🔗 : https://lnkd.in/dD7hyT2P\n📁 : Data Engineer, People Intelligence\n🏭 : Jobgether\n🌎 : Remoto\n🔗 : https://lnkd.in/dfNBtkkV\n📁 : Senior Data Engineer\n🏭 : AgileEngine\n🌎 : Remoto\n🔗 : https://lnkd.in/dkU4pKJ5\n📁 : Senior Data Engineer\n🏭 : UL Solutions\n🌎 : São Paulo, SP (Híbrido)\n🔗 : https://lnkd.in/dUzW59xA\n📁 : Engenheiro de Dados Databricks\n🏭 : Jobbol\n🌎 : São Paulo, SP (Híbrido)\n🔗 : https://lnkd.in/d2cp6bP7\n📁 : SENIOR DATA ENGINEER\n🏭 : Bosch Brasil\n🌎 : Campinas, SP (Híbrido)\n🔗 : https://lnkd.in/dUmepXEy\n📁 : Data Analyst\n🏭 : Capgemini\n🌎 : Remoto\n🔗 : https://lnkd.in/ddsVjaXA\n📁 : Data Analyst\n🏭 : Crewlia\n🌎 : Remoto\n🔗 : https://lnkd.in/dzw8gsuE\n📁 : Senior Data Analyst\n🏭 : Jobgether\n🌎 : Remoto\n🔗 : https://lnkd.in/d2P-WKB4\n📁 : Analista de BI Pleno\n🏭 : Natura\n🌎 : São Paulo, SP (Híbrido)\n🔗 : https://lnkd.in/duvAMb54\n📁 : Analista de Dados Pleno\n🏭 : Robert Half\n🌎 : São Paulo, SP (Híbrido)\n🔗 : https://lnkd.in/d6gmVvJW\n📁 : Engenheiro de IA\n🏭 : BIX Tecnologia\n🌎 : Remoto\n🔗 : https://lnkd.in/dNi3mrGw\n📁 : Senior ML Engineer\n🏭 : EPAM Systems\n🌎 : Remoto\n🔗 : https://lnkd.in/dSGhg2XP\n📁 : Senior AI Engineer\n🏭 : E-IT\n🌎 : Remoto\n🔗 : https://lnkd.in/dPtb44JK\n📁 : AI Engineer (Generative AI & LLMOps)\n🏭 : AI/R\n🌎 : Remoto\n🔗 : https://lnkd.in/d85BUTcn\n📁 : Analista de IA Pleno\n🏭 : Robert Half\n🌎 : São Paulo, SP (Híbrido)\n🔗 : https://lnkd.in/djckbWCY\n🚀🚀🚀\n… mais\nGostar\nComentar\nCompartilhar\nEnviar",
+   "descricao": "Todas as Vagas\n2 h • \nSeguir\n💼 AS MELHORES VAGAS DO DIA — Edição de Hoje (17/12/2026)\nCuradoria exclusiva com as principais posições abertas no mercado corporativo e de tecnologia (100% Remotas e Híbridas):\n1. 🔹 Pessoa Desenvolvedora Fullstack Java/React Especialista I - Tech Demanda, Operações e Fina\n🏢 Grupo Boticário · 100% Remoto\n🔗 https://lnkd.in/euVsJZZN\n2. 🔹 Data Product Manager (Home Office/Brasil)\n🏢 Programmers - AI, Data & Software · 100% Remoto\n🔗 https://lnkd.in/ecFwh--f\n3. 🔹 Pessoa Desenvolvedora IBM OpenPages\n🏢 MJV INNOVATION · 100% Remoto\n🔗 https://lnkd.in/eZGG4879\n4. 🔹 Desenvolvedor Full Stack .NET Core, Angular e Delphi Sênior\n🏢 Addvisor · 100% Remoto\n🔗 https://lnkd.in/epCiNYwy\n5. 🔹 🚀 | Full Stack Developer with Generative AI Experience | Senior\n🏢 Vem ser GX2 · 100% Remoto\n🔗 https://lnkd.in/eP4tpx-e\n6. 🔹 Arquiteto de Soluções - SR\n🏢 Zappts · 100% Remoto\n🔗 https://lnkd.in/e49ZdN-X\n7. 🔹 Engenheiro de Dados Sênior (4857)\n🏢 Keep Simple · 100% Remoto\n🔗 https://lnkd.in/eJve7d_D\n8. 🔹 Data Engineer (Azure Databricks) - (Mid-Level) | (Remote\n🏢 Air Company · 100% Remoto\n🔗 https://lnkd.in/ereh592V\n9. 🔹 AI Developer Fullstack - Pleno/Sênior\n🏢 FCamara · 100% Remoto\n🔗 https://lnkd.in/e4Jnj8P8\n10. 🔹 Engenheiro(a) de Dados & IA Sênior\n🏢 Semantix · 100% Remoto\n🔗 https://lnkd.in/eWvAENdJ\n11. 🔹 Analista Gestão de Incidentes\n🏢 Hitss Brasil · 100% Remoto\n🔗 https://lnkd.in/enAC5CeZ\n🔎 Explore e filtre mais de 78 mil vagas gratuitas em nosso portal:\nhttps://lnkd.in/ekRmB9Xz\n📲 Entre no Canal Oficial no WhatsApp para não perder novas vagas diárias:\nhttps://lnkd.in/eFGAS3KM\n#TodasAsVagas #MelhoresVagasDoDia #VagasRemotas #TrabalhoRemoto #HomeOffice #Emprego #Carreira #VagasTech\n… mais\nGostar\nComentar\nCompartilhar\nEnviar",
    "tipo": "engenheiro",
-   "internacional": true,
-   "salario": {
-    "valor": "US$ 2.500 – US$ 4.500/mês (vaga internacional, faixa não divulgada)",
-    "origem": "pesquisado",
-    "fonte_nome": "Referência: vaga remota de Data Engineer da Sezzle no Brasil divulga US$ 2.800–4.500/mês",
-    "fonte_url": "https://www.linkedin.com/jobs/view/4487945636/"
-   },
-   "curriculo": "curriculos/linkedin-post-d15f6a738fc1.pdf"
-  },
-  {
-   "id": "gupy-13044249",
-   "dia": "2026-12-16",
-   "titulo": "Analista de BI – Gestão e Curadoria de Dashboards",
-   "empresa": "VENHA SER #SANGUELARANJA 🧡🚀",
-   "contrato": "PJ",
-   "local": "Brasil",
-   "modalidade": "Remoto",
-   "plataformas": [
-    "Gupy"
-   ],
-   "link": "https://fcamara.gupy.io/job/eyJqb2JJZCI6MTMwNDQyNDksInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=",
-   "links": {
-    "Gupy": "https://fcamara.gupy.io/job/eyJqb2JJZCI6MTMwNDQyNDksInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0="
-   },
-   "descricao": "Nosso cliente tem uma plataforma\nprópria para criação de dashboards, usada por várias áreas da empresa. Com o\ntempo, os relatórios se multiplicaram e hoje há duplicidades, indicadores\ndivergentes e painéis que ninguém usa. Buscamos um(a) profissional para\norganizar esse acervo, conversar com as áreas para entender o que elas\nrealmente precisam e propor melhorias: manter, ajustar, unificar, descontinuar\nou criar novos relatórios.\nResponsabilidades e atribuições\n• \nMapear os relatórios existentes na plataforma: área\ndona, objetivo, indicadores, fontes de dados, frequência de uso e público.\n• \nIdentificar duplicidades, indicadores com definições\ndiferentes e relatórios sem uso, e propor um plano de racionalização.\n• \nConduzir conversas com as áreas clientes para entender\nas decisões que cada relatório apoia e avaliar se ele ainda faz sentido.\n• \nSugerir novos relatórios ou ajustes nos atuais, com\nfoco em clareza, usabilidade e boas práticas de visualização de dados.\n• \nCriar e manter um catálogo de relatórios e um glossário\nde indicadores (definição, fórmula, fonte e responsável).\n• \nConstruir ou ajustar dashboards na plataforma do\ncliente, aprendendo a ferramenta interna.\n• \nAcompanhar a adoção dos relatórios e coletar feedback\ndos usuários de forma contínua.\nInformações adicionaisRequisitos obrigatórios\n• \nExperiência com Power BI ou outra ferramenta de\nvisualização de dados (Tableau, Looker, Qlik, Metabase, Superset ou similares).\n• \nBoas práticas de visualização: escolha de gráficos,\nhierarquia de informação, layout e foco no usuário.\n• \nSQL intermediário para entender e validar os dados por\ntrás dos relatórios.\n• \nComunicação clara com áreas de negócio: conduzir\nentrevistas, fazer boas perguntas, apresentar propostas e dizer \"não\"\ncom argumentos.\n• \nOrganização e capacidade de documentar.\nDesejáveis\n• \nExperiência com levantamento de requisitos ou atuação\ncomo analista de negócios / product owner de dados.\n• \nExperiência com governança de BI: catálogo de\nrelatórios, glossário de indicadores, definição de responsáveis.\n• \nFacilidade para aprender ferramentas novas ou\nproprietárias.\n• \nNoções de modelagem de dados (fato e dimensão).\nPerfil comportamental\n• \nCurioso(a) sobre o negócio, não só sobre a ferramenta.\n• \nQuestiona com respeito e propõe alternativas.\n• \nAutonomia para conduzir conversas com gestores e\nconsolidar opiniões diferentes.",
-   "tipo": "analista",
    "internacional": false,
    "salario": {
-    "valor": "R$ 3.000 – R$ 7.075/mês",
+    "valor": "R$ 9.693 – R$ 26.886/mês",
     "origem": "pesquisado",
-    "fonte_nome": "Salario.com.br/CAGED: cargo Analista de BI no Brasil, todos os níveis (102.370 profissionais; faixa típica P25–P75, CLT)",
-    "fonte_url": "https://www.salario.com.br/profissao/analista-de-bi-business-intelligence/"
+    "fonte_nome": "Salario.com.br/CAGED: cargo Engenheiro de Dados no Brasil (6.383 salários; piso–teto, mediana R$ 12.742)",
+    "fonte_url": "https://www.salario.com.br/profissao/engenheiro-de-dados-cbo-212205"
    },
-   "curriculo": "curriculos/gupy-13044249.pdf"
+   "curriculo": "curriculos/linkedin-post-e39d57bb0c1b.pdf"
   },
   {
-   "id": "gupy-13044157",
-   "dia": "2026-12-16",
-   "titulo": "Consultor(a) de BI – Power BI e Databricks",
-   "empresa": "VENHA SER #SANGUELARANJA 🧡🚀",
-   "contrato": "PJ",
+   "id": "linkedin-4502134859",
+   "dia": "2026-12-17",
+   "titulo": "Data Engineer (Databricks) | PL (Remoto)",
+   "empresa": "AI/R",
+   "contrato": "Não informado",
    "local": "Brasil",
    "modalidade": "Remoto",
    "plataformas": [
-    "Gupy"
+    "LinkedIn"
    ],
-   "link": "https://fcamara.gupy.io/job/eyJqb2JJZCI6MTMwNDQxNTcsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=",
+   "link": "https://www.linkedin.com/jobs/view/4502134859/",
    "links": {
-    "Gupy": "https://fcamara.gupy.io/job/eyJqb2JJZCI6MTMwNDQxNTcsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0="
+    "LinkedIn": "https://www.linkedin.com/jobs/view/4502134859/"
    },
-   "descricao": "Estamos em busca de um consultor com experiencia de migração de relatórios de Power BI para o Databricks, usando o AI/BI Dashboards (a\nferramenta de dashboards nativa da plataforma) e o Unity Catalog como camada de\ndados governada. Buscamos um(a) profissional para conduzir a migração de ponta\na ponta: levantar o que existe hoje, recriar modelos e indicadores, reconstruir\nos dashboards e garantir que os números batem com os relatórios atuais.\nResponsabilidades e atribuições• \nFazer o inventário dos relatórios, modelos semânticos e\nfontes de dados existentes no Power BI, e definir com o cliente o que migrar,\nconsolidar ou descontinuar.\n• \nTraduzir medidas DAX, colunas calculadas e\ntransformações do Power Query para SQL, tabelas no Unity Catalog e metric\nviews.\n• \nConstruir os dashboards no Databricks AI/BI, usando a\nimportação automática (Genie Code /importBI) quando fizer sentido e ajustando\nmanualmente o que não for convertido.\n• \nRecriar as regras de segurança (RLS e permissões de\nacesso) usando os recursos do Unity Catalog.\n• \nValidar os números entre o relatório antigo e o novo,\ndocumentando e explicando eventuais diferenças.\n• \nApoiar a carga de fontes de dados que ainda não estão\nno Databricks, junto com a equipe de engenharia de dados.\n• \nDocumentar a solução e treinar os usuários-chave do\ncliente na nova ferramenta.Requisitos e qualificaçõesRequisitos obrigatórios\n• \nExperiência sólida com Power BI: modelagem dimensional,\nDAX intermediário/avançado, Power Query e publicação no Power BI Service.\n• \nExperiência prática com Databricks: Databricks SQL, SQL\nWarehouses e Unity Catalog.\n• \nSQL avançado (CTEs, window functions, otimização de\nconsultas).\n• \nVivência em pelo menos um projeto de migração de BI ou\nde dados.\n• \nBoa comunicação com áreas de negócio, inclusive para\nexplicar limitações e negociar escopo.\nDesejáveis\n• \nExperiência com Databricks AI/BI Dashboards e Genie\n(salas de perguntas em linguagem natural).\n• \nConhecimento de metric views ou outras camadas\nsemânticas (dbt Semantic Layer, Cube, etc.).\n• \nPySpark e construção de pipelines (Delta Live Tables /\nLakeflow, Jobs).\n• \nConhecimento de Azure (Data Factory, ADLS, Entra ID).\n• \nCertificação Databricks Data Analyst Associate ou Data\nEngineer Associate; certificação Microsoft PL-300.",
-   "tipo": "analista",
+   "descricao": "Data Engineer (Databricks) Pleno, vaga remota. Recebida no alerta do LinkedIn; descrição completa no link da vaga.",
+   "tipo": "",
    "internacional": false,
    "salario": {
-    "valor": "R$ 5.400 – R$ 10.400/mês",
+    "valor": "R$ 9.693 – R$ 26.886/mês",
     "origem": "pesquisado",
-    "fonte_nome": "Vagas.com: cargo Consultor de BI no Brasil, todos os níveis (amostra não informada; faixa típica)",
-    "fonte_url": "https://www.vagas.com.br/mapa-de-carreiras/cargos/consultor-de-business-intelligence"
+    "fonte_nome": "Salario.com.br/CAGED: cargo Engenheiro de Dados no Brasil (6.383 salários; piso–teto, mediana R$ 12.742)",
+    "fonte_url": "https://www.salario.com.br/profissao/engenheiro-de-dados-cbo-212205"
    },
-   "curriculo": "curriculos/gupy-13044157.pdf"
+   "curriculo": "curriculos/linkedin-4502134859.pdf"
   },
   {
-   "id": "gupy-13040368",
-   "dia": "2026-12-16",
-   "titulo": "Analista DBA/ATG Oracle – Pleno",
-   "empresa": "Oportunidades EBS-IT",
-   "contrato": "PJ",
+   "id": "linkedin-post-963644906069",
+   "dia": "2026-12-17",
+   "titulo": "Analista de Banco de Dados Pleno - SQL Server",
+   "empresa": "ACT Digital",
+   "contrato": "CLT",
    "local": "Brasil",
    "modalidade": "Remoto",
    "plataformas": [
-    "Gupy"
+    "LinkedIn (post)"
    ],
-   "link": "https://ebs-itservices.gupy.io/job/eyJqb2JJZCI6MTMwNDAzNjgsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=",
+   "link": "https://www.linkedin.com/feed/",
    "links": {
-    "Gupy": "https://ebs-itservices.gupy.io/job/eyJqb2JJZCI6MTMwNDAzNjgsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0="
+    "LinkedIn (post)": "https://www.linkedin.com/feed/"
    },
-   "descricao": "Se você possui experiência em Administração de Banco de Dados Oracle e busca novos desafios em ambientes de alta disponibilidade e missão crítica, essa oportunidade pode ser para você!Venha fazer parte da EBS-IT e atuar em projetos e operações estratégicas, contribuindo com soluções tecnológicas inovadoras, excelência técnica e qualidade nas entregas aos nossos clientes.\nResponsabilidades e atribuiçõesAdministrar e sustentar ambientes de banco de dados Oracle on-premise, realizando atividades de instalação, configuração, patching, backup, atualizações, upgrades e migrações;Administrar e gerenciar ambientes de banco de dados em nuvem, incluindo Oracle DBaaS, Amazon RDS e Microsoft Azure;Planejar, executar e acompanhar projetos de implementação, migração e modernização de ambientes de banco de dados on-premise e cloud;Monitorar e atuar na sustentação de ambientes de grande porte, garantindo disponibilidade, desempenho, segurança e estabilidade dos serviços;Analisar e solucionar incidentes e problemas técnicos, atuando na identificação de causas-raiz e implementação de melhorias;Participar de salas de crise e atividades de recuperação de desastres, em conjunto com clientes e equipes técnicas envolvidas;Realizar atendimento, análise e direcionamento de chamados, assegurando o cumprimento dos níveis de serviço estabelecidos;Contribuir com melhorias contínuas nos processos e na infraestrutura de banco de dados.\nRequisitos e qualificaçõesExperiência em administração e sustentação de ambientes de banco de dados de grande porte, missão crítica e alta disponibilidade, com conhecimentos nas seguintes tecnologias:Oracle Database;Oracle Exadata Database;Oracle E-Business Suite (EBS);Oracle RAC (Real Application Clusters);Oracle RMAN Backup e Recovery;Oracle Cloud Infrastructure (OCI);Oracle GoldenGate (OGG) e OGG4BD.Conhecimento desejável:Inglês avançado.\nInformações adicionaisHabilidades e Competências Essenciais:Capacidade analítica e habilidade para resolução de problemas complexos;Autonomia e senso de responsabilidade na condução das atividades;Organização e capacidade de priorização de demandas;Boa comunicação e relacionamento interpessoal;Proatividade e iniciativa na identificação de melhorias;Capacidade de atuação colaborativa com equipes técnicas e clientes;Comprometimento com prazos, qualidade e disponibilidade dos serviços.Informações adicionais:Modelo de contratação: Pessoa Jurídica (PJ).Modelo de trabalho: Remoto.Horário de atuação: A combinar, conforme ali",
+   "descricao": "Leonardo Miralles\n • 2º\nAnalista de BI @ Digi | Vagas todo dia | Mentora Dados | VBA | Excel | PowerBI | SQL | ETL | SAP | Provas de Conceito (POC) | Prompt Engineering\n2 h • \nSeguir\n🎯 Vaga: Analista de Banco de Dados Pleno - SQL Server\n📍 Local: Remoto\n🏢 Sobre a empresa:\nA oportunidade é divulgada pela ACT Digital para atuação em projetos focados no desenvolvimento, sustentação, integração de dados e otimização de performance em ambientes em nuvem.\n📋 Descrição e Requisitos:\n🚀 Atuação com desenvolvimento, sustentação, integração de dados e otimização de performance em ambientes AWS/RDS\n🔹 Experiência comprovada com SQL Server\n🔸 Desenvolvimento de Stored Procedures, Views, Functions e Triggers\n📊 Análise de Execution Plans e otimização de consultas\n⚡ Conhecimento em Performance Tuning, índices, estatísticas e troubleshooting\n🔄 Vivência com integração de sistemas, processos ETL e grandes volumes de dados\n⭐ Diferenciais incluem SQL Server Integration Services (SSIS), modelagem de dados, PowerDesigner e administração/governança de dados\n✅ Perfil analítico, proativo, com boa comunicação e capacidade de resolução de problemas\n📄 Modelo de contratação CLT\n🔗 Candidate-se aqui: https://lnkd.in/deg55naa\n-----\nPare de garimpar vaga às 22h, depois do expediente: no Mentora Dados PRO ela chega filtrada no seu WhatsApp.\n📌 https://lnkd.in/d9uEjPXE\n#VagasDeDados #DBA #SQLServer #BancoDeDados #VagaRemota\n… mais\nAnalista de Banco de Dados Pleno – SQL Server\nAnalista de Banco de Dados Pleno – SQL Server\nmentoradados.com\n5 reações\n5\n1 comentário\n1 comentário\nGostar\nComentar\nCompartilhar\nEnviar",
    "tipo": "dba",
    "internacional": false,
    "salario": {
     "valor": "R$ 6.367 – R$ 15.960/mês",
     "origem": "pesquisado",
-    "fonte_nome": "Salario.com.br/CAGED: cargo Administrador de Banco de Dados no Brasil, todos os níveis (média R$ 9.464; piso–teto, CLT)",
-    "fonte_url": "https://www.salario.com.br/profissao/administrador-de-banco-de-dados-cbo-212305"
+    "fonte_nome": "Salario.com.br/CAGED: cargo Administrador de Banco de Dados no Brasil (5.326 salários; piso–teto, mediana R$ 8.703)",
+    "fonte_url": "https://www.salario.com.br/profissao/dba-cbo-212305/"
    },
-   "curriculo": "curriculos/gupy-13040368.pdf"
+   "curriculo": "curriculos/linkedin-post-963644906069.pdf"
+  },
+  {
+   "id": "linkedin-post-c1db1469f955",
+   "dia": "2026-12-17",
+   "titulo": "Analista de Dados Global",
+   "empresa": "3M",
+   "contrato": "Não informado",
+   "local": "Brasil",
+   "modalidade": "Remoto",
+   "plataformas": [
+    "LinkedIn (post)"
+   ],
+   "link": "https://www.linkedin.com/feed/",
+   "links": {
+    "LinkedIn (post)": "https://www.linkedin.com/feed/"
+   },
+   "descricao": "GuiaManeiro Vagas Remotas\nTiago Vasconcelos • 2º\n1 h • \nParticipar\n💼 Vaga remota: Analista de Dados Global na 3M\nTrabalho 100% remoto no Brasil, em tempo integral.\nAtuação com análise de dados de comércio eletrônico, relatórios, painéis e indicadores para equipes globais.\nVeja os detalhes e candidate-se: https://lnkd.in/gN2TJGMZ\n#VagaRemota #HomeOffice #Dados\n… mais\nAnalista de Dados Global: Tecnologia e Soluções de Comércio Eletrônico - GuiaManeiro Vagas\nAnalista de Dados Global: Tecnologia e Soluções de Comércio Eletrônico - GuiaManeiro Vagas\nguiamaneiro.com.br\n1 reação\n1\n1 comentário\n1 comentário\nGostar\nComentar\nCompartilhar\nEnviar",
+   "tipo": "analista",
+   "internacional": false,
+   "salario": {
+    "valor": "R$ 6.764 – R$ 19.605/mês",
+    "origem": "pesquisado",
+    "fonte_nome": "Salario.com.br/CAGED: cargo Analista de Dados no Brasil (2.296 salários; piso–teto, mediana R$ 9.323)",
+    "fonte_url": "https://www.salario.com.br/profissao/analista-de-dados-cbo-211220/"
+   },
+   "curriculo": "curriculos/linkedin-post-c1db1469f955.pdf"
   },
   {
    "id": "linkedin-4502121481",
@@ -816,32 +499,6 @@ window.VAGAS_DADOS = {
    "curriculo": "curriculos/indeed-b9e0a3d9de4f5bdd.pdf"
   },
   {
-   "id": "whatsapp-dadosbsb-20261216-b5f92c66",
-   "dia": "2026-12-16",
-   "titulo": "OPORTUNIDADE | ANALISTA DE BANCO DE DADOS PLENO SQL SERVER",
-   "empresa": "Grupo Dados BSB",
-   "contrato": "CLT",
-   "local": "Brasil",
-   "modalidade": "Remoto",
-   "plataformas": [
-    "WhatsApp"
-   ],
-   "link": "https://web.whatsapp.com/",
-   "links": {
-    "WhatsApp": "https://web.whatsapp.com/"
-   },
-   "descricao": " OPORTUNIDADE | ANALISTA DE BANCO DE DADOS PLENO – SQL SERVER\n\n Modelo de atuação: 100% remoto\n Contratação: CLT + Benefícios\n\nEstamos em busca de um(a) profissional com experiência em SQL Server para atuar no desenvolvimento, sustentação, integração de dados e otimização de performance em ambientes AWS/RDS.\n\n Requisitos:\n\nExperiência com SQL Server;\nDesenvolvimento de Stored Procedures, Views, Functions e Triggers;\nAnálise de Execution Plans e otimização de consultas;\nConhecimento em Performance Tuning, índices, estatísticas e troubleshooting;\nExperiência com integração de sistemas e processos ETL;\nVivência com grandes volumes de dados.\n\n Diferenciais:\n\nSQL Server Integration Services (SSIS);\nModelagem de dados;\nPowerDesigner;\nAdministração e governança de dados.\n\n Buscamos um profissional analítico, proativo, com boa comunicação e capacidade de resolução de problemas.\n\n Interessados devem encaminhar o currículo com a pretensão para:\n(contato no post do grupo)\nCompartilhe com quem possa ter interesse!\n#VagasDeTI #SQLServer #BancoDeDados #VagasRemotas #ACTDigital\n\n\n\n\n\n\n\n(contato no post do grupo)",
-   "tipo": "dba",
-   "internacional": false,
-   "salario": {
-    "valor": "R$ 7.000 – R$ 10.000/mês",
-    "origem": "pesquisado",
-    "fonte_nome": "Estimativa de mercado por cargo e nível (JobRise 2026 / Jooble); a empresa não divulga faixa",
-    "fonte_url": "https://jobrise.io/pt/blog/tabela-de-salarios-tech-brasil-2026/"
-   },
-   "curriculo": "curriculos/whatsapp-dadosbsb-20261216-b5f92c66.pdf"
-  },
-  {
    "id": "gupy-13043394",
    "dia": "2026-12-16",
    "titulo": "ADMINISTRADOR DE DADOS",
@@ -868,31 +525,82 @@ window.VAGAS_DADOS = {
    "curriculo": "curriculos/gupy-13043394.pdf"
   },
   {
-   "id": "linkedin-4501198593",
+   "id": "gupy-13044249",
    "dia": "2026-12-16",
-   "titulo": "Analista DBA/ATG Oracle – Pleno",
-   "empresa": "EBS-IT",
-   "contrato": "Não informado",
+   "titulo": "Analista de BI – Gestão e Curadoria de Dashboards",
+   "empresa": "FCamara",
+   "contrato": "PJ",
    "local": "Brasil",
    "modalidade": "Remoto",
    "plataformas": [
-    "LinkedIn"
+    "Gupy"
    ],
-   "link": "https://www.linkedin.com/jobs/view/4501198593/",
+   "link": "https://fcamara.gupy.io/job/eyJqb2JJZCI6MTMwNDQyNDksInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=",
    "links": {
-    "LinkedIn": "https://www.linkedin.com/jobs/view/4501198593/"
+    "Gupy": "https://fcamara.gupy.io/job/eyJqb2JJZCI6MTMwNDQyNDksInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0="
    },
-   "descricao": "Se você possui experiência em Administração de Banco de Dados Oracle e busca novos desafios em ambientes de alta disponibilidade e missão crítica, essa oportunidade pode ser para você!\nVenha fazer parte da EBS-IT e atuar em projetos e operações estratégicas, contribuindo com soluções tecnológicas inovadoras, excelência técnica e qualidade nas entregas aos nossos clientes.\n Responsabilidades e atribuições\n - Administrar e sustentar ambientes de banco de dados Oracle on-premise, realizando atividades de instalação, configuração, patching, backup, atualizações, upgrades e migrações;\n- Administrar e gerenciar ambientes de banco de dados em nuvem, incluindo Oracle DBaaS, Amazon RDS e Microsoft Azure;\n- Planejar, executar e acompanhar projetos de implementação, migração e modernização de ambientes de banco de dados on-premise e cloud;\n- Monitorar e atuar na sustentação de ambientes de grande porte, garantindo disponibilidade, desempenho, segurança e estabilidade dos serviços;\n- Analisar e solucionar incidentes e problemas técnicos, atuando na identificação de causas-raiz e implementação de melhorias;\n- Participar de salas de crise e atividades de recuperação de desastres, em conjunto com clientes e equipes técnicas envolvidas;\n- Realizar atendimento, análise e direcionamento de chamados, assegurando o cumprimento dos níveis de serviço estabelecidos;\n- Contribuir com melhorias contínuas nos processos e na infraestrutura de banco de dados.\n Requisitos e qualificações\n Experiência em administração e sustentação de ambientes de banco de dados de grande porte, missão crítica e alta disponibilidade, com conhecimentos nas seguintes tecnologias:\n - Oracle Database;\n- Oracle Exadata Database;\n- Oracle E-Business Suite (EBS);\n- Oracle RAC (Real Application Clusters);\n- Oracle RMAN Backup e Recovery;\n- Oracle Cloud Infrastructure (OCI);\n- Oracle GoldenGate (OGG) e OGG4BD.\n Conhecimento desejável:\n - Inglês avançado.\n Informações adicionais\n Habilidades e Competências Essenciais:\n - Capacidade analítica e habilidade para resolução de problemas complexos;\n- Autonomia e senso de responsabilidade na condução das atividades;\n- Organização e capacidade de priorização de demandas;\n- Boa comunicação e relacionamento interpessoal;\n- Proatividade e iniciativa na identificação de melhorias;\n- Capacidade de atuação colaborativa com equipes técnicas e clientes;\n- Comprometimento com prazos, qualidade e disponibilidade dos serviços.\n Informações adicionais:\n Modelo de contratação: Pesso",
-   "tipo": "dba",
-   "li_ap": "externa",
+   "descricao": "Nosso cliente tem uma plataforma\nprópria para criação de dashboards, usada por várias áreas da empresa. Com o\ntempo, os relatórios se multiplicaram e hoje há duplicidades, indicadores\ndivergentes e painéis que ninguém usa. Buscamos um(a) profissional para\norganizar esse acervo, conversar com as áreas para entender o que elas\nrealmente precisam e propor melhorias: manter, ajustar, unificar, descontinuar\nou criar novos relatórios.\nResponsabilidades e atribuições\n• \nMapear os relatórios existentes na plataforma: área\ndona, objetivo, indicadores, fontes de dados, frequência de uso e público.\n• \nIdentificar duplicidades, indicadores com definições\ndiferentes e relatórios sem uso, e propor um plano de racionalização.\n• \nConduzir conversas com as áreas clientes para entender\nas decisões que cada relatório apoia e avaliar se ele ainda faz sentido.\n• \nSugerir novos relatórios ou ajustes nos atuais, com\nfoco em clareza, usabilidade e boas práticas de visualização de dados.\n• \nCriar e manter um catálogo de relatórios e um glossário\nde indicadores (definição, fórmula, fonte e responsável).\n• \nConstruir ou ajustar dashboards na plataforma do\ncliente, aprendendo a ferramenta interna.\n• \nAcompanhar a adoção dos relatórios e coletar feedback\ndos usuários de forma contínua.\nInformações adicionaisRequisitos obrigatórios\n• \nExperiência com Power BI ou outra ferramenta de\nvisualização de dados (Tableau, Looker, Qlik, Metabase, Superset ou similares).\n• \nBoas práticas de visualização: escolha de gráficos,\nhierarquia de informação, layout e foco no usuário.\n• \nSQL intermediário para entender e validar os dados por\ntrás dos relatórios.\n• \nComunicação clara com áreas de negócio: conduzir\nentrevistas, fazer boas perguntas, apresentar propostas e dizer \"não\"\ncom argumentos.\n• \nOrganização e capacidade de documentar.\nDesejáveis\n• \nExperiência com levantamento de requisitos ou atuação\ncomo analista de negócios / product owner de dados.\n• \nExperiência com governança de BI: catálogo de\nrelatórios, glossário de indicadores, definição de responsáveis.\n• \nFacilidade para aprender ferramentas novas ou\nproprietárias.\n• \nNoções de modelagem de dados (fato e dimensão).\nPerfil comportamental\n• \nCurioso(a) sobre o negócio, não só sobre a ferramenta.\n• \nQuestiona com respeito e propõe alternativas.\n• \nAutonomia para conduzir conversas com gestores e\nconsolidar opiniões diferentes.",
+   "tipo": "analista",
    "internacional": false,
    "salario": {
-    "valor": "R$ 7.000 – R$ 10.000/mês",
+    "valor": "R$ 3.000 – R$ 7.075/mês",
     "origem": "pesquisado",
-    "fonte_nome": "Estimativa de mercado por cargo e nível (JobRise 2026 / Jooble); a empresa não divulga faixa",
-    "fonte_url": "https://jobrise.io/pt/blog/tabela-de-salarios-tech-brasil-2026/"
+    "fonte_nome": "Salario.com.br/CAGED: cargo Analista de BI no Brasil, todos os níveis (102.370 profissionais; faixa típica P25–P75, CLT)",
+    "fonte_url": "https://www.salario.com.br/profissao/analista-de-bi-business-intelligence/"
    },
-   "curriculo": "curriculos/linkedin-4501198593.pdf"
+   "curriculo": "curriculos/gupy-13044249.pdf"
+  },
+  {
+   "id": "gupy-13044157",
+   "dia": "2026-12-16",
+   "titulo": "Consultor(a) de BI – Power BI e Databricks",
+   "empresa": "FCamara",
+   "contrato": "PJ",
+   "local": "Brasil",
+   "modalidade": "Remoto",
+   "plataformas": [
+    "Gupy"
+   ],
+   "link": "https://fcamara.gupy.io/job/eyJqb2JJZCI6MTMwNDQxNTcsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=",
+   "links": {
+    "Gupy": "https://fcamara.gupy.io/job/eyJqb2JJZCI6MTMwNDQxNTcsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0="
+   },
+   "descricao": "Estamos em busca de um consultor com experiencia de migração de relatórios de Power BI para o Databricks, usando o AI/BI Dashboards (a\nferramenta de dashboards nativa da plataforma) e o Unity Catalog como camada de\ndados governada. Buscamos um(a) profissional para conduzir a migração de ponta\na ponta: levantar o que existe hoje, recriar modelos e indicadores, reconstruir\nos dashboards e garantir que os números batem com os relatórios atuais.\nResponsabilidades e atribuições• \nFazer o inventário dos relatórios, modelos semânticos e\nfontes de dados existentes no Power BI, e definir com o cliente o que migrar,\nconsolidar ou descontinuar.\n• \nTraduzir medidas DAX, colunas calculadas e\ntransformações do Power Query para SQL, tabelas no Unity Catalog e metric\nviews.\n• \nConstruir os dashboards no Databricks AI/BI, usando a\nimportação automática (Genie Code /importBI) quando fizer sentido e ajustando\nmanualmente o que não for convertido.\n• \nRecriar as regras de segurança (RLS e permissões de\nacesso) usando os recursos do Unity Catalog.\n• \nValidar os números entre o relatório antigo e o novo,\ndocumentando e explicando eventuais diferenças.\n• \nApoiar a carga de fontes de dados que ainda não estão\nno Databricks, junto com a equipe de engenharia de dados.\n• \nDocumentar a solução e treinar os usuários-chave do\ncliente na nova ferramenta.Requisitos e qualificaçõesRequisitos obrigatórios\n• \nExperiência sólida com Power BI: modelagem dimensional,\nDAX intermediário/avançado, Power Query e publicação no Power BI Service.\n• \nExperiência prática com Databricks: Databricks SQL, SQL\nWarehouses e Unity Catalog.\n• \nSQL avançado (CTEs, window functions, otimização de\nconsultas).\n• \nVivência em pelo menos um projeto de migração de BI ou\nde dados.\n• \nBoa comunicação com áreas de negócio, inclusive para\nexplicar limitações e negociar escopo.\nDesejáveis\n• \nExperiência com Databricks AI/BI Dashboards e Genie\n(salas de perguntas em linguagem natural).\n• \nConhecimento de metric views ou outras camadas\nsemânticas (dbt Semantic Layer, Cube, etc.).\n• \nPySpark e construção de pipelines (Delta Live Tables /\nLakeflow, Jobs).\n• \nConhecimento de Azure (Data Factory, ADLS, Entra ID).\n• \nCertificação Databricks Data Analyst Associate ou Data\nEngineer Associate; certificação Microsoft PL-300.",
+   "tipo": "analista",
+   "internacional": false,
+   "salario": {
+    "valor": "R$ 5.400 – R$ 10.400/mês",
+    "origem": "pesquisado",
+    "fonte_nome": "Vagas.com: cargo Consultor de BI no Brasil, todos os níveis (amostra não informada; faixa típica)",
+    "fonte_url": "https://www.vagas.com.br/mapa-de-carreiras/cargos/consultor-de-business-intelligence"
+   },
+   "curriculo": "curriculos/gupy-13044157.pdf"
+  },
+  {
+   "id": "gupy-13040368",
+   "dia": "2026-12-16",
+   "titulo": "Analista DBA/ATG Oracle – Pleno",
+   "empresa": "EBS-IT",
+   "contrato": "PJ",
+   "local": "Brasil",
+   "modalidade": "Remoto",
+   "plataformas": [
+    "Gupy"
+   ],
+   "link": "https://ebs-itservices.gupy.io/job/eyJqb2JJZCI6MTMwNDAzNjgsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=",
+   "links": {
+    "Gupy": "https://ebs-itservices.gupy.io/job/eyJqb2JJZCI6MTMwNDAzNjgsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0="
+   },
+   "descricao": "Se você possui experiência em Administração de Banco de Dados Oracle e busca novos desafios em ambientes de alta disponibilidade e missão crítica, essa oportunidade pode ser para você!Venha fazer parte da EBS-IT e atuar em projetos e operações estratégicas, contribuindo com soluções tecnológicas inovadoras, excelência técnica e qualidade nas entregas aos nossos clientes.\nResponsabilidades e atribuiçõesAdministrar e sustentar ambientes de banco de dados Oracle on-premise, realizando atividades de instalação, configuração, patching, backup, atualizações, upgrades e migrações;Administrar e gerenciar ambientes de banco de dados em nuvem, incluindo Oracle DBaaS, Amazon RDS e Microsoft Azure;Planejar, executar e acompanhar projetos de implementação, migração e modernização de ambientes de banco de dados on-premise e cloud;Monitorar e atuar na sustentação de ambientes de grande porte, garantindo disponibilidade, desempenho, segurança e estabilidade dos serviços;Analisar e solucionar incidentes e problemas técnicos, atuando na identificação de causas-raiz e implementação de melhorias;Participar de salas de crise e atividades de recuperação de desastres, em conjunto com clientes e equipes técnicas envolvidas;Realizar atendimento, análise e direcionamento de chamados, assegurando o cumprimento dos níveis de serviço estabelecidos;Contribuir com melhorias contínuas nos processos e na infraestrutura de banco de dados.\nRequisitos e qualificaçõesExperiência em administração e sustentação de ambientes de banco de dados de grande porte, missão crítica e alta disponibilidade, com conhecimentos nas seguintes tecnologias:Oracle Database;Oracle Exadata Database;Oracle E-Business Suite (EBS);Oracle RAC (Real Application Clusters);Oracle RMAN Backup e Recovery;Oracle Cloud Infrastructure (OCI);Oracle GoldenGate (OGG) e OGG4BD.Conhecimento desejável:Inglês avançado.\nInformações adicionaisHabilidades e Competências Essenciais:Capacidade analítica e habilidade para resolução de problemas complexos;Autonomia e senso de responsabilidade na condução das atividades;Organização e capacidade de priorização de demandas;Boa comunicação e relacionamento interpessoal;Proatividade e iniciativa na identificação de melhorias;Capacidade de atuação colaborativa com equipes técnicas e clientes;Comprometimento com prazos, qualidade e disponibilidade dos serviços.Informações adicionais:Modelo de contratação: Pessoa Jurídica (PJ).Modelo de trabalho: Remoto.Horário de atuação: A combinar, conforme ali",
+   "tipo": "dba",
+   "internacional": false,
+   "salario": {
+    "valor": "R$ 6.367 – R$ 15.960/mês",
+    "origem": "pesquisado",
+    "fonte_nome": "Salario.com.br/CAGED: cargo Administrador de Banco de Dados no Brasil, todos os níveis (média R$ 9.464; piso–teto, CLT)",
+    "fonte_url": "https://www.salario.com.br/profissao/administrador-de-banco-de-dados-cbo-212305"
+   },
+   "curriculo": "curriculos/gupy-13040368.pdf"
   },
   {
    "id": "indeed-6df6917932240e58",
@@ -913,66 +621,12 @@ window.VAGAS_DADOS = {
    "tipo": "engenheiro",
    "internacional": false,
    "salario": {
-    "valor": "R$ 9.000 – R$ 13.000/mês",
+    "valor": "R$ 9.693 – R$ 26.886/mês",
     "origem": "pesquisado",
-    "fonte_nome": "Estimativa de mercado por cargo e nível (JobRise 2026 / Jooble); a empresa não divulga faixa",
-    "fonte_url": "https://jobrise.io/pt/blog/tabela-de-salarios-tech-brasil-2026/"
+    "fonte_nome": "Salario.com.br/CAGED: cargo Engenheiro de Dados no Brasil (6.383 salários; piso–teto, mediana R$ 12.742)",
+    "fonte_url": "https://www.salario.com.br/profissao/engenheiro-de-dados-cbo-212205"
    },
    "curriculo": "curriculos/indeed-6df6917932240e58.pdf"
-  },
-  {
-   "id": "linkedin-4493053730",
-   "dia": "2026-12-16",
-   "titulo": "Database SRE",
-   "empresa": "Concentrix",
-   "contrato": "Não informado",
-   "local": "Brasil",
-   "modalidade": "Remoto",
-   "plataformas": [
-    "LinkedIn"
-   ],
-   "link": "https://www.linkedin.com/jobs/view/4493053730/",
-   "links": {
-    "LinkedIn": "https://www.linkedin.com/jobs/view/4493053730/"
-   },
-   "descricao": "Job Title\n Database SRE\n Job Description\n New position dedicated to AI development effort on the Infra team AI projects. Main focus is the infra automation (IaC) and AIOPS with auto-healing. Secondary focus is pipeline automation for cloud/infra and app deployment where gaps exist.\nWe're Concentrix. The intelligent transformation partner. Solution-focused. Tech-powered. Intelligence-fueled.\nThe global technology and services leader that powers the world’s best brands, today and into the future. We’re solution-focused, tech-powered, intelligence-fueled. With unique data and insights, deep industry expertise, and advanced technology solutions, we’re the intelligent transformation partner that powers a world that works, helping companies become refreshingly simple to work, interact, and transact with. We shape new game-changing careers in over 70 countries, attracting the best talent.\nIn our Information Technology and Global Security team, you will deliver the latest technology infrastructure, transformative software solutions and industry-leading global security for our staff and clients. You will work with the best in the world to design, implement and strategize IT, security, application development, innovation, and solutions in today’s hyperconnected world. You will be part of the technology team that is core to our vision of develop, build and run the future of Integrated Services.\nOur game-changers around the world have devoted their careers to ensuring every relationship is exceptional. And we’re proud to be recognized with awards such as \"World's Best Workplaces,\" “Best Companies for Career Growth,” and “Best Company Culture,” year after year.\nWe embrace our game-changers with open arms, people from diverse backgrounds, who are curious and willing to learn. Your natural talent to help others and go beyond WOW for our customers will fit right in with what we do and who we are.\nJoin us and be part of this journey towards greater opportunities and brighter futures.\nThe IT Production Engineering team is hiring three hands-on engineers to build, transition, and operate the multi-cloud production platform that supports GPO products.\nThe GPO team leads target architecture and platform planning. Our team works with GPO during design, brings production and operational requirements into those decisions, implements the agreed architecture, and runs the resulting platform. This is not a design-only or operations-only position. You will work across infrastructure ",
-   "tipo": "dba",
-   "li_ap": "externa",
-   "internacional": true,
-   "salario": {
-    "valor": "US$ 2.500 – US$ 4.500/mês (vaga internacional, faixa não divulgada)",
-    "origem": "pesquisado",
-    "fonte_nome": "Referência: vaga remota de Data Engineer da Sezzle no Brasil divulga US$ 2.800–4.500/mês",
-    "fonte_url": "https://www.linkedin.com/jobs/view/4487945636/"
-   },
-   "curriculo": "curriculos/linkedin-4493053730.pdf"
-  },
-  {
-   "id": "linkedin-4501533052",
-   "dia": "2026-12-15",
-   "titulo": "Oracle Pl/SQL EBS Developer",
-   "empresa": "AGM Tech Solutions - A Woman and Latina-owned IT Staffing Firm-an Inc. 5000 company",
-   "contrato": "Não informado",
-   "local": "Brasil",
-   "modalidade": "Remoto",
-   "plataformas": [
-    "LinkedIn (Simplificada)"
-   ],
-   "link": "https://www.linkedin.com/jobs/view/4501533052/",
-   "links": {
-    "LinkedIn (Simplificada)": "https://www.linkedin.com/jobs/view/4501533052/"
-   },
-   "descricao": "NOW HIRING: Oracle PL/SQL Performance Engineer (Nearshore) BRAZIL At AGM Tech Solutions, we partner with high-impact enterprise and mid-size clients to solve complex challenges through top-tier IT talent. Our direct client is hiring, and we'd love to connect you with the opportunity.\n Qualifications \n - 5+ years of Oracle SQL and PL/SQL with a strong performance-tuning focus\n Required Skills \n - 5+ years of Oracle SQL and PL/SQL with a strong performance-tuning focus\n- Execution plan analysis, AWR/ASH, tracing/TKPROF, indexing, and optimizer statistics\n- Oracle E-Business Suite (R12) technical experience\n- Git-based source control and change management\n #Hiring #OraclePLSQL #OracleEBS #PerformanceTuning #DatabaseEngineer #NearshoreJobs #ITStaffing #TechJobs #AGMTechSolutions",
-   "tipo": "analista",
-   "li_ap": "simplificada",
-   "internacional": true,
-   "salario": {
-    "valor": "US$ 2.500 – US$ 4.500/mês (vaga internacional, faixa não divulgada)",
-    "origem": "pesquisado",
-    "fonte_nome": "Referência: vaga remota de Data Engineer da Sezzle no Brasil divulga US$ 2.800–4.500/mês",
-    "fonte_url": "https://www.linkedin.com/jobs/view/4487945636/"
-   },
-   "curriculo": "curriculos/linkedin-4501533052.pdf"
   },
   {
    "id": "gupy-13031363",

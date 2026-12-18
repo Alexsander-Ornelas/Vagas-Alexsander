@@ -946,5 +946,95 @@
   "chave": "jobbol|analista de dados junior 200dev",
   "motivo": "Descrição cita Recife e não confirma vaga remota",
   "em": "2026-12-15"
+ },
+ {
+  "id": "linkedin-post-a080db828c8d",
+  "chave": "summit inc|vaga data analyst remoto",
+  "motivo": "vaga sênior na descrição",
+  "em": "2026-12-17"
+ },
+ {
+  "id": "linkedin-4502008770",
+  "chave": "insi|analista de governanca e qualidade de dados ii",
+  "motivo": "híbrida 3x, não é remota",
+  "em": "2026-12-17"
+ },
+ {
+  "id": "linkedin-post-bc9b04235b40",
+  "chave": "devagas|faixa salarial no link analista de dados pleno summit inc",
+  "motivo": "híbrida em São Paulo",
+  "em": "2026-12-17"
+ },
+ {
+  "id": "linkedin-4502326236",
+  "chave": "jobgether|chief data analyst",
+  "motivo": "cargo de liderança (Chief), exige 7+ anos",
+  "em": "2026-12-17"
+ },
+ {
+  "id": "linkedin-4432233676",
+  "chave": "lenatec|analista rede com dados jr",
+  "motivo": "cargo de redes, não de dados/BI",
+  "em": "2026-12-17"
+ },
+ {
+  "id": "linkedin-post-4f4f8850998c",
+  "chave": "tatiana muller|vaga digital analytics developer remoto ou lisboa campo grande",
+  "motivo": "tagging web, exige português de Portugal nativo",
+  "em": "2026-12-17"
+ },
+ {
+  "id": "linkedin-4493053730",
+  "chave": "concentrix|database sre",
+  "motivo": "SRE/infra, não é dados/BI",
+  "em": "2026-12-17"
+ },
+ {
+  "id": "linkedin-4501533052",
+  "chave": "agm tech solutions a woman and latina owned it staffing firm an inc 5000 company|oracle pl sql ebs developer",
+  "motivo": "desenvolvedor PL/SQL, não é dados/BI",
+  "em": "2026-12-17"
+ },
+ {
+  "id": "linkedin-post-331c87e2575c",
+  "chave": "vanessa brito|administrador a de dados globalweb",
+  "motivo": "repetida: Administrador de Dados Globalweb (Gupy)",
+  "em": "2026-12-17"
+ },
+ {
+  "id": "linkedin-post-1bf47abcd19e",
+  "chave": "go jobs brasil|administrador de dados home office na globalweb",
+  "motivo": "repetida: Administrador de Dados Globalweb (Gupy)",
+  "em": "2026-12-17"
+ },
+ {
+  "id": "linkedin-post-bae037304fb5",
+  "chave": "herbert durante perazzelli|vaga analista de dados 100 remoto",
+  "motivo": "repetida: mesmo anúncio Nerdin",
+  "em": "2026-12-17"
+ },
+ {
+  "id": "whatsapp-dadosbsb-20261216-b5f92c66",
+  "chave": "grupo dados bsb|oportunidade analista de banco de dados pleno sql server",
+  "motivo": "repetida: DBA SQL Server ACT Digital",
+  "em": "2026-12-17"
+ },
+ {
+  "id": "linkedin-4501198593",
+  "chave": "ebs it|analista dba atg oracle pleno",
+  "motivo": "repetida: DBA Oracle EBS-IT (Gupy)",
+  "em": "2026-12-17"
+ },
+ {
+  "id": "linkedin-4502331276",
+  "chave": "jobgether|analista dba atg oracle pleno",
+  "motivo": "repetida: DBA Oracle EBS-IT (Gupy)",
+  "em": "2026-12-17"
+ },
+ {
+  "id": "linkedin-4503287595",
+  "chave": "fcamara|analista de bi gestao e curadoria de dashboards",
+  "motivo": "repetida: Analista de BI Curadoria de Dashboards FCamara (Gupy)",
+  "em": "2026-12-17"
  }
 ]
