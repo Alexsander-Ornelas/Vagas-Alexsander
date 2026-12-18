@@ -1482,5 +1482,19 @@
   "sal": "",
   "link": "https://br.indeed.com/viewjob?jk=34af5e0930252790",
   "desc": "Vivência com Jira, Jira Service Management (JSM) e processos de registro de horas (timesheet); Conhecimento ou experiência em Capacity Planning, Workforce…"
+ },
+ {
+  "id": "indeed-00ccb59760913b17",
+  "src": [
+   "Indeed"
+  ],
+  "tit": "Consultor(a) de BI – Power BI e Databricks",
+  "emp": "VENHA SER #SANGUELARANJA",
+  "dia": "2026-12-17",
+  "loc_txt": "Remoto",
+  "remoto": true,
+  "sal": "",
+  "link": "https://br.indeed.com/viewjob?jk=00ccb59760913b17",
+  "desc": "Apoiar a carga de fontes de dados que ainda não estão no Databricks, junto com a equipe de engenharia de dados."
  }
 ]
