@@ -135,7 +135,12 @@ window.VAGAS_DADOS = {
     "fonte_nome": "Salario.com.br/CAGED: cargo Analista de Dados no Brasil (2.296 salários; piso–teto, mediana R$ 9.323)",
     "fonte_url": "https://www.salario.com.br/profissao/analista-de-dados-cbo-211220/"
    },
-   "curriculo": "curriculos/linkedin-post-ccfae6e9f4c7.pdf"
+   "curriculo": "curriculos/linkedin-post-ccfae6e9f4c7.pdf",
+   "candidatura": {
+    "status": "enviada",
+    "data": "2026-12-17",
+    "aplicada_em": "2026-12-17T23:30:45-03:00"
+   }
   },
   {
    "id": "linkedin-post-3f7ec2679303",
@@ -161,7 +166,12 @@ window.VAGAS_DADOS = {
     "fonte_nome": "Salario.com.br/CAGED: cargo Analista de Dados no Brasil (2.296 salários; piso–teto, mediana R$ 9.323)",
     "fonte_url": "https://www.salario.com.br/profissao/analista-de-dados-cbo-211220/"
    },
-   "curriculo": "curriculos/linkedin-post-3f7ec2679303.pdf"
+   "curriculo": "curriculos/linkedin-post-3f7ec2679303.pdf",
+   "candidatura": {
+    "status": "enviada",
+    "data": "2026-12-17",
+    "aplicada_em": "2026-12-17T23:30:45-03:00"
+   }
   },
   {
    "id": "linkedin-post-d69027f4ae06",

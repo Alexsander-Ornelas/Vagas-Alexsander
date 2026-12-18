@@ -1,6 +1,6 @@
 // Arquivo reescrito pela automação. Não editar à mão.
 window.STATUS_DADOS = {
- "atualizado_em": "2026-12-17T23:25:20-03:00",
+ "atualizado_em": "2026-12-17T23:30:45-03:00",
  "candidaturas": [
   {
    "titulo": "Engenheiro de Dados SR (Integração SAP)",
@@ -2645,6 +2645,38 @@ window.STATUS_DADOS = {
    "link": "https://sejaglobalweb.gupy.io/job/eyJqb2JJZCI6MTMwNDMzOTQsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=",
    "automatica": true,
    "aplicada_em": "2026-12-17T23:25:20-03:00"
+  },
+  {
+   "titulo": "Analista de Dados Industriais Pleno",
+   "empresa": "Summit Inc.",
+   "local": "Brasil · Remoto",
+   "plataforma": "LinkedIn (post)",
+   "candidatura": "17/12/2026",
+   "data_aprox": "2026-12-17",
+   "status": "Aguardando retorno",
+   "etapa": "Candidatura enviada pela automação (pedido pelo site)",
+   "etapa_atual": null,
+   "etapas_total": null,
+   "observacao": "",
+   "link": "https://www.linkedin.com/feed/",
+   "automatica": true,
+   "aplicada_em": "2026-12-17T23:30:45-03:00"
+  },
+  {
+   "titulo": "Analista de Dados e Migração de Sistemas",
+   "empresa": "Summit Inc.",
+   "local": "Brasil · Remoto",
+   "plataforma": "LinkedIn (post)",
+   "candidatura": "17/12/2026",
+   "data_aprox": "2026-12-17",
+   "status": "Aguardando retorno",
+   "etapa": "Candidatura enviada pela automação (pedido pelo site)",
+   "etapa_atual": null,
+   "etapas_total": null,
+   "observacao": "",
+   "link": "https://www.linkedin.com/feed/",
+   "automatica": true,
+   "aplicada_em": "2026-12-17T23:30:45-03:00"
   }
  ],
  "plataformas": [
