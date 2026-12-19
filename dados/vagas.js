@@ -1,6 +1,6 @@
 // Arquivo reescrito pela automação a cada rodada. Não editar à mão.
 window.VAGAS_DADOS = {
- "atualizado_em": "2026-12-19T20:16:20-03:00",
+ "atualizado_em": "2026-12-19T20:51:18-03:00",
  "vagas": [
   {
    "id": "linkedin-post-c45d152edd18",
@@ -79,6 +79,32 @@ window.VAGAS_DADOS = {
     "fonte_url": "https://jobrise.io/pt/blog/tabela-de-salarios-tech-brasil-2026/"
    },
    "curriculo": "curriculos/linkedin-post-fe8984e57586.pdf"
+  },
+  {
+   "id": "linkedin-post-8b152bbab74c",
+   "dia": "2026-12-19",
+   "titulo": "Analista de BI - https://lnkd.in/dNPnv8Qv",
+   "empresa": "Renda Remota",
+   "contrato": "Não informado",
+   "local": "Brasil",
+   "modalidade": "Remoto",
+   "plataformas": [
+    "LinkedIn (post)"
+   ],
+   "link": "https://www.linkedin.com/feed/",
+   "links": {
+    "LinkedIn (post)": "https://www.linkedin.com/feed/"
+   },
+   "descricao": "Renda Remota\n5 h • \nSeguir\nVagas remotas de Dados e IA que entraram hoje no Renda Remota:\nEnterprise AI Deployment Strategist - https://lnkd.in/dNjTqrNz\nAI Trainer (Urdu) - https://lnkd.in/djyybDe5\nFreeCAD Mechanical Design Evaluation Expert - https://lnkd.in/dkXYk7RZ\nAnalista de BI - https://lnkd.in/dNPnv8Qv\nConfirme na página de cada vaga se ela segue aberta e se aceita candidatos do Brasil.\n#RendaRemota #TrabalhoRemoto #VagasRemotas #Dados #InteligenciaArtificial #VagasTech\n… mais\nGostar\nComentar\nCompartilhar\nEnviar",
+   "tipo": "analista",
+   "internacional": false,
+   "salario": {
+    "valor": "R$ 6.000 – R$ 9.000/mês",
+    "origem": "pesquisado",
+    "fonte_nome": "Estimativa de mercado por cargo e nível (JobRise 2026 / Jooble); a empresa não divulga faixa",
+    "fonte_url": "https://jobrise.io/pt/blog/tabela-de-salarios-tech-brasil-2026/"
+   },
+   "curriculo": "curriculos/linkedin-post-8b152bbab74c.pdf"
   },
   {
    "id": "linkedin-post-02bbc4c770bd",
@@ -186,6 +212,58 @@ window.VAGAS_DADOS = {
    "curriculo": "curriculos/linkedin-post-0016a7936bcb.pdf"
   },
   {
+   "id": "linkedin-post-c5fddcab083c",
+   "dia": "2026-12-19",
+   "titulo": "Vaga remota: Engenheiro de Dados na +A Educação.",
+   "empresa": "GuiaManeiro Vagas Remotas",
+   "contrato": "Não informado",
+   "local": "Brasil",
+   "modalidade": "Remoto",
+   "plataformas": [
+    "LinkedIn (post)"
+   ],
+   "link": "https://www.linkedin.com/feed/",
+   "links": {
+    "LinkedIn (post)": "https://www.linkedin.com/feed/"
+   },
+   "descricao": "GuiaManeiro Vagas Remotas\nTiago Vasconcelos • 2º\n3 h • \nParticipar\nVaga remota: Engenheiro de Dados na +A Educação.\nTrabalho 100% remoto em tempo integral, com pipelines de dados, SQL, Python, ETL, ELT e cloud.\nDetalhes e candidatura: https://lnkd.in/dtWt-DRb\n… mais\nEngenheiro de Dados - GuiaManeiro Vagas\nEngenheiro de Dados - GuiaManeiro Vagas\nguiamaneiro.com.br\nGostar\nComentar\nCompartilhar\nEnviar",
+   "tipo": "engenheiro",
+   "internacional": false,
+   "salario": {
+    "valor": "R$ 9.000 – R$ 13.000/mês",
+    "origem": "pesquisado",
+    "fonte_nome": "Estimativa de mercado por cargo e nível (JobRise 2026 / Jooble); a empresa não divulga faixa",
+    "fonte_url": "https://jobrise.io/pt/blog/tabela-de-salarios-tech-brasil-2026/"
+   },
+   "curriculo": "curriculos/linkedin-post-c5fddcab083c.pdf"
+  },
+  {
+   "id": "linkedin-post-9a8531124403",
+   "dia": "2026-12-19",
+   "titulo": "Vaga remota: Analista de Dados Pleno na Compass UOL.",
+   "empresa": "GuiaManeiro Vagas Remotas",
+   "contrato": "Não informado",
+   "local": "Brasil",
+   "modalidade": "Remoto",
+   "plataformas": [
+    "LinkedIn (post)"
+   ],
+   "link": "https://www.linkedin.com/feed/",
+   "links": {
+    "LinkedIn (post)": "https://www.linkedin.com/feed/"
+   },
+   "descricao": "GuiaManeiro Vagas Remotas\nTiago Vasconcelos • 2º\n7 h • \nParticipar\nVaga remota: Analista de Dados Pleno na Compass UOL.\nTrabalho remoto no Brasil, tempo integral. Atuação com SQL, Python e IA generativa.\nDetalhes e candidatura: https://lnkd.in/dvc9JxFX\n#VagaRemota #HomeOffice #Dados\n… mais\nAnalista de Dados Pleno - GuiaManeiro Vagas\nAnalista de Dados Pleno - GuiaManeiro Vagas\nguiamaneiro.com.br\n0 \n1 compartilhamento\n1 compartilhamento\nGostar\nComentar\nCompartilhar\nEnviar",
+   "tipo": "analista",
+   "internacional": false,
+   "salario": {
+    "valor": "R$ 6.000 – R$ 9.000/mês",
+    "origem": "pesquisado",
+    "fonte_nome": "Estimativa de mercado por cargo e nível (JobRise 2026 / Jooble); a empresa não divulga faixa",
+    "fonte_url": "https://jobrise.io/pt/blog/tabela-de-salarios-tech-brasil-2026/"
+   },
+   "curriculo": "curriculos/linkedin-post-9a8531124403.pdf"
+  },
+  {
    "id": "linkedin-4503319357",
    "dia": "2026-12-19",
    "titulo": "Engenheiro de Dados Pleno",
@@ -291,6 +369,58 @@ window.VAGAS_DADOS = {
     "fonte_url": "https://www.linkedin.com/jobs/view/4487945636/"
    },
    "curriculo": "curriculos/linkedin-4504312598.pdf"
+  },
+  {
+   "id": "linkedin-post-87bf83b98602",
+   "dia": "2026-12-19",
+   "titulo": "VAGA REMOTA: ENGENHEIRO DE DADOS, ANALYTICS E AUTOMAÇÃO",
+   "empresa": "Cinthia Daniele",
+   "contrato": "CLT",
+   "local": "Brasil",
+   "modalidade": "Remoto",
+   "plataformas": [
+    "LinkedIn (post)"
+   ],
+   "link": "https://www.linkedin.com/feed/",
+   "links": {
+    "LinkedIn (post)": "https://www.linkedin.com/feed/"
+   },
+   "descricao": "Cinthia Daniele\n • 2º\nRecrutadora que faz candidatos gerarem entrevistas e propostas em poucos dias| Mentora de Carreira do Time JP Bradley | +10 mil entrevistas geradas para nossos clientes | Mentorados na Ambev, Boticário, Amazon e mais\nAcesse meu site\n2 h • \nSeguir\n📍 VAGA REMOTA: ENGENHEIRO DE DADOS, ANALYTICS E AUTOMAÇÃO\n⠀\n💰FAIXA SALARIAL DE MERCADO PARA O CARGO: Média de R$ 14.557, com faixa de R$ 9.593 a R$ 26.180 (referência: pesquisas salariais de mercado para Engenheiro de Dados, atualizadas em dezembro/2026). Salário da vaga não divulgado.\n⠀\nUma empresa brasileira de engenharia consultiva, fundada em 1990 e presente nas principais capitais do país, abriu essa vaga em regime efetivo, 100% remota (home office) e em tempo integral. As inscrições vão até 01/02/2027. Vaga também para PcD.\n⠀\n📌 O que você vai fazer:\n-> Desenvolver soluções de dados, analytics e automação que aumentem a produtividade e a confiabilidade das informações\n-> Entender necessidades de negócio e transformá-las em soluções digitais\n-> Atuar da investigação do problema ao desenvolvimento, implantação e evolução da solução\n-> Trabalhar com Databricks, SQL, Power BI e práticas de CI/CD em ambiente corporativo\n-> Aplicar dados e tecnologia em processos de engenharia, manutenção e planejamento\n⠀\n👤 Perfil que querem:\n-> Formação superior completa em Engenharia, de qualquer modalidade\n-> Experiência ou conhecimento consistente em desenvolvimento de soluções com Databricks\n-> Conhecimento sólido em SQL (consultas, transformação e manipulação de dados)\n-> Conhecimento em CI/CD, versionamento e processos de implantação\n-> Power BI: dashboards, relatórios, DAX, Power Query, modelagem e gerenciamento no Power BI Service\n⠀\nInteressado(a)? Comenta aqui embaixo \"ANALYTICS\" e eu te mando o link direto da vaga por mensagem (DM).\n… mais\n5 reações\n5\n4 comentários\n4 comentários\nGostar\nComentar\nCompartilhar\nEnviar",
+   "tipo": "engenheiro",
+   "internacional": false,
+   "salario": {
+    "valor": "R$ 9.000 – R$ 13.000/mês",
+    "origem": "pesquisado",
+    "fonte_nome": "Estimativa de mercado por cargo e nível (JobRise 2026 / Jooble); a empresa não divulga faixa",
+    "fonte_url": "https://jobrise.io/pt/blog/tabela-de-salarios-tech-brasil-2026/"
+   },
+   "curriculo": "curriculos/linkedin-post-87bf83b98602.pdf"
+  },
+  {
+   "id": "linkedin-post-0c9ecb87dc5b",
+   "dia": "2026-12-19",
+   "titulo": "Agora busco oportunidades como Analista de Sistemas Jr. ou Analista de Dados Jr.",
+   "empresa": "Anderson Machado",
+   "contrato": "Não informado",
+   "local": "Brasil",
+   "modalidade": "Remoto",
+   "plataformas": [
+    "LinkedIn (post)"
+   ],
+   "link": "mailto:anderson361163@gmail.com",
+   "links": {
+    "LinkedIn (post)": "mailto:anderson361163@gmail.com"
+   },
+   "descricao": "Anderson Machado\n • 2º\nPessoa Desenvolvedor | Analista de Sistemas Jr. | Java 8 - 17| Angular 17 - 20 |\n8 h • Editado • \nSeguir\nApós 7 anos atuando como Analista de Sistemas, encerrei meu ciclo na AT&Santos em busca de novos desafios para minha evolução profissional. Agradeço à SMADS/GSUAS/CGB pelo período de trabalho conjunto.\nAgora busco oportunidades como Analista de Sistemas Jr. ou Analista de Dados Jr.\nO que posso agregar:\n✅ Coleta de requisitos, arquitetura, construção e manutenção de sistemas e bases de dados\n✅ Construção e automação de cargas e extrações de dados em executáveis (.exe), simplificando cruzamentos e limpezas de dados\n✅ Análise, inspeção, construção de testes automatizados e resolução de bugs\nTecnologias:\nJava 8 | Spring Boot | Hibernate / JPA | Maven | MySQL | Python | Angular + PrimeNG | Bootstrap | Thymeleaf / JSP | Apache Tomcat | Docker | Cypress | GitHub | Windows Server | CentOS | Cypress\nDisponibilidade:\n🎯 Imediata\n🎯 Remoto, híbrido ou presencial (preferência pela capital paulista)\nSe você conhece uma vaga que combine com esse perfil, ou quer trocar uma ideia, me chame por mensagem ou comente aqui. Compartilhar o post também ajuda muito. Obrigado! 🙏\nE-mail de contato: (contato no post)\n#OpenToWork #AnalistaDeSistemas #Java #SpringBoot #Angular #Python #TI #SãoPaulo #SQL\n… mais\n5 reações\n5\nGostar\nComentar\nCompartilhar\nEnviar\nSomente suas conexões podem comentar esta publicação. Você ainda pode reagir ou compartilhá-la.",
+   "tipo": "analista",
+   "internacional": false,
+   "salario": {
+    "valor": "R$ 4.000 – R$ 6.000/mês",
+    "origem": "pesquisado",
+    "fonte_nome": "Estimativa de mercado por cargo e nível (JobRise 2026 / Jooble); a empresa não divulga faixa",
+    "fonte_url": "https://jobrise.io/pt/blog/tabela-de-salarios-tech-brasil-2026/"
+   },
+   "curriculo": "curriculos/linkedin-post-0c9ecb87dc5b.pdf"
   },
   {
    "id": "linkedin-post-dd6e6960961b",
