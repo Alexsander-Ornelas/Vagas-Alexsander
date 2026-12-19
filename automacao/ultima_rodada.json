@@ -1,13 +1,6 @@
 {
- "quando": "2026-12-18T22:15:29-03:00",
- "novas": [
-  {
-   "id": "indeed-9229f14322e7daf2",
-   "titulo": "[Job-33096] Mid Level Data Engineer, Brazil",
-   "empresa": "CI&T",
-   "plataforma": "Indeed"
-  }
- ],
+ "quando": "2026-12-18T23:00:09-03:00",
+ "novas": [],
  "buscas": [
   "busca_publicas.json",
   "busca_email_ok.json"
