@@ -1120,5 +1120,53 @@
   "chave": "venha ser sanguelaranja|consultor a de bi power bi e databricks",
   "motivo": "Duplicada: já enviada em 17/12 (FCamara)",
   "em": "2026-12-17"
+ },
+ {
+  "id": "linkedin-4502559968",
+  "chave": "virtustant|automation data engineer",
+  "motivo": "Título interno diz Senior (sênior fora da regra)",
+  "em": "2026-12-18"
+ },
+ {
+  "id": "linkedin-post-8152cbfbdbfe",
+  "chave": "vagas remotas|agile master junior analista de dados e desenvolvedor x via https lnkd in eqefqsyy",
+  "motivo": "Post agregador com várias vagas, sem vaga específica de dados",
+  "em": "2026-12-18"
+ },
+ {
+  "id": "linkedin-post-ae2340a4c842",
+  "chave": "todas as vagas|data engineer azure databricks mid level remote",
+  "motivo": "Repetida: mesma vaga Data Engineer Azure Databricks (AI/R)",
+  "em": "2026-12-18"
+ },
+ {
+  "id": "linkedin-post-99327ac88281",
+  "chave": "recruta vagas home office|data engineer azure databricks mid level ai r",
+  "motivo": "Repetida: mesma vaga Data Engineer Azure Databricks (outro post)",
+  "em": "2026-12-18"
+ },
+ {
+  "id": "linkedin-post-ac106418ceb5",
+  "chave": "todas as vagas|analista de dados hrmj",
+  "motivo": "Presencial em São Paulo (lista de vagas)",
+  "em": "2026-12-18"
+ },
+ {
+  "id": "linkedin-post-ad02400f90fc",
+  "chave": "leonardo miralles|vaga analista de banco de dados pleno sql server",
+  "motivo": "Cargo de DBA/banco de dados, fora de dados/BI",
+  "em": "2026-12-18"
+ },
+ {
+  "id": "linkedin-post-9243a7de870d",
+  "chave": "ingo ferreira|gestao operacional tecnologia manutencao logistica analista de dados power bi",
+  "motivo": "Post de lista INDT: vagas sênior/presencial/híbrido, sem vaga remota Jr/Pleno de dados",
+  "em": "2026-12-18"
+ },
+ {
+  "id": "linkedin-post-14f2d32b0f52",
+  "chave": "herbert perazzelli|vaga analista de dados 100 remoto",
+  "motivo": "Repetida: mesma vaga Analista de Dados Nerdin 100907",
+  "em": "2026-12-18"
  }
 ]

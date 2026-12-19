@@ -6,8 +6,8 @@ window.VAGAS_DADOS = {
    "id": "linkedin-post-20f00ff365db",
    "dia": "2026-12-18",
    "titulo": "Engenheiro de Dados AWS Pleno | Dataside",
-   "empresa": "vaguinhas",
-   "contrato": "CLT",
+   "empresa": "Dataside",
+   "contrato": "PJ",
    "local": "Brasil",
    "modalidade": "Remoto",
    "plataformas": [
@@ -27,33 +27,6 @@ window.VAGAS_DADOS = {
     "fonte_url": "https://jobrise.io/pt/blog/tabela-de-salarios-tech-brasil-2026/"
    },
    "curriculo": "curriculos/linkedin-post-20f00ff365db.pdf"
-  },
-  {
-   "id": "linkedin-4502559968",
-   "dia": "2026-12-18",
-   "titulo": "Automation & Data Engineer",
-   "empresa": "Virtustant",
-   "contrato": "Não informado",
-   "local": "Brasil",
-   "modalidade": "Remoto",
-   "plataformas": [
-    "LinkedIn"
-   ],
-   "link": "https://www.linkedin.com/jobs/view/4502559968/",
-   "links": {
-    "LinkedIn": "https://www.linkedin.com/jobs/view/4502559968/"
-   },
-   "descricao": "To apply, you will only have to fill a short form on our website that will take you less than 5 minutes.\n Job Title: Senior Healthcare Automation & Data Engineer (Revenue Cycle & Billing)\n About The Company\n - The company’s first in-house technical hire: a senior developer who embeds in operations, learns the workflows, and builds automation and data tools for revenue cycle and billing\n Role snapshot\n - Title: Senior Healthcare Automation & Data Engineer (Revenue Cycle & Billing)\n- Company: US occupational health company based in Hawaii (confidential)\n- Reports to: Head of Operations; works closely with the Director of Revenue Cycle Management (pharmaceutical billing)\n- Engagement: full-time, remote\n- Seniority: mid-level\n- Core hours: the team works 8am to 5pm Hawaii time (HST, UTC-10)\n- Required overlap: at least 3 to 4 hours with the Hawaii morning; about 7 hours is ideal\n- Team: works alongside the company’s outsourced IT provider, which keeps infrastructure, support and hardware\n- Growth path: first of a small dev team; will later guide and review junior developers\n About The Role\n - \n- The company is a US occupational health provider; its revenue cycle and pharmaceutical billing teams sit in Hawaii, the US mainland and offshore\n- \n- An outsourced provider handles infrastructure and day-to-day IT, but nobody is close enough to the work to automate it\n- \n- First 3 to 6 months: work inside operations to learn how billing, collections and reporting actually run\n- \n- After that: build tools that remove manual steps, aiming for steady practical wins, not one large platform rebuild\n- \n- Starts with a data and reporting engine for pharmaceutical billing, then grows into revenue cycle automation, spreadsheet consolidation and AI agents\n- \n- Everything must meet HIPAA requirements; compliance comes before speed\n What You’ll Do\n - \n- Embed with the operations, billing and revenue cycle teams for the first 3 to 6 months; map workflows, find the manual steps and gaps\n- \n- Build a data and reporting engine for pharmaceutical billing: payment posting data from 2015 forward, automated reports and Tableau-style dashboards\n- \n- Turn the billing lead’s existing business model and specs into a working build, and say clearly what is and isn’t feasible\n- \n- Automate revenue cycle management (RCM) steps across US and offshore teams; enhance the current process, keep a human in the loop where needed\n- \n- Extract usable data from EHR/EMR systems (including Epic) that offer l",
-   "tipo": "engenheiro",
-   "li_ap": "externa",
-   "internacional": true,
-   "salario": {
-    "valor": "US$ 2.500 – US$ 4.500/mês (vaga internacional, faixa não divulgada)",
-    "origem": "pesquisado",
-    "fonte_nome": "Referência: vaga remota de Data Engineer da Sezzle no Brasil divulga US$ 2.800–4.500/mês",
-    "fonte_url": "https://www.linkedin.com/jobs/view/4487945636/"
-   },
-   "curriculo": "curriculos/linkedin-4502559968.pdf"
   },
   {
    "id": "linkedin-post-2905d60267ad",
@@ -85,7 +58,7 @@ window.VAGAS_DADOS = {
    "id": "linkedin-post-40d637a7192e",
    "dia": "2026-12-18",
    "titulo": "Vaga remota - Data Engineer (Azure Databricks) - (Mid-Level)",
-   "empresa": "Vagas Remotas - Brasil, Europa e EUA",
+   "empresa": "AI/R",
    "contrato": "Não informado",
    "local": "Brasil",
    "modalidade": "Remoto",
@@ -106,32 +79,6 @@ window.VAGAS_DADOS = {
     "fonte_url": "https://jobrise.io/pt/blog/tabela-de-salarios-tech-brasil-2026/"
    },
    "curriculo": "curriculos/linkedin-post-40d637a7192e.pdf"
-  },
-  {
-   "id": "linkedin-post-8152cbfbdbfe",
-   "dia": "2026-12-18",
-   "titulo": "Agile Master Júnior, Analista de Dados e Desenvolvedor x-via https://lnkd.in/eQeFqSYY",
-   "empresa": "Vagas Remotas",
-   "contrato": "Não informado",
-   "local": "Brasil",
-   "modalidade": "Remoto",
-   "plataformas": [
-    "LinkedIn (post)"
-   ],
-   "link": "https://www.linkedin.com/feed/",
-   "links": {
-    "LinkedIn (post)": "https://www.linkedin.com/feed/"
-   },
-   "descricao": "Vagas Remotas\n2 h • \nSeguir\n🩷 Lista de Vagas Home Office 18/12\n➡️ Assistente Financeiro, Assistente Tributário e Analista de Conciliação Financeira https://lnkd.in/ew9_AFiK\n➡️ Assistente de Compras, Assistente de Contas a Pagar, Assistente de Planejamento e Estágio https://lnkd.in/eHzHbnXs\n➡️ Analistas de Relacionamento Júnior, Analista de BI e Analista Jurídico https://lnkd.in/eRgFzPUp\n➡️ Agente de Recrutamento, Assistente de Benefícios e Analista de QA Júnior https://lnkd.in/gMa5ejud\n➡️ Analista de Suporte Júnior, Analista de Documentação Júnior e Desenvolvedor https://lnkd.in/e5F6xP-t\n➡️ Analista de Customer Success, Analista de Implementação (CS) e Desenvolvedor(a) https://lnkd.in/etxrxBGq\n➡️ Agile Master Júnior, Analista de Dados e Desenvolvedor x-via https://lnkd.in/eQeFqSYY\n➡️ Analista de Governança, Business Analyst e Especialista de FP&A https://lnkd.in/ej-R9mr5\n➡️ Analista de Contas a Pagar, Analista SOC e Analista de Employer Branding https://lnkd.in/gMhVpzW2\n➡️ Analista de CRO Júnior, Analista de Dados e Desenvolvedor https://lnkd.in/edyth994\nAcompanhe mais vagas remotas no Telegram ou Whatsapp: https://lnkd.in/dxWiR88S\nEm todas as notícias há o espaço dedicado sobre o recrutamento de contratante e demais detalhes, tal qual informado ao longo dos textos, para seguir na leitura.\nDesde já, que logo estejas no emprego desejado 🙏\n… mais\n2 reações\n2\nGostar\nComentar\nCompartilhar\nEnviar",
-   "tipo": "analista",
-   "internacional": false,
-   "salario": {
-    "valor": "R$ 4.000 – R$ 6.000/mês",
-    "origem": "pesquisado",
-    "fonte_nome": "Estimativa de mercado por cargo e nível (JobRise 2026 / Jooble); a empresa não divulga faixa",
-    "fonte_url": "https://jobrise.io/pt/blog/tabela-de-salarios-tech-brasil-2026/"
-   },
-   "curriculo": "curriculos/linkedin-post-8152cbfbdbfe.pdf"
   },
   {
    "id": "linkedin-post-850a864b567f",
@@ -158,58 +105,6 @@ window.VAGAS_DADOS = {
     "fonte_url": "https://jobrise.io/pt/blog/tabela-de-salarios-tech-brasil-2026/"
    },
    "curriculo": "curriculos/linkedin-post-850a864b567f.pdf"
-  },
-  {
-   "id": "linkedin-post-ae2340a4c842",
-   "dia": "2026-12-18",
-   "titulo": "Data Engineer (Azure Databricks) - (Mid-Level) | (Remote",
-   "empresa": "Todas as Vagas",
-   "contrato": "Não informado",
-   "local": "Brasil",
-   "modalidade": "Remoto",
-   "plataformas": [
-    "LinkedIn (post)"
-   ],
-   "link": "https://www.linkedin.com/feed/",
-   "links": {
-    "LinkedIn (post)": "https://www.linkedin.com/feed/"
-   },
-   "descricao": "Todas as Vagas\n5 h • \nSeguir\n💼 AS MELHORES VAGAS DO DIA — Edição de Hoje (17/12/2026)\nCuradoria exclusiva com as principais posições abertas no mercado corporativo e de tecnologia (100% Remotas e Híbridas):\n1. 🔹 Pessoa Desenvolvedora Fullstack Java/React Especialista I - Tech Demanda, Operações e Fina\n🏢 Grupo Boticário · 100% Remoto\n🔗 https://lnkd.in/euVsJZZN\n2. 🔹 Data Product Manager (Home Office/Brasil)\n🏢 Programmers - AI, Data & Software · 100% Remoto\n🔗 https://lnkd.in/ecFwh--f\n3. 🔹 Pessoa Desenvolvedora IBM OpenPages\n🏢 MJV INNOVATION · 100% Remoto\n🔗 https://lnkd.in/eZGG4879\n4. 🔹 Desenvolvedor Full Stack .NET Core, Angular e Delphi Sênior\n🏢 Addvisor · 100% Remoto\n🔗 https://lnkd.in/epCiNYwy\n5. 🔹 🚀 | Full Stack Developer with Generative AI Experience | Senior\n🏢 Vem ser GX2 · 100% Remoto\n🔗 https://lnkd.in/eP4tpx-e\n6. 🔹 Arquiteto de Soluções - SR\n🏢 Zappts · 100% Remoto\n🔗 https://lnkd.in/e49ZdN-X\n7. 🔹 Engenheiro de Dados Sênior (4857)\n🏢 Keep Simple · 100% Remoto\n🔗 https://lnkd.in/eJve7d_D\n8. 🔹 Data Engineer (Azure Databricks) - (Mid-Level) | (Remote\n🏢 Air Company · 100% Remoto\n🔗 https://lnkd.in/ereh592V\n9. 🔹 AI Developer Fullstack - Pleno/Sênior\n🏢 FCamara · 100% Remoto\n🔗 https://lnkd.in/e4Jnj8P8\n10. 🔹 Engenheiro(a) de Dados & IA Sênior\n🏢 Semantix · 100% Remoto\n🔗 https://lnkd.in/eWvAENdJ\n11. 🔹 Analista Gestão de Incidentes\n🏢 Hitss Brasil · 100% Remoto\n🔗 https://lnkd.in/enAC5CeZ\n🔎 Explore e filtre mais de 78 mil vagas gratuitas em nosso portal:\nhttps://lnkd.in/ekRmB9Xz\n📲 Entre no Canal Oficial no WhatsApp para não perder novas vagas diárias:\nhttps://lnkd.in/eFGAS3KM\n#TodasAsVagas #MelhoresVagasDoDia #VagasRemotas #TrabalhoRemoto #HomeOffice #Emprego #Carreira #VagasTech\n… mais\nGostar\nComentar\nCompartilhar\nEnviar",
-   "tipo": "engenheiro",
-   "internacional": false,
-   "salario": {
-    "valor": "R$ 9.000 – R$ 13.000/mês",
-    "origem": "pesquisado",
-    "fonte_nome": "Estimativa de mercado por cargo e nível (JobRise 2026 / Jooble); a empresa não divulga faixa",
-    "fonte_url": "https://jobrise.io/pt/blog/tabela-de-salarios-tech-brasil-2026/"
-   },
-   "curriculo": "curriculos/linkedin-post-ae2340a4c842.pdf"
-  },
-  {
-   "id": "linkedin-post-ac106418ceb5",
-   "dia": "2026-12-18",
-   "titulo": "ANALISTA DE DADOS - HRMJ",
-   "empresa": "Todas as Vagas",
-   "contrato": "Não informado",
-   "local": "Brasil",
-   "modalidade": "Remoto",
-   "plataformas": [
-    "LinkedIn (post)"
-   ],
-   "link": "https://www.linkedin.com/feed/",
-   "links": {
-    "LinkedIn (post)": "https://www.linkedin.com/feed/"
-   },
-   "descricao": "Todas as Vagas\n1 h • \nSeguir\n☕ Desperta Vagas — Edição de Hoje \\(18/12/2026\\)\nSeu primeiro café com as melhores oportunidades abertas no mercado nacional. Separamos as posições mais buscadas do momento em diferentes áreas e formatos \\(Remotas, Híbridas e Presenciais\\):\n1. 🔹 GERENTE DE VENDAS SEMINOVOS I \\| SINOP \\| MT\n🏢 Localiza&Co · Presencial · Sinop\n🔗 https://lnkd.in/enmc_Nfd\n2. 🔹 Especialista II - Planejamento Comercial e BI \\(Truss Internacional\\)\n🏢 Grupo Boticário · Híbrido · São José dos Pinhais\n🔗 https://lnkd.in/eysDR97r\n3. 🔹 Assistente Administrativo – IPHAC Porto Alegre\n🏢 IPHAC - Instituto Promover · Presencial · Porto Alegre\n🔗 https://lnkd.in/eRdfVbqA\n4. 🔹 Auxiliar de Recursos Humanos\n🏢 Master Cargas Brasil · Presencial · São José dos Pinhais\n🔗 https://lnkd.in/e7kiC3-7\n5. 🔹 Estagiário em Engenharia \\(Suporte\\) - SOLENIS\n🏢 Michael Page \\| Enterprise Solutions 2 · Presencial · Sorocaba\n🔗 https://lnkd.in/eW2T8BFB\n6. 🔹 ANALISTA DE DADOS - HRMJ\n🏢 Instituto Social Mais Saúde · Presencial · São Paulo\n🔗 https://lnkd.in/er9h4Rg4\n7. 🔹 Estagiário - People Analytics \\| Diretoria RH\n🏢 Programa Super Talentos · Presencial · Três Lagoas\n🔗 https://lnkd.in/efP_t--U\n8. 🔹 Assistente de Relacionamento com Cliente I\n🏢 Unimed Porto Alegre · Presencial · Porto Alegre\n🔗 https://lnkd.in/euVJ8fzT\n☕💬 E para começarmos o dia alinhados: qual tipo de vaga, cargo ou área você mais quer ver por aqui nas próximas edições? Deixe nos comentários! 👇\n🔎 Explore e filtre mais de 78 mil vagas gratuitas em nosso portal:\nhttps://lnkd.in/eTpQh6FU\n📲 Entre no Canal Oficial no WhatsApp para não perder novas vagas ao longo do dia:\nhttps://lnkd.in/eFGAS3KM\n#DespertaVagas #TodasAsVagas #VagasDeEmprego #Emprego #Carreira #VagasAbertas #Trabalho #Oportunidades\n… mais\nGostar\nComentar\nCompartilhar\nEnviar",
-   "tipo": "analista",
-   "internacional": false,
-   "salario": {
-    "valor": "R$ 6.000 – R$ 9.000/mês",
-    "origem": "pesquisado",
-    "fonte_nome": "Estimativa de mercado por cargo e nível (JobRise 2026 / Jooble); a empresa não divulga faixa",
-    "fonte_url": "https://jobrise.io/pt/blog/tabela-de-salarios-tech-brasil-2026/"
-   },
-   "curriculo": "curriculos/linkedin-post-ac106418ceb5.pdf"
   },
   {
    "id": "linkedin-4504151821",
@@ -265,36 +160,10 @@ window.VAGAS_DADOS = {
    "curriculo": "curriculos/linkedin-post-c4a6cf09bcd4.pdf"
   },
   {
-   "id": "linkedin-post-99327ac88281",
-   "dia": "2026-12-18",
-   "titulo": "DATA ENGINEER (AZURE DATABRICKS) - MID-LEVEL | AI/R",
-   "empresa": "Recruta | Vagas Home Office",
-   "contrato": "Não informado",
-   "local": "Brasil",
-   "modalidade": "Remoto",
-   "plataformas": [
-    "LinkedIn (post)"
-   ],
-   "link": "https://www.linkedin.com/feed/",
-   "links": {
-    "LinkedIn (post)": "https://www.linkedin.com/feed/"
-   },
-   "descricao": "Recruta | Vagas Home Office\n1 h • \nSeguir\nDATA ENGINEER (AZURE DATABRICKS) - MID-LEVEL | AI/R\nEmpresa: AI/R\nModalidade: Remoto\nContratação: Efetivo\nPublicação: 17/12/2026\nPrazo de inscrição: 15/02/2027\nVaga também para PcD.\nAtividades:\n* Desenvolver e manter pipelines de dados ETL/ELT.\n* Realizar ingestão, transformação e integração de dados.\n* Construir ambientes Data Lake e Lakehouse.\n* Atuar na arquitetura, qualidade, segurança e governança de dados.\n* Monitorar e aprimorar soluções em produção.\n Requisitos:\n* Experiência em Engenharia de Dados.\n* SQL avançado, Python e PySpark.\n* Conhecimento em Azure Data Factory, Azure Data Lake e Databricks.\n* Experiência com SAP Datasphere.\n* Conhecimento em ETL/ELT, modelagem de dados, Git e CI/CD.\n Diferenciais:\n* Integrações via APIs.\n* Oracle Database, SQL Server e Power BI.\n* Experiência com dados industriais ou do setor de energia.\n* Certificações Azure, Databricks ou SAP.\n Benefícios:\n* Vale-alimentação e/ou refeição.\n* Assistência médica e odontológica.\n* Plano de saúde pet e auxílio home office.\n* Seguro de vida, TotalPass e Zenklub.\n* Certificações e capacitação contínua.\n* Licenças maternidade e paternidade estendidas.\n* Kit de boas-vindas e kit maternidade.\n Inscreva-se: https://lnkd.in/gwWVdCNQ\n⚠️ Importante: apenas divulgamos as vagas. Inscrições e dúvidas devem ser tratadas diretamente com as empresas.\nSiga a página para mais vagas: Recruta | Vagas Home Office\n… mais\nData Engineer (Azure Databricks) - (Mid-Level) | (Remote\nData Engineer (Azure Databricks) - (Mid-Level) | (Remote\naircompany.gupy.io\nGostar\nComentar\nCompartilhar\nEnviar",
-   "tipo": "engenheiro",
-   "internacional": false,
-   "salario": {
-    "valor": "R$ 9.000 – R$ 13.000/mês",
-    "origem": "pesquisado",
-    "fonte_nome": "Estimativa de mercado por cargo e nível (JobRise 2026 / Jooble); a empresa não divulga faixa",
-    "fonte_url": "https://jobrise.io/pt/blog/tabela-de-salarios-tech-brasil-2026/"
-   },
-   "curriculo": "curriculos/linkedin-post-99327ac88281.pdf"
-  },
-  {
    "id": "linkedin-post-233a7b2d1fca",
    "dia": "2026-12-18",
    "titulo": "VAGA: Analista de Dados - 100% REMOTO",
-   "empresa": "Nerdin Vagas de TI",
+   "empresa": "Nerdin (vaga 100907)",
    "contrato": "Não informado",
    "local": "Brasil",
    "modalidade": "Remoto",
@@ -317,88 +186,10 @@ window.VAGAS_DADOS = {
    "curriculo": "curriculos/linkedin-post-233a7b2d1fca.pdf"
   },
   {
-   "id": "linkedin-post-ad02400f90fc",
-   "dia": "2026-12-18",
-   "titulo": "Vaga: Analista de Banco de Dados Pleno - SQL Server",
-   "empresa": "Leonardo Miralles",
-   "contrato": "CLT",
-   "local": "Brasil",
-   "modalidade": "Remoto",
-   "plataformas": [
-    "LinkedIn (post)"
-   ],
-   "link": "https://www.linkedin.com/feed/",
-   "links": {
-    "LinkedIn (post)": "https://www.linkedin.com/feed/"
-   },
-   "descricao": "Leonardo Miralles\n • 2º\nAnalista de BI @ Digi | Vagas todo dia | Mentora Dados | VBA | Excel | PowerBI | SQL | ETL | SAP | Provas de Conceito (POC) | Prompt Engineering\n13 h • \nSeguir\n🎯 Vaga: Analista de Banco de Dados Pleno - SQL Server\n📍 Local: Remoto\n🏢 Sobre a empresa:\nA oportunidade é divulgada pela ACT Digital para atuação em projetos focados no desenvolvimento, sustentação, integração de dados e otimização de performance em ambientes em nuvem.\n📋 Descrição e Requisitos:\n🚀 Atuação com desenvolvimento, sustentação, integração de dados e otimização de performance em ambientes AWS/RDS\n🔹 Experiência comprovada com SQL Server\n🔸 Desenvolvimento de Stored Procedures, Views, Functions e Triggers\n📊 Análise de Execution Plans e otimização de consultas\n⚡ Conhecimento em Performance Tuning, índices, estatísticas e troubleshooting\n🔄 Vivência com integração de sistemas, processos ETL e grandes volumes de dados\n⭐ Diferenciais incluem SQL Server Integration Services (SSIS), modelagem de dados, PowerDesigner e administração/governança de dados\n✅ Perfil analítico, proativo, com boa comunicação e capacidade de resolução de problemas\n📄 Modelo de contratação CLT\n🔗 Candidate-se aqui: https://lnkd.in/deg55naa\n-----\nPare de garimpar vaga às 22h, depois do expediente: no Mentora Dados PRO ela chega filtrada no seu WhatsApp.\n📌 https://lnkd.in/d9uEjPXE\n#VagasDeDados #DBA #SQLServer #BancoDeDados #VagaRemota\n… mais\nAnalista de Banco de Dados Pleno – SQL Server\nAnalista de Banco de Dados Pleno – SQL Server\nmentoradados.com\n11 reações\n11\n1 comentário\n1 comentário\nGostar\nComentar\nCompartilhar\nEnviar",
-   "tipo": "dba",
-   "internacional": false,
-   "salario": {
-    "valor": "R$ 7.000 – R$ 10.000/mês",
-    "origem": "pesquisado",
-    "fonte_nome": "Estimativa de mercado por cargo e nível (JobRise 2026 / Jooble); a empresa não divulga faixa",
-    "fonte_url": "https://jobrise.io/pt/blog/tabela-de-salarios-tech-brasil-2026/"
-   },
-   "curriculo": "curriculos/linkedin-post-ad02400f90fc.pdf"
-  },
-  {
-   "id": "linkedin-post-9243a7de870d",
-   "dia": "2026-12-18",
-   "titulo": "Gestão Operacional | Tecnologia | Manutenção | Logística | Analista de dados | Power BI |",
-   "empresa": "Ingo Ferreira",
-   "contrato": "Não informado",
-   "local": "Brasil",
-   "modalidade": "Remoto",
-   "plataformas": [
-    "LinkedIn (post)"
-   ],
-   "link": "https://www.linkedin.com/feed/",
-   "links": {
-    "LinkedIn (post)": "https://www.linkedin.com/feed/"
-   },
-   "descricao": "Ingo Ferreira\n • 2º\nGestão Operacional | Tecnologia | Manutenção | Logística | Analista de dados | Power BI |\n21 min • Editado • \nConectar\nOportunidades na INDT Innovation\nEstá em busca de novos desafios na área de Tecnologia? Temos oportunidades para diferentes especialidades e modalidades de trabalho!\nConfira nossas vagas:\n✅ Analista de Pricing Sênior | Produtos de Crédito (Presencial)\n✅ Agile Master Sênior (Híbrido)\n✅ Arquiteto de Dados e Soluções PL (Híbrido)\n✅ Product Owner Sênior | Produtos de Crédito (Presencial)\n✅ Arquiteto(a) de Soluções (Remoto)\n✅ Business Systems Analyst (BSA) Sênior (Remoto)\n✅ Tech Lead C#/.NET (Remoto)\n✅ Desenvolvedor(a) .NET Pleno (Remoto)\n📍 Localidade: São Paulo/SP\n🔗 Confira os detalhes e candidate-se:\nhttps://lnkd.in/d_M47t4u\n💙 Conhece alguém que combina com essas oportunidades? Compartilhe ou marque nos comentários!\nBruno Santos Rafael Sussumu Furutani Clarisse Volotão Liany Obando dos Santos Ingrid Santos Vera Neuza Pinto Cavalcante Cássio Campos\n#INDTInnovation #VagasTech #Oportunidades #Tecnologia #Carreira #agile #scrummaster #price\n… mais\nVagas abertas | Carreiras em INDT INNOVATION & TECH SERVICES\nVagas abertas | Carreiras em INDT INNOVATION & TECH SERVICES\njobs.quickin.io\nGostar\nComentar\nCompartilhar\nEnviar",
-   "tipo": "analista",
-   "internacional": false,
-   "salario": {
-    "valor": "R$ 6.000 – R$ 9.000/mês",
-    "origem": "pesquisado",
-    "fonte_nome": "Estimativa de mercado por cargo e nível (JobRise 2026 / Jooble); a empresa não divulga faixa",
-    "fonte_url": "https://jobrise.io/pt/blog/tabela-de-salarios-tech-brasil-2026/"
-   },
-   "curriculo": "curriculos/linkedin-post-9243a7de870d.pdf"
-  },
-  {
-   "id": "linkedin-post-14f2d32b0f52",
-   "dia": "2026-12-18",
-   "titulo": "VAGA: Analista de Dados - 100% REMOTO",
-   "empresa": "Herbert Perazzelli",
-   "contrato": "Não informado",
-   "local": "Brasil",
-   "modalidade": "Remoto",
-   "plataformas": [
-    "LinkedIn (post)"
-   ],
-   "link": "https://www.linkedin.com/feed/",
-   "links": {
-    "LinkedIn (post)": "https://www.linkedin.com/feed/"
-   },
-   "descricao": "Herbert Perazzelli\n • 2º\nDivulgação de Vagas | Nerdin & Remotin\n4 h • \nSeguir\n💼 VAGA: Analista de Dados - 100% REMOTO\n- Skills:\nAtuar no desenvolvimento e evolução de soluções de engenharia de dados, conectando necessidades de negócio e soluções técnicas, garantindo dados confiáveis, disponíveis e adequados para análises e tomada de decisão.\nDesenvolver e otimizar pipelines e integrações utilizando SQL.\n👉 Confira: nerdin.com.br/vaga/100907\nVagas de TI? Nerdin!\n… mais\n3 reações\n3\nGostar\nComentar\nCompartilhar\nEnviar",
-   "tipo": "analista",
-   "internacional": false,
-   "salario": {
-    "valor": "R$ 6.000 – R$ 9.000/mês",
-    "origem": "pesquisado",
-    "fonte_nome": "Estimativa de mercado por cargo e nível (JobRise 2026 / Jooble); a empresa não divulga faixa",
-    "fonte_url": "https://jobrise.io/pt/blog/tabela-de-salarios-tech-brasil-2026/"
-   },
-   "curriculo": "curriculos/linkedin-post-14f2d32b0f52.pdf"
-  },
-  {
    "id": "linkedin-post-a865a07a127d",
    "dia": "2026-12-18",
    "titulo": "Engenheiro(a) de Dados Pleno – Python/IA",
-   "empresa": "Francisco Calçolli",
+   "empresa": "TOTVS",
    "contrato": "Não informado",
    "local": "Brasil",
    "modalidade": "Remoto",
@@ -424,7 +215,7 @@ window.VAGAS_DADOS = {
    "id": "linkedin-post-eb38457c558e",
    "dia": "2026-12-18",
    "titulo": "Data Engineer, People Intelligence",
-   "empresa": "Bianca Fernandes",
+   "empresa": "Jobgether",
    "contrato": "Não informado",
    "local": "Brasil",
    "modalidade": "Remoto",
