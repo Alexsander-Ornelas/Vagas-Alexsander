@@ -1,44 +1,8 @@
 {
- "quando": "2026-12-19T08:53:46-03:00",
- "novas": [
-  {
-   "id": "linkedin-post-78da76dd2bb7",
-   "titulo": "Engenheiro de Dados Júnior",
-   "empresa": "Albérico Júnior",
-   "plataforma": "LinkedIn (post)"
-  },
-  {
-   "id": "linkedin-post-dd6e6960961b",
-   "titulo": "VAGA REMOTA: ENGENHEIRO(A) DE DADOS",
-   "empresa": "Ana Clara dos Anjos",
-   "plataforma": "LinkedIn (post)"
-  },
-  {
-   "id": "linkedin-post-02bbc4c770bd",
-   "titulo": "VAGA: Analista de BI",
-   "empresa": "Remotin Vagas Home Office",
-   "plataforma": "LinkedIn (post)"
-  },
-  {
-   "id": "linkedin-post-0016a7936bcb",
-   "titulo": "VAGA: Analista de BI",
-   "empresa": "Herbert Durante Perazzelli",
-   "plataforma": "LinkedIn (post)"
-  },
-  {
-   "id": "linkedin-post-b95cafa8de01",
-   "titulo": "VAGA: Analista de BI",
-   "empresa": "Nerdin Vagas de TI",
-   "plataforma": "LinkedIn (post)"
-  },
-  {
-   "id": "linkedin-post-c078396d2713",
-   "titulo": "Analista de Dados Júnior — Café Bugado (CLT)",
-   "empresa": "DEVagas",
-   "plataforma": "LinkedIn (post)"
-  }
- ],
+ "quando": "2026-12-19T12:50:44-03:00",
+ "novas": [],
  "buscas": [
-  "busca_local.json"
+  "busca_publicas.json",
+  "busca_email_ok.json"
  ]
 }

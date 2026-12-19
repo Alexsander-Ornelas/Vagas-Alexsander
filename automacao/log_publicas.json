@@ -1,15 +1,15 @@
 {
- "desde": "2026-12-17",
+ "desde": "2026-12-18",
  "plataformas": {
   "Gupy": {
    "ok": true,
    "requisicoes": 64,
-   "aprovadas": 2
+   "aprovadas": 1
   },
   "Sólides": {
    "ok": true,
-   "requisicoes": 45,
-   "aprovadas": 1
+   "requisicoes": 30,
+   "aprovadas": 0
   },
   "Trampos": {
    "ok": true,
@@ -19,8 +19,8 @@
  },
  "brutas": {
   "Gupy": {
-   "n": 316,
-   "mais_recente": "2026-12-18"
+   "n": 317,
+   "mais_recente": "2026-12-19"
   }
  },
  "total_aprovadas": 1,
@@ -34,23 +34,22 @@
    ]
   },
   "local": {
-   "n": 9,
+   "n": 4,
    "ex": [
     "Analista de Experiência, dados e Processos Jr",
     "Pessoa Analista de Dados Pleno ",
     "Analista de Dados Jr. ",
-    "ANALISTA DE DADOS - HRMJ ",
-    "Analista de Dados I - Núcleo de Inovação e Melhoria | Grupo "
+    "Analista de BI – Alimentos & Bebidas | Cacau Park"
    ]
   },
   "cargo/nível": {
-   "n": 78,
+   "n": 13,
    "ex": [
     "ANALISTA DE DADOS SENIOR",
-    "ANALISTA DE DADOS E PROCESSOS DE REGULARIZAÇÃO SÊNIOR | BELO",
-    "Analista de Int. de Dados Sr.",
-    "Analista de Dados Sênior – Data Intelligence",
-    "Engenheiro de Dados GCP - PL/SR"
+    "Engenheiro de Dados GCP - PL/SR",
+    "Analista de BI III - Unidade Taboão da Serra (Hibrido).",
+    "Especialista de BI | Marketing Analytics, Mensuração e Atrib",
+    "Analista de Consumer Insights Sênior"
    ]
   },
   "local no título": {
