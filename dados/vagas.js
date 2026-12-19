@@ -1,6 +1,6 @@
 // Arquivo reescrito pela automação a cada rodada. Não editar à mão.
 window.VAGAS_DADOS = {
- "atualizado_em": "2026-12-19T06:04:47-03:00",
+ "atualizado_em": "2026-12-19T08:53:45-03:00",
  "vagas": [
   {
    "id": "linkedin-post-c45d152edd18",
@@ -81,6 +81,58 @@ window.VAGAS_DADOS = {
    "curriculo": "curriculos/linkedin-post-fe8984e57586.pdf"
   },
   {
+   "id": "linkedin-post-02bbc4c770bd",
+   "dia": "2026-12-19",
+   "titulo": "VAGA: Analista de BI",
+   "empresa": "Remotin Vagas Home Office",
+   "contrato": "CLT",
+   "local": "Brasil",
+   "modalidade": "Remoto",
+   "plataformas": [
+    "LinkedIn (post)"
+   ],
+   "link": "https://www.linkedin.com/feed/",
+   "links": {
+    "LinkedIn (post)": "https://www.linkedin.com/feed/"
+   },
+   "descricao": "Remotin Vagas Home Office\n5 min • \nSeguir\n💼 VAGA: Analista de BI\n💰 CLT - HOME OFFICE\n- Skills:\nDesenvolver e manter dashboards e relatórios gerenciais em Power BI.\nExtrair, integrar e tratar dados de diferentes fontes.\nConstruir processos de ETL e automações utilizando SQL.\n👉 Confira: nerdin.com.br/vaga/101489\nVagas de TI? Nerdin!\n… mais\nGostar\nComentar\nCompartilhar\nEnviar",
+   "tipo": "analista",
+   "internacional": false,
+   "salario": {
+    "valor": "R$ 6.000 – R$ 9.000/mês",
+    "origem": "pesquisado",
+    "fonte_nome": "Estimativa de mercado por cargo e nível (JobRise 2026 / Jooble); a empresa não divulga faixa",
+    "fonte_url": "https://jobrise.io/pt/blog/tabela-de-salarios-tech-brasil-2026/"
+   },
+   "curriculo": "curriculos/linkedin-post-02bbc4c770bd.pdf"
+  },
+  {
+   "id": "linkedin-post-b95cafa8de01",
+   "dia": "2026-12-19",
+   "titulo": "VAGA: Analista de BI",
+   "empresa": "Nerdin Vagas de TI",
+   "contrato": "CLT",
+   "local": "Brasil",
+   "modalidade": "Remoto",
+   "plataformas": [
+    "LinkedIn (post)"
+   ],
+   "link": "https://www.linkedin.com/feed/",
+   "links": {
+    "LinkedIn (post)": "https://www.linkedin.com/feed/"
+   },
+   "descricao": "Nerdin Vagas de TI\n36 min • \nSeguir\n💼 VAGA: Analista de BI\n💰 CLT - HOME OFFICE\n- Skills:\nDesenvolver e manter dashboards e relatórios gerenciais em Power BI.\nExtrair, integrar e tratar dados de diferentes fontes.\nConstruir processos de ETL e automações utilizando SQL.\n👉 Confira: nerdin.com.br/vaga/101489\nVagas de TI? Nerdin!\n… mais\n4 reações\n4\nGostar\nComentar\nCompartilhar\nEnviar",
+   "tipo": "analista",
+   "internacional": false,
+   "salario": {
+    "valor": "R$ 6.000 – R$ 9.000/mês",
+    "origem": "pesquisado",
+    "fonte_nome": "Estimativa de mercado por cargo e nível (JobRise 2026 / Jooble); a empresa não divulga faixa",
+    "fonte_url": "https://jobrise.io/pt/blog/tabela-de-salarios-tech-brasil-2026/"
+   },
+   "curriculo": "curriculos/linkedin-post-b95cafa8de01.pdf"
+  },
+  {
    "id": "linkedin-4503339387",
    "dia": "2026-12-19",
    "titulo": "Data Analyst",
@@ -108,6 +160,32 @@ window.VAGAS_DADOS = {
    "curriculo": "curriculos/linkedin-4503339387.pdf"
   },
   {
+   "id": "linkedin-post-0016a7936bcb",
+   "dia": "2026-12-19",
+   "titulo": "VAGA: Analista de BI",
+   "empresa": "Herbert Durante Perazzelli",
+   "contrato": "CLT",
+   "local": "Brasil",
+   "modalidade": "Remoto",
+   "plataformas": [
+    "LinkedIn (post)"
+   ],
+   "link": "https://www.linkedin.com/feed/",
+   "links": {
+    "LinkedIn (post)": "https://www.linkedin.com/feed/"
+   },
+   "descricao": "Herbert Durante Perazzelli\n • 2º\nDBA SQL Server MCSA - Analista Desenvolvedor T-SQL\n20 min • \nSeguir\n💼 VAGA: Analista de BI\n💰 CLT - HOME OFFICE\n- Skills:\nDesenvolver e manter dashboards e relatórios gerenciais em Power BI.\nExtrair, integrar e tratar dados de diferentes fontes.\nConstruir processos de ETL e automações utilizando SQL.\n👉 Confira: nerdin.com.br/vaga/101489\nVagas de TI? Nerdin!\n… mais\nGostar\nComentar\nCompartilhar\nEnviar\nSomente suas conexões podem comentar esta publicação. Você ainda pode reagir ou compartilhá-la.",
+   "tipo": "analista",
+   "internacional": false,
+   "salario": {
+    "valor": "R$ 6.000 – R$ 9.000/mês",
+    "origem": "pesquisado",
+    "fonte_nome": "Estimativa de mercado por cargo e nível (JobRise 2026 / Jooble); a empresa não divulga faixa",
+    "fonte_url": "https://jobrise.io/pt/blog/tabela-de-salarios-tech-brasil-2026/"
+   },
+   "curriculo": "curriculos/linkedin-post-0016a7936bcb.pdf"
+  },
+  {
    "id": "linkedin-4503319357",
    "dia": "2026-12-19",
    "titulo": "Engenheiro de Dados Pleno",
@@ -133,6 +211,32 @@ window.VAGAS_DADOS = {
     "fonte_url": "https://jobrise.io/pt/blog/tabela-de-salarios-tech-brasil-2026/"
    },
    "curriculo": "curriculos/linkedin-4503319357.pdf"
+  },
+  {
+   "id": "linkedin-post-c078396d2713",
+   "dia": "2026-12-19",
+   "titulo": "Analista de Dados Júnior — Café Bugado (CLT)",
+   "empresa": "DEVagas",
+   "contrato": "CLT",
+   "local": "Brasil",
+   "modalidade": "Remoto",
+   "plataformas": [
+    "LinkedIn (post)"
+   ],
+   "link": "https://www.linkedin.com/feed/",
+   "links": {
+    "LinkedIn (post)": "https://www.linkedin.com/feed/"
+   },
+   "descricao": "DEVagas\n1 h • \nSeguir\n📊 [CATADÃO SÁBADO] Flutter, Dados Jr, Python & Web Dev até R$ 5.901\n👉 https://lnkd.in/e3vwTe7a\nAproveite o sábado para aplicar nas 7 vagas remotas mais buscadas da semana:\n📱 Desenvolvedor Mobile Flutter Pleno — Digisystem\n☁️ Desenvolvedor Salesforce Pleno — Brivia\n📊 Analista de Dados Júnior — Café Bugado (CLT)\n🌐 Junior Web Developer — R$ 4.500/mês\n🐍 Dev Full Stack Python Júnior — R$ 5.901/mês\n⚛️ React + TypeScript + Tailwind — Postgres\n💻 Desenvolvedor Júnior Remoto — R$ 3.000/mês\n📍 100% Remoto (Brasil) | ⚡ Candidatura direta\n👉 Acesse a lista completa: https://lnkd.in/e3vwTe7a\n#vagasdev #flutter #dados #python #react #devjunior #remoto\nPara mais vagas acesse: https://lnkd.in/dnVqKi5w\n… mais\nGostar\nComentar\nCompartilhar\nEnviar\nOs comentários foram desabilitados nesta publicação. Você ainda pode reagir ou compartilhá-la.",
+   "tipo": "analista",
+   "internacional": false,
+   "salario": {
+    "valor": "R$ 4.000 – R$ 6.000/mês",
+    "origem": "pesquisado",
+    "fonte_nome": "Estimativa de mercado por cargo e nível (JobRise 2026 / Jooble); a empresa não divulga faixa",
+    "fonte_url": "https://jobrise.io/pt/blog/tabela-de-salarios-tech-brasil-2026/"
+   },
+   "curriculo": "curriculos/linkedin-post-c078396d2713.pdf"
   },
   {
    "id": "linkedin-4504324167",
@@ -187,6 +291,58 @@ window.VAGAS_DADOS = {
     "fonte_url": "https://www.linkedin.com/jobs/view/4487945636/"
    },
    "curriculo": "curriculos/linkedin-4504312598.pdf"
+  },
+  {
+   "id": "linkedin-post-dd6e6960961b",
+   "dia": "2026-12-19",
+   "titulo": "VAGA REMOTA: ENGENHEIRO(A) DE DADOS",
+   "empresa": "Ana Clara dos Anjos",
+   "contrato": "Não informado",
+   "local": "Brasil",
+   "modalidade": "Remoto",
+   "plataformas": [
+    "LinkedIn (post)"
+   ],
+   "link": "https://www.linkedin.com/feed/",
+   "links": {
+    "LinkedIn (post)": "https://www.linkedin.com/feed/"
+   },
+   "descricao": "Ana Clara dos Anjos\n • 2º\nRecrutadora que faz Candidatos saírem do zero para entrevistas e propostas em poucas semanas | Especialista de Carreira | Psicologia | +5000 oportunidades geradas para nossos clientes | Mentorados em 10 países diferentes\nAcesse meu site\n50 min • \nSeguir\n📍 VAGA REMOTA: ENGENHEIRO(A) DE DADOS\n⠀\n💰FAIXA SALARIAL DE MERCADO PARA O CARGO: Média de R$ 14.557, com faixa de R$ 9.593 a R$ 26.180. Salário da vaga não divulgado.\n⠀\nUma empresa de educação está contratando uma pessoa Engenheira de Dados, 100% remoto e em tempo integral. As inscrições vão até 18/01/2027. Vaga também para PcD.\n⠀\nBenefícios 🎁\n-> Trabalho 100% remoto e auxílio home office\n-> Vale alimentação e vale refeição\n-> Assistência médica e odontológica com mensalidade 100% paga pela empresa\n-> Wellhub (Gympass)\n⠀\n📌 O que você vai fazer:\n-> Estruturar e evoluir a arquitetura de data warehouse, data lake e lakehouse\n-> Criar e otimizar fluxos de ETL/ELT e pipelines de dados escaláveis\n-> Fazer a modelagem dimensional (Kimball)\n-> Configurar e manter a infraestrutura de dados na AWS\n-> Orquestrar fluxos de dados\n⠀\n👤 Perfil que querem:\n-> Formação superior completa ou em andamento em Computação, Matemática ou Engenharias\n-> Experiência sólida em SQL e programação (de preferência Python)\n-> Experiência com PostgreSQL e conhecimento em infraestrutura AWS\n-> Domínio de orquestração de dados com Prefect e dbt\n⠀\nInteressado(a)? Comenta aqui embaixo \"LAKEHOUSE\" e eu te mando o link direto da vaga.\n… mais\n2 reações\n2\n3 comentários\n3 comentários\nGostar\nComentar\nCompartilhar\nEnviar",
+   "tipo": "engenheiro",
+   "internacional": false,
+   "salario": {
+    "valor": "R$ 9.000 – R$ 13.000/mês",
+    "origem": "pesquisado",
+    "fonte_nome": "Estimativa de mercado por cargo e nível (JobRise 2026 / Jooble); a empresa não divulga faixa",
+    "fonte_url": "https://jobrise.io/pt/blog/tabela-de-salarios-tech-brasil-2026/"
+   },
+   "curriculo": "curriculos/linkedin-post-dd6e6960961b.pdf"
+  },
+  {
+   "id": "linkedin-post-78da76dd2bb7",
+   "dia": "2026-12-19",
+   "titulo": "Engenheiro de Dados Júnior",
+   "empresa": "Albérico Júnior",
+   "contrato": "Não informado",
+   "local": "Brasil",
+   "modalidade": "Remoto",
+   "plataformas": [
+    "LinkedIn (post)"
+   ],
+   "link": "https://www.linkedin.com/feed/",
+   "links": {
+    "LinkedIn (post)": "https://www.linkedin.com/feed/"
+   },
+   "descricao": "Albérico Júnior\n • 2º\nDesenvolvedor Front-end & Mobile | React • Next.js • TypeScript • React Native | JavaScript\n50 min • \nSeguir\n🚀 Confira as oportunidades desta edição! São vagas em diferentes áreas da tecnologia, todas com modalidade 100% REMOTA.\n💻 DESENVOLVIMENTO DE SOFTWARE\nDesenvolvedor Java Júnior\n🔗 https://lnkd.in/dfp3qjDM\nDesenvolvedor Full Stack Java e Angular Júnior\n🔗 https://lnkd.in/dGasxEbC\nDesenvolvedor Full Stack .NET e React Pleno\n🔗 https://lnkd.in/d_3V8trA\nDesenvolvedor Full Stack .NET Pleno\n🔗 https://lnkd.in/db9Rfudh\nDesenvolvedor Back-end .NET Júnior\n🔗 https://lnkd.in/d35N_7Qa\nDesenvolvedor Full Stack Java Pleno\n🔗 https://lnkd.in/dJMFcYgM\nDesenvolvedor Front-End Júnior/Pleno\n🔗 https://lnkd.in/dm3NDKMm\nDesenvolvedor Salesforce Júnior/Pleno PcD\n🔗 https://lnkd.in/dg7w6jzR\nDesenvolvedor(a) de Software Pleno (Telecom/VoIP)\n🔗 https://lnkd.in/dFHiRA5X\n📊 DADOS E INFRAESTRUTURA\nCientista de Dados Pleno\n🔗 https://lnkd.in/dn_QRgXq\nEngenheiro de Dados Júnior\n🔗 https://lnkd.in/dqbmAUjb\nAnalista de Operações Cloud Júnior\n🔗 https://lnkd.in/dximgnNZ\n🎨 DESIGN E UX/UI\nUX/UI Designer Pleno\n🔗 https://lnkd.in/dHQri6vU\nDesigner de Branding Sênior\n🔗 https://lnkd.in/dVXSZvib\nProduct Designer I\n🔗 https://lnkd.in/d29Kk2TP\nDiagramador Júnior\n🔗 https://lnkd.in/dx6vu32x\nDesigner Gráfico\n🔗 https://lnkd.in/eTRvrG-S\nDesigner Instrucional de Experiências Digitais\n🔗 https://lnkd.in/dXuBsgdS\nUX Designer Pleno\n🔗 https://lnkd.in/d55gFEPq\nProduct Designer de IA\n🔗 https://lnkd.in/dVmrQDgv\nUX Pleno\n🔗 https://lnkd.in/d4cyPhsx\nProduct Design I\n🔗 https://lnkd.in/dqhJwE9N\nProduct Designer (Foco em IA e Inovação)\n🔗 https://lnkd.in/dVmrQDgv\nDesigner Gráfico\n🔗 https://lnkd.in/eTRvrG-S\n🧪 QUALIDADE DE SOFTWARE\nAnalista de Testes Pleno\n🔗 https://lnkd.in/dYnJW_Ns\n🚀 COMPARTILHE E CONECTE TALENTOS!\nConhece alguém que está procurando uma oportunidade na área de tecnologia? Compartilhe esta publicação!\n📌 Salve para consultar as vagas depois.\n🔔 Acompanhe o Radar de Vagas para conferir novas oportunidades.\n⚠️ Aviso: O Radar de Vagas tem caráter exclusivamente informativo e não possui vínculo com os processos seletivos. As empresas ou plataformas anunciantes são responsáveis pelas informações e pela disponibilidade das vagas. Consulte os anúncios originais para mais informações e candidaturas.\nRadar de Vagas — Oportunidades e carreiras em tecnologia.\n#RadarDeVagas #VagasDeTecnologia #VagasRemotas #Emprego #CarreiraTech #DesenvolvimentoDeSoftware #Design #UXUI #Dados #Cloud\n… mais\n1 reação\n1\nGo",
+   "tipo": "engenheiro",
+   "internacional": false,
+   "salario": {
+    "valor": "R$ 5.000 – R$ 7.000/mês",
+    "origem": "pesquisado",
+    "fonte_nome": "Estimativa de mercado por cargo e nível (JobRise 2026 / Jooble); a empresa não divulga faixa",
+    "fonte_url": "https://jobrise.io/pt/blog/tabela-de-salarios-tech-brasil-2026/"
+   },
+   "curriculo": "curriculos/linkedin-post-78da76dd2bb7.pdf"
   },
   {
    "id": "linkedin-post-2905d60267ad",
