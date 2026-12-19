@@ -1,6 +1,6 @@
 // Arquivo reescrito pela automação a cada rodada. Não editar à mão.
 window.VAGAS_DADOS = {
- "atualizado_em": "2026-12-19T01:49:16-03:00",
+ "atualizado_em": "2026-12-19T04:59:54-03:00",
  "vagas": [
   {
    "id": "linkedin-post-c45d152edd18",
@@ -29,6 +29,85 @@ window.VAGAS_DADOS = {
    "curriculo": "curriculos/linkedin-post-c45d152edd18.pdf"
   },
   {
+   "id": "linkedin-post-299cc4e22a2f",
+   "dia": "2026-12-19",
+   "titulo": "Vaga: \"Analista de BI Pleno\" · Remoto · CLT",
+   "empresa": "Summit Inc.",
+   "contrato": "CLT",
+   "local": "Brasil",
+   "modalidade": "Remoto",
+   "plataformas": [
+    "LinkedIn (post)"
+   ],
+   "link": "https://www.linkedin.com/feed/",
+   "links": {
+    "LinkedIn (post)": "https://www.linkedin.com/feed/"
+   },
+   "descricao": "Summit Inc.\n5 h • \nSeguir\nVaga: \"Analista de BI Pleno\" · Remoto · CLT\nCandidate-se: https://lnkd.in/ejMkmmka\nA posição é para atuar em uma empresa voltada para digitalização industrial, com foco em soluções para eficiência operacional, redução de consumo de energia e suporte à transição energética através da descarbonização. O profissional fará parte de uma equipe dedicada a gerar impacto positivo em clientes globais.\nRequisitos:\n• Superior Completo em Sistemas de Informação, Engenharia da Computação ou Ciência da Computação ou curso correlato.\n• Experiência em criação de dashboards, criação e validação de regras da ferramenta.\n• Experiência em dashboards com conexão com outros sistemas (externos).\nBenefícios: Vale alimentação e refeição · Auxílio home office · Plano de saúde · Plano odontológico\nSiga o LinkedIn da Summit para mais oportunidades!\n… mais\nGostar\nComentar\nCompartilhar\nEnviar",
+   "tipo": "analista",
+   "internacional": false,
+   "salario": {
+    "valor": "R$ 6.000 – R$ 9.000/mês",
+    "origem": "pesquisado",
+    "fonte_nome": "Estimativa de mercado por cargo e nível (JobRise 2026 / Jooble); a empresa não divulga faixa",
+    "fonte_url": "https://jobrise.io/pt/blog/tabela-de-salarios-tech-brasil-2026/"
+   },
+   "curriculo": "curriculos/linkedin-post-299cc4e22a2f.pdf"
+  },
+  {
+   "id": "linkedin-post-fe8984e57586",
+   "dia": "2026-12-19",
+   "titulo": "Vaga: \"Pessoa Engenheira de Dados Pleno\" · Remoto",
+   "empresa": "Summit Inc.",
+   "contrato": "Não informado",
+   "local": "Brasil",
+   "modalidade": "Remoto",
+   "plataformas": [
+    "LinkedIn (post)"
+   ],
+   "link": "https://www.linkedin.com/feed/",
+   "links": {
+    "LinkedIn (post)": "https://www.linkedin.com/feed/"
+   },
+   "descricao": "Summit Inc.\n6 h • \nSeguir\nVaga: \"Pessoa Engenheira de Dados Pleno\" · Remoto\nCandidate-se: https://lnkd.in/eEJ7DdXJ\nA vaga é para uma consultoria especializada em Analytics, Inteligência Artificial, Machine Learning e Inteligência Artificial Generativa, com foco em traduzir problemas complexos para soluções e produtos estratégicos. O profissional irá atuar com extração, transformação e carga de grandes volumes de dados em diferentes clientes e contextos tecnológicos.\nRequisitos:\n• Conhecimento avançado em Linguagem SQL (PostgreSQL, MySQL, SQL Server, BigQuery, Trino, Presto, Apache Drill, Athena).\n• Conhecimento intermediário/avançado em linguagens de programação como Python, Scala, Java e R.\n• Conhecimento intermediário em ferramentas de versionamento e GitOps (Git, Github, GitLab, CI/CD).\nBenefícios: Plano de saúde · Vale-refeição · Participação nos resultados\nSiga o LinkedIn da Summit para mais oportunidades!\n… mais\nGostar\nComentar\nCompartilhar\nEnviar",
+   "tipo": "engenheiro",
+   "internacional": false,
+   "salario": {
+    "valor": "R$ 9.000 – R$ 13.000/mês",
+    "origem": "pesquisado",
+    "fonte_nome": "Estimativa de mercado por cargo e nível (JobRise 2026 / Jooble); a empresa não divulga faixa",
+    "fonte_url": "https://jobrise.io/pt/blog/tabela-de-salarios-tech-brasil-2026/"
+   },
+   "curriculo": "curriculos/linkedin-post-fe8984e57586.pdf"
+  },
+  {
+   "id": "linkedin-4503339387",
+   "dia": "2026-12-19",
+   "titulo": "Data Analyst",
+   "empresa": "HiredBuddy",
+   "contrato": "Não informado",
+   "local": "Brasil",
+   "modalidade": "Remoto",
+   "plataformas": [
+    "LinkedIn (Simplificada)"
+   ],
+   "link": "https://www.linkedin.com/jobs/view/4503339387/",
+   "links": {
+    "LinkedIn (Simplificada)": "https://www.linkedin.com/jobs/view/4503339387/"
+   },
+   "descricao": "Project Description\n Hiredbuddy is seeking an entry-level Data Analyst to join our remote team. You'll assist in building and maintaining data pipelines, ensure data quality, and support analytics initiatives. Ideal for recent graduates with foundational SQL and Python skills eager to grow in a collaborative environment.\n Full Description\n Hiredbuddy is looking for an enthusiastic and detail-oriented Data Analyst to join our dynamic engineering team. This is a remote, entry-level position perfect for recent graduates or early-career professionals who are passionate about building robust data infrastructure. You will work closely with senior engineers, data scientists, and business analysts to support the company's data-driven initiatives. Your primary focus will be on designing, developing, and maintaining scalable data pipelines that ingest, transform, and deliver high-quality data to downstream systems.\n In this role, you will gain hands-on experience with modern data analyst tools and cloud platforms. You will be responsible for writing efficient SQL queries, developing Python scripts for data processing, and orchestrating workflows using tools like Apache Airflow. You will also contribute to the maintenance of our data warehouse, ensuring data accuracy, consistency, and availability. As you grow, you will participate in code reviews, collaborate on data modeling decisions, and help optimize pipeline performance.\n We believe in a learning-first culture. You will receive mentorship from experienced engineers, have access to internal training resources, and be encouraged to experiment with new technologies. You will learn how to troubleshoot issues, monitor data quality, and implement best practices for data governance and security. Your work will directly impact business decisions, from product analytics to financial reporting.\n Key responsibilities include: building and maintaining ETL/ELT processes; writing and optimizing SQL queries; developing Python scripts for data cleaning and transformation; designing and maintaining data schemas; assisting with the implementation of data quality checks; documenting pipeline logic and data lineage; and collaborating with cross-functional teams to understand data requirements.\n We are looking for someone who is curious, proactive, and eager to learn. A strong foundation in SQL and Python is essential, along with a basic understanding of data modeling and database concepts. Familiarity with cloud services (AWS, GCP",
+   "tipo": "analista",
+   "li_ap": "simplificada",
+   "internacional": true,
+   "salario": {
+    "valor": "US$ 2.500 – US$ 4.500/mês (vaga internacional, faixa não divulgada)",
+    "origem": "pesquisado",
+    "fonte_nome": "Referência: vaga remota de Data Engineer da Sezzle no Brasil divulga US$ 2.800–4.500/mês",
+    "fonte_url": "https://www.linkedin.com/jobs/view/4487945636/"
+   },
+   "curriculo": "curriculos/linkedin-4503339387.pdf"
+  },
+  {
    "id": "linkedin-4503319357",
    "dia": "2026-12-19",
    "titulo": "Engenheiro de Dados Pleno",
@@ -54,6 +133,60 @@ window.VAGAS_DADOS = {
     "fonte_url": "https://jobrise.io/pt/blog/tabela-de-salarios-tech-brasil-2026/"
    },
    "curriculo": "curriculos/linkedin-4503319357.pdf"
+  },
+  {
+   "id": "linkedin-4504324167",
+   "dia": "2026-12-19",
+   "titulo": "Data Engineer - Snowflake/Databricks",
+   "empresa": "Coforge",
+   "contrato": "Não informado",
+   "local": "Brasil",
+   "modalidade": "Remoto",
+   "plataformas": [
+    "LinkedIn"
+   ],
+   "link": "https://www.linkedin.com/jobs/view/4504324167/",
+   "links": {
+    "LinkedIn": "https://www.linkedin.com/jobs/view/4504324167/"
+   },
+   "descricao": "Job Title: Data Engineer - Snowflake/Databricks\n Key Skills: Snowflake, Databricks, SQL, AWS, Python\n Location: Brazil\n Mode: Remote\nWe at Coforge are hiring Data Engineer - Snowflake/Databricks with the following skill set.\n Key Responsibilities\n - Design, develop, and maintain scalable data pipelines using Snowflake and AWS services.\n- Collaborate with data analysts and business stakeholders to understand data requirements and deliver actionable insights.\n- Implement data integration solutions using Databricks for data processing and transformation.\n- Monitor and optimize data workflows to ensure high performance and reliability.\n- Participate in code reviews and contribute to best practices in data engineering.\n- Document data processes and maintain clear communication with team members and stakeholders.\n- Stay updated with the latest trends and technologies in data engineering and cloud computing.\n Required Skills & Qualifications\n - Strong expertise in Snowflake, including data modeling, ETL processes, and performance tuning.\n- Basic experience with Databricks for data processing and analytics.\n- Proficiency in SQL and data querying languages.\n- Experience with AWS services such as S3, Lambda, and Redshift.\n- Familiarity with data warehousing concepts and best practices.\n Preferred Skills\n - Knowledge of Python or Scala for data manipulation and analysis.\n- Experience with data visualization tools such as Tableau or Power BI.\n- Understanding of data governance and security best practices.\n- Experience working in an Agile development environment.\n Posted On: 5-11-2026\n At Coforge, we hire professionals based solely on their skills and do not discriminate based on age, disability, religion, gender, sexual orientation, socioeconomic status, or nationality.",
+   "tipo": "engenheiro",
+   "li_ap": "externa",
+   "internacional": true,
+   "salario": {
+    "valor": "US$ 2.500 – US$ 4.500/mês (vaga internacional, faixa não divulgada)",
+    "origem": "pesquisado",
+    "fonte_nome": "Referência: vaga remota de Data Engineer da Sezzle no Brasil divulga US$ 2.800–4.500/mês",
+    "fonte_url": "https://www.linkedin.com/jobs/view/4487945636/"
+   },
+   "curriculo": "curriculos/linkedin-4504324167.pdf"
+  },
+  {
+   "id": "linkedin-4504312598",
+   "dia": "2026-12-19",
+   "titulo": "SQL & Snowflake Engineer",
+   "empresa": "Coforge",
+   "contrato": "Não informado",
+   "local": "Brasil",
+   "modalidade": "Remoto",
+   "plataformas": [
+    "LinkedIn"
+   ],
+   "link": "https://www.linkedin.com/jobs/view/4504312598/",
+   "links": {
+    "LinkedIn": "https://www.linkedin.com/jobs/view/4504312598/"
+   },
+   "descricao": "Job Title: SQL & Snowflake Engineer\n Key Skills: Snowflake, SQL, Dbt, AWS, IaC, Python\n Location: Brazil\n Mode: Remote\nWe at Coforge are hiring SQL & Snowflake Engineer with the following skill set.\n Key Responsibilities\n - Digest requirements from the engineering team and specify the implementation of complex SQL queries and dbt models.\n- Build, test, and maintain scalable ELT transformation pipelines using dbt.\n- Manage and configure Snowflake data infrastructure (virtual warehouses, RBAC/access controls, resource monitors, and performance tuning).\n- Analyze and map underlying data schemas within Snowflake to support application logic.\n- Optimize SQL performance and Snowflake infrastructure costs for large-scale data retrieval and reporting.\n- Follow Agile processes and participate actively in data exploration phases.\n- Participate in technical discussions, data quality reviews, and schema design sessions.\n Required Skills & Qualifications\n - Solid experience with Snowflake architecture, infrastructure management (warehousing, RBAC, cost optimization), and data sharing.\n- Hands-on experience with dbt (data modeling, lineage, testing, and transformations).\n- Strong proficiency in Advanced SQL (CTEs, Window Functions, Stored Procedures).\n- Familiarity with ELT processes and data ingestion tools.\n- Solid experience with version control for database scripts and data pipelines (Git, Liquibase, or dbt).\n Preferred Skills\n - Cloud infrastructure knowledge (AWS/Azure/GCP) regarding data storage (S3/Blob) and IAM.\n- Exposure to Infrastructure as Code (IaC) tools (e.g., Terraform) for provisioning cloud or Snowflake resources.\n- Experience with Python or scripting for data manipulation and infrastructure automation.\n- Familiarity with semi-structured data (JSON, Parquet) within Snowflake.\n Posted On: 5-11-2026\n At Coforge, we hire professionals based solely on their skills and do not discriminate based on age, disability, religion, gender, sexual orientation, socioeconomic status, or nationality.",
+   "tipo": "engenheiro",
+   "li_ap": "externa",
+   "internacional": true,
+   "salario": {
+    "valor": "US$ 2.500 – US$ 4.500/mês (vaga internacional, faixa não divulgada)",
+    "origem": "pesquisado",
+    "fonte_nome": "Referência: vaga remota de Data Engineer da Sezzle no Brasil divulga US$ 2.800–4.500/mês",
+    "fonte_url": "https://www.linkedin.com/jobs/view/4487945636/"
+   },
+   "curriculo": "curriculos/linkedin-4504312598.pdf"
   },
   {
    "id": "linkedin-post-2905d60267ad",
@@ -211,6 +344,60 @@ window.VAGAS_DADOS = {
     "fonte_url": "https://jobrise.io/pt/blog/tabela-de-salarios-tech-brasil-2026/"
    },
    "curriculo": "curriculos/linkedin-post-233a7b2d1fca.pdf"
+  },
+  {
+   "id": "linkedin-4502919688",
+   "dia": "2026-12-18",
+   "titulo": "Oracle DBA Consultant",
+   "empresa": "Jobgether",
+   "contrato": "Não informado",
+   "local": "Brasil",
+   "modalidade": "Remoto",
+   "plataformas": [
+    "LinkedIn (Simplificada)"
+   ],
+   "link": "https://www.linkedin.com/jobs/view/4502919688/",
+   "links": {
+    "LinkedIn (Simplificada)": "https://www.linkedin.com/jobs/view/4502919688/"
+   },
+   "descricao": "This position is listed on behalf of a partner company, who manages all applications and next steps. Our partner is looking for an Oracle DBA Consultant based in Brazil.\n Are you an experienced Oracle Database Administrator looking for an opportunity to support mission-critical enterprise systems? In this role, you will manage, secure, and optimize complex Oracle database environments for a leading financial services organization. You will work extensively with Oracle Database 19c and Exadata Cloud@Customer, ensuring high availability, performance, and operational reliability. Your responsibilities will span database administration, performance tuning, disaster recovery, security, patching, and migration activities. Working remotely with infrastructure, application, and business teams, you will help maintain resilient database platforms while supporting essential business operations. This is an excellent opportunity to apply your technical expertise in a demanding, enterprise-scale environment.\n Accountabilities\n As an Oracle DBA Consultant, you will oversee the administration, maintenance, security, and performance of enterprise Oracle database environments, ensuring reliable operations and effective disaster recovery capabilities.\n - Administer, monitor, and troubleshoot Oracle Database 19c environments to maintain stability, availability, and optimal performance. \n- Manage and support Oracle Exadata Cloud@Customer platforms. \n- Configure, maintain, and troubleshoot Oracle Real Application Clusters (RAC), Grid Infrastructure, and Automatic Storage Management (ASM). \n- Implement and manage database backup and recovery strategies using Veritas NetBackup and Oracle Recovery Manager (RMAN). \n- Configure, monitor, and test Oracle Data Guard, high availability, and disaster recovery solutions. \n- Execute recovery procedures and validate disaster recovery readiness to ensure business continuity. \n- Perform database performance tuning, identifying and resolving bottlenecks and operational issues. \n- Implement database security best practices, including access management, security controls, and database hardening. \n- Plan and execute database patching, upgrades, and migrations while minimizing service interruptions and downtime. \n- Document technical procedures, operational processes, and database configurations. \n- Collaborate with infrastructure, application, and business teams to coordinate database operations and resolve technical challenges. \n Requirements\n ",
+   "tipo": "dba",
+   "li_ap": "simplificada",
+   "internacional": true,
+   "salario": {
+    "valor": "US$ 2.500 – US$ 4.500/mês (vaga internacional, faixa não divulgada)",
+    "origem": "pesquisado",
+    "fonte_nome": "Referência: vaga remota de Data Engineer da Sezzle no Brasil divulga US$ 2.800–4.500/mês",
+    "fonte_url": "https://www.linkedin.com/jobs/view/4487945636/"
+   },
+   "curriculo": "curriculos/linkedin-4502919688.pdf"
+  },
+  {
+   "id": "linkedin-4504165145",
+   "dia": "2026-12-18",
+   "titulo": "ANALISTA DE CIÊNCIA DE DADOS E INTELIGÊNCIA ARTIFICIAL",
+   "empresa": "Grupo Seven",
+   "contrato": "Não informado",
+   "local": "Brasília, DF",
+   "modalidade": "Não informado",
+   "plataformas": [
+    "LinkedIn"
+   ],
+   "link": "https://www.linkedin.com/jobs/view/4504165145/",
+   "links": {
+    "LinkedIn": "https://www.linkedin.com/jobs/view/4504165145/"
+   },
+   "descricao": "Horário: Segunda a Sexta - Feira\n Contratação: Prestador de Serviços - PJ\n Nível: Profissional\n Descrição e Responsabilidades\n Atuar no desenvolvimento, implementação e evolução de soluções baseadas em Ciência de Dados e Inteligência Artificial, utilizando técnicas estatísticas, modelos preditivos, LLMs e agentes inteligentes para transformar dados em informações estratégicas, otimizar processos e apoiar a tomada de decisão do negócio.\n Principais responsabilidades\n - Desenvolver soluções de Ciência de Dados e Inteligência Artificial aplicadas às necessidades do negócio.\n- Realizar consultas, extrações, cruzamentos e análises de dados utilizando SQL.\n- Executar análises exploratórias, tratamento, organização e interpretação de bases de dados.\n- Aplicar métodos estatísticos para identificar padrões, tendências, correlações e oportunidades de melhoria.\n- Desenvolver e implementar soluções utilizando LLMs (Large Language Models).\n- Criar, desenvolver e implementar agentes de Inteligência Artificial para automatização de atividades e processos.\n- Realizar integrações com APIs de ferramentas e serviços de Inteligência Artificial.\n- Aplicar técnicas de Engenharia de Prompts para otimização e aprimoramento das soluções desenvolvidas.\n- Desenvolver dashboards gerenciais e operacionais para acompanhamento de indicadores e suporte à tomada de decisão.\n- Identificar oportunidades de aplicação de IA, automação e análise de dados nos processos organizacionais.\n Requisitos\n - Conhecimentos ou experiência em Ciência de Dados e desenvolvimento de soluções baseadas em Inteligência Artificial.\n- Domínio de SQL para consultas, extração, cruzamento e análise de dados.\n- Conhecimento em análise exploratória, tratamento, interpretação e visualização de dados.\n- Conhecimentos em estatística aplicada e análise de dados.\n- Conhecimentos no desenvolvimento e implementação de soluções utilizando LLMs.\n- Conhecimentos no desenvolvimento e implementação de agentes de IA.\n- Experiência ou familiaridade com integração de APIs de Inteligência Artificial.\n- Conhecimento em Engenharia de Prompts.\n- Experiência na construção de dashboards gerenciais e operacionais.\n Benefícios: Nenhum benefício informado",
+   "tipo": "analista",
+   "li_ap": "externa",
+   "internacional": false,
+   "salario": {
+    "valor": "R$ 6.000 – R$ 9.000/mês",
+    "origem": "pesquisado",
+    "fonte_nome": "Estimativa de mercado por cargo e nível (JobRise 2026 / Jooble); a empresa não divulga faixa",
+    "fonte_url": "https://jobrise.io/pt/blog/tabela-de-salarios-tech-brasil-2026/"
+   },
+   "curriculo": "curriculos/linkedin-4504165145.pdf"
   },
   {
    "id": "linkedin-post-20f00ff365db",

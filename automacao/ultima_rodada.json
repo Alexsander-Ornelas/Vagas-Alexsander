@@ -1,15 +1,45 @@
 {
- "quando": "2026-12-19T01:49:16-03:00",
+ "quando": "2026-12-19T04:59:55-03:00",
  "novas": [
   {
-   "id": "linkedin-4503319357",
-   "titulo": "Engenheiro de Dados Pleno",
-   "empresa": "Grupo Criatto Rh",
+   "id": "linkedin-4504324167",
+   "titulo": "Data Engineer - Snowflake/Databricks",
+   "empresa": "Coforge",
    "plataforma": "LinkedIn"
   },
   {
-   "id": "linkedin-post-c45d152edd18",
-   "titulo": "Vaga: \"Analista de Dados e BI Pleno\" · Remoto · PJ",
+   "id": "linkedin-4503339387",
+   "titulo": "Data Analyst",
+   "empresa": "HiredBuddy",
+   "plataforma": "LinkedIn (Simplificada)"
+  },
+  {
+   "id": "linkedin-4504312598",
+   "titulo": "SQL & Snowflake Engineer",
+   "empresa": "Coforge",
+   "plataforma": "LinkedIn"
+  },
+  {
+   "id": "linkedin-4502919688",
+   "titulo": "Oracle DBA Consultant",
+   "empresa": "Jobgether",
+   "plataforma": "LinkedIn (Simplificada)"
+  },
+  {
+   "id": "linkedin-4504165145",
+   "titulo": "ANALISTA DE CIÊNCIA DE DADOS E INTELIGÊNCIA ARTIFICIAL",
+   "empresa": "Grupo Seven",
+   "plataforma": "LinkedIn"
+  },
+  {
+   "id": "linkedin-post-299cc4e22a2f",
+   "titulo": "Vaga: \"Analista de BI Pleno\" · Remoto · CLT",
+   "empresa": "Summit Inc.",
+   "plataforma": "LinkedIn (post)"
+  },
+  {
+   "id": "linkedin-post-fe8984e57586",
+   "titulo": "Vaga: \"Pessoa Engenheira de Dados Pleno\" · Remoto",
    "empresa": "Summit Inc.",
    "plataforma": "LinkedIn (post)"
   }
