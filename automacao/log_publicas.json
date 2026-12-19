@@ -8,7 +8,7 @@
   },
   "Sólides": {
    "ok": true,
-   "requisicoes": 30,
+   "requisicoes": 31,
    "aprovadas": 0
   },
   "Trampos": {
@@ -43,7 +43,7 @@
    ]
   },
   "cargo/nível": {
-   "n": 13,
+   "n": 14,
    "ex": [
     "ANALISTA DE DADOS SENIOR",
     "Engenheiro de Dados GCP - PL/SR",
