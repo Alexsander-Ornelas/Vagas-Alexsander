@@ -1,32 +1,15 @@
 {
- "quando": "2026-12-18T20:55:51-03:00",
+ "quando": "2026-12-18T22:15:29-03:00",
  "novas": [
   {
-   "id": "linkedin-4504151821",
-   "titulo": "Data Analyst",
-   "empresa": "Tata Consultancy Services",
-   "plataforma": "LinkedIn (Simplificada)"
-  },
-  {
-   "id": "linkedin-4502559968",
-   "titulo": "Automation & Data Engineer",
-   "empresa": "Virtustant",
-   "plataforma": "LinkedIn"
-  },
-  {
-   "id": "linkedin-post-2905d60267ad",
-   "titulo": "NOVA VAGA | Engenheiro(a) de Dados Pleno – Remoto (Brasil)",
-   "empresa": "ViUmaVaga Tech Hub",
-   "plataforma": "LinkedIn (post)"
-  },
-  {
-   "id": "linkedin-post-a865a07a127d",
-   "titulo": "Engenheiro(a) de Dados Pleno – Python/IA",
-   "empresa": "Francisco Calçolli",
-   "plataforma": "LinkedIn (post)"
+   "id": "indeed-9229f14322e7daf2",
+   "titulo": "[Job-33096] Mid Level Data Engineer, Brazil",
+   "empresa": "CI&T",
+   "plataforma": "Indeed"
   }
  ],
  "buscas": [
-  "busca_local.json"
+  "busca_publicas.json",
+  "busca_email_ok.json"
  ]
 }

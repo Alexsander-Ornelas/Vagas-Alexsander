@@ -1,33 +1,7 @@
 // Arquivo reescrito pela automação a cada rodada. Não editar à mão.
 window.VAGAS_DADOS = {
- "atualizado_em": "2026-12-18T20:55:51-03:00",
+ "atualizado_em": "2026-12-18T22:15:29-03:00",
  "vagas": [
-  {
-   "id": "linkedin-post-20f00ff365db",
-   "dia": "2026-12-18",
-   "titulo": "Engenheiro de Dados AWS Pleno | Dataside",
-   "empresa": "Dataside",
-   "contrato": "PJ",
-   "local": "Brasil",
-   "modalidade": "Remoto",
-   "plataformas": [
-    "LinkedIn (post)"
-   ],
-   "link": "https://www.linkedin.com/feed/",
-   "links": {
-    "LinkedIn (post)": "https://www.linkedin.com/feed/"
-   },
-   "descricao": "vaguinhas\n46 min • \nSeguir\nSexta-feira com 10 vagas remotas abertas, em dados, tecnologia, produto, jurídico, vendas, finanças e mais:\n1. Engenheiro de Dados AWS Pleno | Dataside\nDados · Pleno · PJ\nhttps://lnkd.in/ddBN63Tr\n2. Engenheiro de IA Pleno | Distrito\nTecnologia · Pleno · CLT\nhttps://lnkd.in/dys8rdnw\n3. Analista DevOps Sênior | V8 Tech\nTecnologia · Sênior · CLT\nhttps://lnkd.in/d9ZZSEEe\n4. Pessoa Product Manager Pl (3425) | Starian\nProduto · Pleno · CLT (até 23/12)\nhttps://lnkd.in/d-Vt_-y3\n5. Analista de Customer Success | Pleno | Moveon Consulting\nAtendimento · Pleno · PJ\nhttps://lnkd.in/ddgqcNZz\n6. Analista Jurídico Sênior - Contratos | Zenvia\nJurídico · Sênior · CLT (pede inglês avançado e espanhol; até 08/01)\nhttps://lnkd.in/dxgr9Ssh\n7. Comprador(a) Jr - Materiais | Serviços | BP - A Beneficência Portuguesa de São Paulo\nCompras · Júnior · CLT (até 15/01)\nhttps://lnkd.in/dqgafcdA\n8. BDR | Pré-Vendas | B2B | SLG - Sales Leaders Group\nVendas · PJ (fixo mais comissão)\nhttps://lnkd.in/d7fENeBN\n9. [Expert] - Consultor Fiscal Sênior de Relacionamento - Simples Nacional e Lucro Presumido | Contabilizei\nFinanceiro · Sênior · CLT\nhttps://lnkd.in/dJmmwuH8\n10. Analista de E-commerce SR | STLFLIX Produtos Digitais\nMarketing · Sênior · PJ (até 28/02)\nhttps://lnkd.in/dV_icBNk\nConhece alguém procurando? Compartilhe. Mais vagas no primeiro comentário.\n#vagasremotas #trabalhoremoto #homeoffice #vagas #vagasti\n… mais\n2 reações\n2\n1 comentário\n1 comentário\n•\n1 compartilhamento\n1 compartilhamento\nGostar\nComentar\nCompartilhar\nEnviar",
-   "tipo": "engenheiro",
-   "internacional": false,
-   "salario": {
-    "valor": "R$ 9.000 – R$ 13.000/mês",
-    "origem": "pesquisado",
-    "fonte_nome": "Estimativa de mercado por cargo e nível (JobRise 2026 / Jooble); a empresa não divulga faixa",
-    "fonte_url": "https://jobrise.io/pt/blog/tabela-de-salarios-tech-brasil-2026/"
-   },
-   "curriculo": "curriculos/linkedin-post-20f00ff365db.pdf"
-  },
   {
    "id": "linkedin-post-2905d60267ad",
    "dia": "2026-12-18",
@@ -53,32 +27,6 @@ window.VAGAS_DADOS = {
     "fonte_url": "https://jobrise.io/pt/blog/tabela-de-salarios-tech-brasil-2026/"
    },
    "curriculo": "curriculos/linkedin-post-2905d60267ad.pdf"
-  },
-  {
-   "id": "linkedin-post-40d637a7192e",
-   "dia": "2026-12-18",
-   "titulo": "Vaga remota - Data Engineer (Azure Databricks) - (Mid-Level)",
-   "empresa": "AI/R",
-   "contrato": "Não informado",
-   "local": "Brasil",
-   "modalidade": "Remoto",
-   "plataformas": [
-    "LinkedIn (post)"
-   ],
-   "link": "https://www.linkedin.com/feed/",
-   "links": {
-    "LinkedIn (post)": "https://www.linkedin.com/feed/"
-   },
-   "descricao": "Vagas Remotas - Brasil, Europa e EUA\n1 h • \nSeguir\nVaga remota - Data Engineer (Azure Databricks) - (Mid-Level)\nResponsabilidades e atribuições\nProjetar, desenvolver e manter pipelines de dados ETL/ELT.\nDesenvolver processos de ingestão, transformação e disponibilização de dados.\nIntegrar dados provenientes de sistemas legados, SAP e aplicações corporativas.\nConstruir e manter ambientes Data Lake e Lakehouse.\nParticipar da definição e evolução da arquitetura de dados.\nGarantir qualidade, segurança, governança e monitoramento dos dados.\nAtuar na sustentação e melhoria contínua de soluções em produção.\nTrabalhar em equipe ágil junto a Product Owners, Agile Masters, Analistas de BI e Cientistas de Dados.\nRequisitos e qualificações\nExperiência em Engenharia de Dados.\nSQL avançado.\nPython e PySpark.\nAzure Data Factory.\nAzure Data Lake.\nDatabricks.\nSAP Datasphere.\nExperiência com pipelines ETL/ELT.\nModelagem de Dados.\nGit.\nPráticas de CI/CD.\nConhecimentos desejáveis;\nIntegrações via APIs.\nOracle Database.\nSQL Server.\nPower BI.\nConhecimento em dados industriais ou do segmento de energia.\nCertificações Azure, Databricks ou SAP.\nLink: https://lnkd.in/d-FTJA3j\n… mais\nGostar\nComentar\nCompartilhar\nEnviar",
-   "tipo": "engenheiro",
-   "internacional": false,
-   "salario": {
-    "valor": "R$ 9.000 – R$ 13.000/mês",
-    "origem": "pesquisado",
-    "fonte_nome": "Estimativa de mercado por cargo e nível (JobRise 2026 / Jooble); a empresa não divulga faixa",
-    "fonte_url": "https://jobrise.io/pt/blog/tabela-de-salarios-tech-brasil-2026/"
-   },
-   "curriculo": "curriculos/linkedin-post-40d637a7192e.pdf"
   },
   {
    "id": "linkedin-post-850a864b567f",
@@ -134,6 +82,32 @@ window.VAGAS_DADOS = {
    "curriculo": "curriculos/linkedin-4504151821.pdf"
   },
   {
+   "id": "linkedin-post-a865a07a127d",
+   "dia": "2026-12-18",
+   "titulo": "Engenheiro(a) de Dados Pleno – Python/IA",
+   "empresa": "TOTVS",
+   "contrato": "Não informado",
+   "local": "Brasil",
+   "modalidade": "Remoto",
+   "plataformas": [
+    "LinkedIn (post)"
+   ],
+   "link": "https://www.linkedin.com/feed/",
+   "links": {
+    "LinkedIn (post)": "https://www.linkedin.com/feed/"
+   },
+   "descricao": "Francisco Calçolli\n • 2º\nGerente de Dados e IA | Data Strategy & Governance | Business Intelligence & Analytics | Cloud Data Architecture | AI Agents & Automation | Digital Transformation\n2 h • \nSeguir\n🚀 Estamos contratando! Venha construir o futuro dos Dados e da Inteligência Artificial com a gente!\nEstou em busca de novos talentos para fortalecer nosso time de Engenharia de Dados na TOTVS!\nTemos duas oportunidades abertas para profissionais que queiram participar de desafios relevantes, trabalhar com tecnologias modernas e contribuir para a evolução da nossa plataforma de dados.\n🔹 Engenheiro(a) de Dados Sênior – Python/IA\nBuscamos alguém com experiência sólida em Engenharia de Dados, visão arquitetural e capacidade de atuar como referência técnica, contribuindo para a evolução das nossas soluções e apoiando o desenvolvimento do time.\n👉 Inscreva-se: https://lnkd.in/d59FCUbQ\n🔹 Engenheiro(a) de Dados Pleno – Python/IA\nBuscamos profissionais com experiência em desenvolvimento de pipelines, processos de ingestão e transformação de dados, SQL e Python, com vontade de aprender, evoluir e construir soluções de impacto.\n👉 Inscreva-se: https://lnkd.in/d_vUAg5g\n💡 O que temos pela frente?\nDesafios envolvendo Engenharia de Dados, Cloud, BigQuery, Python, Inteligência Artificial, automação, qualidade e arquitetura de dados.\nAs duas oportunidades são remotas.\nMais do que preencher posições, queremos encontrar pessoas que gostem de desafios, tenham espírito colaborativo, curiosidade para aprender e vontade de fazer a diferença.\n📢 Conhece alguém com esse perfil? Compartilhe esta publicação ou marque essa pessoa nos comentários!\nVamos juntos construir o próximo capítulo da nossa jornada de Dados e IA! 🚀\n#Vagas #Contratando #EngenhariaDeDados #Python #InteligenciaArtificial #DataEngineering #TOTVS #Linx\n… mais\n[Dados] Engenharia de Dados Sênior - Python/IA | Corporativo (Remoto) - Linx\n[Dados] Engenharia de Dados Sênior - Python/IA | Corporativo (Remoto) - Linx\natracaodetalentos.totvs.app\nBruno Cerqueira Gianotti e mais 7 pessoas reagiram\nBruno Cerqueira Gianotti e mais 7 pessoas\n2 compartilhamentos\n2 compartilhamentos\nGostar\nComentar\nCompartilhar\nEnviar",
+   "tipo": "engenheiro",
+   "internacional": false,
+   "salario": {
+    "valor": "R$ 9.000 – R$ 13.000/mês",
+    "origem": "pesquisado",
+    "fonte_nome": "Estimativa de mercado por cargo e nível (JobRise 2026 / Jooble); a empresa não divulga faixa",
+    "fonte_url": "https://jobrise.io/pt/blog/tabela-de-salarios-tech-brasil-2026/"
+   },
+   "curriculo": "curriculos/linkedin-post-a865a07a127d.pdf"
+  },
+  {
    "id": "linkedin-post-c4a6cf09bcd4",
    "dia": "2026-12-18",
    "titulo": "Vaga: \"Data Engineer\" · Remoto · CLT",
@@ -186,11 +160,11 @@ window.VAGAS_DADOS = {
    "curriculo": "curriculos/linkedin-post-233a7b2d1fca.pdf"
   },
   {
-   "id": "linkedin-post-a865a07a127d",
+   "id": "linkedin-post-20f00ff365db",
    "dia": "2026-12-18",
-   "titulo": "Engenheiro(a) de Dados Pleno – Python/IA",
-   "empresa": "TOTVS",
-   "contrato": "Não informado",
+   "titulo": "Engenheiro de Dados AWS Pleno | Dataside",
+   "empresa": "Dataside",
+   "contrato": "PJ",
    "local": "Brasil",
    "modalidade": "Remoto",
    "plataformas": [
@@ -200,7 +174,7 @@ window.VAGAS_DADOS = {
    "links": {
     "LinkedIn (post)": "https://www.linkedin.com/feed/"
    },
-   "descricao": "Francisco Calçolli\n • 2º\nGerente de Dados e IA | Data Strategy & Governance | Business Intelligence & Analytics | Cloud Data Architecture | AI Agents & Automation | Digital Transformation\n2 h • \nSeguir\n🚀 Estamos contratando! Venha construir o futuro dos Dados e da Inteligência Artificial com a gente!\nEstou em busca de novos talentos para fortalecer nosso time de Engenharia de Dados na TOTVS!\nTemos duas oportunidades abertas para profissionais que queiram participar de desafios relevantes, trabalhar com tecnologias modernas e contribuir para a evolução da nossa plataforma de dados.\n🔹 Engenheiro(a) de Dados Sênior – Python/IA\nBuscamos alguém com experiência sólida em Engenharia de Dados, visão arquitetural e capacidade de atuar como referência técnica, contribuindo para a evolução das nossas soluções e apoiando o desenvolvimento do time.\n👉 Inscreva-se: https://lnkd.in/d59FCUbQ\n🔹 Engenheiro(a) de Dados Pleno – Python/IA\nBuscamos profissionais com experiência em desenvolvimento de pipelines, processos de ingestão e transformação de dados, SQL e Python, com vontade de aprender, evoluir e construir soluções de impacto.\n👉 Inscreva-se: https://lnkd.in/d_vUAg5g\n💡 O que temos pela frente?\nDesafios envolvendo Engenharia de Dados, Cloud, BigQuery, Python, Inteligência Artificial, automação, qualidade e arquitetura de dados.\nAs duas oportunidades são remotas.\nMais do que preencher posições, queremos encontrar pessoas que gostem de desafios, tenham espírito colaborativo, curiosidade para aprender e vontade de fazer a diferença.\n📢 Conhece alguém com esse perfil? Compartilhe esta publicação ou marque essa pessoa nos comentários!\nVamos juntos construir o próximo capítulo da nossa jornada de Dados e IA! 🚀\n#Vagas #Contratando #EngenhariaDeDados #Python #InteligenciaArtificial #DataEngineering #TOTVS #Linx\n… mais\n[Dados] Engenharia de Dados Sênior - Python/IA | Corporativo (Remoto) - Linx\n[Dados] Engenharia de Dados Sênior - Python/IA | Corporativo (Remoto) - Linx\natracaodetalentos.totvs.app\nBruno Cerqueira Gianotti e mais 7 pessoas reagiram\nBruno Cerqueira Gianotti e mais 7 pessoas\n2 compartilhamentos\n2 compartilhamentos\nGostar\nComentar\nCompartilhar\nEnviar",
+   "descricao": "vaguinhas\n46 min • \nSeguir\nSexta-feira com 10 vagas remotas abertas, em dados, tecnologia, produto, jurídico, vendas, finanças e mais:\n1. Engenheiro de Dados AWS Pleno | Dataside\nDados · Pleno · PJ\nhttps://lnkd.in/ddBN63Tr\n2. Engenheiro de IA Pleno | Distrito\nTecnologia · Pleno · CLT\nhttps://lnkd.in/dys8rdnw\n3. Analista DevOps Sênior | V8 Tech\nTecnologia · Sênior · CLT\nhttps://lnkd.in/d9ZZSEEe\n4. Pessoa Product Manager Pl (3425) | Starian\nProduto · Pleno · CLT (até 23/12)\nhttps://lnkd.in/d-Vt_-y3\n5. Analista de Customer Success | Pleno | Moveon Consulting\nAtendimento · Pleno · PJ\nhttps://lnkd.in/ddgqcNZz\n6. Analista Jurídico Sênior - Contratos | Zenvia\nJurídico · Sênior · CLT (pede inglês avançado e espanhol; até 08/01)\nhttps://lnkd.in/dxgr9Ssh\n7. Comprador(a) Jr - Materiais | Serviços | BP - A Beneficência Portuguesa de São Paulo\nCompras · Júnior · CLT (até 15/01)\nhttps://lnkd.in/dqgafcdA\n8. BDR | Pré-Vendas | B2B | SLG - Sales Leaders Group\nVendas · PJ (fixo mais comissão)\nhttps://lnkd.in/d7fENeBN\n9. [Expert] - Consultor Fiscal Sênior de Relacionamento - Simples Nacional e Lucro Presumido | Contabilizei\nFinanceiro · Sênior · CLT\nhttps://lnkd.in/dJmmwuH8\n10. Analista de E-commerce SR | STLFLIX Produtos Digitais\nMarketing · Sênior · PJ (até 28/02)\nhttps://lnkd.in/dV_icBNk\nConhece alguém procurando? Compartilhe. Mais vagas no primeiro comentário.\n#vagasremotas #trabalhoremoto #homeoffice #vagas #vagasti\n… mais\n2 reações\n2\n1 comentário\n1 comentário\n•\n1 compartilhamento\n1 compartilhamento\nGostar\nComentar\nCompartilhar\nEnviar",
    "tipo": "engenheiro",
    "internacional": false,
    "salario": {
@@ -209,13 +183,39 @@ window.VAGAS_DADOS = {
     "fonte_nome": "Estimativa de mercado por cargo e nível (JobRise 2026 / Jooble); a empresa não divulga faixa",
     "fonte_url": "https://jobrise.io/pt/blog/tabela-de-salarios-tech-brasil-2026/"
    },
-   "curriculo": "curriculos/linkedin-post-a865a07a127d.pdf"
+   "curriculo": "curriculos/linkedin-post-20f00ff365db.pdf"
   },
   {
-   "id": "linkedin-post-eb38457c558e",
+   "id": "indeed-9229f14322e7daf2",
    "dia": "2026-12-18",
-   "titulo": "Data Engineer, People Intelligence",
-   "empresa": "Jobgether",
+   "titulo": "[Job-33096] Mid Level Data Engineer, Brazil",
+   "empresa": "CI&T",
+   "contrato": "Não informado",
+   "local": "Brasil",
+   "modalidade": "Remoto",
+   "plataformas": [
+    "Indeed"
+   ],
+   "link": "https://br.indeed.com/viewjob?jk=9229f14322e7daf2",
+   "links": {
+    "Indeed": "https://br.indeed.com/viewjob?jk=9229f14322e7daf2"
+   },
+   "descricao": "Apoiar Provas de Conceito (PoCs) e a execução de modelos de Machine Learning por meio da preparação e do enriquecimento de bases de dados.\n\nDescrição completa no link da vaga (Indeed).",
+   "tipo": "engenheiro",
+   "internacional": false,
+   "salario": {
+    "valor": "R$ 9.000 – R$ 13.000/mês",
+    "origem": "pesquisado",
+    "fonte_nome": "Estimativa de mercado por cargo e nível (JobRise 2026 / Jooble); a empresa não divulga faixa",
+    "fonte_url": "https://jobrise.io/pt/blog/tabela-de-salarios-tech-brasil-2026/"
+   },
+   "curriculo": "curriculos/indeed-9229f14322e7daf2.pdf"
+  },
+  {
+   "id": "linkedin-post-40d637a7192e",
+   "dia": "2026-12-18",
+   "titulo": "Vaga remota - Data Engineer (Azure Databricks) - (Mid-Level)",
+   "empresa": "AI/R",
    "contrato": "Não informado",
    "local": "Brasil",
    "modalidade": "Remoto",
@@ -226,16 +226,16 @@ window.VAGAS_DADOS = {
    "links": {
     "LinkedIn (post)": "https://www.linkedin.com/feed/"
    },
-   "descricao": "Bianca Fernandes\n • 2º\nTech Recruiter e Mentora de Carreira para profissionais de Tecnologia | Soft skills | LinkedIn | Currículo | Preparação para entrevistas | Posicionamento estratégico\n7 h • \nSeguir\n🔊 Vagas para Área de Dados! 🚀🚀(Compartilhando)\n📁 : Senior Data Engineer (Machine Learning)\n🏭 : Tata Consultancy Services\n🌎 : Remoto\n🔗 : https://lnkd.in/dPv7p_M7\n📁 : Senior Data Engineer\n🏭 : Peloton Consulting Group\n🌎 : Remoto\n🔗 : https://lnkd.in/dvX2BiKu\n📁 : Senior Data Engineer\n🏭 : Jobgether\n🌎 : Remoto\n🔗 : https://lnkd.in/dD7hyT2P\n📁 : Data Engineer, People Intelligence\n🏭 : Jobgether\n🌎 : Remoto\n🔗 : https://lnkd.in/dfNBtkkV\n📁 : Senior Data Engineer\n🏭 : AgileEngine\n🌎 : Remoto\n🔗 : https://lnkd.in/dkU4pKJ5\n📁 : Senior Data Engineer\n🏭 : UL Solutions\n🌎 : São Paulo, SP (Híbrido)\n🔗 : https://lnkd.in/dUzW59xA\n📁 : Engenheiro de Dados Databricks\n🏭 : Jobbol\n🌎 : São Paulo, SP (Híbrido)\n🔗 : https://lnkd.in/d2cp6bP7\n📁 : SENIOR DATA ENGINEER\n🏭 : Bosch Brasil\n🌎 : Campinas, SP (Híbrido)\n🔗 : https://lnkd.in/dUmepXEy\n📁 : Data Analyst\n🏭 : Capgemini\n🌎 : Remoto\n🔗 : https://lnkd.in/ddsVjaXA\n📁 : Data Analyst\n🏭 : Crewlia\n🌎 : Remoto\n🔗 : https://lnkd.in/dzw8gsuE\n📁 : Senior Data Analyst\n🏭 : Jobgether\n🌎 : Remoto\n🔗 : https://lnkd.in/d2P-WKB4\n📁 : Analista de BI Pleno\n🏭 : Natura\n🌎 : São Paulo, SP (Híbrido)\n🔗 : https://lnkd.in/duvAMb54\n📁 : Analista de Dados Pleno\n🏭 : Robert Half\n🌎 : São Paulo, SP (Híbrido)\n🔗 : https://lnkd.in/d6gmVvJW\n📁 : Engenheiro de IA\n🏭 : BIX Tecnologia\n🌎 : Remoto\n🔗 : https://lnkd.in/dNi3mrGw\n📁 : Senior ML Engineer\n🏭 : EPAM Systems\n🌎 : Remoto\n🔗 : https://lnkd.in/dSGhg2XP\n📁 : Senior AI Engineer\n🏭 : E-IT\n🌎 : Remoto\n🔗 : https://lnkd.in/dPtb44JK\n📁 : AI Engineer (Generative AI & LLMOps)\n🏭 : AI/R\n🌎 : Remoto\n🔗 : https://lnkd.in/d85BUTcn\n📁 : Analista de IA Pleno\n🏭 : Robert Half\n🌎 : São Paulo, SP (Híbrido)\n🔗 : https://lnkd.in/djckbWCY\n🚀🚀🚀\n… mais\nGostar\nComentar\nCompartilhar\nEnviar",
+   "descricao": "Vagas Remotas - Brasil, Europa e EUA\n1 h • \nSeguir\nVaga remota - Data Engineer (Azure Databricks) - (Mid-Level)\nResponsabilidades e atribuições\nProjetar, desenvolver e manter pipelines de dados ETL/ELT.\nDesenvolver processos de ingestão, transformação e disponibilização de dados.\nIntegrar dados provenientes de sistemas legados, SAP e aplicações corporativas.\nConstruir e manter ambientes Data Lake e Lakehouse.\nParticipar da definição e evolução da arquitetura de dados.\nGarantir qualidade, segurança, governança e monitoramento dos dados.\nAtuar na sustentação e melhoria contínua de soluções em produção.\nTrabalhar em equipe ágil junto a Product Owners, Agile Masters, Analistas de BI e Cientistas de Dados.\nRequisitos e qualificações\nExperiência em Engenharia de Dados.\nSQL avançado.\nPython e PySpark.\nAzure Data Factory.\nAzure Data Lake.\nDatabricks.\nSAP Datasphere.\nExperiência com pipelines ETL/ELT.\nModelagem de Dados.\nGit.\nPráticas de CI/CD.\nConhecimentos desejáveis;\nIntegrações via APIs.\nOracle Database.\nSQL Server.\nPower BI.\nConhecimento em dados industriais ou do segmento de energia.\nCertificações Azure, Databricks ou SAP.\nLink: https://lnkd.in/d-FTJA3j\n… mais\nGostar\nComentar\nCompartilhar\nEnviar",
    "tipo": "engenheiro",
-   "internacional": true,
+   "internacional": false,
    "salario": {
-    "valor": "US$ 2.500 – US$ 4.500/mês (vaga internacional, faixa não divulgada)",
+    "valor": "R$ 9.000 – R$ 13.000/mês",
     "origem": "pesquisado",
-    "fonte_nome": "Referência: vaga remota de Data Engineer da Sezzle no Brasil divulga US$ 2.800–4.500/mês",
-    "fonte_url": "https://www.linkedin.com/jobs/view/4487945636/"
+    "fonte_nome": "Estimativa de mercado por cargo e nível (JobRise 2026 / Jooble); a empresa não divulga faixa",
+    "fonte_url": "https://jobrise.io/pt/blog/tabela-de-salarios-tech-brasil-2026/"
    },
-   "curriculo": "curriculos/linkedin-post-eb38457c558e.pdf"
+   "curriculo": "curriculos/linkedin-post-40d637a7192e.pdf"
   },
   {
    "id": "linkedin-post-996dac0e84e7",
@@ -3736,7 +3736,8 @@ window.VAGAS_DADOS = {
     "status": "enviada",
     "data": "2026-12-08",
     "aplicada_em": "2026-12-08T13:35:50-03:00"
-   }
+   },
+   "li_ap": "indefinida"
   },
   {
    "id": "linkedin-4488994148",
@@ -3767,7 +3768,8 @@ window.VAGAS_DADOS = {
     "status": "enviada",
     "data": "2026-12-08",
     "aplicada_em": "2026-12-08T13:44:39-03:00"
-   }
+   },
+   "li_ap": "indefinida"
   },
   {
    "id": "linkedin-4488992289",
@@ -3798,7 +3800,8 @@ window.VAGAS_DADOS = {
     "status": "enviada",
     "data": "2026-12-08",
     "aplicada_em": "2026-12-08T13:44:39-03:00"
-   }
+   },
+   "li_ap": "indefinida"
   },
   {
    "id": "whatsapp-dadosbsb-20261113-intel-mercado",
