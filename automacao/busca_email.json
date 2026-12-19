@@ -1230,5 +1230,145 @@
   "sal": "",
   "link": "https://br.indeed.com/viewjob?jk=03134d5980ea3b94",
   "desc": "Executar o lançamento de notas de contratos e despesas, por meio do registro no sistema financeiro e ferramentas como Teams, para garantir o correto…"
+ },
+ {
+  "id": "indeed-84d01a4578b0f503",
+  "src": [
+   "Indeed"
+  ],
+  "tit": "Analista de BI - Inbetta Esteio / RS",
+  "emp": "Oportunidades InBetta",
+  "dia": "2026-12-18",
+  "loc_txt": "Remoto",
+  "remoto": true,
+  "sal": "",
+  "link": "https://br.indeed.com/viewjob?jk=84d01a4578b0f503",
+  "desc": "Desenvolver e manter pipelines de ingestão e transformação de dados (ETL/ELT). SQL sólido (consultas, junções, funções de janela) e noções de bancos relacionais…"
+ },
+ {
+  "id": "indeed-9229f14322e7daf2",
+  "src": [
+   "Indeed"
+  ],
+  "tit": "[Job-33096] Mid Level Data Engineer, Brazil",
+  "emp": "CI&T",
+  "dia": "2026-12-18",
+  "loc_txt": "Remoto",
+  "remoto": true,
+  "sal": "",
+  "link": "https://br.indeed.com/viewjob?jk=9229f14322e7daf2",
+  "desc": "Apoiar Provas de Conceito (PoCs) e a execução de modelos de Machine Learning por meio da preparação e do enriquecimento de bases de dados."
+ },
+ {
+  "id": "indeed-24df2cd8893d6415",
+  "src": [
+   "Indeed"
+  ],
+  "tit": "ENGENHEIRO DE PLATAFORMA DE TI (GeorgiaTEK Systems)",
+  "emp": "Jobbol",
+  "dia": "2026-12-18",
+  "loc_txt": "Remoto",
+  "remoto": true,
+  "sal": "",
+  "link": "https://br.indeed.com/viewjob?jk=24df2cd8893d6415",
+  "desc": "Promover uma cultura automation-first e o uso prático de ferramentas de IA para acelerar entregas com validação técnica rigorosa."
+ },
+ {
+  "id": "indeed-47b1b463737ad1b6",
+  "src": [
+   "Indeed"
+  ],
+  "tit": "| Snowflake Data Engineer | Senior",
+  "emp": "GX2",
+  "dia": "2026-12-18",
+  "loc_txt": "Remoto",
+  "remoto": true,
+  "sal": "",
+  "link": "https://br.indeed.com/viewjob?jk=47b1b463737ad1b6",
+  "desc": "Experiência com integração de dados de sistemas SAP ERP; Experiência com desenvolvimento de processos ETL/ELT e integração de dados;"
+ },
+ {
+  "id": "indeed-378e663d9d61b2ea",
+  "src": [
+   "Indeed"
+  ],
+  "tit": "Analista de Requisitos (Foco em IA)",
+  "emp": "Insi",
+  "dia": "2026-12-15",
+  "loc_txt": "Remoto",
+  "remoto": true,
+  "sal": "",
+  "link": "https://br.indeed.com/viewjob?jk=378e663d9d61b2ea",
+  "desc": "Escreve os cards em um padrão que o agente consiga ler. Confere se a entrega atende ao pedido e melhora o card quando não atende*. O que buscar no candidato."
+ },
+ {
+  "id": "indeed-71013ebc5b2eff82",
+  "src": [
+   "Indeed"
+  ],
+  "tit": "Engenheiro de Dados AWS Pleno - Remoto",
+  "emp": "Dataside",
+  "dia": "2026-12-16",
+  "loc_txt": "Remoto",
+  "remoto": true,
+  "sal": "",
+  "link": "https://br.indeed.com/viewjob?jk=71013ebc5b2eff82",
+  "desc": "O Engenheiro de Dados Pleno na Dataside tem autonomia para entregar soluções de alta complexidade em projetos de engenharia de dados."
+ },
+ {
+  "id": "indeed-8b7a97fffc9ad934",
+  "src": [
+   "Indeed"
+  ],
+  "tit": "LLM ENGINEER (ENGENHEIRO DE IA / LARGE LANGUAGE MODELS) (REMOTO)",
+  "emp": "iTRTech Group",
+  "dia": "2026-12-18",
+  "loc_txt": "Remoto",
+  "remoto": true,
+  "sal": "R$ 6.500/mês",
+  "link": "https://br.indeed.com/viewjob?jk=8b7a97fffc9ad934",
+  "desc": "Experiência em desenvolvimento com Python e Large Language Models (LLMs). Conhecimentos em OpenAI GPT-4/5 API, LangChain, JSON e Prompt Engineering."
+ },
+ {
+  "id": "indeed-8c8fc69d5e74f23b",
+  "src": [
+   "Indeed"
+  ],
+  "tit": "Pessoa Desenvolvedora Backend C# (Pleno/Sênior)",
+  "emp": "Way2 Technology",
+  "dia": "2026-12-16",
+  "loc_txt": "Remoto",
+  "remoto": true,
+  "sal": "",
+  "link": "https://br.indeed.com/viewjob?jk=8c8fc69d5e74f23b",
+  "desc": "Vivência com protocolos de medidores de energia como Modbus, ABNT, DLMS, ANSI, entre outros. Desenvolver e manter serviços backend em C# (.NET Framework e ."
+ },
+ {
+  "id": "indeed-e99de56e25b9ac7f",
+  "src": [
+   "Indeed"
+  ],
+  "tit": "Pessoa Gestora de Projetos Pleno",
+  "emp": "Attus Procuradoria Digital",
+  "dia": "2026-12-16",
+  "loc_txt": "Remoto",
+  "remoto": true,
+  "sal": "",
+  "link": "https://br.indeed.com/viewjob?jk=e99de56e25b9ac7f",
+  "desc": "Elaborar e manter atas executivas, status reports, dashboards, indicadores de desempenho, planos de ação, registros de decisão e logs de risco e questões."
+ },
+ {
+  "id": "indeed-ede357ccb3682493",
+  "src": [
+   "Indeed"
+  ],
+  "tit": "Pessoa Desenvolvedora Fullstack (Python + Angular)",
+  "emp": "MJV Innovation",
+  "dia": "2026-12-18",
+  "loc_txt": "Remoto",
+  "remoto": true,
+  "sal": "",
+  "link": "https://br.indeed.com/viewjob?jk=ede357ccb3682493",
+  "desc": "Buscamos um(a) Desenvolvedor(a) Fullstack completo(a) com sólida experiência em Python e Angular para integrar nosso time de engenharia."
  }
 ]
