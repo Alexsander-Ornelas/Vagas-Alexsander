@@ -1,7 +1,60 @@
 // Arquivo reescrito pela automação a cada rodada. Não editar à mão.
 window.VAGAS_DADOS = {
- "atualizado_em": "2026-12-19T00:15:31-03:00",
+ "atualizado_em": "2026-12-19T01:49:16-03:00",
  "vagas": [
+  {
+   "id": "linkedin-post-c45d152edd18",
+   "dia": "2026-12-19",
+   "titulo": "Vaga: \"Analista de Dados e BI Pleno\" · Remoto · PJ",
+   "empresa": "Summit Inc.",
+   "contrato": "PJ",
+   "local": "Brasil",
+   "modalidade": "Remoto",
+   "plataformas": [
+    "LinkedIn (post)"
+   ],
+   "link": "https://www.linkedin.com/feed/",
+   "links": {
+    "LinkedIn (post)": "https://www.linkedin.com/feed/"
+   },
+   "descricao": "Summit Inc.\n2 h • \nSeguir\nVaga: \"Analista de Dados e BI Pleno\" · Remoto · PJ\nCandidate-se: https://lnkd.in/eBubJmqP\nA vaga é para atuar em uma empresa de tecnologia focada em soluções de inteligência artificial aplicadas à transformação de dados em ações de negócio. O profissional ocupará o cargo de Analista de Dados e BI, atuando como a ponte principal entre os dados e a tomada de decisão estratégica dos clientes.\nRequisitos:\n• Experiência em Python utilizando pandas, numpy e notebooks.\n• Domínio de SQL aplicado a consultas e otimização básica.\n• Autonomia técnica compatível com o nível pleno.\nBenefícios: Vale-refeição e vale-alimentação flexíveis · Plano de saúde · Plano odontológico · Auxílio para bem-estar físico e mental\nSiga o LinkedIn da Summit para mais oportunidades!\n… mais\n2 reações\n2\nGostar\nComentar\nCompartilhar\nEnviar",
+   "tipo": "analista",
+   "internacional": false,
+   "salario": {
+    "valor": "R$ 6.000 – R$ 9.000/mês",
+    "origem": "pesquisado",
+    "fonte_nome": "Estimativa de mercado por cargo e nível (JobRise 2026 / Jooble); a empresa não divulga faixa",
+    "fonte_url": "https://jobrise.io/pt/blog/tabela-de-salarios-tech-brasil-2026/"
+   },
+   "curriculo": "curriculos/linkedin-post-c45d152edd18.pdf"
+  },
+  {
+   "id": "linkedin-4503319357",
+   "dia": "2026-12-19",
+   "titulo": "Engenheiro de Dados Pleno",
+   "empresa": "Grupo Criatto Rh",
+   "contrato": "Não informado",
+   "local": "Brasília, DF",
+   "modalidade": "Não informado",
+   "plataformas": [
+    "LinkedIn"
+   ],
+   "link": "https://www.linkedin.com/jobs/view/4503319357/",
+   "links": {
+    "LinkedIn": "https://www.linkedin.com/jobs/view/4503319357/"
+   },
+   "descricao": "O Grupo Criatto é uma c onsultoria de Recrutamento e Seleção especializada em tecnologia, atuando com grandes clientes no Brasil e nos Estados Unidos.\n Esta oportunidade é para atuação em um de nossos clientes , que vive um forte momento de expansão e crescimento, com diversas novas posições abertas em seu time.\n A empresa é referência em soluções Cloud e transformação digital, sendo reconhecida como AWS Advanced Partner e destaque no ecossistema AWS , figurando entre os principais parceiros da América Latina e do Brasil.\n Responsabilidades e Atribuições\n - Entender requisitos de negócio e traduzi-los em soluções e fluxos de dados;\n- Desenvolver, testar, documentar, manter e monitorar pipelines ETL/ELT para ingestão, transformação e disponibilização de dados;\n- Integrar dados de APIs, bancos relacionais e não relacionais, arquivos e sistemas legados;\n- Implementar processamento distribuído com Apache Spark/PySpark, conforme volume e complexidade;\n- Orquestrar pipelines e suas dependências com Apache Airflow e AWS Step Functions;\n- Construir e manter Data Lakes e Data Warehouses, aplicando conceitos de Lakehouse quando pertinente;\n- Desenvolver modelagem dimensional, incluindo tabelas fato, dimensões e esquemas estrela e floco de neve;\n- Implementar transformações com AWS Glue, dbt, Python e SQL;\n- Otimizar consultas SQL, processamento, armazenamento e custos dos serviços cloud;\n- Implementar validações e testes automatizados para garantir qualidade e confiabilidade dos dados;\n- Monitorar pipelines e serviços, investigar falhas e atuar na sustentação de ambientes em produção;\n- Participar de migrações e modernização de ambientes de dados, realizando validações de integridade e consistência;\n- Aplicar controles de acesso, criptografia e gestão de segredos, contribuindo para segurança e adequação à LGPD;\n- Manter catálogo de dados e documentação técnica de pipelines, modelos, decisões e procedimentos operacionais;\n- Utilizar Git, realizar code reviews e contribuir para pipelines de integração e entrega contínuas;\n- Automatizar processos de dados com Python e Shell Script;\n- Preparar, limpar e enriquecer dados para analytics e aplicações de Machine Learning, apoiando a integração de modelos conforme a necessidade do projeto;\n- Colaborar com equipes de Dados, Negócio, Produtos, Arquitetura e Segurança;\n- Comunicar progresso, riscos, bloqueios e decisões técnicas a clientes e demais partes interessadas;\n- rientar profissionais júnior e trainee e compartilhar con",
+   "tipo": "engenheiro",
+   "li_ap": "externa",
+   "internacional": false,
+   "salario": {
+    "valor": "R$ 9.000 – R$ 13.000/mês",
+    "origem": "pesquisado",
+    "fonte_nome": "Estimativa de mercado por cargo e nível (JobRise 2026 / Jooble); a empresa não divulga faixa",
+    "fonte_url": "https://jobrise.io/pt/blog/tabela-de-salarios-tech-brasil-2026/"
+   },
+   "curriculo": "curriculos/linkedin-4503319357.pdf"
+  },
   {
    "id": "linkedin-post-2905d60267ad",
    "dia": "2026-12-18",

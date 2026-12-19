@@ -1,8 +1,20 @@
 {
- "quando": "2026-12-19T00:15:31-03:00",
- "novas": [],
+ "quando": "2026-12-19T01:49:16-03:00",
+ "novas": [
+  {
+   "id": "linkedin-4503319357",
+   "titulo": "Engenheiro de Dados Pleno",
+   "empresa": "Grupo Criatto Rh",
+   "plataforma": "LinkedIn"
+  },
+  {
+   "id": "linkedin-post-c45d152edd18",
+   "titulo": "Vaga: \"Analista de Dados e BI Pleno\" · Remoto · PJ",
+   "empresa": "Summit Inc.",
+   "plataforma": "LinkedIn (post)"
+  }
+ ],
  "buscas": [
-  "busca_publicas.json",
-  "busca_email_ok.json"
+  "busca_local.json"
  ]
 }
