@@ -1,14 +1,14 @@
 {
- "desde": "2026-12-18",
+ "desde": "2026-12-19",
  "plataformas": {
   "Gupy": {
    "ok": true,
    "requisicoes": 64,
-   "aprovadas": 1
+   "aprovadas": 0
   },
   "Sólides": {
    "ok": true,
-   "requisicoes": 31,
+   "requisicoes": 29,
    "aprovadas": 0
   },
   "Trampos": {
@@ -23,39 +23,19 @@
    "mais_recente": "2026-12-19"
   }
  },
- "total_aprovadas": 1,
+ "total_aprovadas": 0,
  "ultima_ok": "2026-12-20",
  "descartes": {
-  "pcd": {
-   "n": 2,
-   "ex": [
-    "Analista de Dados Sênior",
-    "ANALISTA DE INFORMACOES GERENCIAIS JR- Exclusivo PCD (Fortal"
-   ]
-  },
   "local": {
-   "n": 4,
+   "n": 1,
    "ex": [
-    "Analista de Experiência, dados e Processos Jr",
-    "Pessoa Analista de Dados Pleno ",
-    "Analista de Dados Jr. ",
     "Analista de BI – Alimentos & Bebidas | Cacau Park"
    ]
   },
   "cargo/nível": {
-   "n": 14,
-   "ex": [
-    "ANALISTA DE DADOS SENIOR",
-    "Engenheiro de Dados GCP - PL/SR",
-    "Analista de BI III - Unidade Taboão da Serra (Hibrido).",
-    "Especialista de BI | Marketing Analytics, Mensuração e Atrib",
-    "Analista de Consumer Insights Sênior"
-   ]
-  },
-  "local no título": {
    "n": 1,
    "ex": [
-    "Analista de BI - Inbetta Esteio / RS"
+    "Estagiário(a) em Marketing"
    ]
   }
  }

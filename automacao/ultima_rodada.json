@@ -1,14 +1,8 @@
 {
- "quando": "2026-12-20T08:57:41-03:00",
- "novas": [
-  {
-   "id": "linkedin-post-7b40ace9f840",
-   "titulo": "DADOS REMOTO] Analista de Dados Júnior (Tecnologia) (Comunidade Café Bugado)",
-   "empresa": "DEVagas",
-   "plataforma": "LinkedIn (post)"
-  }
- ],
+ "quando": "2026-12-20T13:04:21-03:00",
+ "novas": [],
  "buscas": [
-  "busca_local.json"
+  "busca_publicas.json",
+  "busca_email_ok.json"
  ]
 }
