@@ -107,32 +107,6 @@ window.VAGAS_DADOS = {
    "curriculo": "curriculos/linkedin-post-8b152bbab74c.pdf"
   },
   {
-   "id": "linkedin-post-02bbc4c770bd",
-   "dia": "2026-12-19",
-   "titulo": "VAGA: Analista de BI",
-   "empresa": "Remotin Vagas Home Office",
-   "contrato": "CLT",
-   "local": "Brasil",
-   "modalidade": "Remoto",
-   "plataformas": [
-    "LinkedIn (post)"
-   ],
-   "link": "https://www.linkedin.com/feed/",
-   "links": {
-    "LinkedIn (post)": "https://www.linkedin.com/feed/"
-   },
-   "descricao": "Remotin Vagas Home Office\n5 min • \nSeguir\n💼 VAGA: Analista de BI\n💰 CLT - HOME OFFICE\n- Skills:\nDesenvolver e manter dashboards e relatórios gerenciais em Power BI.\nExtrair, integrar e tratar dados de diferentes fontes.\nConstruir processos de ETL e automações utilizando SQL.\n👉 Confira: nerdin.com.br/vaga/101489\nVagas de TI? Nerdin!\n… mais\nGostar\nComentar\nCompartilhar\nEnviar",
-   "tipo": "analista",
-   "internacional": false,
-   "salario": {
-    "valor": "R$ 6.000 – R$ 9.000/mês",
-    "origem": "pesquisado",
-    "fonte_nome": "Estimativa de mercado por cargo e nível (JobRise 2026 / Jooble); a empresa não divulga faixa",
-    "fonte_url": "https://jobrise.io/pt/blog/tabela-de-salarios-tech-brasil-2026/"
-   },
-   "curriculo": "curriculos/linkedin-post-02bbc4c770bd.pdf"
-  },
-  {
    "id": "linkedin-post-b95cafa8de01",
    "dia": "2026-12-19",
    "titulo": "VAGA: Analista de BI",
@@ -184,32 +158,6 @@ window.VAGAS_DADOS = {
     "fonte_url": "https://www.linkedin.com/jobs/view/4487945636/"
    },
    "curriculo": "curriculos/linkedin-4503339387.pdf"
-  },
-  {
-   "id": "linkedin-post-0016a7936bcb",
-   "dia": "2026-12-19",
-   "titulo": "VAGA: Analista de BI",
-   "empresa": "Herbert Durante Perazzelli",
-   "contrato": "CLT",
-   "local": "Brasil",
-   "modalidade": "Remoto",
-   "plataformas": [
-    "LinkedIn (post)"
-   ],
-   "link": "https://www.linkedin.com/feed/",
-   "links": {
-    "LinkedIn (post)": "https://www.linkedin.com/feed/"
-   },
-   "descricao": "Herbert Durante Perazzelli\n • 2º\nDBA SQL Server MCSA - Analista Desenvolvedor T-SQL\n20 min • \nSeguir\n💼 VAGA: Analista de BI\n💰 CLT - HOME OFFICE\n- Skills:\nDesenvolver e manter dashboards e relatórios gerenciais em Power BI.\nExtrair, integrar e tratar dados de diferentes fontes.\nConstruir processos de ETL e automações utilizando SQL.\n👉 Confira: nerdin.com.br/vaga/101489\nVagas de TI? Nerdin!\n… mais\nGostar\nComentar\nCompartilhar\nEnviar\nSomente suas conexões podem comentar esta publicação. Você ainda pode reagir ou compartilhá-la.",
-   "tipo": "analista",
-   "internacional": false,
-   "salario": {
-    "valor": "R$ 6.000 – R$ 9.000/mês",
-    "origem": "pesquisado",
-    "fonte_nome": "Estimativa de mercado por cargo e nível (JobRise 2026 / Jooble); a empresa não divulga faixa",
-    "fonte_url": "https://jobrise.io/pt/blog/tabela-de-salarios-tech-brasil-2026/"
-   },
-   "curriculo": "curriculos/linkedin-post-0016a7936bcb.pdf"
   },
   {
    "id": "linkedin-post-c5fddcab083c",
@@ -395,32 +343,6 @@ window.VAGAS_DADOS = {
     "fonte_url": "https://jobrise.io/pt/blog/tabela-de-salarios-tech-brasil-2026/"
    },
    "curriculo": "curriculos/linkedin-post-87bf83b98602.pdf"
-  },
-  {
-   "id": "linkedin-post-0c9ecb87dc5b",
-   "dia": "2026-12-19",
-   "titulo": "Agora busco oportunidades como Analista de Sistemas Jr. ou Analista de Dados Jr.",
-   "empresa": "Anderson Machado",
-   "contrato": "Não informado",
-   "local": "Brasil",
-   "modalidade": "Remoto",
-   "plataformas": [
-    "LinkedIn (post)"
-   ],
-   "link": "mailto:anderson361163@gmail.com",
-   "links": {
-    "LinkedIn (post)": "mailto:anderson361163@gmail.com"
-   },
-   "descricao": "Anderson Machado\n • 2º\nPessoa Desenvolvedor | Analista de Sistemas Jr. | Java 8 - 17| Angular 17 - 20 |\n8 h • Editado • \nSeguir\nApós 7 anos atuando como Analista de Sistemas, encerrei meu ciclo na AT&Santos em busca de novos desafios para minha evolução profissional. Agradeço à SMADS/GSUAS/CGB pelo período de trabalho conjunto.\nAgora busco oportunidades como Analista de Sistemas Jr. ou Analista de Dados Jr.\nO que posso agregar:\n✅ Coleta de requisitos, arquitetura, construção e manutenção de sistemas e bases de dados\n✅ Construção e automação de cargas e extrações de dados em executáveis (.exe), simplificando cruzamentos e limpezas de dados\n✅ Análise, inspeção, construção de testes automatizados e resolução de bugs\nTecnologias:\nJava 8 | Spring Boot | Hibernate / JPA | Maven | MySQL | Python | Angular + PrimeNG | Bootstrap | Thymeleaf / JSP | Apache Tomcat | Docker | Cypress | GitHub | Windows Server | CentOS | Cypress\nDisponibilidade:\n🎯 Imediata\n🎯 Remoto, híbrido ou presencial (preferência pela capital paulista)\nSe você conhece uma vaga que combine com esse perfil, ou quer trocar uma ideia, me chame por mensagem ou comente aqui. Compartilhar o post também ajuda muito. Obrigado! 🙏\nE-mail de contato: (contato no post)\n#OpenToWork #AnalistaDeSistemas #Java #SpringBoot #Angular #Python #TI #SãoPaulo #SQL\n… mais\n5 reações\n5\nGostar\nComentar\nCompartilhar\nEnviar\nSomente suas conexões podem comentar esta publicação. Você ainda pode reagir ou compartilhá-la.",
-   "tipo": "analista",
-   "internacional": false,
-   "salario": {
-    "valor": "R$ 4.000 – R$ 6.000/mês",
-    "origem": "pesquisado",
-    "fonte_nome": "Estimativa de mercado por cargo e nível (JobRise 2026 / Jooble); a empresa não divulga faixa",
-    "fonte_url": "https://jobrise.io/pt/blog/tabela-de-salarios-tech-brasil-2026/"
-   },
-   "curriculo": "curriculos/linkedin-post-0c9ecb87dc5b.pdf"
   },
   {
    "id": "linkedin-post-dd6e6960961b",
@@ -630,33 +552,6 @@ window.VAGAS_DADOS = {
     "fonte_url": "https://jobrise.io/pt/blog/tabela-de-salarios-tech-brasil-2026/"
    },
    "curriculo": "curriculos/linkedin-post-233a7b2d1fca.pdf"
-  },
-  {
-   "id": "linkedin-4502919688",
-   "dia": "2026-12-18",
-   "titulo": "Oracle DBA Consultant",
-   "empresa": "Jobgether",
-   "contrato": "Não informado",
-   "local": "Brasil",
-   "modalidade": "Remoto",
-   "plataformas": [
-    "LinkedIn (Simplificada)"
-   ],
-   "link": "https://www.linkedin.com/jobs/view/4502919688/",
-   "links": {
-    "LinkedIn (Simplificada)": "https://www.linkedin.com/jobs/view/4502919688/"
-   },
-   "descricao": "This position is listed on behalf of a partner company, who manages all applications and next steps. Our partner is looking for an Oracle DBA Consultant based in Brazil.\n Are you an experienced Oracle Database Administrator looking for an opportunity to support mission-critical enterprise systems? In this role, you will manage, secure, and optimize complex Oracle database environments for a leading financial services organization. You will work extensively with Oracle Database 19c and Exadata Cloud@Customer, ensuring high availability, performance, and operational reliability. Your responsibilities will span database administration, performance tuning, disaster recovery, security, patching, and migration activities. Working remotely with infrastructure, application, and business teams, you will help maintain resilient database platforms while supporting essential business operations. This is an excellent opportunity to apply your technical expertise in a demanding, enterprise-scale environment.\n Accountabilities\n As an Oracle DBA Consultant, you will oversee the administration, maintenance, security, and performance of enterprise Oracle database environments, ensuring reliable operations and effective disaster recovery capabilities.\n - Administer, monitor, and troubleshoot Oracle Database 19c environments to maintain stability, availability, and optimal performance. \n- Manage and support Oracle Exadata Cloud@Customer platforms. \n- Configure, maintain, and troubleshoot Oracle Real Application Clusters (RAC), Grid Infrastructure, and Automatic Storage Management (ASM). \n- Implement and manage database backup and recovery strategies using Veritas NetBackup and Oracle Recovery Manager (RMAN). \n- Configure, monitor, and test Oracle Data Guard, high availability, and disaster recovery solutions. \n- Execute recovery procedures and validate disaster recovery readiness to ensure business continuity. \n- Perform database performance tuning, identifying and resolving bottlenecks and operational issues. \n- Implement database security best practices, including access management, security controls, and database hardening. \n- Plan and execute database patching, upgrades, and migrations while minimizing service interruptions and downtime. \n- Document technical procedures, operational processes, and database configurations. \n- Collaborate with infrastructure, application, and business teams to coordinate database operations and resolve technical challenges. \n Requirements\n ",
-   "tipo": "dba",
-   "li_ap": "simplificada",
-   "internacional": true,
-   "salario": {
-    "valor": "US$ 2.500 – US$ 4.500/mês (vaga internacional, faixa não divulgada)",
-    "origem": "pesquisado",
-    "fonte_nome": "Referência: vaga remota de Data Engineer da Sezzle no Brasil divulga US$ 2.800–4.500/mês",
-    "fonte_url": "https://www.linkedin.com/jobs/view/4487945636/"
-   },
-   "curriculo": "curriculos/linkedin-4502919688.pdf"
   },
   {
    "id": "linkedin-4504165145",

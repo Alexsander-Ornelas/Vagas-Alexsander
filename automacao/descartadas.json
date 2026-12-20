@@ -1168,5 +1168,29 @@
   "chave": "herbert perazzelli|vaga analista de dados 100 remoto",
   "motivo": "Repetida: mesma vaga Analista de Dados Nerdin 100907",
   "em": "2026-12-18"
+ },
+ {
+  "id": "linkedin-4502919688",
+  "chave": "jobgether|oracle dba consultant",
+  "motivo": "DBA Oracle: fora de dados/BI",
+  "em": "2026-12-19"
+ },
+ {
+  "id": "linkedin-post-0c9ecb87dc5b",
+  "chave": "anderson machado|agora busco oportunidades como analista de sistemas jr ou analista de dados jr",
+  "motivo": "Post de candidato buscando vaga, não é vaga",
+  "em": "2026-12-19"
+ },
+ {
+  "id": "linkedin-post-02bbc4c770bd",
+  "chave": "remotin vagas home office|vaga analista de bi",
+  "motivo": "Repetida (Analista de BI Nerdin, vaga 101489)",
+  "em": "2026-12-19"
+ },
+ {
+  "id": "linkedin-post-0016a7936bcb",
+  "chave": "herbert durante perazzelli|vaga analista de bi",
+  "motivo": "Repetida (Analista de BI Nerdin, vaga 101489)",
+  "em": "2026-12-19"
  }
 ]
