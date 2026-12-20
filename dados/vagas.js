@@ -1,6 +1,6 @@
 // Arquivo reescrito pela automação a cada rodada. Não editar à mão.
 window.VAGAS_DADOS = {
- "atualizado_em": "2026-12-20T00:57:39-03:00",
+ "atualizado_em": "2026-12-20T02:15:29-03:00",
  "vagas": [
   {
    "id": "linkedin-post-c45d152edd18",
@@ -562,11 +562,13 @@ window.VAGAS_DADOS = {
    "local": "Brasília, DF",
    "modalidade": "Não informado",
    "plataformas": [
-    "LinkedIn"
+    "LinkedIn",
+    "Indeed"
    ],
    "link": "https://www.linkedin.com/jobs/view/4504165145/",
    "links": {
-    "LinkedIn": "https://www.linkedin.com/jobs/view/4504165145/"
+    "LinkedIn": "https://www.linkedin.com/jobs/view/4504165145/",
+    "Indeed": "https://br.indeed.com/viewjob?jk=4e3efcf2b1e958b3"
    },
    "descricao": "Horário: Segunda a Sexta - Feira\n Contratação: Prestador de Serviços - PJ\n Nível: Profissional\n Descrição e Responsabilidades\n Atuar no desenvolvimento, implementação e evolução de soluções baseadas em Ciência de Dados e Inteligência Artificial, utilizando técnicas estatísticas, modelos preditivos, LLMs e agentes inteligentes para transformar dados em informações estratégicas, otimizar processos e apoiar a tomada de decisão do negócio.\n Principais responsabilidades\n - Desenvolver soluções de Ciência de Dados e Inteligência Artificial aplicadas às necessidades do negócio.\n- Realizar consultas, extrações, cruzamentos e análises de dados utilizando SQL.\n- Executar análises exploratórias, tratamento, organização e interpretação de bases de dados.\n- Aplicar métodos estatísticos para identificar padrões, tendências, correlações e oportunidades de melhoria.\n- Desenvolver e implementar soluções utilizando LLMs (Large Language Models).\n- Criar, desenvolver e implementar agentes de Inteligência Artificial para automatização de atividades e processos.\n- Realizar integrações com APIs de ferramentas e serviços de Inteligência Artificial.\n- Aplicar técnicas de Engenharia de Prompts para otimização e aprimoramento das soluções desenvolvidas.\n- Desenvolver dashboards gerenciais e operacionais para acompanhamento de indicadores e suporte à tomada de decisão.\n- Identificar oportunidades de aplicação de IA, automação e análise de dados nos processos organizacionais.\n Requisitos\n - Conhecimentos ou experiência em Ciência de Dados e desenvolvimento de soluções baseadas em Inteligência Artificial.\n- Domínio de SQL para consultas, extração, cruzamento e análise de dados.\n- Conhecimento em análise exploratória, tratamento, interpretação e visualização de dados.\n- Conhecimentos em estatística aplicada e análise de dados.\n- Conhecimentos no desenvolvimento e implementação de soluções utilizando LLMs.\n- Conhecimentos no desenvolvimento e implementação de agentes de IA.\n- Experiência ou familiaridade com integração de APIs de Inteligência Artificial.\n- Conhecimento em Engenharia de Prompts.\n- Experiência na construção de dashboards gerenciais e operacionais.\n Benefícios: Nenhum benefício informado",
    "tipo": "analista",
