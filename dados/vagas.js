@@ -1,7 +1,59 @@
 // Arquivo reescrito pela automação a cada rodada. Não editar à mão.
 window.VAGAS_DADOS = {
- "atualizado_em": "2026-12-20T13:04:21-03:00",
+ "atualizado_em": "2026-12-20T16:55:14-03:00",
  "vagas": [
+  {
+   "id": "linkedin-post-105a61b14d41",
+   "dia": "2026-12-20",
+   "titulo": "Vaga Aberta para Engenheiro(a) de Dados Pleno — Python / IA — TOTVS (100% Remoto)",
+   "empresa": "Vagas de Emprego Brasil",
+   "contrato": "Não informado",
+   "local": "Brasil",
+   "modalidade": "Remoto",
+   "plataformas": [
+    "LinkedIn (post)"
+   ],
+   "link": "https://www.linkedin.com/feed/",
+   "links": {
+    "LinkedIn (post)": "https://www.linkedin.com/feed/"
+   },
+   "descricao": "Vagas de Emprego Brasil\n1 h • \nSeguir\nVaga Aberta para Engenheiro(a) de Dados Pleno — Python / IA — TOTVS (100% Remoto)\n.\nVaga Aberta para Engenheiro(a) de Dados Pleno — Python / IA — TOTVS (100% Remoto)\nA TOTVS recruta um(a) Engenheiro(a) de Dados Pleno (Python / IA) em regime 100% remoto.\nResponsabilidades\nDesen...\n.\nLeia mais: https://lnkd.in/dz6GgvKh\n.\n… mais\n1 reação\n1\nGostar\nComentar\nCompartilhar\nEnviar",
+   "tipo": "engenheiro",
+   "internacional": false,
+   "salario": {
+    "valor": "R$ 9.000 – R$ 13.000/mês",
+    "origem": "pesquisado",
+    "fonte_nome": "Estimativa de mercado por cargo e nível (JobRise 2026 / Jooble); a empresa não divulga faixa",
+    "fonte_url": "https://jobrise.io/pt/blog/tabela-de-salarios-tech-brasil-2026/"
+   },
+   "curriculo": "curriculos/linkedin-post-105a61b14d41.pdf"
+  },
+  {
+   "id": "linkedin-post-9c49cbaf8662",
+   "dia": "2026-12-20",
+   "titulo": "Engenheiro de Dados, Analytics e Automação — Núcleo Engenharia",
+   "empresa": "Vagas Home Office - Brasil",
+   "contrato": "Não informado",
+   "local": "Brasil",
+   "modalidade": "Remoto",
+   "plataformas": [
+    "LinkedIn (post)"
+   ],
+   "link": "https://www.linkedin.com/feed/",
+   "links": {
+    "LinkedIn (post)": "https://www.linkedin.com/feed/"
+   },
+   "descricao": "Vagas Home Office - Brasil\n1 h • \nSeguir\n🏠 VAGA 100% HOME OFFICE\nEngenheiro de Dados, Analytics e Automação — Núcleo Engenharia\nModelo: 100% home office (Efetivo · Remoto). Inscrições abertas até 01/02/2027.\nA pessoa vai desenvolver soluções de dados, analytics e automação para compreender necessidades de negócio e aumentar a produtividade e a confiabilidade das informações, trabalhando com Databricks, SQL, Power BI e práticas de CI/CD, com foco em processos de engenharia, manutenção e planejamento.\nRequisitos principais:\n• Formação superior completa em Engenharia (qualquer modalidade ou área)\n• Experiência ou conhecimento consistente com Databricks\n• SQL sólido (consultas, transformação e manipulação de dados)\n• Práticas de CI/CD, versionamento e implantação de soluções\n• Microsoft Power BI: dashboards e relatórios, DAX, Power Query, modelagem e Power BI Service\n🔗 Candidate-se pelo link oficial: https://lnkd.in/eHTsPuVt\nComente HOME203 e receba o link oficial no inbox.\nSó divulgação. Não temos contato com a empresa e não recebemos currículos. Candidate-se apenas pelo link oficial.\n#VagasHomeOffice #TrabalhoRemoto #HomeOffice #EngenhariaDeDados #Vagas\n… mais\nGostar\nComentar\nCompartilhar\nEnviar",
+   "tipo": "engenheiro",
+   "internacional": false,
+   "salario": {
+    "valor": "R$ 9.000 – R$ 13.000/mês",
+    "origem": "pesquisado",
+    "fonte_nome": "Estimativa de mercado por cargo e nível (JobRise 2026 / Jooble); a empresa não divulga faixa",
+    "fonte_url": "https://jobrise.io/pt/blog/tabela-de-salarios-tech-brasil-2026/"
+   },
+   "curriculo": "curriculos/linkedin-post-9c49cbaf8662.pdf"
+  },
   {
    "id": "linkedin-post-7b40ace9f840",
    "dia": "2026-12-20",
@@ -27,6 +79,33 @@ window.VAGAS_DADOS = {
     "fonte_url": "https://jobrise.io/pt/blog/tabela-de-salarios-tech-brasil-2026/"
    },
    "curriculo": "curriculos/linkedin-post-7b40ace9f840.pdf"
+  },
+  {
+   "id": "linkedin-4454311993",
+   "dia": "2026-12-20",
+   "titulo": "Software Engineer, Data",
+   "empresa": "Chainlink Labs",
+   "contrato": "Não informado",
+   "local": "Brasil",
+   "modalidade": "Remoto",
+   "plataformas": [
+    "LinkedIn"
+   ],
+   "link": "https://www.linkedin.com/jobs/view/4454311993/",
+   "links": {
+    "LinkedIn": "https://www.linkedin.com/jobs/view/4454311993/"
+   },
+   "descricao": "About Chainlink Labs\n Chainlink Labs is one of the primary contributing developers of Chainlink, the standard for onchain finance enabling high-quality data, secure cross-chain interoperability, and compliant connectivity across global markets. Chainlink powers leading tokenized assets, financial institutions, market infrastructures, and decentralized applications by providing secure access to real-world data, cross-chain messaging, and blockchain connectivity across any network. The Chainlink standard has enabled tens of trillions of dollars in transaction value and is helping unify global markets onchain. Many of the world’s largest financial services institutions have also adopted Chainlink’s standards and infrastructure, including Swift, Euroclear, Mastercard, Fidelity International, UBS, S&P Dow Jones Indices, FTSE Russell, WisdomTree, ANZ, Aave, Polymarket, Lido, and many others.\nChainlink Labs is a world-class team of developers, researchers, and capital markets experts, and has ranked among Fortune's Best Workplaces in Technology, Fortune's Best Medium Workplace, and the Top 100 Global Most Loved Workplaces. Learn more at chain.link or chainlinklabs.com.\n About The Role\n As a Software Engineer on the Data Feeds team, you’ll collaborate with an experienced technical team of other engineers, distributed systems computing experts, and security experts, who are all committed to building a world-changing decentralized infrastructure. You’ll develop and build highly scalable, secure, and reliable software that will change the way smart contracts function at a fundamental level, with a focus on Data Feeds. You’ll have the opportunity to learn and master the latest research concerning distributed systems, cryptography, blockchains, game theory, consensus algorithms, and decentralized applications. You will be given a high level of autonomy/ownership over your projects, the opportunity to expand your scope of knowledge, and the chance to help build the decentralized infrastructure of the future.\n Your Impact\n - Designing and implementing new features within the Data Product space, such as trust-minimized off-chain computation & the aggregation of external data in various blockchain environments, and many more problems\n- Design and own the end to end delivery of new and existing data products that power the largest market share of Defi by total value secured (TVS)\n- Learn more about the underlying technology in the blockchain ecosystem (Solana, Avalanche, Po",
+   "tipo": "engenheiro",
+   "li_ap": "externa",
+   "internacional": true,
+   "salario": {
+    "valor": "US$ 2.500 – US$ 4.500/mês (vaga internacional, faixa não divulgada)",
+    "origem": "pesquisado",
+    "fonte_nome": "Referência: vaga remota de Data Engineer da Sezzle no Brasil divulga US$ 2.800–4.500/mês",
+    "fonte_url": "https://www.linkedin.com/jobs/view/4487945636/"
+   },
+   "curriculo": "curriculos/linkedin-4454311993.pdf"
   },
   {
    "id": "linkedin-post-c45d152edd18",

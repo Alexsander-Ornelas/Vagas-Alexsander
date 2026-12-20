@@ -1,8 +1,26 @@
 {
- "quando": "2026-12-20T13:04:21-03:00",
- "novas": [],
+ "quando": "2026-12-20T16:55:14-03:00",
+ "novas": [
+  {
+   "id": "linkedin-4454311993",
+   "titulo": "Software Engineer, Data",
+   "empresa": "Chainlink Labs",
+   "plataforma": "LinkedIn"
+  },
+  {
+   "id": "linkedin-post-105a61b14d41",
+   "titulo": "Vaga Aberta para Engenheiro(a) de Dados Pleno — Python / IA — TOTVS (100% Remoto)",
+   "empresa": "Vagas de Emprego Brasil",
+   "plataforma": "LinkedIn (post)"
+  },
+  {
+   "id": "linkedin-post-9c49cbaf8662",
+   "titulo": "Engenheiro de Dados, Analytics e Automação — Núcleo Engenharia",
+   "empresa": "Vagas Home Office - Brasil",
+   "plataforma": "LinkedIn (post)"
+  }
+ ],
  "buscas": [
-  "busca_publicas.json",
-  "busca_email_ok.json"
+  "busca_local.json"
  ]
 }
