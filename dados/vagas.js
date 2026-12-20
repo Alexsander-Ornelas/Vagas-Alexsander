@@ -159,33 +159,6 @@ window.VAGAS_DADOS = {
    "curriculo": "curriculos/linkedin-post-b95cafa8de01.pdf"
   },
   {
-   "id": "linkedin-4503339387",
-   "dia": "2026-12-19",
-   "titulo": "Data Analyst",
-   "empresa": "HiredBuddy",
-   "contrato": "Não informado",
-   "local": "Brasil",
-   "modalidade": "Remoto",
-   "plataformas": [
-    "LinkedIn (Simplificada)"
-   ],
-   "link": "https://www.linkedin.com/jobs/view/4503339387/",
-   "links": {
-    "LinkedIn (Simplificada)": "https://www.linkedin.com/jobs/view/4503339387/"
-   },
-   "descricao": "Project Description\n Hiredbuddy is seeking an entry-level Data Analyst to join our remote team. You'll assist in building and maintaining data pipelines, ensure data quality, and support analytics initiatives. Ideal for recent graduates with foundational SQL and Python skills eager to grow in a collaborative environment.\n Full Description\n Hiredbuddy is looking for an enthusiastic and detail-oriented Data Analyst to join our dynamic engineering team. This is a remote, entry-level position perfect for recent graduates or early-career professionals who are passionate about building robust data infrastructure. You will work closely with senior engineers, data scientists, and business analysts to support the company's data-driven initiatives. Your primary focus will be on designing, developing, and maintaining scalable data pipelines that ingest, transform, and deliver high-quality data to downstream systems.\n In this role, you will gain hands-on experience with modern data analyst tools and cloud platforms. You will be responsible for writing efficient SQL queries, developing Python scripts for data processing, and orchestrating workflows using tools like Apache Airflow. You will also contribute to the maintenance of our data warehouse, ensuring data accuracy, consistency, and availability. As you grow, you will participate in code reviews, collaborate on data modeling decisions, and help optimize pipeline performance.\n We believe in a learning-first culture. You will receive mentorship from experienced engineers, have access to internal training resources, and be encouraged to experiment with new technologies. You will learn how to troubleshoot issues, monitor data quality, and implement best practices for data governance and security. Your work will directly impact business decisions, from product analytics to financial reporting.\n Key responsibilities include: building and maintaining ETL/ELT processes; writing and optimizing SQL queries; developing Python scripts for data cleaning and transformation; designing and maintaining data schemas; assisting with the implementation of data quality checks; documenting pipeline logic and data lineage; and collaborating with cross-functional teams to understand data requirements.\n We are looking for someone who is curious, proactive, and eager to learn. A strong foundation in SQL and Python is essential, along with a basic understanding of data modeling and database concepts. Familiarity with cloud services (AWS, GCP",
-   "tipo": "analista",
-   "li_ap": "simplificada",
-   "internacional": true,
-   "salario": {
-    "valor": "US$ 2.500 – US$ 4.500/mês (vaga internacional, faixa não divulgada)",
-    "origem": "pesquisado",
-    "fonte_nome": "Referência: vaga remota de Data Engineer da Sezzle no Brasil divulga US$ 2.800–4.500/mês",
-    "fonte_url": "https://www.linkedin.com/jobs/view/4487945636/"
-   },
-   "curriculo": "curriculos/linkedin-4503339387.pdf"
-  },
-  {
    "id": "linkedin-post-c5fddcab083c",
    "dia": "2026-12-19",
    "titulo": "Vaga remota: Engenheiro de Dados na +A Educação.",
