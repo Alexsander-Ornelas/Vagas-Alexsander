@@ -1,7 +1,33 @@
 // Arquivo reescrito pela automação a cada rodada. Não editar à mão.
 window.VAGAS_DADOS = {
- "atualizado_em": "2026-12-20T06:15:22-03:00",
+ "atualizado_em": "2026-12-20T08:57:41-03:00",
  "vagas": [
+  {
+   "id": "linkedin-post-7b40ace9f840",
+   "dia": "2026-12-20",
+   "titulo": "DADOS REMOTO] Analista de Dados Júnior (Tecnologia) (Comunidade Café Bugado)",
+   "empresa": "DEVagas",
+   "contrato": "CLT",
+   "local": "Brasil",
+   "modalidade": "Remoto",
+   "plataformas": [
+    "LinkedIn (post)"
+   ],
+   "link": "https://www.linkedin.com/feed/",
+   "links": {
+    "LinkedIn (post)": "https://www.linkedin.com/feed/"
+   },
+   "descricao": "DEVagas\n35 min • \nSeguir\n📊 [DADOS REMOTO] Analista de Dados Júnior (Tecnologia) (Comunidade Café Bugado)\n👉 https://lnkd.in/dTPA6yX8\n📍 100% Remoto (Brasil) | 💰 Regime CLT + Benefícios\n🎁 100% Trabalho Remoto\n🎁 Oportunidade de Entrada em Dados\n🛠️ Stack: SQL, Dados, BI, Excel, Python\n🚀 Candidate-se com link direto:\n👉 https://lnkd.in/dTPA6yX8\n#vagasdev #programacao #tecnologia #remoto #dev\nPara mais vagas acesse: https://lnkd.in/dnVqKi5w\n… mais\nGostar\nComentar\nCompartilhar\nEnviar\nOs comentários foram desabilitados nesta publicação. Você ainda pode reagir ou compartilhá-la.",
+   "tipo": "analista",
+   "internacional": false,
+   "salario": {
+    "valor": "R$ 4.000 – R$ 6.000/mês",
+    "origem": "pesquisado",
+    "fonte_nome": "Estimativa de mercado por cargo e nível (JobRise 2026 / Jooble); a empresa não divulga faixa",
+    "fonte_url": "https://jobrise.io/pt/blog/tabela-de-salarios-tech-brasil-2026/"
+   },
+   "curriculo": "curriculos/linkedin-post-7b40ace9f840.pdf"
+  },
   {
    "id": "linkedin-post-c45d152edd18",
    "dia": "2026-12-19",
