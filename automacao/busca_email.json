@@ -1412,5 +1412,173 @@
   "sal": "",
   "link": "https://br.indeed.com/viewjob?jk=aeef8d8220f6d5d4",
   "desc": "Parceria com empresa de coworkings no Brasil. Clube de Vantagens com descontos em diversos parceiros. Experiência com BI, modelagem de cenários ou consultoria…"
+ },
+ {
+  "id": "indeed-4e3efcf2b1e958b3",
+  "src": [
+   "Indeed"
+  ],
+  "tit": "ANALISTA DE CIÊNCIA DE DADOS E INTELIGÊNCIA ARTIFICIAL",
+  "emp": "Grupo Seven",
+  "dia": "2026-12-19",
+  "loc_txt": "Brasília, DF",
+  "remoto": false,
+  "sal": "R$ 7.000 – R$ 8.000/mês",
+  "link": "https://br.indeed.com/viewjob?jk=4e3efcf2b1e958b3",
+  "desc": "Desenvolver e implementar soluções utilizando LLMs (Large Language Models). Conhecimentos ou experiência em Ciência de Dados e desenvolvimento de soluções…"
+ },
+ {
+  "id": "indeed-2f9f1d3cc92651bb",
+  "src": [
+   "Indeed"
+  ],
+  "tit": "Analista de Dados Sr",
+  "emp": "MIRANTE TECNOLOGIA",
+  "dia": "2026-12-18",
+  "loc_txt": "Brasília, DF",
+  "remoto": false,
+  "sal": "",
+  "link": "https://br.indeed.com/viewjob?jk=2f9f1d3cc92651bb",
+  "desc": "Conhecimento em práticas de segurança da informação e LGPD aplicadas ao tratamento de dados. Engenharia de Dados: manipulação de grandes volumes de dados,…"
+ },
+ {
+  "id": "indeed-d5bfd4b8e53d1eaf",
+  "src": [
+   "Indeed"
+  ],
+  "tit": "Analista de Projetos e Processos - Pesquisa e Inovação",
+  "emp": "Sistema Indústria - CNI SESI SENAI IEL - Departamento Nacional",
+  "dia": "2026-12-19",
+  "loc_txt": "Brasília, DF",
+  "remoto": false,
+  "sal": "",
+  "link": "https://br.indeed.com/viewjob?jk=d5bfd4b8e53d1eaf",
+  "desc": "Trabalho presencial no escritório da CNI, em Brasília/DF. Excel avançado e conhecimento em Power BI ou ferramentas equivalentes para análise de dados e…"
+ },
+ {
+  "id": "indeed-e24db4ecfeaa750f",
+  "src": [
+   "Indeed"
+  ],
+  "tit": "Coordenador(a) de Conteúdo e Estratégia Digital",
+  "emp": "IN.PACTO COMUNICACAO CORPORATIVA E DIGITAL SS",
+  "dia": "2026-12-17",
+  "loc_txt": "Brasília, DF",
+  "remoto": false,
+  "sal": "R$ 8.000/mês",
+  "link": "https://br.indeed.com/viewjob?jk=e24db4ecfeaa750f",
+  "desc": "Desenvolver estratégias orientadas por dados, estabelecendo hipóteses, realizando testes e promovendo a melhoria contínua das entregas."
+ },
+ {
+  "id": "indeed-ef6ae4cab894abbf",
+  "src": [
+   "Indeed"
+  ],
+  "tit": "Estágio - Ciência de Dados",
+  "emp": "Sistema Indústria - CNI SESI SENAI IEL - Departamento Nacional",
+  "dia": "2026-12-19",
+  "loc_txt": "Brasília, DF",
+  "remoto": false,
+  "sal": "R$ 1.500/mês",
+  "link": "https://br.indeed.com/viewjob?jk=ef6ae4cab894abbf",
+  "desc": "Estruturação de bases de dados; Visualização de dados, incluindo a capacidade de criar gráficos e dashboards em Power BI. Apoio na Modelagem de Dados;"
+ },
+ {
+  "id": "indeed-a5b1adb3687ad983",
+  "src": [
+   "Indeed"
+  ],
+  "tit": "ESTAGIARIO DE TI",
+  "emp": "NOVA CASA DISTRIBUIDORA DE MATERIAIS PARA CONSTRUCAO S/A",
+  "dia": "2026-12-19",
+  "loc_txt": "Brasília, DF",
+  "remoto": false,
+  "sal": "R$ 1.500/mês",
+  "link": "https://br.indeed.com/viewjob?jk=a5b1adb3687ad983",
+  "desc": "Coletar, extrair, limpar e consolidar bases de dados de diferentes fontes (planilhas, sistemas ou bancos). Engenharia, Administração ou áreas afins."
+ },
+ {
+  "id": "indeed-8ded31482e7c00e0",
+  "src": [
+   "Indeed"
+  ],
+  "tit": "Técnico de Suporte para CD",
+  "emp": "Professional Service",
+  "dia": "2026-12-18",
+  "loc_txt": "Brasília, DF",
+  "remoto": false,
+  "sal": "R$ 4.000 – R$ 5.200/mês",
+  "link": "https://br.indeed.com/viewjob?jk=8ded31482e7c00e0",
+  "desc": "Acionar operadoras ou fornecedores quando necessário. Conhecimento em computadores, Windows, pacote Office. Encaminhar aplicações não homologadas para avaliação…"
+ },
+ {
+  "id": "indeed-8ce1d72d7c9cb561",
+  "src": [
+   "Indeed"
+  ],
+  "tit": "Desenvolvedor Node.js Sênior | Híbrido em Brasília",
+  "emp": "MIRANTE TECNOLOGIA",
+  "dia": "2026-12-18",
+  "loc_txt": "Brasília, DF",
+  "remoto": false,
+  "sal": "",
+  "link": "https://br.indeed.com/viewjob?jk=8ce1d72d7c9cb561",
+  "desc": "Conhecimento em modelagem de bancos de dados, DML e DDL. Experiência com bancos de dados relacionais (SQL) e não relacionais (NoSQL). O que oferecemos a você."
+ },
+ {
+  "id": "indeed-d2570fe5cbd076db",
+  "src": [
+   "Indeed"
+  ],
+  "tit": "Analista de Implantação e Suporte — Sistema Hospitalar | Brasília - DF",
+  "emp": "Mais Pet Planos Veterinários",
+  "dia": "2026-12-17",
+  "loc_txt": "Brasília, DF",
+  "remoto": false,
+  "sal": "",
+  "link": "https://br.indeed.com/viewjob?jk=d2570fe5cbd076db",
+  "desc": "Nascemos para transformar a forma de cuidar da saúde dos pets! Somos uma empresa referência em planos de saúde veterinário no Brasil, oferecemos um modelo de…"
+ },
+ {
+  "id": "indeed-2b22df2275965076",
+  "src": [
+   "Indeed"
+  ],
+  "tit": "Lider Escolar - Brasília DF",
+  "emp": "HUMUS Consultoria",
+  "dia": "2026-12-18",
+  "loc_txt": "Brasília, DF",
+  "remoto": false,
+  "sal": "",
+  "link": "https://br.indeed.com/viewjob?jk=2b22df2275965076",
+  "desc": "Planejamento estratégico e gestão por resultados: construção de planos, metas, indicadores e rituais de acompanhamento (análise de dados)."
+ },
+ {
+  "id": "indeed-68bbd821fad27be7",
+  "src": [
+   "Indeed"
+  ],
+  "tit": "Auxiliar Administrativo",
+  "emp": "Grupo Jorlan",
+  "dia": "2026-12-19",
+  "loc_txt": "Brasília, DF",
+  "remoto": false,
+  "sal": "",
+  "link": "https://br.indeed.com/viewjob?jk=68bbd821fad27be7",
+  "desc": "Profissional será responsável pelo suporte administrativo do pátio, trabalhando em conjunto com o Supervisor de Pátio. Salário: Compativel com o Mercado."
+ },
+ {
+  "id": "indeed-be0fd4b833d0a780",
+  "src": [
+   "Indeed"
+  ],
+  "tit": "Aprendiz",
+  "emp": "SER CLINICA DE ATENCAO INTERDISCIPLINAR EM SAUDE MENTAL LTDA",
+  "dia": "2026-12-18",
+  "loc_txt": "Brasília, DF",
+  "remoto": false,
+  "sal": "R$ 741,47/mês",
+  "link": "https://br.indeed.com/viewjob?jk=be0fd4b833d0a780",
+  "desc": "Disponibilidade para trabalhar 4 a 6 horas diárias; Regime de contratação: Efetivo – CLT. Como Aprendiz, você terá a oportunidade de desenvolver habilidades e…"
  }
 ]
