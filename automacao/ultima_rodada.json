@@ -1,38 +1,8 @@
 {
- "quando": "2026-12-19T20:51:18-03:00",
- "novas": [
-  {
-   "id": "linkedin-post-87bf83b98602",
-   "titulo": "VAGA REMOTA: ENGENHEIRO DE DADOS, ANALYTICS E AUTOMAÇÃO",
-   "empresa": "Cinthia Daniele",
-   "plataforma": "LinkedIn (post)"
-  },
-  {
-   "id": "linkedin-post-c5fddcab083c",
-   "titulo": "Vaga remota: Engenheiro de Dados na +A Educação.",
-   "empresa": "GuiaManeiro Vagas Remotas",
-   "plataforma": "LinkedIn (post)"
-  },
-  {
-   "id": "linkedin-post-8b152bbab74c",
-   "titulo": "Analista de BI - https://lnkd.in/dNPnv8Qv",
-   "empresa": "Renda Remota",
-   "plataforma": "LinkedIn (post)"
-  },
-  {
-   "id": "linkedin-post-9a8531124403",
-   "titulo": "Vaga remota: Analista de Dados Pleno na Compass UOL.",
-   "empresa": "GuiaManeiro Vagas Remotas",
-   "plataforma": "LinkedIn (post)"
-  },
-  {
-   "id": "linkedin-post-0c9ecb87dc5b",
-   "titulo": "Agora busco oportunidades como Analista de Sistemas Jr. ou Analista de Dados Jr.",
-   "empresa": "Anderson Machado",
-   "plataforma": "LinkedIn (post)"
-  }
- ],
+ "quando": "2026-12-19T22:50:21-03:00",
+ "novas": [],
  "buscas": [
-  "busca_local.json"
+  "busca_publicas.json",
+  "busca_email_ok.json"
  ]
 }
