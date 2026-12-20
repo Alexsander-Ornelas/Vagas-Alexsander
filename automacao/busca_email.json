@@ -1,61 +1,5 @@
 [
  {
-  "id": "indeed-5ce0e8c4332d9956",
-  "src": [
-   "Indeed"
-  ],
-  "tit": "Gestor de Portfolio Operacional",
-  "emp": "Memora Processos Inovadores",
-  "dia": "2026-12-12",
-  "loc_txt": "Brasília, DF",
-  "remoto": false,
-  "sal": "",
-  "link": "https://br.indeed.com/viewjob?jk=5ce0e8c4332d9956",
-  "desc": "Habilidade avançada em Excel e softwares de análise de dados. Conhecimento em ferramentas de BI (Business Intelligence) para análise avançada de dados."
- },
- {
-  "id": "indeed-a3c90b554bc23790",
-  "src": [
-   "Indeed"
-  ],
-  "tit": "Superintendente de Operação",
-  "emp": "Memora Processos Inovadores",
-  "dia": "2026-12-12",
-  "loc_txt": "Brasília, DF",
-  "remoto": false,
-  "sal": "",
-  "link": "https://br.indeed.com/viewjob?jk=a3c90b554bc23790",
-  "desc": "Monitorar o resultado financeiro da carteira de contratos, implementando ações resultarão em contratos saudáveis (entregas com qualidade, time reconhecido,…"
- },
- {
-  "id": "indeed-07d1f890f02a133b",
-  "src": [
-   "Indeed"
-  ],
-  "tit": "Assistente de Projeto (Office based) [Open to internal and external applicants]",
-  "emp": "United Nations Development Programme (UNDP)",
-  "dia": "2026-12-12",
-  "loc_txt": "Brasília, DF",
-  "remoto": false,
-  "sal": "",
-  "link": "https://br.indeed.com/viewjob?jk=07d1f890f02a133b",
-  "desc": "Capacidade de reunir grupos diversos de pessoas, dados, informações, ideias e tecnologias para resolver problemas e projetar soluções ou serviços."
- },
- {
-  "id": "indeed-3d245e12056dc7dd",
-  "src": [
-   "Indeed"
-  ],
-  "tit": "ANALISTA DE GOVERNANÇA DE DADOS E IA SÊNIOR (DB4SERV)",
-  "emp": "Jobbol",
-  "dia": "2026-12-12",
-  "loc_txt": "Remoto",
-  "remoto": true,
-  "sal": "",
-  "link": "https://br.indeed.com/viewjob?jk=3d245e12056dc7dd",
-  "desc": "Empresa de Tecnologia busca profissional Analista de Governança de Dados e IA Sênior em Curitiba. É uma consultoria especializada em soluções corporativas de…"
- },
- {
   "id": "indeed-472a32f300d64abc",
   "src": [
    "Indeed"
@@ -98,34 +42,6 @@
   "desc": "Vivência inicial com organização de bases de dados, controles financeiros/orçamentários, análise de despesas ou rotinas gerenciais;"
  },
  {
-  "id": "indeed-797a0cdde5c781f7",
-  "src": [
-   "Indeed"
-  ],
-  "tit": "Estágio Performance Comercial | BRASILIA",
-  "emp": "Programa de Estágio MRV&CO",
-  "dia": "2026-12-12",
-  "loc_txt": "Brasília, DF",
-  "remoto": false,
-  "sal": "",
-  "link": "https://br.indeed.com/viewjob?jk=797a0cdde5c781f7",
-  "desc": "Acreditamos na transparência das relações, na valorização das conquistas e não abrimos mão dos valores que nos trouxeram até aqui. O nosso é construir com você."
- },
- {
-  "id": "indeed-667fe91b93627855",
-  "src": [
-   "Indeed"
-  ],
-  "tit": "Gerente de Vendas Corporativas",
-  "emp": "Claro",
-  "dia": "2026-12-12",
-  "loc_txt": "Brasília, DF",
-  "remoto": false,
-  "sal": "",
-  "link": "https://br.indeed.com/viewjob?jk=667fe91b93627855",
-  "desc": "Pensa e age a partir das perspectivas dos clientes. Na Claro, pessoas é um dos nossos valores. Aqui, temos um grande time que faz tudo acontecer!"
- },
- {
   "id": "indeed-248376d4a9f8fdc3",
   "src": [
    "Indeed"
@@ -138,34 +54,6 @@
   "sal": "R$ 3.000 – R$ 3.800/mês",
   "link": "https://br.indeed.com/viewjob?jk=248376d4a9f8fdc3",
   "desc": "Ensino Superior completo em Farmácia, Biomedicina, Medicina Veterinária ou áreas correlatas."
- },
- {
-  "id": "indeed-e905db24c49ac081",
-  "src": [
-   "Indeed"
-  ],
-  "tit": "Recepcionista",
-  "emp": "JMOA MEDICINA ESTETICA E PODOLOGIA",
-  "dia": "2026-12-12",
-  "loc_txt": "Brasília, DF",
-  "remoto": false,
-  "sal": "R$ 1.850 – R$ 2.050/mês",
-  "link": "https://br.indeed.com/viewjob?jk=e905db24c49ac081",
-  "desc": "Auxiliar nas rotinas administrativas da recepção; Recepcionar e atender pacientes presencialmente, por telefone e WhatsApp;"
- },
- {
-  "id": "indeed-d4215ce185ebcb96",
-  "src": [
-   "Indeed"
-  ],
-  "tit": "Secretária Administrativa",
-  "emp": "Rêve",
-  "dia": "2026-12-12",
-  "loc_txt": "Brasília, DF",
-  "remoto": false,
-  "sal": "R$ 2.000/mês",
-  "link": "https://br.indeed.com/viewjob?jk=d4215ce185ebcb96",
-  "desc": "Registrar no CRM, no mesmo dia, as indicações de procedimentos feitas em consulta e sinalizar a equipe comercial para negociação."
  },
  {
   "id": "indeed-b8404a51c51d74bf",
@@ -182,34 +70,6 @@
   "desc": "Frameworks de desenvolvimento de agentes como Google ADK, CrewAI e etc - Experiência. Conceitos de Dados, MLOPS e Machine Learning - Experiência."
  },
  {
-  "id": "indeed-1673d9bb02a6b2c0",
-  "src": [
-   "Indeed"
-  ],
-  "tit": "ANIMALE | Jovem Aprendiz Loja | Parkshopping",
-  "emp": "ANIMALE",
-  "dia": "2026-12-12",
-  "loc_txt": "Brasília, DF",
-  "remoto": false,
-  "sal": "",
-  "link": "https://br.indeed.com/viewjob?jk=1673d9bb02a6b2c0",
-  "desc": "Atender os clientes informando preços e tirando dúvidas gerais; Acompanhar os clientes até o caixa para finalizar a compra;"
- },
- {
-  "id": "indeed-0f87b7eeb455ac4f",
-  "src": [
-   "Indeed"
-  ],
-  "tit": "ANIMALE | Jovem Aprendiz Loja | PARTAGE BRASILIA",
-  "emp": "ANIMALE",
-  "dia": "2026-12-12",
-  "loc_txt": "Brasília, DF",
-  "remoto": false,
-  "sal": "",
-  "link": "https://br.indeed.com/viewjob?jk=0f87b7eeb455ac4f",
-  "desc": "Atender os clientes informando preços e tirando dúvidas gerais; Acompanhar os clientes até o caixa para finalizar a compra;"
- },
- {
   "id": "indeed-e0024f11ebbbae9d",
   "src": [
    "Indeed"
@@ -222,20 +82,6 @@
   "sal": "R$ 5.000/mês",
   "link": "https://br.indeed.com/viewjob?jk=e0024f11ebbbae9d",
   "desc": "Empresa de Tecnologia busca profissional Analista de Dados Júnior em Recife. A 200DEV é uma empresa brasileira de tecnologia da informação, com sede em…"
- },
- {
-  "id": "indeed-287c1783ec408f0e",
-  "src": [
-   "Indeed"
-  ],
-  "tit": "ANALISTA DE GOVERNANÇA DE DADOS E IA SÊNIOR (DB4SERV)",
-  "emp": "Jobbol",
-  "dia": "2026-12-12",
-  "loc_txt": "Remoto",
-  "remoto": true,
-  "sal": "",
-  "link": "https://br.indeed.com/viewjob?jk=287c1783ec408f0e",
-  "desc": "Empresa de Tecnologia busca profissional Analista de Governança de Dados e IA Sênior em Rio de Janeiro. É uma consultoria especializada em soluções…"
  },
  {
   "id": "indeed-945cf85c44fba44e",
@@ -1496,5 +1342,75 @@
   "sal": "",
   "link": "https://br.indeed.com/viewjob?jk=1ae887e6a4a9da72",
   "desc": "Experiência mínima de 4 (quatro) anos desempenhando funções de desenvolvimento de aplicações web utilizando tecnologias JAVA."
+ },
+ {
+  "id": "indeed-e06289380c6d0ff7",
+  "src": [
+   "Indeed"
+  ],
+  "tit": "Analista de Serviço e Suporte - Pecuária de Precisão",
+  "emp": "Ponta&gt;",
+  "dia": "2026-12-17",
+  "loc_txt": "Remoto",
+  "remoto": true,
+  "sal": "",
+  "link": "https://br.indeed.com/viewjob?jk=e06289380c6d0ff7",
+  "desc": "Conectar o nosso propósito ao seu é o que transforma a pecuária de ponta a ponta. Realizar intervenções técnicas para resolver problemas de não conformidade;"
+ },
+ {
+  "id": "indeed-e83f951d49dc92af",
+  "src": [
+   "Indeed"
+  ],
+  "tit": "Pessoa Analista de Infraestrutura Sr (Remoto) - 0764",
+  "emp": "Starian",
+  "dia": "2026-12-16",
+  "loc_txt": "Remoto",
+  "remoto": true,
+  "sal": "",
+  "link": "https://br.indeed.com/viewjob?jk=e83f951d49dc92af",
+  "desc": "Experiência prática com IA generativa no ciclo de infraestrutura (IaC, troubleshooting, automação, documentação), com exemplos concretos de ganho."
+ },
+ {
+  "id": "indeed-2e6ca681a6269972",
+  "src": [
+   "Indeed"
+  ],
+  "tit": "ANALISTA DE PRODUTOS - CRM",
+  "emp": "Quod",
+  "dia": "2026-12-17",
+  "loc_txt": "Remoto",
+  "remoto": true,
+  "sal": "",
+  "link": "https://br.indeed.com/viewjob?jk=2e6ca681a6269972",
+  "desc": "Desenvolver e executar estratégias de CRM com foco em recuperação de crédito e melhoria de resultados. O time de CRM da Quod é responsável pela estratégia,…"
+ },
+ {
+  "id": "indeed-52103a053e424558",
+  "src": [
+   "Indeed"
+  ],
+  "tit": "Analista de Melhoria Contínua Sênior",
+  "emp": "Grupo OLX",
+  "dia": "2026-12-17",
+  "loc_txt": "Remoto",
+  "remoto": true,
+  "sal": "",
+  "link": "https://br.indeed.com/viewjob?jk=52103a053e424558",
+  "desc": "Conhecimento de SQL para consulta e validação de dados; Somos o Grupo OLX, um marketplace de classificados 100% digital que conecta mais de 70 milhões de…"
+ },
+ {
+  "id": "indeed-aeef8d8220f6d5d4",
+  "src": [
+   "Indeed"
+  ],
+  "tit": "Profissional Analista de Planejamento Estratégico Sr",
+  "emp": "Radix Engenharia e Software",
+  "dia": "2026-12-16",
+  "loc_txt": "Remoto",
+  "remoto": true,
+  "sal": "",
+  "link": "https://br.indeed.com/viewjob?jk=aeef8d8220f6d5d4",
+  "desc": "Parceria com empresa de coworkings no Brasil. Clube de Vantagens com descontos em diversos parceiros. Experiência com BI, modelagem de cenários ou consultoria…"
  }
 ]
