@@ -1,33 +1,7 @@
 // Arquivo reescrito pela automação a cada rodada. Não editar à mão.
 window.VAGAS_DADOS = {
- "atualizado_em": "2026-12-20T20:15:36-03:00",
+ "atualizado_em": "2026-12-20T22:59:11-03:00",
  "vagas": [
-  {
-   "id": "linkedin-post-9c49cbaf8662",
-   "dia": "2026-12-20",
-   "titulo": "Engenheiro de Dados, Analytics e Automação",
-   "empresa": "Núcleo Engenharia",
-   "contrato": "CLT",
-   "local": "Brasil",
-   "modalidade": "Remoto",
-   "plataformas": [
-    "LinkedIn (post)"
-   ],
-   "link": "https://www.linkedin.com/feed/",
-   "links": {
-    "LinkedIn (post)": "https://www.linkedin.com/feed/"
-   },
-   "descricao": "Vagas Home Office - Brasil\n1 h • \nSeguir\n🏠 VAGA 100% HOME OFFICE\nEngenheiro de Dados, Analytics e Automação — Núcleo Engenharia\nModelo: 100% home office (Efetivo · Remoto). Inscrições abertas até 01/02/2027.\nA pessoa vai desenvolver soluções de dados, analytics e automação para compreender necessidades de negócio e aumentar a produtividade e a confiabilidade das informações, trabalhando com Databricks, SQL, Power BI e práticas de CI/CD, com foco em processos de engenharia, manutenção e planejamento.\nRequisitos principais:\n• Formação superior completa em Engenharia (qualquer modalidade ou área)\n• Experiência ou conhecimento consistente com Databricks\n• SQL sólido (consultas, transformação e manipulação de dados)\n• Práticas de CI/CD, versionamento e implantação de soluções\n• Microsoft Power BI: dashboards e relatórios, DAX, Power Query, modelagem e Power BI Service\n🔗 Candidate-se pelo link oficial: https://lnkd.in/eHTsPuVt\nComente HOME203 e receba o link oficial no inbox.\nSó divulgação. Não temos contato com a empresa e não recebemos currículos. Candidate-se apenas pelo link oficial.\n#VagasHomeOffice #TrabalhoRemoto #HomeOffice #EngenhariaDeDados #Vagas\n… mais\nGostar\nComentar\nCompartilhar\nEnviar",
-   "tipo": "engenheiro",
-   "internacional": false,
-   "salario": {
-    "valor": "R$ 9.000 – R$ 15.000/mês",
-    "origem": "pesquisado",
-    "fonte_nome": "JobRise: Engenheiro de Dados Pleno, cargo no Brasil (CLT; faixa comum, sem amostra informada)",
-    "fonte_url": "https://jobrise.io/pt/blog/salario-engenheiro-de-dados-brasil-2026/"
-   },
-   "curriculo": "curriculos/linkedin-post-9c49cbaf8662.pdf"
-  },
   {
    "id": "linkedin-post-7b40ace9f840",
    "dia": "2026-12-20",
@@ -183,58 +157,6 @@ window.VAGAS_DADOS = {
     "fonte_url": "https://www.salario.com.br/profissao/analista-de-bi-business-intelligence/"
    },
    "curriculo": "curriculos/linkedin-post-b95cafa8de01.pdf"
-  },
-  {
-   "id": "linkedin-post-c5fddcab083c",
-   "dia": "2026-12-19",
-   "titulo": "Engenheiro de Dados",
-   "empresa": "+A Educação",
-   "contrato": "Não informado",
-   "local": "Brasil",
-   "modalidade": "Remoto",
-   "plataformas": [
-    "LinkedIn (post)"
-   ],
-   "link": "https://www.linkedin.com/feed/",
-   "links": {
-    "LinkedIn (post)": "https://www.linkedin.com/feed/"
-   },
-   "descricao": "GuiaManeiro Vagas Remotas\nTiago Vasconcelos • 2º\n3 h • \nParticipar\nVaga remota: Engenheiro de Dados na +A Educação.\nTrabalho 100% remoto em tempo integral, com pipelines de dados, SQL, Python, ETL, ELT e cloud.\nDetalhes e candidatura: https://lnkd.in/dtWt-DRb\n… mais\nEngenheiro de Dados - GuiaManeiro Vagas\nEngenheiro de Dados - GuiaManeiro Vagas\nguiamaneiro.com.br\nGostar\nComentar\nCompartilhar\nEnviar",
-   "tipo": "engenheiro",
-   "internacional": false,
-   "salario": {
-    "valor": "R$ 9.000 – R$ 15.000/mês",
-    "origem": "pesquisado",
-    "fonte_nome": "JobRise: Engenheiro de Dados Pleno, cargo no Brasil (CLT; faixa comum, sem amostra informada)",
-    "fonte_url": "https://jobrise.io/pt/blog/salario-engenheiro-de-dados-brasil-2026/"
-   },
-   "curriculo": "curriculos/linkedin-post-c5fddcab083c.pdf"
-  },
-  {
-   "id": "linkedin-post-9a8531124403",
-   "dia": "2026-12-19",
-   "titulo": "Analista de Dados Pleno",
-   "empresa": "Compass UOL",
-   "contrato": "Não informado",
-   "local": "Brasil",
-   "modalidade": "Remoto",
-   "plataformas": [
-    "LinkedIn (post)"
-   ],
-   "link": "https://www.linkedin.com/feed/",
-   "links": {
-    "LinkedIn (post)": "https://www.linkedin.com/feed/"
-   },
-   "descricao": "GuiaManeiro Vagas Remotas\nTiago Vasconcelos • 2º\n7 h • \nParticipar\nVaga remota: Analista de Dados Pleno na Compass UOL.\nTrabalho remoto no Brasil, tempo integral. Atuação com SQL, Python e IA generativa.\nDetalhes e candidatura: https://lnkd.in/dvc9JxFX\n#VagaRemota #HomeOffice #Dados\n… mais\nAnalista de Dados Pleno - GuiaManeiro Vagas\nAnalista de Dados Pleno - GuiaManeiro Vagas\nguiamaneiro.com.br\n0 \n1 compartilhamento\n1 compartilhamento\nGostar\nComentar\nCompartilhar\nEnviar",
-   "tipo": "analista",
-   "internacional": false,
-   "salario": {
-    "valor": "R$ 5.500 – R$ 8.000/mês",
-    "origem": "pesquisado",
-    "fonte_nome": "Tera: Analista de Dados Pleno, cargo no Brasil (CLT; sem amostra informada)",
-    "fonte_url": "https://somostera.com/blog/salario-de-analista-de-dados"
-   },
-   "curriculo": "curriculos/linkedin-post-9a8531124403.pdf"
   },
   {
    "id": "linkedin-4503319357",
