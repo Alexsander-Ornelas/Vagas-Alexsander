@@ -1,7 +1,33 @@
 // Arquivo reescrito pela automação a cada rodada. Não editar à mão.
 window.VAGAS_DADOS = {
- "atualizado_em": "2026-12-21T07:25:01-03:00",
+ "atualizado_em": "2026-12-21T08:49:53-03:00",
  "vagas": [
+  {
+   "id": "linkedin-post-a485fb63acb5",
+   "dia": "2026-12-21",
+   "titulo": "Analista de Ciência de Dados e Inteligência Artificial",
+   "empresa": "Murilo Bom",
+   "contrato": "Não informado",
+   "local": "Brasília, DF",
+   "modalidade": "Não informado",
+   "plataformas": [
+    "LinkedIn (post)"
+   ],
+   "link": "https://www.linkedin.com/feed/",
+   "links": {
+    "LinkedIn (post)": "https://www.linkedin.com/feed/"
+   },
+   "descricao": "Murilo Bom\n • 2º\nCTO na EMPREGARE | IA, Liderança e Tech Jobs\n2 h • \nSeguir\n🚀 VAGAS TECH DA SEMANA!\n8 oportunidades em TI pelo Brasil. Confira e marque quem está buscando! 👇\n🛠️ SUPORTE TÉCNICO\n🔹 Analista de Tecnologia da Informação\n🏢 SICOOB SECOVICRED | Goiânia/GO | Presencial\n🔗 Candidate-se aqui: https://lnkd.in/dspTRfZU\n🔹 Analista de T.I\n🏢 Monaliza Dalla Vecchia | Itapema/SC | Presencial\n🔗 Candidate-se aqui: https://lnkd.in/de6JUvcx\n🔹 Jovem Aprendiz (T.I)\n🏢 Cooperativa Tradição | Pato Branco/PR | Presencial\n🔗 Candidate-se aqui: https://lnkd.in/d7EWbzQD\n---\n📊 DADOS\n🔹 Analista de Dados, Inteligência e Transformação de Gente e Gestão Sr\n🏢 Fotus Distribuidora Solar | Vila Velha/ES | Presencial\n🔗 Candidate-se aqui: https://lnkd.in/dya_8jyH\n🔹 Assistente de Dados\n🏢 Águia Branca | Cariacica/ES | 100% Remoto\n🔗 Candidate-se aqui: https://lnkd.in/dGd3z2gG\n🔹 Assistente de Business Intelligence\n🏢 SICOOB CREDICOCAPEC | Franca/SP | Presencial\n🔗 Candidate-se aqui: https://lnkd.in/d3EgH3GV\n---\n🤖 INTELIGÊNCIA ARTIFICIAL\n🔹 Analista de Ciência de Dados e Inteligência Artificial\n🏢 Grupo Seven | Brasília/DF | Presencial\n💰 R$ 7.000 a R$ 8.000\n🔗 Candidate-se aqui: https://lnkd.in/dq2gGXnm\n---\n📋 GESTÃO DE TI E PROJETOS\n🔹 Analista de Produto e Tecnologia\n🏢 Premium Entretenimento | Salvador/BA | Presencial\n🔗 Candidate-se aqui: https://lnkd.in/dc6f2_x6\n---\n💬 Gostou? Salve o post e compartilhe com sua rede. Uma indicação pode mudar uma carreira! 🙌\n… mais\n1 reação\n1\nGostar\nComentar\nCompartilhar\nEnviar",
+   "tipo": "analista",
+   "internacional": false,
+   "salario": {
+    "valor": "R$ 6.000 – R$ 9.000/mês",
+    "origem": "pesquisado",
+    "fonte_nome": "Estimativa de mercado por cargo e nível (JobRise 2026 / Jooble); a empresa não divulga faixa",
+    "fonte_url": "https://jobrise.io/pt/blog/tabela-de-salarios-tech-brasil-2026/"
+   },
+   "curriculo": "curriculos/linkedin-post-a485fb63acb5.pdf"
+  },
   {
    "id": "linkedin-post-7b40ace9f840",
    "dia": "2026-12-20",
