@@ -1,75 +1,5 @@
 [
  {
-  "id": "indeed-472a32f300d64abc",
-  "src": [
-   "Indeed"
-  ],
-  "tit": "Analista de Sistemas Educacionais - Moodle - Diversos benefícios",
-  "emp": "Caderno Nacional",
-  "dia": "2026-12-13",
-  "loc_txt": "Brasília, DF",
-  "remoto": false,
-  "sal": "",
-  "link": "https://br.indeed.com/viewjob?jk=472a32f300d64abc",
-  "desc": "Analista de Sistemas Educacionais - Moodle - Principais atividades: administrar e manter a plataforma Moodle, realizar cadastro e gerenciamento de cursos,…"
- },
- {
-  "id": "indeed-c00c5dafe9b93450",
-  "src": [
-   "Indeed"
-  ],
-  "tit": "Consultor de Negócios ( Engenheiro de dados) SR",
-  "emp": "CENTRO COOPERATIVO SICOOB",
-  "dia": "2026-12-13",
-  "loc_txt": "Brasília, DF",
-  "remoto": false,
-  "sal": "",
-  "link": "https://br.indeed.com/viewjob?jk=c00c5dafe9b93450",
-  "desc": "Realizar comparativos periódicos entre a Perda Esperada (PE) projetada nos modelos e a perda efetivamente realizada nas safras, propondo ajustes necessários…"
- },
- {
-  "id": "indeed-ceefbe0676f66b15",
-  "src": [
-   "Indeed"
-  ],
-  "tit": "Analista de Controladoria JR",
-  "emp": "CENTRO COOPERATIVO SICOOB",
-  "dia": "2026-12-13",
-  "loc_txt": "Brasília, DF",
-  "remoto": false,
-  "sal": "",
-  "link": "https://br.indeed.com/viewjob?jk=ceefbe0676f66b15",
-  "desc": "Vivência inicial com organização de bases de dados, controles financeiros/orçamentários, análise de despesas ou rotinas gerenciais;"
- },
- {
-  "id": "indeed-248376d4a9f8fdc3",
-  "src": [
-   "Indeed"
-  ],
-  "tit": "Analista de Qualidade Pleno",
-  "emp": "VTC LOG",
-  "dia": "2026-12-13",
-  "loc_txt": "Brasília, DF",
-  "remoto": false,
-  "sal": "R$ 3.000 – R$ 3.800/mês",
-  "link": "https://br.indeed.com/viewjob?jk=248376d4a9f8fdc3",
-  "desc": "Ensino Superior completo em Farmácia, Biomedicina, Medicina Veterinária ou áreas correlatas."
- },
- {
-  "id": "indeed-b8404a51c51d74bf",
-  "src": [
-   "Indeed"
-  ],
-  "tit": "Engenheiro de IA Sênior",
-  "emp": "VENHA SER #SANGUELARANJA",
-  "dia": "2026-12-13",
-  "loc_txt": "Remoto",
-  "remoto": true,
-  "sal": "",
-  "link": "https://br.indeed.com/viewjob?jk=b8404a51c51d74bf",
-  "desc": "Frameworks de desenvolvimento de agentes como Google ADK, CrewAI e etc - Experiência. Conceitos de Dados, MLOPS e Machine Learning - Experiência."
- },
- {
   "id": "indeed-e0024f11ebbbae9d",
   "src": [
    "Indeed"
@@ -208,20 +138,6 @@
   "sal": "",
   "link": "https://br.indeed.com/viewjob?jk=eea6db3932673589",
   "desc": "Definir e acompanhar requisitos não funcionais (performance, escalabilidade, segurança, disponibilidade e resiliência);"
- },
- {
-  "id": "indeed-9530048bf65838ce",
-  "src": [
-   "Indeed"
-  ],
-  "tit": "ENGENHEIRO DE SOFTWARE FULL STACK MOBILE (SODITECH Engineering & Technology)",
-  "emp": "Jobbol",
-  "dia": "2026-12-13",
-  "loc_txt": "Remoto",
-  "remoto": true,
-  "sal": "",
-  "link": "https://br.indeed.com/viewjob?jk=9530048bf65838ce",
-  "desc": "Atuar de forma integrada em todo o ciclo de sustentação dos serviços de conectividade. Atuar no desenvolvimento, sustentação e evolução dos serviços de…"
  },
  {
   "id": "indeed-65adde9dceef82d3",
@@ -1692,5 +1608,103 @@
   "sal": "",
   "link": "https://br.indeed.com/viewjob?jk=488bd8d87ea917bc",
   "desc": "Experiência com Salesforce Flow e automação de processos de negócio; Hub de conteúdo autoral segmentado por trilhas de conhecimento (IA, QA, Agilidade, Design…"
+ },
+ {
+  "id": "indeed-18d46874793b6fcb",
+  "src": [
+   "Indeed"
+  ],
+  "tit": "Especialista I - Projetos",
+  "emp": "Sistema Indústria - CNI SESI SENAI IEL - Departamento Nacional",
+  "dia": "2026-12-18",
+  "loc_txt": "Brasília, DF",
+  "remoto": false,
+  "sal": "",
+  "link": "https://br.indeed.com/viewjob?jk=18d46874793b6fcb",
+  "desc": "Projetos de nuvem, dados, plataformas ou IA; Identificar dependências entre frentes (obra, energia, datacenter, nuvem, dados, IA, contratações) e o caminho…"
+ },
+ {
+  "id": "indeed-c125bdb9c9965c3a",
+  "src": [
+   "Indeed"
+  ],
+  "tit": "Gerente de Projetos Sr",
+  "emp": "ECCOX SOFTWARE S.A.",
+  "dia": "2026-12-19",
+  "loc_txt": "Brasília, DF",
+  "remoto": false,
+  "sal": "",
+  "link": "https://br.indeed.com/viewjob?jk=c125bdb9c9965c3a",
+  "desc": "Garantir o cumprimento das políticas de segurança da informação, compliance e proteção de dados. Gerenciar projetos de modernização, integração e migração de…"
+ },
+ {
+  "id": "indeed-572590d71a0a283a",
+  "src": [
+   "Indeed"
+  ],
+  "tit": "Consultor de Negócios (Crédito PF) Sênior",
+  "emp": "CENTRO COOPERATIVO SICOOB",
+  "dia": "2026-12-19",
+  "loc_txt": "Brasília, DF",
+  "remoto": false,
+  "sal": "",
+  "link": "https://br.indeed.com/viewjob?jk=572590d71a0a283a",
+  "desc": "Conhecimento em Business Intelligence (BI) para análise de dados e apoio à tomada de decisão. Regime de contratação: Efetivo – CLT."
+ },
+ {
+  "id": "indeed-6083e90747ec0c35",
+  "src": [
+   "Indeed"
+  ],
+  "tit": "Docente de Arquitetura e Urbanismo",
+  "emp": "CEUB",
+  "dia": "2026-12-19",
+  "loc_txt": "Brasília, DF",
+  "remoto": false,
+  "sal": "",
+  "link": "https://br.indeed.com/viewjob?jk=6083e90747ec0c35",
+  "desc": "O CEUB não se responsabiliza por inscrições ou convites para participação das etapas não recebidas por falha de comunicação ou técnica, pelo congestionamento…"
+ },
+ {
+  "id": "indeed-d43e81b232d06bf5",
+  "src": [
+   "Indeed"
+  ],
+  "tit": "Professor(a) Especialista",
+  "emp": "Sesc-DF",
+  "dia": "2026-12-20",
+  "loc_txt": "Brasília, DF",
+  "remoto": false,
+  "sal": "R$ 43,70 por hora",
+  "link": "https://br.indeed.com/viewjob?jk=d43e81b232d06bf5",
+  "desc": "§ Manter atualizados os relatórios, ferramentas e/ou controles com informações sobre estudantes, projetos, planos de ação e rotinas, visando sempre o tratamento…"
+ },
+ {
+  "id": "indeed-9ecbd84d1e06aa16",
+  "src": [
+   "Indeed"
+  ],
+  "tit": "Coordenador de Obras | Brasília - DF",
+  "emp": "Mais Pet Planos Veterinários",
+  "dia": "2026-12-19",
+  "loc_txt": "Brasília, DF",
+  "remoto": false,
+  "sal": "",
+  "link": "https://br.indeed.com/viewjob?jk=9ecbd84d1e06aa16",
+  "desc": "Nascemos para transformar a forma de cuidar da saúde dos pets! Somos uma empresa referência em planos de saúde veterinário no Brasil, oferecemos um modelo de…"
+ },
+ {
+  "id": "indeed-1e76d28e35301846",
+  "src": [
+   "Indeed"
+  ],
+  "tit": "Auxiliar de Laboratório",
+  "emp": "CEUB",
+  "dia": "2026-12-20",
+  "loc_txt": "Brasília, DF",
+  "remoto": false,
+  "sal": "R$ 1.900,00 – R$ 2.024,82/mês",
+  "link": "https://br.indeed.com/viewjob?jk=1e76d28e35301846",
+  "desc": "Conferir o preparo das atividades experimentais referenciadas nos Procedimentos Operacionais Padrão (POP) e Protocolos Experimentais;"
  }
 ]
