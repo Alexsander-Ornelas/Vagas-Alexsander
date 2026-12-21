@@ -2480,13 +2480,14 @@ window.STATUS_DADOS = {
    "candidatura": "17/12/2026",
    "data_aprox": "2026-12-17",
    "status": "Aguardando retorno",
-   "etapa": "Candidatura enviada pela automação (pedido pelo site)",
+   "etapa": "Etapa 1 de 4 · inscrição concluída, aguardando a próxima etapa (Gupy, 21/12)",
    "etapa_atual": null,
    "etapas_total": null,
    "observacao": "",
    "link": "https://carreiras360.gupy.io/job/eyJqb2JJZCI6MTMwMzEzNjMsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=",
    "automatica": true,
-   "aplicada_em": "2026-12-17T22:32:56-03:00"
+   "aplicada_em": "2026-12-17T22:32:56-03:00",
+   "fonte_email": true
   },
   {
    "titulo": "22608-Analista de Segurança de Banco de Dados JR",
@@ -2512,13 +2513,14 @@ window.STATUS_DADOS = {
    "candidatura": "17/12/2026",
    "data_aprox": "2026-12-17",
    "status": "Aguardando retorno",
-   "etapa": "Candidatura enviada pela automação (pedido pelo site)",
+   "etapa": "Etapa 1 de 5 · inscrição concluída, aguardando a próxima etapa (Gupy, 21/12)",
    "etapa_atual": null,
    "etapas_total": null,
    "observacao": "",
    "link": "https://br.indeed.com/viewjob?jk=b9e0a3d9de4f5bdd",
    "automatica": true,
-   "aplicada_em": "2026-12-17T22:42:03-03:00"
+   "aplicada_em": "2026-12-17T22:42:03-03:00",
+   "fonte_email": true
   },
   {
    "titulo": "Engenheiro de Dados e IA",
@@ -2624,7 +2626,7 @@ window.STATUS_DADOS = {
    "candidatura": "17/12/2026",
    "data_aprox": "2026-12-17",
    "status": "Em andamento",
-   "etapa": "Fazer o Mapeamento de Stack: entrevista técnica com a IA Llia, dentro da Gupy (e-mail de 18/12/2026)",
+   "etapa": "Etapa 2 de 8 · Mapeamento de Stack: entrevista técnica com a IA Llia na Gupy (e-mail de 18/12/2026); conferido na Gupy em 21/12",
    "etapa_atual": null,
    "etapas_total": null,
    "observacao": "Avançou para a etapa 2; botão de teste na Gupy",
