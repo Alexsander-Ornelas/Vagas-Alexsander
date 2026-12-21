@@ -24,7 +24,7 @@
   }
  },
  "total_aprovadas": 0,
- "ultima_ok": "2026-12-20",
+ "ultima_ok": "2026-12-21",
  "descartes": {
   "local": {
    "n": 1,
@@ -33,9 +33,11 @@
    ]
   },
   "cargo/nível": {
-   "n": 3,
+   "n": 5,
    "ex": [
     "Analista de CRM com Foco em Salesforce",
+    "DeFi Trader – English Speaking",
+    "SDR Autônomo – Prospecção B2B",
     "Executivo de Novos Negócios - Body Shop - Inglês Fluente",
     "Estagiário(a) em Marketing"
    ]
