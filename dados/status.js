@@ -2785,14 +2785,15 @@ window.STATUS_DADOS = {
    "plataforma": "LinkedIn",
    "candidatura": "17/12/2026",
    "data_aprox": "2026-12-17",
-   "status": "Aguardando retorno",
-   "etapa": "Candidatura enviada pela automação (pedido pelo site)",
+   "status": "Não avançou",
+   "etapa": "Candidatura recusada",
    "etapa_atual": null,
    "etapas_total": null,
-   "observacao": "",
+   "observacao": "E-mail de linkedin.com em 20/12/2026",
    "link": "https://www.linkedin.com/jobs/view/4502134859/",
    "automatica": true,
-   "aplicada_em": "2026-12-17T23:48:26-03:00"
+   "aplicada_em": "2026-12-17T23:48:26-03:00",
+   "fonte_email": true
   },
   {
    "titulo": "take place directly on the official careers site",
@@ -2859,5 +2860,5 @@ window.STATUS_DADOS = {
    "conectada": true
   }
  ],
- "email_lido_em": "Gmail, lido em 18/12/2026 às 20:15"
+ "email_lido_em": "Gmail, lido em 21/12/2026 às 00:15"
 };
