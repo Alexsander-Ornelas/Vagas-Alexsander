@@ -1198,5 +1198,29 @@
   "chave": "hiredbuddy|data analyst",
   "motivo": "Vaga encerrada (LinkedIn (Simplificada))",
   "em": "2026-12-20"
+ },
+ {
+  "id": "linkedin-post-105a61b14d41",
+  "chave": "vagas de emprego brasil|vaga aberta para engenheiro a de dados pleno python ia totvs 100 remoto",
+  "motivo": "Repetida: mesma vaga TOTVS Engenheiro de Dados Pleno Python/IA já no site",
+  "em": "2026-12-20"
+ },
+ {
+  "id": "linkedin-post-87bf83b98602",
+  "chave": "cinthia daniele|vaga remota engenheiro de dados analytics e automacao",
+  "motivo": "Repetida: mesma vaga da Núcleo Engenharia (Engenheiro de Dados, Analytics e Automação)",
+  "em": "2026-12-20"
+ },
+ {
+  "id": "linkedin-post-c078396d2713",
+  "chave": "devagas|analista de dados junior cafe bugado clt",
+  "motivo": "Repetida: mesma vaga Analista de Dados Júnior do Café Bugado",
+  "em": "2026-12-20"
+ },
+ {
+  "id": "linkedin-4454311993",
+  "chave": "chainlink labs|software engineer data",
+  "motivo": "Cargo de engenharia de software (Data Feeds/blockchain), não é dados/BI",
+  "em": "2026-12-20"
  }
 ]

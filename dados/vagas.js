@@ -3,37 +3,11 @@ window.VAGAS_DADOS = {
  "atualizado_em": "2026-12-20T20:15:36-03:00",
  "vagas": [
   {
-   "id": "linkedin-post-105a61b14d41",
-   "dia": "2026-12-20",
-   "titulo": "Vaga Aberta para Engenheiro(a) de Dados Pleno — Python / IA — TOTVS (100% Remoto)",
-   "empresa": "Vagas de Emprego Brasil",
-   "contrato": "Não informado",
-   "local": "Brasil",
-   "modalidade": "Remoto",
-   "plataformas": [
-    "LinkedIn (post)"
-   ],
-   "link": "https://www.linkedin.com/feed/",
-   "links": {
-    "LinkedIn (post)": "https://www.linkedin.com/feed/"
-   },
-   "descricao": "Vagas de Emprego Brasil\n1 h • \nSeguir\nVaga Aberta para Engenheiro(a) de Dados Pleno — Python / IA — TOTVS (100% Remoto)\n.\nVaga Aberta para Engenheiro(a) de Dados Pleno — Python / IA — TOTVS (100% Remoto)\nA TOTVS recruta um(a) Engenheiro(a) de Dados Pleno (Python / IA) em regime 100% remoto.\nResponsabilidades\nDesen...\n.\nLeia mais: https://lnkd.in/dz6GgvKh\n.\n… mais\n1 reação\n1\nGostar\nComentar\nCompartilhar\nEnviar",
-   "tipo": "engenheiro",
-   "internacional": false,
-   "salario": {
-    "valor": "R$ 9.000 – R$ 13.000/mês",
-    "origem": "pesquisado",
-    "fonte_nome": "Estimativa de mercado por cargo e nível (JobRise 2026 / Jooble); a empresa não divulga faixa",
-    "fonte_url": "https://jobrise.io/pt/blog/tabela-de-salarios-tech-brasil-2026/"
-   },
-   "curriculo": "curriculos/linkedin-post-105a61b14d41.pdf"
-  },
-  {
    "id": "linkedin-post-9c49cbaf8662",
    "dia": "2026-12-20",
-   "titulo": "Engenheiro de Dados, Analytics e Automação — Núcleo Engenharia",
-   "empresa": "Vagas Home Office - Brasil",
-   "contrato": "Não informado",
+   "titulo": "Engenheiro de Dados, Analytics e Automação",
+   "empresa": "Núcleo Engenharia",
+   "contrato": "CLT",
    "local": "Brasil",
    "modalidade": "Remoto",
    "plataformas": [
@@ -47,18 +21,18 @@ window.VAGAS_DADOS = {
    "tipo": "engenheiro",
    "internacional": false,
    "salario": {
-    "valor": "R$ 9.000 – R$ 13.000/mês",
+    "valor": "R$ 9.000 – R$ 15.000/mês",
     "origem": "pesquisado",
-    "fonte_nome": "Estimativa de mercado por cargo e nível (JobRise 2026 / Jooble); a empresa não divulga faixa",
-    "fonte_url": "https://jobrise.io/pt/blog/tabela-de-salarios-tech-brasil-2026/"
+    "fonte_nome": "JobRise: Engenheiro de Dados Pleno, cargo no Brasil (CLT; faixa comum, sem amostra informada)",
+    "fonte_url": "https://jobrise.io/pt/blog/salario-engenheiro-de-dados-brasil-2026/"
    },
    "curriculo": "curriculos/linkedin-post-9c49cbaf8662.pdf"
   },
   {
    "id": "linkedin-post-7b40ace9f840",
    "dia": "2026-12-20",
-   "titulo": "DADOS REMOTO] Analista de Dados Júnior (Tecnologia) (Comunidade Café Bugado)",
-   "empresa": "DEVagas",
+   "titulo": "Analista de Dados Júnior",
+   "empresa": "Café Bugado",
    "contrato": "CLT",
    "local": "Brasil",
    "modalidade": "Remoto",
@@ -73,39 +47,12 @@ window.VAGAS_DADOS = {
    "tipo": "analista",
    "internacional": false,
    "salario": {
-    "valor": "R$ 4.000 – R$ 6.000/mês",
+    "valor": "R$ 3.000 – R$ 5.000/mês",
     "origem": "pesquisado",
-    "fonte_nome": "Estimativa de mercado por cargo e nível (JobRise 2026 / Jooble); a empresa não divulga faixa",
-    "fonte_url": "https://jobrise.io/pt/blog/tabela-de-salarios-tech-brasil-2026/"
+    "fonte_nome": "Tera: Analista de Dados Júnior, cargo no Brasil (CLT; sem amostra informada)",
+    "fonte_url": "https://somostera.com/blog/salario-de-analista-de-dados"
    },
    "curriculo": "curriculos/linkedin-post-7b40ace9f840.pdf"
-  },
-  {
-   "id": "linkedin-4454311993",
-   "dia": "2026-12-20",
-   "titulo": "Software Engineer, Data",
-   "empresa": "Chainlink Labs",
-   "contrato": "Não informado",
-   "local": "Brasil",
-   "modalidade": "Remoto",
-   "plataformas": [
-    "LinkedIn"
-   ],
-   "link": "https://www.linkedin.com/jobs/view/4454311993/",
-   "links": {
-    "LinkedIn": "https://www.linkedin.com/jobs/view/4454311993/"
-   },
-   "descricao": "About Chainlink Labs\n Chainlink Labs is one of the primary contributing developers of Chainlink, the standard for onchain finance enabling high-quality data, secure cross-chain interoperability, and compliant connectivity across global markets. Chainlink powers leading tokenized assets, financial institutions, market infrastructures, and decentralized applications by providing secure access to real-world data, cross-chain messaging, and blockchain connectivity across any network. The Chainlink standard has enabled tens of trillions of dollars in transaction value and is helping unify global markets onchain. Many of the world’s largest financial services institutions have also adopted Chainlink’s standards and infrastructure, including Swift, Euroclear, Mastercard, Fidelity International, UBS, S&P Dow Jones Indices, FTSE Russell, WisdomTree, ANZ, Aave, Polymarket, Lido, and many others.\nChainlink Labs is a world-class team of developers, researchers, and capital markets experts, and has ranked among Fortune's Best Workplaces in Technology, Fortune's Best Medium Workplace, and the Top 100 Global Most Loved Workplaces. Learn more at chain.link or chainlinklabs.com.\n About The Role\n As a Software Engineer on the Data Feeds team, you’ll collaborate with an experienced technical team of other engineers, distributed systems computing experts, and security experts, who are all committed to building a world-changing decentralized infrastructure. You’ll develop and build highly scalable, secure, and reliable software that will change the way smart contracts function at a fundamental level, with a focus on Data Feeds. You’ll have the opportunity to learn and master the latest research concerning distributed systems, cryptography, blockchains, game theory, consensus algorithms, and decentralized applications. You will be given a high level of autonomy/ownership over your projects, the opportunity to expand your scope of knowledge, and the chance to help build the decentralized infrastructure of the future.\n Your Impact\n - Designing and implementing new features within the Data Product space, such as trust-minimized off-chain computation & the aggregation of external data in various blockchain environments, and many more problems\n- Design and own the end to end delivery of new and existing data products that power the largest market share of Defi by total value secured (TVS)\n- Learn more about the underlying technology in the blockchain ecosystem (Solana, Avalanche, Po",
-   "tipo": "engenheiro",
-   "li_ap": "externa",
-   "internacional": true,
-   "salario": {
-    "valor": "US$ 2.500 – US$ 4.500/mês (vaga internacional, faixa não divulgada)",
-    "origem": "pesquisado",
-    "fonte_nome": "Referência: vaga remota de Data Engineer da Sezzle no Brasil divulga US$ 2.800–4.500/mês",
-    "fonte_url": "https://www.linkedin.com/jobs/view/4487945636/"
-   },
-   "curriculo": "curriculos/linkedin-4454311993.pdf"
   },
   {
    "id": "linkedin-post-c45d152edd18",
@@ -126,10 +73,10 @@ window.VAGAS_DADOS = {
    "tipo": "analista",
    "internacional": false,
    "salario": {
-    "valor": "R$ 6.000 – R$ 9.000/mês",
+    "valor": "R$ 5.500 – R$ 8.000/mês",
     "origem": "pesquisado",
-    "fonte_nome": "Estimativa de mercado por cargo e nível (JobRise 2026 / Jooble); a empresa não divulga faixa",
-    "fonte_url": "https://jobrise.io/pt/blog/tabela-de-salarios-tech-brasil-2026/"
+    "fonte_nome": "Tera: Analista de Dados Pleno, cargo no Brasil (CLT; sem amostra informada)",
+    "fonte_url": "https://somostera.com/blog/salario-de-analista-de-dados"
    },
    "curriculo": "curriculos/linkedin-post-c45d152edd18.pdf"
   },
@@ -178,17 +125,17 @@ window.VAGAS_DADOS = {
    "tipo": "engenheiro",
    "internacional": false,
    "salario": {
-    "valor": "R$ 9.000 – R$ 13.000/mês",
+    "valor": "R$ 9.000 – R$ 15.000/mês",
     "origem": "pesquisado",
-    "fonte_nome": "Estimativa de mercado por cargo e nível (JobRise 2026 / Jooble); a empresa não divulga faixa",
-    "fonte_url": "https://jobrise.io/pt/blog/tabela-de-salarios-tech-brasil-2026/"
+    "fonte_nome": "JobRise: Engenheiro de Dados Pleno, cargo no Brasil (CLT; faixa comum, sem amostra informada)",
+    "fonte_url": "https://jobrise.io/pt/blog/salario-engenheiro-de-dados-brasil-2026/"
    },
    "curriculo": "curriculos/linkedin-post-fe8984e57586.pdf"
   },
   {
    "id": "linkedin-post-8b152bbab74c",
    "dia": "2026-12-19",
-   "titulo": "Analista de BI - https://lnkd.in/dNPnv8Qv",
+   "titulo": "Analista de BI",
    "empresa": "Renda Remota",
    "contrato": "Não informado",
    "local": "Brasil",
@@ -204,10 +151,10 @@ window.VAGAS_DADOS = {
    "tipo": "analista",
    "internacional": false,
    "salario": {
-    "valor": "R$ 6.000 – R$ 9.000/mês",
+    "valor": "R$ 3.000 – R$ 7.075/mês",
     "origem": "pesquisado",
-    "fonte_nome": "Estimativa de mercado por cargo e nível (JobRise 2026 / Jooble); a empresa não divulga faixa",
-    "fonte_url": "https://jobrise.io/pt/blog/tabela-de-salarios-tech-brasil-2026/"
+    "fonte_nome": "Portal Salário (CAGED): Analista de BI, cargo no Brasil, todos os níveis (102.370 registros; percentis 25–75)",
+    "fonte_url": "https://www.salario.com.br/profissao/analista-de-bi-business-intelligence/"
    },
    "curriculo": "curriculos/linkedin-post-8b152bbab74c.pdf"
   },
@@ -230,18 +177,18 @@ window.VAGAS_DADOS = {
    "tipo": "analista",
    "internacional": false,
    "salario": {
-    "valor": "R$ 6.000 – R$ 9.000/mês",
+    "valor": "R$ 3.000 – R$ 7.075/mês",
     "origem": "pesquisado",
-    "fonte_nome": "Estimativa de mercado por cargo e nível (JobRise 2026 / Jooble); a empresa não divulga faixa",
-    "fonte_url": "https://jobrise.io/pt/blog/tabela-de-salarios-tech-brasil-2026/"
+    "fonte_nome": "Portal Salário (CAGED): Analista de BI, cargo no Brasil, todos os níveis (102.370 registros; percentis 25–75)",
+    "fonte_url": "https://www.salario.com.br/profissao/analista-de-bi-business-intelligence/"
    },
    "curriculo": "curriculos/linkedin-post-b95cafa8de01.pdf"
   },
   {
    "id": "linkedin-post-c5fddcab083c",
    "dia": "2026-12-19",
-   "titulo": "Vaga remota: Engenheiro de Dados na +A Educação.",
-   "empresa": "GuiaManeiro Vagas Remotas",
+   "titulo": "Engenheiro de Dados",
+   "empresa": "+A Educação",
    "contrato": "Não informado",
    "local": "Brasil",
    "modalidade": "Remoto",
@@ -256,18 +203,18 @@ window.VAGAS_DADOS = {
    "tipo": "engenheiro",
    "internacional": false,
    "salario": {
-    "valor": "R$ 9.000 – R$ 13.000/mês",
+    "valor": "R$ 9.000 – R$ 15.000/mês",
     "origem": "pesquisado",
-    "fonte_nome": "Estimativa de mercado por cargo e nível (JobRise 2026 / Jooble); a empresa não divulga faixa",
-    "fonte_url": "https://jobrise.io/pt/blog/tabela-de-salarios-tech-brasil-2026/"
+    "fonte_nome": "JobRise: Engenheiro de Dados Pleno, cargo no Brasil (CLT; faixa comum, sem amostra informada)",
+    "fonte_url": "https://jobrise.io/pt/blog/salario-engenheiro-de-dados-brasil-2026/"
    },
    "curriculo": "curriculos/linkedin-post-c5fddcab083c.pdf"
   },
   {
    "id": "linkedin-post-9a8531124403",
    "dia": "2026-12-19",
-   "titulo": "Vaga remota: Analista de Dados Pleno na Compass UOL.",
-   "empresa": "GuiaManeiro Vagas Remotas",
+   "titulo": "Analista de Dados Pleno",
+   "empresa": "Compass UOL",
    "contrato": "Não informado",
    "local": "Brasil",
    "modalidade": "Remoto",
@@ -282,10 +229,10 @@ window.VAGAS_DADOS = {
    "tipo": "analista",
    "internacional": false,
    "salario": {
-    "valor": "R$ 6.000 – R$ 9.000/mês",
+    "valor": "R$ 5.500 – R$ 8.000/mês",
     "origem": "pesquisado",
-    "fonte_nome": "Estimativa de mercado por cargo e nível (JobRise 2026 / Jooble); a empresa não divulga faixa",
-    "fonte_url": "https://jobrise.io/pt/blog/tabela-de-salarios-tech-brasil-2026/"
+    "fonte_nome": "Tera: Analista de Dados Pleno, cargo no Brasil (CLT; sem amostra informada)",
+    "fonte_url": "https://somostera.com/blog/salario-de-analista-de-dados"
    },
    "curriculo": "curriculos/linkedin-post-9a8531124403.pdf"
   },
@@ -315,32 +262,6 @@ window.VAGAS_DADOS = {
     "fonte_url": "https://jobrise.io/pt/blog/tabela-de-salarios-tech-brasil-2026/"
    },
    "curriculo": "curriculos/linkedin-4503319357.pdf"
-  },
-  {
-   "id": "linkedin-post-c078396d2713",
-   "dia": "2026-12-19",
-   "titulo": "Analista de Dados Júnior — Café Bugado (CLT)",
-   "empresa": "DEVagas",
-   "contrato": "CLT",
-   "local": "Brasil",
-   "modalidade": "Remoto",
-   "plataformas": [
-    "LinkedIn (post)"
-   ],
-   "link": "https://www.linkedin.com/feed/",
-   "links": {
-    "LinkedIn (post)": "https://www.linkedin.com/feed/"
-   },
-   "descricao": "DEVagas\n1 h • \nSeguir\n📊 [CATADÃO SÁBADO] Flutter, Dados Jr, Python & Web Dev até R$ 5.901\n👉 https://lnkd.in/e3vwTe7a\nAproveite o sábado para aplicar nas 7 vagas remotas mais buscadas da semana:\n📱 Desenvolvedor Mobile Flutter Pleno — Digisystem\n☁️ Desenvolvedor Salesforce Pleno — Brivia\n📊 Analista de Dados Júnior — Café Bugado (CLT)\n🌐 Junior Web Developer — R$ 4.500/mês\n🐍 Dev Full Stack Python Júnior — R$ 5.901/mês\n⚛️ React + TypeScript + Tailwind — Postgres\n💻 Desenvolvedor Júnior Remoto — R$ 3.000/mês\n📍 100% Remoto (Brasil) | ⚡ Candidatura direta\n👉 Acesse a lista completa: https://lnkd.in/e3vwTe7a\n#vagasdev #flutter #dados #python #react #devjunior #remoto\nPara mais vagas acesse: https://lnkd.in/dnVqKi5w\n… mais\nGostar\nComentar\nCompartilhar\nEnviar\nOs comentários foram desabilitados nesta publicação. Você ainda pode reagir ou compartilhá-la.",
-   "tipo": "analista",
-   "internacional": false,
-   "salario": {
-    "valor": "R$ 4.000 – R$ 6.000/mês",
-    "origem": "pesquisado",
-    "fonte_nome": "Estimativa de mercado por cargo e nível (JobRise 2026 / Jooble); a empresa não divulga faixa",
-    "fonte_url": "https://jobrise.io/pt/blog/tabela-de-salarios-tech-brasil-2026/"
-   },
-   "curriculo": "curriculos/linkedin-post-c078396d2713.pdf"
   },
   {
    "id": "linkedin-4504324167",
@@ -397,32 +318,6 @@ window.VAGAS_DADOS = {
    "curriculo": "curriculos/linkedin-4504312598.pdf"
   },
   {
-   "id": "linkedin-post-87bf83b98602",
-   "dia": "2026-12-19",
-   "titulo": "VAGA REMOTA: ENGENHEIRO DE DADOS, ANALYTICS E AUTOMAÇÃO",
-   "empresa": "Cinthia Daniele",
-   "contrato": "CLT",
-   "local": "Brasil",
-   "modalidade": "Remoto",
-   "plataformas": [
-    "LinkedIn (post)"
-   ],
-   "link": "https://www.linkedin.com/feed/",
-   "links": {
-    "LinkedIn (post)": "https://www.linkedin.com/feed/"
-   },
-   "descricao": "Cinthia Daniele\n • 2º\nRecrutadora que faz candidatos gerarem entrevistas e propostas em poucos dias| Mentora de Carreira do Time JP Bradley | +10 mil entrevistas geradas para nossos clientes | Mentorados na Ambev, Boticário, Amazon e mais\nAcesse meu site\n2 h • \nSeguir\n📍 VAGA REMOTA: ENGENHEIRO DE DADOS, ANALYTICS E AUTOMAÇÃO\n⠀\n💰FAIXA SALARIAL DE MERCADO PARA O CARGO: Média de R$ 14.557, com faixa de R$ 9.593 a R$ 26.180 (referência: pesquisas salariais de mercado para Engenheiro de Dados, atualizadas em dezembro/2026). Salário da vaga não divulgado.\n⠀\nUma empresa brasileira de engenharia consultiva, fundada em 1990 e presente nas principais capitais do país, abriu essa vaga em regime efetivo, 100% remota (home office) e em tempo integral. As inscrições vão até 01/02/2027. Vaga também para PcD.\n⠀\n📌 O que você vai fazer:\n-> Desenvolver soluções de dados, analytics e automação que aumentem a produtividade e a confiabilidade das informações\n-> Entender necessidades de negócio e transformá-las em soluções digitais\n-> Atuar da investigação do problema ao desenvolvimento, implantação e evolução da solução\n-> Trabalhar com Databricks, SQL, Power BI e práticas de CI/CD em ambiente corporativo\n-> Aplicar dados e tecnologia em processos de engenharia, manutenção e planejamento\n⠀\n👤 Perfil que querem:\n-> Formação superior completa em Engenharia, de qualquer modalidade\n-> Experiência ou conhecimento consistente em desenvolvimento de soluções com Databricks\n-> Conhecimento sólido em SQL (consultas, transformação e manipulação de dados)\n-> Conhecimento em CI/CD, versionamento e processos de implantação\n-> Power BI: dashboards, relatórios, DAX, Power Query, modelagem e gerenciamento no Power BI Service\n⠀\nInteressado(a)? Comenta aqui embaixo \"ANALYTICS\" e eu te mando o link direto da vaga por mensagem (DM).\n… mais\n5 reações\n5\n4 comentários\n4 comentários\nGostar\nComentar\nCompartilhar\nEnviar",
-   "tipo": "engenheiro",
-   "internacional": false,
-   "salario": {
-    "valor": "R$ 9.000 – R$ 13.000/mês",
-    "origem": "pesquisado",
-    "fonte_nome": "Estimativa de mercado por cargo e nível (JobRise 2026 / Jooble); a empresa não divulga faixa",
-    "fonte_url": "https://jobrise.io/pt/blog/tabela-de-salarios-tech-brasil-2026/"
-   },
-   "curriculo": "curriculos/linkedin-post-87bf83b98602.pdf"
-  },
-  {
    "id": "linkedin-post-dd6e6960961b",
    "dia": "2026-12-19",
    "titulo": "VAGA REMOTA: ENGENHEIRO(A) DE DADOS",
@@ -441,10 +336,10 @@ window.VAGAS_DADOS = {
    "tipo": "engenheiro",
    "internacional": false,
    "salario": {
-    "valor": "R$ 9.000 – R$ 13.000/mês",
+    "valor": "R$ 9.000 – R$ 15.000/mês",
     "origem": "pesquisado",
-    "fonte_nome": "Estimativa de mercado por cargo e nível (JobRise 2026 / Jooble); a empresa não divulga faixa",
-    "fonte_url": "https://jobrise.io/pt/blog/tabela-de-salarios-tech-brasil-2026/"
+    "fonte_nome": "JobRise: Engenheiro de Dados Pleno, cargo no Brasil (CLT; faixa comum, sem amostra informada)",
+    "fonte_url": "https://jobrise.io/pt/blog/salario-engenheiro-de-dados-brasil-2026/"
    },
    "curriculo": "curriculos/linkedin-post-dd6e6960961b.pdf"
   },
@@ -467,10 +362,10 @@ window.VAGAS_DADOS = {
    "tipo": "engenheiro",
    "internacional": false,
    "salario": {
-    "valor": "R$ 5.000 – R$ 7.000/mês",
+    "valor": "R$ 5.000 – R$ 8.500/mês",
     "origem": "pesquisado",
-    "fonte_nome": "Estimativa de mercado por cargo e nível (JobRise 2026 / Jooble); a empresa não divulga faixa",
-    "fonte_url": "https://jobrise.io/pt/blog/tabela-de-salarios-tech-brasil-2026/"
+    "fonte_nome": "JobRise: Engenheiro de Dados Júnior, cargo no Brasil (CLT; faixa comum, sem amostra informada)",
+    "fonte_url": "https://jobrise.io/pt/blog/salario-engenheiro-de-dados-brasil-2026/"
    },
    "curriculo": "curriculos/linkedin-post-78da76dd2bb7.pdf"
   },
