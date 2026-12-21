@@ -1,5 +1,5 @@
 {
- "desde": "2026-12-19",
+ "desde": "2026-12-20",
  "plataformas": {
   "Gupy": {
    "ok": true,
@@ -8,7 +8,7 @@
   },
   "Sólides": {
    "ok": true,
-   "requisicoes": 29,
+   "requisicoes": 43,
    "aprovadas": 0
   },
   "Trampos": {
@@ -19,27 +19,37 @@
  },
  "brutas": {
   "Gupy": {
-   "n": 313,
-   "mais_recente": "2026-12-19"
+   "n": 321,
+   "mais_recente": "2026-12-21"
   }
  },
  "total_aprovadas": 0,
  "ultima_ok": "2026-12-21",
  "descartes": {
-  "local": {
-   "n": 1,
+  "cargo/nível": {
+   "n": 66,
    "ex": [
-    "Analista de BI – Alimentos & Bebidas | Cacau Park"
+    "Analista de Inteligência de Dados Sr - Randon Unidade - Arar",
+    "Analista de Inteligência de Dados Sênior (Controladoria) - R",
+    "Banco de Talentos 13061084 - Engenheiro de Dados - Governanç",
+    "BigData Data Analyst Specialist | Remote",
+    "Especialista de Pericia de Dados (Subscrição) "
    ]
   },
-  "cargo/nível": {
-   "n": 5,
+  "pcd": {
+   "n": 1,
    "ex": [
-    "Analista de CRM com Foco em Salesforce",
-    "DeFi Trader – English Speaking",
-    "SDR Autônomo – Prospecção B2B",
-    "Executivo de Novos Negócios - Body Shop - Inglês Fluente",
-    "Estagiário(a) em Marketing"
+    "Pessoa Engenheira de Dados Pleno -  Vaga exclusiva para pess"
+   ]
+  },
+  "local": {
+   "n": 8,
+   "ex": [
+    "Banco de Talentos - 13060730 - Engenheiro de Dados Pleno",
+    "Banco de Talentos - 13060723 - Engenheiro de Dados Pleno ",
+    "Banco de Talentos - 13060666 - Engenheiro de Dados Pleno ",
+    "Analista de Inteligência Setorial PL | Estratégia e Inteligê",
+    "Analista de Informações Gerenciais II"
    ]
   }
  }
