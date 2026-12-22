@@ -2447,14 +2447,15 @@ window.STATUS_DADOS = {
    "plataforma": "Gupy",
    "candidatura": "17/12/2026",
    "data_aprox": "2026-12-17",
-   "status": "Aguardando retorno",
-   "etapa": "Candidatura enviada pela automação (pedido pelo site)",
+   "status": "Não avançou",
+   "etapa": "Não avançou no processo (e-mail da Gupy de 21/12/2026)",
    "etapa_atual": null,
    "etapas_total": null,
-   "observacao": "",
+   "observacao": "Grupo FCamara agradeceu o interesse e encerrou a candidatura em 21/12",
    "link": "https://fcamara.gupy.io/job/eyJqb2JJZCI6MTMwNDQyNDksInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=",
    "automatica": true,
-   "aplicada_em": "2026-12-17T22:32:56-03:00"
+   "aplicada_em": "2026-12-17T22:32:56-03:00",
+   "fonte_email": true
   },
   {
    "titulo": "Consultor(a) de BI – Power BI e Databricks",
