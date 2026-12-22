@@ -1916,5 +1916,47 @@
   "sal": "",
   "link": "https://br.indeed.com/viewjob?jk=ec1ad4cb2bfcdf8f",
   "desc": "Implementar gestão de custos por time e solução, limites de consumo, logs, trilhas de auditoria, controle de acesso e monitoramento;"
+ },
+ {
+  "id": "indeed-a7299373bff13731",
+  "src": [
+   "Indeed"
+  ],
+  "tit": "CONSULTOR SAP CLM/TRM (Entrustit IT Consultoria)",
+  "emp": "Jobbol",
+  "dia": "2026-12-19",
+  "loc_txt": "Remoto",
+  "remoto": true,
+  "sal": "",
+  "link": "https://br.indeed.com/viewjob?jk=a7299373bff13731",
+  "desc": "Empresa de Consultoria busca profissional Consultor SAP CLM/TRM em Goiânia. A Entrust IT Consultoria é uma empresa brasileira fundada em 2011, especializada…"
+ },
+ {
+  "id": "indeed-b7deff7ced520279",
+  "src": [
+   "Indeed"
+  ],
+  "tit": "CONSULTOR SAP MM SÊNIOR (Entrustit IT Consultoria)",
+  "emp": "Jobbol",
+  "dia": "2026-12-19",
+  "loc_txt": "Remoto",
+  "remoto": true,
+  "sal": "",
+  "link": "https://br.indeed.com/viewjob?jk=b7deff7ced520279",
+  "desc": "Atuar na análise e no suporte aos processos de compras, estoque e movimentação de materiais, alinhando as necessidades do negócio às práticas do módulo SAP MM."
+ },
+ {
+  "id": "indeed-40ebf54ed484f440",
+  "src": [
+   "Indeed"
+  ],
+  "tit": "BDR/SDR EM PROSPECÇÃO DE COMPRA - Sem experiência (Nexa Performance)",
+  "emp": "Jobbol",
+  "dia": "2026-12-18",
+  "loc_txt": "Remoto",
+  "remoto": true,
+  "sal": "R$ 1.500/mês",
+  "link": "https://br.indeed.com/viewjob?jk=40ebf54ed484f440",
+  "desc": "Prospectar ativamente pessoas e empresas com o perfil certo, pelos canais aprendidos na Jornada de entrada, Qualificar e diagnosticar cada conversa, entendendo…"
  }
 ]
