@@ -1,145 +1,5 @@
 [
  {
-  "id": "indeed-e0024f11ebbbae9d",
-  "src": [
-   "Indeed"
-  ],
-  "tit": "ANALISTA DE DADOS JÚNIOR (200DEV)",
-  "emp": "Jobbol",
-  "dia": "2026-12-14",
-  "loc_txt": "Remoto",
-  "remoto": true,
-  "sal": "R$ 5.000/mês",
-  "link": "https://br.indeed.com/viewjob?jk=e0024f11ebbbae9d",
-  "desc": "Empresa de Tecnologia busca profissional Analista de Dados Júnior em Recife. A 200DEV é uma empresa brasileira de tecnologia da informação, com sede em…"
- },
- {
-  "id": "indeed-945cf85c44fba44e",
-  "src": [
-   "Indeed"
-  ],
-  "tit": "[Suporte] Analista de Suporte Técnico Pleno - Framework | RM",
-  "emp": "TOTVS",
-  "dia": "2026-12-14",
-  "loc_txt": "Remoto",
-  "remoto": true,
-  "sal": "",
-  "link": "https://br.indeed.com/viewjob?jk=945cf85c44fba44e",
-  "desc": "Atendimento ao cliente via portal de atendimento; Suporte técnico ao cliente via telefone; 1 dia off por ano (Reset Day);"
- },
- {
-  "id": "indeed-f559b17adf9e24d3",
-  "src": [
-   "Indeed"
-  ],
-  "tit": "Analista de Sistemas Sênior",
-  "emp": "Riachuelo",
-  "dia": "2026-12-14",
-  "loc_txt": "Remoto",
-  "remoto": true,
-  "sal": "",
-  "link": "https://br.indeed.com/viewjob?jk=f559b17adf9e24d3",
-  "desc": "Nosso time de TI - ECOMM está em busca de Desenvolvedor(a) Java para contribuir com o Futuro da Riachuelo e impulsionar cada vez mais a Moda que inspira o…"
- },
- {
-  "id": "indeed-c53a3ba2d9bf9c5f",
-  "src": [
-   "Indeed"
-  ],
-  "tit": "Analista de Compras Pleno",
-  "emp": "iFood",
-  "dia": "2026-12-14",
-  "loc_txt": "Remoto",
-  "remoto": true,
-  "sal": "",
-  "link": "https://br.indeed.com/viewjob?jk=c53a3ba2d9bf9c5f",
-  "desc": "Competência no monitoramento de contratos, SLAs e KPIs, bem como na gestão de indicadores; Fornecer devolutivas resolutivas e proativas, mantendo os…"
- },
- {
-  "id": "indeed-5dbd0dee1cd23e15",
-  "src": [
-   "Indeed"
-  ],
-  "tit": "Engenheiro de Planejamento",
-  "emp": "VINCI Energies e suas marcas de atuação: Actemium, Axians e Omexom",
-  "dia": "2026-12-14",
-  "loc_txt": "Remoto",
-  "remoto": true,
-  "sal": "",
-  "link": "https://br.indeed.com/viewjob?jk=5dbd0dee1cd23e15",
-  "desc": "Empresa com alta taxa de resposta Desejável experiência no desenvolvimento de soluções de Business Intelligence (BI), análise de dados e automação de processos."
- },
- {
-  "id": "indeed-448291265f79220c",
-  "src": [
-   "Indeed"
-  ],
-  "tit": "COORDENADOR(A) DE ARQUITETURA, ENGENHARIA e PLATAFORMA DE DADOS - MATRIZ",
-  "emp": "Azul Linhas Aéreas Brasileiras",
-  "dia": "2026-12-14",
-  "loc_txt": "Remoto",
-  "remoto": true,
-  "sal": "",
-  "link": "https://br.indeed.com/viewjob?jk=448291265f79220c",
-  "desc": "Capacidade de traduzir necessidades de negócio em soluções técnicas de dados. Governança da arquitetura de dados (RBAC de infraestrutura, Hub & Spoke, Data…"
- },
- {
-  "id": "indeed-a2486b324e992f63",
-  "src": [
-   "Indeed"
-  ],
-  "tit": "AI Engineer (Generative AI & LLMOps) | MID | (Remote)",
-  "emp": "Air Company",
-  "dia": "2026-12-14",
-  "loc_txt": "Remoto",
-  "remoto": true,
-  "sal": "",
-  "link": "https://br.indeed.com/viewjob?jk=a2486b324e992f63",
-  "desc": "A AI/R é uma empresa de tecnologia que leva Agentic AI para o centro das operações de grandes players do mercado. Vivência com Git e versionamento de código."
- },
- {
-  "id": "indeed-0f57ff34a01820e1",
-  "src": [
-   "Indeed"
-  ],
-  "tit": "Pessoa Engenheira de Analytics Sênior",
-  "emp": "Banco BV",
-  "dia": "2026-12-14",
-  "loc_txt": "Remoto",
-  "remoto": true,
-  "sal": "",
-  "link": "https://br.indeed.com/viewjob?jk=0f57ff34a01820e1",
-  "desc": "Atuar na modelagem de dados e no desenvolvimento de pipelines e processos de ETL/ELT; Conhecimento em orquestração de dados, como Airflow ou Cloud Composer;"
- },
- {
-  "id": "indeed-f084a0ef29c03058",
-  "src": [
-   "Indeed"
-  ],
-  "tit": "Digital Insights Analista SR",
-  "emp": "Cadastra",
-  "dia": "2026-12-14",
-  "loc_txt": "Remoto",
-  "remoto": true,
-  "sal": "",
-  "link": "https://br.indeed.com/viewjob?jk=f084a0ef29c03058",
-  "desc": "Sólida experiência em Analytics Digital focado em insights para diagnósticos de funil, conversão de e-commerce, produtos digitais ou canais de aquisição,…"
- },
- {
-  "id": "indeed-eea6db3932673589",
-  "src": [
-   "Indeed"
-  ],
-  "tit": "CAS | Arquitetura de Solução",
-  "emp": "Sicredi",
-  "dia": "2026-12-14",
-  "loc_txt": "Remoto",
-  "remoto": true,
-  "sal": "",
-  "link": "https://br.indeed.com/viewjob?jk=eea6db3932673589",
-  "desc": "Definir e acompanhar requisitos não funcionais (performance, escalabilidade, segurança, disponibilidade e resiliência);"
- },
- {
   "id": "indeed-65adde9dceef82d3",
   "src": [
    "Indeed"
@@ -152,20 +12,6 @@
   "sal": "",
   "link": "https://br.indeed.com/viewjob?jk=65adde9dceef82d3",
   "desc": "Convênio com faculdades, escolas de ensino médio e de idiomas; Na Intelbras somos movidos pela inovação que vai além do avanço tecnológico: desbravamos desafios…"
- },
- {
-  "id": "indeed-5930bf0157abe17a",
-  "src": [
-   "Indeed"
-  ],
-  "tit": "ATENDENTE DE DROGARIA - SEM EXPERIÊNCIA - DSP FILIAL CLN 212 PAC",
-  "emp": "Grupo DPSP – Drogarias Pacheco São Paulo",
-  "dia": "2026-12-14",
-  "loc_txt": "Brasília, DF",
-  "remoto": false,
-  "sal": "",
-  "link": "https://br.indeed.com/viewjob?jk=5930bf0157abe17a",
-  "desc": "Destacamos que todas as nossas vagas são abertas para pessoas com deficiência (PCD). Espírito colaborativo, boa comunicação e disposição para trabalhar em…"
  },
  {
   "id": "indeed-7ab7224506b176ab",
@@ -264,20 +110,6 @@
   "sal": "",
   "link": "https://br.indeed.com/viewjob?jk=3e78d3f480b0d747",
   "desc": "Referência nacional no aftermarket da indústria automotiva brasileira, o Grupo Comolatti possui uma trajetória de mais de 65 anos de tradição."
- },
- {
-  "id": "indeed-7042f313c36e24a7",
-  "src": [
-   "Indeed"
-  ],
-  "tit": "Product Designer (foco em IA e Inovação)",
-  "emp": "Clicksign",
-  "dia": "2026-12-14",
-  "loc_txt": "Remoto",
-  "remoto": true,
-  "sal": "",
-  "link": "https://br.indeed.com/viewjob?jk=7042f313c36e24a7",
-  "desc": "Mais de 6 anos de experiência na área de Design de Produto, atuando em times multidisciplinares de tecnologia em empresas de produtos digitais."
  },
  {
   "id": "indeed-407fd90c5750225d",
@@ -420,20 +252,6 @@
   "desc": "Um ambiente de trabalho aberto, transparente, que inspira confiança e autodesenvolvimento. Realizar atendimento consultivo, identificando as necessidades dos…"
  },
  {
-  "id": "indeed-0ff76004252e3fb3",
-  "src": [
-   "Indeed"
-  ],
-  "tit": "ANALISTA DE DADOS JÚNIOR (200DEV)",
-  "emp": "Jobbol",
-  "dia": "2026-12-14",
-  "loc_txt": "Remoto",
-  "remoto": true,
-  "sal": "R$ 5.000/mês",
-  "link": "https://br.indeed.com/viewjob?jk=0ff76004252e3fb3",
-  "desc": "Análise exploratória de dados e identificação de tendências. Atua na criação de aplicações web e mobile, automação de processos, análise de dados, computação em…"
- },
- {
   "id": "indeed-f8f704c7dc7c45a8",
   "src": [
    "Indeed"
@@ -572,20 +390,6 @@
   "sal": "R$ 3.000/mês",
   "link": "https://br.indeed.com/viewjob?jk=d12381bad188a90a",
   "desc": "Descrição e Responsabilidades: Horário: Segunda a Sexta-feira das 8h às 18h, com 1h de almoço Nível: Profissional Regime de contratação: Efetivo – CLT Coletar…"
- },
- {
-  "id": "indeed-08c9baa8eea2a513",
-  "src": [
-   "Indeed"
-  ],
-  "tit": "ANALISTA DE DADOS JÚNIOR (200DEV)",
-  "emp": "Jobbol",
-  "dia": "2026-12-14",
-  "loc_txt": "Remoto",
-  "remoto": true,
-  "sal": "R$ 5.000/mês",
-  "link": "https://br.indeed.com/viewjob?jk=08c9baa8eea2a513",
-  "desc": "Empresa de Tecnologia busca profissional Analista de Dados Júnior em Manaus. A 200DEV é uma empresa brasileira de tecnologia da informação, com sede em…"
  },
  {
   "id": "indeed-4e26dd1cbee38494",
@@ -1958,5 +1762,145 @@
   "sal": "R$ 1.500/mês",
   "link": "https://br.indeed.com/viewjob?jk=40ebf54ed484f440",
   "desc": "Prospectar ativamente pessoas e empresas com o perfil certo, pelos canais aprendidos na Jornada de entrada, Qualificar e diagnosticar cada conversa, entendendo…"
+ },
+ {
+  "id": "indeed-37b682b23ef06e30",
+  "src": [
+   "Indeed"
+  ],
+  "tit": "Desenvolvedor Júnior (Mobile)",
+  "emp": "PLACE TECNOLOGIA E INOVACAO S. A.",
+  "dia": "2026-12-22",
+  "loc_txt": "Brasília, DF",
+  "remoto": false,
+  "sal": "",
+  "link": "https://br.indeed.com/viewjob?jk=37b682b23ef06e30",
+  "desc": "Base em banco de dados relacional (SQL) e modelagem de dados; Graduação completa nas áreas de Tecnologia ou áreas correlatas, reconhecido pelo MEC;"
+ },
+ {
+  "id": "indeed-0488696b79f858ac",
+  "src": [
+   "Indeed"
+  ],
+  "tit": "Analista de Suporte Pleno",
+  "emp": "Tecnoit",
+  "dia": "2026-12-22",
+  "loc_txt": "Brasília, DF",
+  "remoto": false,
+  "sal": "R$ 5.000/mês",
+  "link": "https://br.indeed.com/viewjob?jk=0488696b79f858ac",
+  "desc": "· Realizar atendimentos técnicos de 1º e 2º nível, oferecendo suporte presencial e remoto para solucionar problemas relacionados a hardware, software e acessos…"
+ },
+ {
+  "id": "indeed-c67ea5dd580b6380",
+  "src": [
+   "Indeed"
+  ],
+  "tit": "Analista de Prevenção e Perdas",
+  "emp": "ODONTOGROUP - SISTEMA DE SAUDE LTDA",
+  "dia": "2026-12-22",
+  "loc_txt": "Brasília, DF",
+  "remoto": false,
+  "sal": "",
+  "link": "https://br.indeed.com/viewjob?jk=c67ea5dd580b6380",
+  "desc": "Analista de Prevenção de Litígios Descrição da vaga Responsável por identificar e analisar fatores que possam gerar disputas judiciais ou administrativas,…"
+ },
+ {
+  "id": "indeed-f2d0c56919b55b71",
+  "src": [
+   "Indeed"
+  ],
+  "tit": "Cerimonialista - Eventos Setor Público",
+  "emp": "T & S ENGENHARIA",
+  "dia": "2026-12-19",
+  "loc_txt": "Brasília, DF",
+  "remoto": false,
+  "sal": "R$ 5.000/mês",
+  "link": "https://br.indeed.com/viewjob?jk=f2d0c56919b55b71",
+  "desc": "Planejar, organizar e acompanhar a execução de cerimoniais, sessões solenes, recepções e eventos institucionais. Aplicar normas de protocolo, precedência e…"
+ },
+ {
+  "id": "indeed-c8f329436fc795dc",
+  "src": [
+   "Indeed"
+  ],
+  "tit": "Coordenador",
+  "emp": "CEUB",
+  "dia": "2026-12-20",
+  "loc_txt": "Brasília, DF",
+  "remoto": false,
+  "sal": "",
+  "link": "https://br.indeed.com/viewjob?jk=c8f329436fc795dc",
+  "desc": "A comunicação será realizada, prioritariamente, pela plataforma Empregare, e você receberá um e-mail sempre que for encaminhada mensagem ou atividade a ser…"
+ },
+ {
+  "id": "indeed-874410df038b1404",
+  "src": [
+   "Indeed"
+  ],
+  "tit": "Analista de Planejamento de Obras | Brasília- DF",
+  "emp": "Mais Pet Planos Veterinários",
+  "dia": "2026-12-20",
+  "loc_txt": "Brasília, DF",
+  "remoto": false,
+  "sal": "",
+  "link": "https://br.indeed.com/viewjob?jk=874410df038b1404",
+  "desc": "Montar e manter o cronograma físico de cada obra e alimentar o controle de Acompanhamento de Obras no sistema. Mas o projeto é ir muito além."
+ },
+ {
+  "id": "indeed-9b98b3b880b4211a",
+  "src": [
+   "Indeed"
+  ],
+  "tit": "Analista de Faturamento",
+  "emp": "FRS CONSULTORIA E PSICOLOGIA",
+  "dia": "2026-12-22",
+  "loc_txt": "Brasília, DF",
+  "remoto": false,
+  "sal": "R$ 4.500 – R$ 5.300/mês",
+  "link": "https://br.indeed.com/viewjob?jk=9b98b3b880b4211a",
+  "desc": "Graduação completa em Administração, Ciências Contábeis, Economia, Gestão Financeira ou áreas afins. Emitir, conferir e acompanhar notas fiscais de serviço no…"
+ },
+ {
+  "id": "indeed-90c9dd1e72f57f8b",
+  "src": [
+   "Indeed"
+  ],
+  "tit": "Professor(a) Especialista",
+  "emp": "Sesc-DF",
+  "dia": "2026-12-20",
+  "loc_txt": "Brasília, DF",
+  "remoto": false,
+  "sal": "R$ 43,70 por hora",
+  "link": "https://br.indeed.com/viewjob?jk=90c9dd1e72f57f8b",
+  "desc": "§ Identificar e agir sobre problemas socioculturais e educacionais com postura investigativa, integrativa e propositiva em face às realidades complexas, visando…"
+ },
+ {
+  "id": "indeed-f77e96e42152bbd6",
+  "src": [
+   "Indeed"
+  ],
+  "tit": "ANALISTA ADMINISTRATIVO FINANCEIRO PL",
+  "emp": "VERT ANALYTICS LTDA",
+  "dia": "2026-12-22",
+  "loc_txt": "Brasília, DF",
+  "remoto": false,
+  "sal": "",
+  "link": "https://br.indeed.com/viewjob?jk=f77e96e42152bbd6",
+  "desc": "Ensino superior em Administração, Ciências Contábeis, Gestão Financeira, Economia ou áreas correlatas;"
+ },
+ {
+  "id": "indeed-b1aaefa9a5a61134",
+  "src": [
+   "Indeed"
+  ],
+  "tit": "Estagio em relacionamento",
+  "emp": "21 Saberes",
+  "dia": "2026-12-22",
+  "loc_txt": "Brasília, DF",
+  "remoto": false,
+  "sal": "R$ 1.100/mês",
+  "link": "https://br.indeed.com/viewjob?jk=b1aaefa9a5a61134",
+  "desc": "A Valloo está procurando um(a) estagiário(a) para a área de Relacionamento. A pessoa vai trabalhar com dados e ajudar a tornar o atendimento mais eficiente,…"
  }
 ]
