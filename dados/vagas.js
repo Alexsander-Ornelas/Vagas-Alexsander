@@ -6,10 +6,10 @@ window.VAGAS_DADOS = {
    "id": "linkedin-post-a485fb63acb5",
    "dia": "2026-12-21",
    "titulo": "Analista de Ciência de Dados e Inteligência Artificial",
-   "empresa": "Murilo Bom",
+   "empresa": "Grupo Seven",
    "contrato": "Não informado",
    "local": "Brasília, DF",
-   "modalidade": "Não informado",
+   "modalidade": "Presencial",
    "plataformas": [
     "LinkedIn (post)"
    ],
@@ -21,10 +21,10 @@ window.VAGAS_DADOS = {
    "tipo": "analista",
    "internacional": false,
    "salario": {
-    "valor": "R$ 6.000 – R$ 9.000/mês",
+    "valor": "R$ 7.000 – R$ 8.000/mês",
     "origem": "pesquisado",
-    "fonte_nome": "Estimativa de mercado por cargo e nível (JobRise 2026 / Jooble); a empresa não divulga faixa",
-    "fonte_url": "https://jobrise.io/pt/blog/tabela-de-salarios-tech-brasil-2026/"
+    "fonte_nome": "Divulgado no post da vaga (Grupo Seven, Brasília/DF)",
+    "fonte_url": ""
    },
    "curriculo": "curriculos/linkedin-post-a485fb63acb5.pdf"
   },
