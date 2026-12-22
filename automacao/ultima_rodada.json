@@ -1,38 +1,8 @@
 {
- "quando": "2026-12-22T17:07:42-03:00",
- "novas": [
-  {
-   "id": "linkedin-4505442802",
-   "titulo": "Data engineer",
-   "empresa": "Matrix USA",
-   "plataforma": "LinkedIn"
-  },
-  {
-   "id": "linkedin-post-2b00dcb990a1",
-   "titulo": "VAGA REMOTA — ENGENHEIRO A DE DADOS - REMOTO",
-   "empresa": "RDV - Robo de Vagas",
-   "plataforma": "LinkedIn (post)"
-  },
-  {
-   "id": "linkedin-post-d847da7264e9",
-   "titulo": "100% HOME OFFICE] Analista de Dados",
-   "empresa": "SóRemoto Vagas",
-   "plataforma": "LinkedIn (post)"
-  },
-  {
-   "id": "linkedin-post-bed2fde040c5",
-   "titulo": "Analista de Dados (CLT) - Emprego 100% Remoto",
-   "empresa": "Vagas Remotas",
-   "plataforma": "LinkedIn (post)"
-  },
-  {
-   "id": "linkedin-post-ef51342d6842",
-   "titulo": "VAGA ABERTA - Engenheiro de Dados - Remoto",
-   "empresa": "Nathaly Brito",
-   "plataforma": "LinkedIn (post)"
-  }
- ],
+ "quando": "2026-12-22T17:48:20-03:00",
+ "novas": [],
  "buscas": [
-  "busca_local.json"
+  "busca_publicas.json",
+  "busca_email_ok.json"
  ]
 }
