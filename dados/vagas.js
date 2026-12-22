@@ -1,6 +1,6 @@
 // Arquivo reescrito pela automação a cada rodada. Não editar à mão.
 window.VAGAS_DADOS = {
- "atualizado_em": "2026-12-22T17:48:20-03:00",
+ "atualizado_em": "2026-12-22T20:15:30-03:00",
  "vagas": [
   {
    "id": "linkedin-post-bed2fde040c5",
@@ -105,6 +105,32 @@ window.VAGAS_DADOS = {
     "fonte_url": "https://jobrise.io/pt/blog/tabela-de-salarios-tech-brasil-2026/"
    },
    "curriculo": "curriculos/linkedin-post-d847da7264e9.pdf"
+  },
+  {
+   "id": "indeed-7f48a29bd2c497dd",
+   "dia": "2026-12-22",
+   "titulo": "Analista de Dados – Produtos e Estratégia Comercial",
+   "empresa": "Sylision",
+   "contrato": "Não informado",
+   "local": "Brasil",
+   "modalidade": "Remoto",
+   "plataformas": [
+    "Indeed"
+   ],
+   "link": "https://br.indeed.com/viewjob?jk=7f48a29bd2c497dd",
+   "links": {
+    "Indeed": "https://br.indeed.com/viewjob?jk=7f48a29bd2c497dd"
+   },
+   "descricao": "Ferramentas de IA para análise de dados; Propor melhorias na estrutura de dados e validar dados; Python para análise de dados; A vaga é 100% remota.\n\nDescrição completa no link da vaga (Indeed).",
+   "tipo": "analista",
+   "internacional": false,
+   "salario": {
+    "valor": "R$ 6.000 – R$ 9.000/mês",
+    "origem": "pesquisado",
+    "fonte_nome": "Estimativa de mercado por cargo e nível (JobRise 2026 / Jooble); a empresa não divulga faixa",
+    "fonte_url": "https://jobrise.io/pt/blog/tabela-de-salarios-tech-brasil-2026/"
+   },
+   "curriculo": "curriculos/indeed-7f48a29bd2c497dd.pdf"
   },
   {
    "id": "linkedin-post-2b00dcb990a1",
@@ -262,6 +288,32 @@ window.VAGAS_DADOS = {
     "fonte_url": "https://jobrise.io/pt/blog/tabela-de-salarios-tech-brasil-2026/"
    },
    "curriculo": "curriculos/linkedin-post-67bfd835b4b5.pdf"
+  },
+  {
+   "id": "indeed-9fa1493757b2f3b8",
+   "dia": "2026-12-22",
+   "titulo": "Engenheiro(a) de Software Full Stack Pleno (People Analytics)",
+   "empresa": "Asaas",
+   "contrato": "Não informado",
+   "local": "Brasil",
+   "modalidade": "Remoto",
+   "plataformas": [
+    "Indeed"
+   ],
+   "link": "https://br.indeed.com/viewjob?jk=9fa1493757b2f3b8",
+   "links": {
+    "Indeed": "https://br.indeed.com/viewjob?jk=9fa1493757b2f3b8"
+   },
+   "descricao": "Não tem problema, possibilitamos o trabalho remoto/home office. Modelar e implementar as permissões de acesso por cargo, nível hierárquico, time, período e pela…\n\nDescrição completa no link da vaga (Indeed).",
+   "tipo": "engenheiro",
+   "internacional": false,
+   "salario": {
+    "valor": "R$ 9.000 – R$ 13.000/mês",
+    "origem": "pesquisado",
+    "fonte_nome": "Estimativa de mercado por cargo e nível (JobRise 2026 / Jooble); a empresa não divulga faixa",
+    "fonte_url": "https://jobrise.io/pt/blog/tabela-de-salarios-tech-brasil-2026/"
+   },
+   "curriculo": "curriculos/indeed-9fa1493757b2f3b8.pdf"
   },
   {
    "id": "linkedin-post-7b40ace9f840",
