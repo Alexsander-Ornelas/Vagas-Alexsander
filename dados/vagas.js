@@ -1,7 +1,137 @@
 // Arquivo reescrito pela automação a cada rodada. Não editar à mão.
 window.VAGAS_DADOS = {
- "atualizado_em": "2026-12-22T11:56:07-03:00",
+ "atualizado_em": "2026-12-22T12:58:08-03:00",
  "vagas": [
+  {
+   "id": "linkedin-post-09eee29b31d7",
+   "dia": "2026-12-22",
+   "titulo": "Engenheiro de Dados Pleno — Spread Tecnologia",
+   "empresa": "Vagas Home Office - Brasil",
+   "contrato": "PJ",
+   "local": "Brasil",
+   "modalidade": "Remoto",
+   "plataformas": [
+    "LinkedIn (post)"
+   ],
+   "link": "https://www.linkedin.com/feed/",
+   "links": {
+    "LinkedIn (post)": "https://www.linkedin.com/feed/"
+   },
+   "descricao": "Vagas Home Office - Brasil\n45 min • \nSeguir\n🏠 VAGA 100% HOME OFFICE\nEngenheiro de Dados Pleno — Spread Tecnologia\nModelo: 100% remoto · Contratação PJ\nInscrições abertas até 25/01/2027\nAtuação na estruturação, manutenção e evolução de pipelines de dados em produção, do entendimento da demanda com o negócio à entrega final.\nRequisitos principais:\n• Experiência de 3 a 5 anos com engenharia de dados e pipelines em produção\n• Python, PySpark (Spark SQL, Delta Lake) e SQL avançado (PostgreSQL e T-SQL)\n• Pipelines em nuvem (Microsoft Fabric, Synapse ou Databricks)\n• Power BI (modelagem de dados, DAX e RLS)\n• APIs REST/OData, tratamento de JSON e Git\nCandidate-se pelo link oficial: https://lnkd.in/dntFc6i2\nComente HOME222 e receba o link oficial no inbox.\nSó divulgação. Não temos contato com a empresa e não recebemos currículos. Candidate-se apenas pelo link oficial.\nInstagram: @brasilvagashomeoffice\n#VagasHomeOffice #TrabalhoRemoto #HomeOffice #Vagas\n… mais\nGostar\nComentar\nCompartilhar\nEnviar",
+   "tipo": "engenheiro",
+   "internacional": false,
+   "salario": {
+    "valor": "R$ 9.000 – R$ 13.000/mês",
+    "origem": "pesquisado",
+    "fonte_nome": "Estimativa de mercado por cargo e nível (JobRise 2026 / Jooble); a empresa não divulga faixa",
+    "fonte_url": "https://jobrise.io/pt/blog/tabela-de-salarios-tech-brasil-2026/"
+   },
+   "curriculo": "curriculos/linkedin-post-09eee29b31d7.pdf"
+  },
+  {
+   "id": "linkedin-post-a34e9b224b41",
+   "dia": "2026-12-22",
+   "titulo": "R$ 5.000,00 / mês] Analista de Dados Júnior (100% Remoto)",
+   "empresa": "SóRemoto Vagas",
+   "contrato": "Não informado",
+   "local": "Brasil",
+   "modalidade": "Remoto",
+   "plataformas": [
+    "LinkedIn (post)"
+   ],
+   "link": "https://www.linkedin.com/feed/",
+   "links": {
+    "LinkedIn (post)": "https://www.linkedin.com/feed/"
+   },
+   "descricao": "SóRemoto Vagas\n38 min • \nSeguir\n📊 [R$ 5.000,00 / mês] Analista de Dados Júnior (100% Remoto)\n👉 https://lnkd.in/d_A68VEs\n📍 100% Remoto (Brasil) | 💰 R$ 5.000,00 / mês\n🎁 100% Home Office Nacional\n🎁 Candidatura Direta Sem Intermediários\n🚀 Candidate-se com link direto:\n👉 https://lnkd.in/d_A68VEs\n#vagasremotas #homeoffice #trabalhoremoto #soremoto #vagas\n🔗 Mais vagas 100% remotas em: https://lnkd.in/d-bgCjTS\n… mais\nGostar\nComentar\nCompartilhar\nEnviar\nOs comentários foram desabilitados nesta publicação. Você ainda pode reagir ou compartilhá-la.",
+   "tipo": "analista",
+   "internacional": false,
+   "salario": {
+    "valor": "R$ 4.000 – R$ 6.000/mês",
+    "origem": "pesquisado",
+    "fonte_nome": "Estimativa de mercado por cargo e nível (JobRise 2026 / Jooble); a empresa não divulga faixa",
+    "fonte_url": "https://jobrise.io/pt/blog/tabela-de-salarios-tech-brasil-2026/"
+   },
+   "curriculo": "curriculos/linkedin-post-a34e9b224b41.pdf"
+  },
+  {
+   "id": "linkedin-post-cd84773cfc8c",
+   "dia": "2026-12-22",
+   "titulo": "Analista de dados Jr., Engenheiro de dados Jr. Desenvolvedor Full-Stack Jr.",
+   "empresa": "Pedro Luiz",
+   "contrato": "Não informado",
+   "local": "Brasil",
+   "modalidade": "Remoto",
+   "plataformas": [
+    "LinkedIn (post)"
+   ],
+   "link": "https://www.linkedin.com/feed/",
+   "links": {
+    "LinkedIn (post)": "https://www.linkedin.com/feed/"
+   },
+   "descricao": "Pedro Luiz\n • 3º e +\nAnalista de dados Jr., Engenheiro de dados Jr. Desenvolvedor Full-Stack Jr.\n44 min • \nSeguir\nBoa tarde, pessoal!\nEstou em busca de uma nova oportunidade profissional na área de Tecnologia da Informação.\nSou bacharel em Ciência da Computação e possuo experiência prática com desenvolvimento de software, Engenharia de Dados e Business Intelligence.\nTenho interesse em oportunidades como:\n- Desenvolvedor Full Stack / Back-end Jr;\n- Analista de Dados / BI Jr;\n- Engenheiro de Dados Jr;\n- Analista de Sistemas / TI.\nConhecimentos em SQL, Python, Power BI, DAX, Databricks, Azure, PHP, Laravel e JavaScript.\nEstou aberto a oportunidades presenciais na região de Monte Mor e Campinas, híbridas ou 100% remotas.\nSe sua empresa está contratando ou você conhece alguma oportunidade, ficarei muito grato por uma indicação ou compartilhamento!\nObrigado a todos!\nAmbev / Ambev Tech / Renault / Bosch Brasil / CI&T / IBM / Kyndryl / Samsung Electronics / John Deere / Deloitte / Capgemini / Sensedia / Daitan Solutions / CPQD / SiDi / Venturus / Instituto de Pesquisas ELDORADO / Thomson Reuters Brasil / BRP / BYD Brasil / @Accenture / Stefanini Brasil / NTT DATA / GFT Technologies / Zup Innovation / TOTVS / Mercado Livre / Nubank / BairesDev / TIVIT / Thoughtworks / Agibank / Matera / Sankhya / IOB, uma marca do Grupo IOB / Facti / ART IT Intelligent Technology T / Sodimac\n#OpenToWork #VagasTI #Tecnologia #Desenvolvimento #PowerBI #AnaliseDeDados\n… mais\nGostar\nComentar\nCompartilhar\nEnviar",
+   "tipo": "engenheiro",
+   "internacional": false,
+   "salario": {
+    "valor": "R$ 5.000 – R$ 7.000/mês",
+    "origem": "pesquisado",
+    "fonte_nome": "Estimativa de mercado por cargo e nível (JobRise 2026 / Jooble); a empresa não divulga faixa",
+    "fonte_url": "https://jobrise.io/pt/blog/tabela-de-salarios-tech-brasil-2026/"
+   },
+   "curriculo": "curriculos/linkedin-post-cd84773cfc8c.pdf"
+  },
+  {
+   "id": "linkedin-post-65762ea78c01",
+   "dia": "2026-12-22",
+   "titulo": "Engenheiro(a) de Software Full Stack Pleno (People Analytics) - GuiaManeiro Vagas",
+   "empresa": "GuiaManeiro Vagas Remotas",
+   "contrato": "CLT",
+   "local": "Brasil",
+   "modalidade": "Remoto",
+   "plataformas": [
+    "LinkedIn (post)"
+   ],
+   "link": "https://www.linkedin.com/feed/",
+   "links": {
+    "LinkedIn (post)": "https://www.linkedin.com/feed/"
+   },
+   "descricao": "GuiaManeiro Vagas Remotas\nTiago Vasconcelos • 2º\n27 min • \nParticipar\nVaga remota: Engenheiro(a) de Software Full Stack Pleno (People Analytics) no Asaas. Atuação 100% remota no Brasil, CLT em tempo integral, com front-end moderno, APIs REST e bancos de dados relacionais. Confira os detalhes e candidate-se pelo GuiaManeiro: https://lnkd.in/dHX_aQiG\n… mais\nEngenheiro(a) de Software Full Stack Pleno (People Analytics) - GuiaManeiro Vagas\nEngenheiro(a) de Software Full Stack Pleno (People Analytics) - GuiaManeiro Vagas\nguiamaneiro.com.br\n0 \n1 compartilhamento\n1 compartilhamento\nGostar\nComentar\nCompartilhar\nEnviar",
+   "tipo": "engenheiro",
+   "internacional": false,
+   "salario": {
+    "valor": "R$ 9.000 – R$ 13.000/mês",
+    "origem": "pesquisado",
+    "fonte_nome": "Estimativa de mercado por cargo e nível (JobRise 2026 / Jooble); a empresa não divulga faixa",
+    "fonte_url": "https://jobrise.io/pt/blog/tabela-de-salarios-tech-brasil-2026/"
+   },
+   "curriculo": "curriculos/linkedin-post-65762ea78c01.pdf"
+  },
+  {
+   "id": "linkedin-post-67bfd835b4b5",
+   "dia": "2026-12-22",
+   "titulo": "DADOS REMOTO] Analista de Dados Júnior (Tecnologia) (Comunidade Café Bugado)",
+   "empresa": "DEVagas",
+   "contrato": "CLT",
+   "local": "Brasil",
+   "modalidade": "Remoto",
+   "plataformas": [
+    "LinkedIn (post)"
+   ],
+   "link": "https://www.linkedin.com/feed/",
+   "links": {
+    "LinkedIn (post)": "https://www.linkedin.com/feed/"
+   },
+   "descricao": "DEVagas\n56 min • \nSeguir\n📊 [DADOS REMOTO] Analista de Dados Júnior (Tecnologia) (Comunidade Café Bugado)\n👉 https://lnkd.in/daPBYk9J\n📍 100% Remoto (Brasil) | 💰 Regime CLT + Benefícios\n🎁 100% Trabalho Remoto\n🎁 Oportunidade de Entrada em Dados\n🛠️ Stack: SQL, Dados, BI, Excel, Python\n🚀 Candidate-se com link direto:\n👉 https://lnkd.in/daPBYk9J\n#vagasdev #programacao #tecnologia #remoto #dev\nPara mais vagas acesse: https://lnkd.in/dnVqKi5w\n… mais\nGostar\nComentar\nCompartilhar\nEnviar\nOs comentários foram desabilitados nesta publicação. Você ainda pode reagir ou compartilhá-la.",
+   "tipo": "analista",
+   "internacional": false,
+   "salario": {
+    "valor": "R$ 4.000 – R$ 6.000/mês",
+    "origem": "pesquisado",
+    "fonte_nome": "Estimativa de mercado por cargo e nível (JobRise 2026 / Jooble); a empresa não divulga faixa",
+    "fonte_url": "https://jobrise.io/pt/blog/tabela-de-salarios-tech-brasil-2026/"
+   },
+   "curriculo": "curriculos/linkedin-post-67bfd835b4b5.pdf"
+  },
   {
    "id": "linkedin-post-7b40ace9f840",
    "dia": "2026-12-20",

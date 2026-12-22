@@ -2171,64 +2171,244 @@
 "4504578867": {
 "d": "2026-12-21",
 "v": 3
+},
+"4504825095": {
+"d": "2026-12-21",
+"v": 3
+},
+"4504802334": {
+"d": "2026-12-21",
+"v": 3
+},
+"4502895367": {
+"d": "2026-12-21",
+"v": 3
+},
+"4504016656": {
+"d": "2026-12-21",
+"v": 3
+},
+"4504599161": {
+"d": "2026-12-21",
+"v": 3
+},
+"4472090616": {
+"d": "2026-12-21",
+"v": 3
+},
+"4503112111": {
+"d": "2026-12-21",
+"v": 3
+},
+"4503100069": {
+"d": "2026-12-21",
+"v": 3
+},
+"4406906981": {
+"d": "2026-12-21",
+"v": 3
+},
+"4504041103": {
+"d": "2026-12-21",
+"v": 3
+},
+"4504066440": {
+"d": "2026-12-21",
+"v": 3
+},
+"4504074040": {
+"d": "2026-12-21",
+"v": 3
+},
+"4504841514": {
+"d": "2026-12-21",
+"v": 3
+},
+"4504056544": {
+"d": "2026-12-21",
+"v": 3
+},
+"4406912489": {
+"d": "2026-12-21",
+"v": 3
+},
+"4504046713": {
+"d": "2026-12-21",
+"v": 3
+},
+"4504835108": {
+"d": "2026-12-21",
+"v": 3
+},
+"4406913466": {
+"d": "2026-12-21",
+"v": 3
+},
+"4406911537": {
+"d": "2026-12-21",
+"v": 3
+},
+"4406917393": {
+"d": "2026-12-21",
+"v": 3
+},
+"4504065468": {
+"d": "2026-12-21",
+"v": 3
+},
+"4503113816": {
+"d": "2026-12-21",
+"v": 3
+},
+"4503116304": {
+"d": "2026-12-21",
+"v": 3
+},
+"4504075012": {
+"d": "2026-12-21",
+"v": 3
+},
+"4504064277": {
+"d": "2026-12-21",
+"v": 3
+},
+"4504062471": {
+"d": "2026-12-21",
+"v": 3
+},
+"4504051275": {
+"d": "2026-12-21",
+"v": 3
+},
+"4503138111": {
+"d": "2026-12-21",
+"v": 3
+},
+"4504894615": {
+"d": "2026-12-21",
+"v": 3
+},
+"4504083487": {
+"d": "2026-12-21",
+"v": 3
+},
+"4505116195": {
+"d": "2026-12-21",
+"v": 3
+},
+"4503136490": {
+"d": "2026-12-21",
+"v": 3
+},
+"4503134521": {
+"d": "2026-12-21",
+"v": 3
+},
+"4503136502": {
+"d": "2026-12-21",
+"v": 3
+},
+"4504063462": {
+"d": "2026-12-22",
+"v": 3
+},
+"4504060281": {
+"d": "2026-12-22",
+"v": 3
+},
+"4503142162": {
+"d": "2026-12-22",
+"v": 3
+},
+"4503101581": {
+"d": "2026-12-22",
+"v": 3
+},
+"4504047997": {
+"d": "2026-12-22",
+"v": 3
+},
+"4505129233": {
+"d": "2026-12-22",
+"v": 3
+},
+"4504420556": {
+"d": "2026-12-22",
+"v": 3
+},
+"4504057772": {
+"d": "2026-12-22",
+"v": 3
+},
+"4505405406": {
+"d": "2026-12-22",
+"v": 3
+},
+"4503503340": {
+"d": "2026-12-22",
+"v": 3
+},
+"4494037058": {
+"d": "2026-12-22",
+"v": 3
 }
 },
 "pares": {
-"engenheiro de dados|Brasília, Distrito Federal, Brasil": "2026-12-21",
-"analista de dados|Brasília, Distrito Federal, Brasil": "2026-12-21",
-"analista de bi|Brasil": "2026-12-21",
-"business intelligence|Brasil": "2026-12-21",
-"business intelligence|Brasília, Distrito Federal, Brasil": "2026-12-21",
-"analista de dados|Brasil": "2026-12-21",
-"engenheiro de dados|Brasil": "2026-12-21",
-"analista de bi|Brasília, Distrito Federal, Brasil": "2026-12-21",
-"data engineer|Brasil": "2026-12-21",
-"data engineer|Brasília, Distrito Federal, Brasil": "2026-12-21",
-"data analyst|Brasil": "2026-12-21",
-"data analyst|Brasília, Distrito Federal, Brasil": "2026-12-21",
-"analytics engineer|Brasil": "2026-12-21",
-"analytics engineer|Brasília, Distrito Federal, Brasil": "2026-12-21",
-"power bi|Brasil": "2026-12-21",
-"power bi|Brasília, Distrito Federal, Brasil": "2026-12-21",
-"engenharia de dados|Brasil": "2026-12-20",
-"inteligência de negócios|Brasília, Distrito Federal, Brasil": "2026-12-20",
-"engenharia de dados|Brasília, Distrito Federal, Brasil": "2026-12-20",
-"inteligência de negócios|Brasil": "2026-12-20",
-"especialista em dados|Brasília, Distrito Federal, Brasil": "2026-12-20",
-"analista de indicadores|Brasil": "2026-12-20",
-"analista de indicadores|Brasília, Distrito Federal, Brasil": "2026-12-20",
-"especialista em dados|Brasil": "2026-12-20",
-"dba|Brasília, Distrito Federal, Brasil": "2026-12-20",
-"administrador de banco de dados|Brasil": "2026-12-20",
-"administrador de banco de dados|Brasília, Distrito Federal, Brasil": "2026-12-20",
-"dba sql server|Brasília, Distrito Federal, Brasil": "2026-12-20",
-"dba pleno|Brasília, Distrito Federal, Brasil": "2026-12-20",
-"dba junior|Brasil": "2026-12-20",
-"dba junior|Brasília, Distrito Federal, Brasil": "2026-12-20",
-"dba pleno|Brasil": "2026-12-20",
-"dba|Brasil": "2026-12-20",
-"analista de banco de dados|Brasília, Distrito Federal, Brasil": "2026-12-20",
-"engenheiro de banco de dados|Brasil": "2026-12-20",
-"engenheiro de banco de dados|Brasília, Distrito Federal, Brasil": "2026-12-20",
+"engenheiro de dados|Brasília, Distrito Federal, Brasil": "2026-12-22",
+"analista de dados|Brasília, Distrito Federal, Brasil": "2026-12-22",
+"analista de bi|Brasil": "2026-12-22",
+"business intelligence|Brasil": "2026-12-22",
+"business intelligence|Brasília, Distrito Federal, Brasil": "2026-12-22",
+"analista de dados|Brasil": "2026-12-22",
+"engenheiro de dados|Brasil": "2026-12-22",
+"analista de bi|Brasília, Distrito Federal, Brasil": "2026-12-22",
+"data engineer|Brasil": "2026-12-22",
+"data engineer|Brasília, Distrito Federal, Brasil": "2026-12-22",
+"data analyst|Brasil": "2026-12-22",
+"data analyst|Brasília, Distrito Federal, Brasil": "2026-12-22",
+"analytics engineer|Brasil": "2026-12-22",
+"analytics engineer|Brasília, Distrito Federal, Brasil": "2026-12-22",
+"power bi|Brasil": "2026-12-22",
+"power bi|Brasília, Distrito Federal, Brasil": "2026-12-22",
+"engenharia de dados|Brasil": "2026-12-22",
+"inteligência de negócios|Brasília, Distrito Federal, Brasil": "2026-12-22",
+"engenharia de dados|Brasília, Distrito Federal, Brasil": "2026-12-22",
+"inteligência de negócios|Brasil": "2026-12-22",
+"especialista em dados|Brasília, Distrito Federal, Brasil": "2026-12-22",
+"analista de indicadores|Brasil": "2026-12-22",
+"analista de indicadores|Brasília, Distrito Federal, Brasil": "2026-12-22",
+"especialista em dados|Brasil": "2026-12-22",
+"dba|Brasília, Distrito Federal, Brasil": "2026-12-22",
+"administrador de banco de dados|Brasil": "2026-12-22",
+"administrador de banco de dados|Brasília, Distrito Federal, Brasil": "2026-12-22",
+"dba sql server|Brasília, Distrito Federal, Brasil": "2026-12-22",
+"dba pleno|Brasília, Distrito Federal, Brasil": "2026-12-22",
+"dba junior|Brasil": "2026-12-21",
+"dba junior|Brasília, Distrito Federal, Brasil": "2026-12-22",
+"dba pleno|Brasil": "2026-12-22",
+"dba|Brasil": "2026-12-22",
+"analista de banco de dados|Brasília, Distrito Federal, Brasil": "2026-12-22",
+"engenheiro de banco de dados|Brasil": "2026-12-21",
+"engenheiro de banco de dados|Brasília, Distrito Federal, Brasil": "2026-12-21",
 "especialista em banco de dados|Brasil": "2026-12-21",
 "especialista em banco de dados|Brasília, Distrito Federal, Brasil": "2026-12-21",
 "administrador de dados|Brasília, Distrito Federal, Brasil": "2026-12-21",
-"analista de banco de dados|Brasil": "2026-12-20",
+"analista de banco de dados|Brasil": "2026-12-22",
 "administrador de dados|Brasil": "2026-12-21",
 "database administrator|Brasil": "2026-12-21",
 "database administrator|Brasília, Distrito Federal, Brasil": "2026-12-21",
 "database engineer|Brasil": "2026-12-21",
 "database engineer|Brasília, Distrito Federal, Brasil": "2026-12-21",
-"sql server|Brasil": "2026-12-20",
-"sql server|Brasília, Distrito Federal, Brasil": "2026-12-20",
-"dba sql server|Brasil": "2026-12-20",
-"desenvolvedor sql|Brasil": "2026-12-20",
-"desenvolvedor sql|Brasília, Distrito Federal, Brasil": "2026-12-20",
-"sql developer|Brasil": "2026-12-20",
-"sql developer|Brasília, Distrito Federal, Brasil": "2026-12-20",
-"analista sql|Brasil": "2026-12-20",
-"analista sql|Brasília, Distrito Federal, Brasil": "2026-12-20",
-"administrador de banco de dados sql server|Brasil": "2026-12-20",
-"administrador de banco de dados sql server|Brasília, Distrito Federal, Brasil": "2026-12-20"
+"sql server|Brasil": "2026-12-21",
+"sql server|Brasília, Distrito Federal, Brasil": "2026-12-21",
+"dba sql server|Brasil": "2026-12-22",
+"desenvolvedor sql|Brasil": "2026-12-21",
+"desenvolvedor sql|Brasília, Distrito Federal, Brasil": "2026-12-21",
+"sql developer|Brasil": "2026-12-21",
+"sql developer|Brasília, Distrito Federal, Brasil": "2026-12-21",
+"analista sql|Brasil": "2026-12-22",
+"analista sql|Brasília, Distrito Federal, Brasil": "2026-12-21",
+"administrador de banco de dados sql server|Brasil": "2026-12-22",
+"administrador de banco de dados sql server|Brasília, Distrito Federal, Brasil": "2026-12-22"
 }
 }

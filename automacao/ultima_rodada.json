@@ -1,8 +1,38 @@
 {
- "quando": "2026-12-22T11:56:07-03:00",
- "novas": [],
+ "quando": "2026-12-22T12:58:08-03:00",
+ "novas": [
+  {
+   "id": "linkedin-post-cd84773cfc8c",
+   "titulo": "Analista de dados Jr., Engenheiro de dados Jr. Desenvolvedor Full-Stack Jr.",
+   "empresa": "Pedro Luiz",
+   "plataforma": "LinkedIn (post)"
+  },
+  {
+   "id": "linkedin-post-65762ea78c01",
+   "titulo": "Engenheiro(a) de Software Full Stack Pleno (People Analytics) - GuiaManeiro Vagas",
+   "empresa": "GuiaManeiro Vagas Remotas",
+   "plataforma": "LinkedIn (post)"
+  },
+  {
+   "id": "linkedin-post-09eee29b31d7",
+   "titulo": "Engenheiro de Dados Pleno — Spread Tecnologia",
+   "empresa": "Vagas Home Office - Brasil",
+   "plataforma": "LinkedIn (post)"
+  },
+  {
+   "id": "linkedin-post-a34e9b224b41",
+   "titulo": "R$ 5.000,00 / mês] Analista de Dados Júnior (100% Remoto)",
+   "empresa": "SóRemoto Vagas",
+   "plataforma": "LinkedIn (post)"
+  },
+  {
+   "id": "linkedin-post-67bfd835b4b5",
+   "titulo": "DADOS REMOTO] Analista de Dados Júnior (Tecnologia) (Comunidade Café Bugado)",
+   "empresa": "DEVagas",
+   "plataforma": "LinkedIn (post)"
+  }
+ ],
  "buscas": [
-  "busca_publicas.json",
-  "busca_email_ok.json"
+  "busca_local.json"
  ]
 }
