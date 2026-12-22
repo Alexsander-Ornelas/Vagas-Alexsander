@@ -1,34 +1,34 @@
 {
- "quando": "2026-12-22T12:58:08-03:00",
+ "quando": "2026-12-22T17:07:42-03:00",
  "novas": [
   {
-   "id": "linkedin-post-cd84773cfc8c",
-   "titulo": "Analista de dados Jr., Engenheiro de dados Jr. Desenvolvedor Full-Stack Jr.",
-   "empresa": "Pedro Luiz",
+   "id": "linkedin-4505442802",
+   "titulo": "Data engineer",
+   "empresa": "Matrix USA",
+   "plataforma": "LinkedIn"
+  },
+  {
+   "id": "linkedin-post-2b00dcb990a1",
+   "titulo": "VAGA REMOTA — ENGENHEIRO A DE DADOS - REMOTO",
+   "empresa": "RDV - Robo de Vagas",
    "plataforma": "LinkedIn (post)"
   },
   {
-   "id": "linkedin-post-65762ea78c01",
-   "titulo": "Engenheiro(a) de Software Full Stack Pleno (People Analytics) - GuiaManeiro Vagas",
-   "empresa": "GuiaManeiro Vagas Remotas",
-   "plataforma": "LinkedIn (post)"
-  },
-  {
-   "id": "linkedin-post-09eee29b31d7",
-   "titulo": "Engenheiro de Dados Pleno — Spread Tecnologia",
-   "empresa": "Vagas Home Office - Brasil",
-   "plataforma": "LinkedIn (post)"
-  },
-  {
-   "id": "linkedin-post-a34e9b224b41",
-   "titulo": "R$ 5.000,00 / mês] Analista de Dados Júnior (100% Remoto)",
+   "id": "linkedin-post-d847da7264e9",
+   "titulo": "100% HOME OFFICE] Analista de Dados",
    "empresa": "SóRemoto Vagas",
    "plataforma": "LinkedIn (post)"
   },
   {
-   "id": "linkedin-post-67bfd835b4b5",
-   "titulo": "DADOS REMOTO] Analista de Dados Júnior (Tecnologia) (Comunidade Café Bugado)",
-   "empresa": "DEVagas",
+   "id": "linkedin-post-bed2fde040c5",
+   "titulo": "Analista de Dados (CLT) - Emprego 100% Remoto",
+   "empresa": "Vagas Remotas",
+   "plataforma": "LinkedIn (post)"
+  },
+  {
+   "id": "linkedin-post-ef51342d6842",
+   "titulo": "VAGA ABERTA - Engenheiro de Dados - Remoto",
+   "empresa": "Nathaly Brito",
    "plataforma": "LinkedIn (post)"
   }
  ],

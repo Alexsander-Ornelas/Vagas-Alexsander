@@ -1,7 +1,33 @@
 // Arquivo reescrito pela automação a cada rodada. Não editar à mão.
 window.VAGAS_DADOS = {
- "atualizado_em": "2026-12-22T12:58:08-03:00",
+ "atualizado_em": "2026-12-22T17:07:42-03:00",
  "vagas": [
+  {
+   "id": "linkedin-post-bed2fde040c5",
+   "dia": "2026-12-22",
+   "titulo": "Analista de Dados (CLT) - Emprego 100% Remoto",
+   "empresa": "Vagas Remotas",
+   "contrato": "CLT",
+   "local": "Brasil",
+   "modalidade": "Remoto",
+   "plataformas": [
+    "LinkedIn (post)"
+   ],
+   "link": "https://www.linkedin.com/feed/",
+   "links": {
+    "LinkedIn (post)": "https://www.linkedin.com/feed/"
+   },
+   "descricao": "Vagas Remotas\n49 min • \nSeguir\n📣 Analista de Dados (CLT) - Emprego 100% Remoto\n✅ Benefícios (em geral):\n🍽️ R$ 890,00 Vale Refeição e/ou Vale alimentação\n💻 R$ 120,00 Auxílio home office\n💰 Previdência Privada; \n😁 Plano Odontológico; \n🩺 Plano de Saúde sem desconto para o colaborador e dependentes; \n💪 TotalPass\n📒 Reembolso de certificação; \ne mais!\n✅ Requisitos: \n- Formação acadêmica compatível a área;\n- Conhecimento em ferramentas de visualização como Power BI, Tableau ou Looker Studio;\n- Experiência em linguagem de programação (Python e SQL); \n➡️ Mais informações nesta notícia https://lnkd.in/e76kNfN7\nAcompanhe mais vagas remotas no Telegram ou Whatsapp: https://lnkd.in/dxWiR88S\nEm todas as notícias há o espaço dedicado sobre o recrutamento de contratante e demais detalhes, tal qual informado ao longo dos textos, para seguir na leitura.\nDesde já, que logo estejas no emprego desejado 🙏\n… mais\n3 reações\n3\nGostar\nComentar\nCompartilhar\nEnviar",
+   "tipo": "analista",
+   "internacional": false,
+   "salario": {
+    "valor": "R$ 6.000 – R$ 9.000/mês",
+    "origem": "pesquisado",
+    "fonte_nome": "Estimativa de mercado por cargo e nível (JobRise 2026 / Jooble); a empresa não divulga faixa",
+    "fonte_url": "https://jobrise.io/pt/blog/tabela-de-salarios-tech-brasil-2026/"
+   },
+   "curriculo": "curriculos/linkedin-post-bed2fde040c5.pdf"
+  },
   {
    "id": "linkedin-post-09eee29b31d7",
    "dia": "2026-12-22",
@@ -55,6 +81,58 @@ window.VAGAS_DADOS = {
    "curriculo": "curriculos/linkedin-post-a34e9b224b41.pdf"
   },
   {
+   "id": "linkedin-post-d847da7264e9",
+   "dia": "2026-12-22",
+   "titulo": "100% HOME OFFICE] Analista de Dados",
+   "empresa": "SóRemoto Vagas",
+   "contrato": "Não informado",
+   "local": "Brasil",
+   "modalidade": "Remoto",
+   "plataformas": [
+    "LinkedIn (post)"
+   ],
+   "link": "https://www.linkedin.com/feed/",
+   "links": {
+    "LinkedIn (post)": "https://www.linkedin.com/feed/"
+   },
+   "descricao": "SóRemoto Vagas\n22 min • \nSeguir\n🏠 [100% HOME OFFICE] Analista de Dados\n👉 Inscreva-se direto: https://lnkd.in/dTFmE8Z4\n💼 Atuação 100% Remota (Qualquer lugar do Brasil)\n💰 Salário atrativo + Benefícios\n🛠️ Stack: Power BI, Tableau, Looker Studio, Python, SQL\n🚀 Vaga aberta hoje, aplique antes de encerrar: https://lnkd.in/dTFmE8Z4\n#vagasremotas #homeoffice #trabalhoremoto #soremoto #vagas\n🔗 Mais vagas 100% remotas em: https://lnkd.in/d-bgCjTS\n… mais\nGostar\nComentar\nCompartilhar\nEnviar\nOs comentários foram desabilitados nesta publicação. Você ainda pode reagir ou compartilhá-la.",
+   "tipo": "analista",
+   "internacional": false,
+   "salario": {
+    "valor": "R$ 6.000 – R$ 9.000/mês",
+    "origem": "pesquisado",
+    "fonte_nome": "Estimativa de mercado por cargo e nível (JobRise 2026 / Jooble); a empresa não divulga faixa",
+    "fonte_url": "https://jobrise.io/pt/blog/tabela-de-salarios-tech-brasil-2026/"
+   },
+   "curriculo": "curriculos/linkedin-post-d847da7264e9.pdf"
+  },
+  {
+   "id": "linkedin-post-2b00dcb990a1",
+   "dia": "2026-12-22",
+   "titulo": "VAGA REMOTA — ENGENHEIRO A DE DADOS - REMOTO",
+   "empresa": "RDV - Robo de Vagas",
+   "contrato": "Não informado",
+   "local": "Brasil",
+   "modalidade": "Remoto",
+   "plataformas": [
+    "LinkedIn (post)"
+   ],
+   "link": "https://www.linkedin.com/feed/",
+   "links": {
+    "LinkedIn (post)": "https://www.linkedin.com/feed/"
+   },
+   "descricao": "RDV - Robo de Vagas\n24 min • \nSeguir\n💻 VAGA REMOTA — ENGENHEIRO A DE DADOS - REMOTO\n🏢 Empresa: Mesha\n🌎 100% Remoto · Brasil\nConfira os requisitos, detalhes e candidate-se pelo Robô de Vagas:\nhttps://lnkd.in/g3rNDH_5\n#Vagas #HomeOffice #TrabalhoRemoto #VagasRemotas #Emprego #Brasil #RoboDeVagas #RDV\nPara mais vagas acesse https://lnkd.in/eencFZYz\n… mais\nGostar\nComentar\nCompartilhar\nEnviar",
+   "tipo": "engenheiro",
+   "internacional": false,
+   "salario": {
+    "valor": "R$ 9.000 – R$ 13.000/mês",
+    "origem": "pesquisado",
+    "fonte_nome": "Estimativa de mercado por cargo e nível (JobRise 2026 / Jooble); a empresa não divulga faixa",
+    "fonte_url": "https://jobrise.io/pt/blog/tabela-de-salarios-tech-brasil-2026/"
+   },
+   "curriculo": "curriculos/linkedin-post-2b00dcb990a1.pdf"
+  },
+  {
    "id": "linkedin-post-cd84773cfc8c",
    "dia": "2026-12-22",
    "titulo": "Analista de dados Jr., Engenheiro de dados Jr. Desenvolvedor Full-Stack Jr.",
@@ -79,6 +157,59 @@ window.VAGAS_DADOS = {
     "fonte_url": "https://jobrise.io/pt/blog/tabela-de-salarios-tech-brasil-2026/"
    },
    "curriculo": "curriculos/linkedin-post-cd84773cfc8c.pdf"
+  },
+  {
+   "id": "linkedin-post-ef51342d6842",
+   "dia": "2026-12-22",
+   "titulo": "VAGA ABERTA - Engenheiro de Dados - Remoto",
+   "empresa": "Nathaly Brito",
+   "contrato": "Não informado",
+   "local": "Brasil",
+   "modalidade": "Remoto",
+   "plataformas": [
+    "LinkedIn (post)"
+   ],
+   "link": "https://www.linkedin.com/feed/",
+   "links": {
+    "LinkedIn (post)": "https://www.linkedin.com/feed/"
+   },
+   "descricao": "Nathaly Brito\n • 2º\nTech Recruiter & People Ops | Talent Acquisition & Business Alignment | Organizational Psychology | Mental Health at Work\n1 h • \nSeguir\nVAGA ABERTA - Engenheiro de Dados - Remoto\nBuscamos alguém com autonomia para sustentar o ambiente atual (SQL Server) e liderar a evolução para uma arquitetura moderna (Lakehouse, OneLake, Pipelines) para migrar um Data Warehouse legado para o Microsoft Fabric mantendo a operação rodando. \n ✅ Domínio avançado de SQL/T-SQL e modelagem dimensional (Star/Snowflake)\n ✅ Experiência prática com Microsoft Fabric e processos ETL/ELT \n ✅ Visão de Data Quality, governança e mapeamento de legado ✨ Diferenciais: PySpark/Python, SSIS, Arquitetura Medallion e setor financeiro/seguros.\n👉 Inscreva-se pelo link: https://lnkd.in/dy_vPxCa\nConhece alguém com esse perfil? Marca aqui nos comentários! 👇\n#EngenhariaDeDados #MicrosoftFabric #SQLServer #DataEngineer #VagasTech #Dados\n#DataEngineering #DataEngineer #EngenheiroDeDados #BigData #VagasTech #VagasTI #VagasDados #OportunidadeDeEmprego #TechRecruitment #CarreiraTech\n… mais\nVaga\nVaga\ngateware.com.br\n2 reações\n2\n2 comentários\n2 comentários\nGostar\nComentar\nCompartilhar\nEnviar",
+   "tipo": "engenheiro",
+   "internacional": false,
+   "salario": {
+    "valor": "R$ 9.000 – R$ 13.000/mês",
+    "origem": "pesquisado",
+    "fonte_nome": "Estimativa de mercado por cargo e nível (JobRise 2026 / Jooble); a empresa não divulga faixa",
+    "fonte_url": "https://jobrise.io/pt/blog/tabela-de-salarios-tech-brasil-2026/"
+   },
+   "curriculo": "curriculos/linkedin-post-ef51342d6842.pdf"
+  },
+  {
+   "id": "linkedin-4505442802",
+   "dia": "2026-12-22",
+   "titulo": "Data engineer",
+   "empresa": "Matrix USA",
+   "contrato": "Não informado",
+   "local": "Brasil",
+   "modalidade": "Remoto",
+   "plataformas": [
+    "LinkedIn"
+   ],
+   "link": "https://www.linkedin.com/jobs/view/4505442802/",
+   "links": {
+    "LinkedIn": "https://www.linkedin.com/jobs/view/4505442802/"
+   },
+   "descricao": "Data Engineer\n Spanish is Must\n Brazil or Argentina\n We are seeking an experienced Data Pipeline Engineer to develop, implement, and maintain production-grade data pipelines within the platform. The role involves building scalable data flows, supporting machine learning and analytics use cases, and optimizing large-scale data processing environments.\nThe ideal candidate will have strong hands-on experience with Python, PySpark, Apache Spark, SQL, and big-data technologies, along with an understanding of data pipeline architecture and production operations. The candidate will collaborate closely with customers and internal technical teams to deliver reliable, business-focused data solutions.\n Key Responsibilities\n - Implement, maintain, and support production data pipeline flows within the platform based on solution designs and business requirements.\n- Design and develop use-case-specific data flows, machine learning pipelines, and data tools for analytics and data science teams.\n- Build and optimize data processing workflows using Apache Spark, PySpark, Python (Pandas), SQL, Git, and Apache Airflow.\n- Work with Hadoop ecosystem technologies, including Hive, Impala, HDFS, and Sqoop.\n- Analyze structured and semi-structured datasets to understand data characteristics and support pipeline design and implementation.\n- Optimize big-data pipelines, processing architectures, and datasets to improve performance, scalability, and reliability.\n- Deploy and manage data processing workloads in Kubernetes-based environments.\n- Collaborate with customers and cross-functional teams to understand requirements and deliver effective technical solutions.\n- Apply a business-oriented approach when designing and implementing data workflows.\n- Leverage Large Language Models (LLMs), agentic coding, LLM cost optimization, and AI agent development to accelerate delivery and build data tools for internal and external use cases.\n Required Skills And Experience\n - Strong hands-on experience with Python, including Pandas.\n- Experience with Apache Spark and PySpark for distributed data processing.\n- Strong SQL skills and experience analyzing large datasets.\n- Practical experience with Apache Airflow and workflow orchestration.\n- Familiarity with Hadoop ecosystem technologies such as Hive, Impala, HDFS, and Sqoop.\n- Experience with Git and production data pipeline development.\n- Understanding of structured and semi-structured data formats.\n- Experience optimizing data pipelines and workl",
+   "tipo": "engenheiro",
+   "li_ap": "externa",
+   "internacional": true,
+   "salario": {
+    "valor": "US$ 2.500 – US$ 4.500/mês (vaga internacional, faixa não divulgada)",
+    "origem": "pesquisado",
+    "fonte_nome": "Referência: vaga remota de Data Engineer da Sezzle no Brasil divulga US$ 2.800–4.500/mês",
+    "fonte_url": "https://www.linkedin.com/jobs/view/4487945636/"
+   },
+   "curriculo": "curriculos/linkedin-4505442802.pdf"
   },
   {
    "id": "linkedin-post-65762ea78c01",
