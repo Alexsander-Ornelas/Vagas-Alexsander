@@ -1,6 +1,6 @@
 // Arquivo reescrito pela automação a cada rodada. Não editar à mão.
 window.VAGAS_DADOS = {
- "atualizado_em": "2026-12-22T20:15:30-03:00",
+ "atualizado_em": "2026-12-22T20:48:39-03:00",
  "vagas": [
   {
    "id": "linkedin-post-bed2fde040c5",
@@ -53,6 +53,32 @@ window.VAGAS_DADOS = {
     "fonte_url": "https://jobrise.io/pt/blog/tabela-de-salarios-tech-brasil-2026/"
    },
    "curriculo": "curriculos/linkedin-post-09eee29b31d7.pdf"
+  },
+  {
+   "id": "linkedin-post-460af7de99d7",
+   "dia": "2026-12-22",
+   "titulo": "Banco de Talentos \\| Consultor\\(a\\) SAP SuccessFactors Data Migration",
+   "empresa": "Todas as Vagas",
+   "contrato": "Não informado",
+   "local": "Brasil",
+   "modalidade": "Remoto",
+   "plataformas": [
+    "LinkedIn (post)"
+   ],
+   "link": "https://www.linkedin.com/feed/",
+   "links": {
+    "LinkedIn (post)": "https://www.linkedin.com/feed/"
+   },
+   "descricao": "Todas as Vagas\n16 min • \nSeguir\n💼 AS MELHORES VAGAS DO DIA — Edição de Hoje \\(22/12/2026\\)\nCuradoria exclusiva com as principais posições abertas no mercado corporativo e de tecnologia \\(100% Remotas e Híbridas\\):\n1. 🔹 Analista Sistemas Pl\n🏢 Riachuelo · 100% Remoto\n🔗 https://lnkd.in/exQvi_EY\n2. 🔹 Analista de Faturamento Pleno - Temporário\n🏢 Zenvia Jobs · 100% Remoto\n🔗 https://lnkd.in/eixjpGMz\n3. 🔹 Analista Funcional pleno\n🏢 mazzatech · 100% Remoto\n🔗 https://lnkd.in/eHfgUYvg\n4. 🔹 Auxiliar Jurídico \\| Contencioso Cível - CMP\n🏢 TozziniFreire Advogados · 100% Remoto\n🔗 https://lnkd.in/e8R_RbFe\n5. 🔹 Engenheiro\\(a\\) de IA \\(Python & Soluções com IA\\) Sênior\n🏢 Semantix · 100% Remoto\n🔗 https://lnkd.in/eSy8N5C8\n6. 🔹 Profissional Analista de Engenharia de Automação Senior\n🏢 Radix · 100% Remoto\n🔗 https://lnkd.in/enX3sHiH\n7. 🔹 Banco de Talentos \\| Consultor\\(a\\) SAP SuccessFactors Data Migration\n🏢 Deloitte · 100% Remoto\n🔗 https://lnkd.in/enD5zVQx\n8. 🔹 Cloud Engineer Sênior\n🏢 Neogrid Carreiras · 100% Remoto\n🔗 https://lnkd.in/eXwNq9ad\n9. 🔹 Pessoa Coordenadora de Desenvolvimento de Software \\| Dados e Cloud\n🏢 Starian · 100% Remoto\n🔗 https://lnkd.in/en8wA7w4\n10. 🔹 Engenheiro de Dados Especialista\n🏢 Framework · 100% Remoto\n🔗 https://lnkd.in/edGJQNKk\n11. 🔹 Arquiteto de Dados Sr\n🏢 AM53 Tech Recruitment · 100% Remoto\n🔗 https://lnkd.in/es6dBdnB\n🔎 Explore e filtre mais de 78 mil vagas gratuitas em nosso portal:\nhttps://lnkd.in/ejkR_Gg9\n📲 Entre no Canal Oficial no WhatsApp para não perder novas vagas diárias:\nhttps://lnkd.in/eFGAS3KM\n#TodasAsVagas #MelhoresVagasDoDia #VagasRemotas #TrabalhoRemoto #HomeOffice #Emprego #Carreira #VagasTech\n… mais\nGostar\nComentar\nCompartilhar\nEnviar",
+   "tipo": "analista",
+   "internacional": false,
+   "salario": {
+    "valor": "R$ 6.000 – R$ 9.000/mês",
+    "origem": "pesquisado",
+    "fonte_nome": "Estimativa de mercado por cargo e nível (JobRise 2026 / Jooble); a empresa não divulga faixa",
+    "fonte_url": "https://jobrise.io/pt/blog/tabela-de-salarios-tech-brasil-2026/"
+   },
+   "curriculo": "curriculos/linkedin-post-460af7de99d7.pdf"
   },
   {
    "id": "linkedin-post-a34e9b224b41",
@@ -264,6 +290,33 @@ window.VAGAS_DADOS = {
    "curriculo": "curriculos/linkedin-post-65762ea78c01.pdf"
   },
   {
+   "id": "linkedin-4505457872",
+   "dia": "2026-12-22",
+   "titulo": "Middle Data Engineer (SQL, Scala, Apache Spark)",
+   "empresa": "Exadel",
+   "contrato": "Não informado",
+   "local": "Brasil",
+   "modalidade": "Remoto",
+   "plataformas": [
+    "LinkedIn"
+   ],
+   "link": "https://www.linkedin.com/jobs/view/4505457872/",
+   "links": {
+    "LinkedIn": "https://www.linkedin.com/jobs/view/4505457872/"
+   },
+   "descricao": "Why Join Exadel\n We’re an AI-first global tech company with 25+ years of engineering leadership, 2,000+ team members, and 500+ active projects powering Fortune 500 clients, including HBO, Microsoft, Google, and Starbucks.\nFrom AI platforms to digital transformation, we partner with enterprise leaders to build what’s next.\nWhat powers it all? Our people are ambitious, collaborative, and constantly evolving.\n About The Role\n We are looking for a Middle Data Engineer to design, develop, and maintain reliable and scalable data pipelines.\nThis is a hands-on role for a professional who enjoys solving engineering challenges, takes ownership of assigned tasks, and values building efficient and maintainable data solutions.\nYou will work with data integration, transformation, modeling, and distributed processing technologies, collaborating with cross-functional teams to deliver reliable data solutions. The ideal candidate has practical experience with SQL, Scala, and Apache Spark, along with a proactive mindset and a strong interest in continuous learning and improvement.\n About The Client\n Our customer is one of the largest digital financial services platforms in Latin America, recognized for its innovative approach to banking and financial technology. With a strong focus on technology, data, and customer experience, the company leverages advanced engineering solutions to simplify financial services and deliver scalable digital products to millions of customers.\nThe organization operates in a highly dynamic, data-driven environment, continuously investing in modern data platforms, cloud technologies, and engineering practices to support business growth and innovation.\n What You’ll Do\n - Design, develop, and maintain scalable data pipelines for production environments.\n- Transform, integrate, and model data from multiple sources to support business and technical requirements.\n- Implement data quality checks, testing, and observability practices to ensure data reliability.\n- Troubleshoot production issues, identify root causes, and help optimize data pipeline performance.\n- Collaborate with cross-functional teams to design and deliver reliable data solutions.\n- Leverage AI-powered tools to support development, testing, troubleshooting, and technical documentation while applying sound engineering judgment.\n- Contribute to the continuous improvement of data engineering practices, platform efficiency, and maintainability.\n What You Bring\n - Professional experience build",
+   "tipo": "engenheiro",
+   "li_ap": "externa",
+   "internacional": true,
+   "salario": {
+    "valor": "US$ 2.500 – US$ 4.500/mês (vaga internacional, faixa não divulgada)",
+    "origem": "pesquisado",
+    "fonte_nome": "Referência: vaga remota de Data Engineer da Sezzle no Brasil divulga US$ 2.800–4.500/mês",
+    "fonte_url": "https://www.linkedin.com/jobs/view/4487945636/"
+   },
+   "curriculo": "curriculos/linkedin-4505457872.pdf"
+  },
+  {
    "id": "linkedin-post-67bfd835b4b5",
    "dia": "2026-12-22",
    "titulo": "DADOS REMOTO] Analista de Dados Júnior (Tecnologia) (Comunidade Café Bugado)",
@@ -288,6 +341,32 @@ window.VAGAS_DADOS = {
     "fonte_url": "https://jobrise.io/pt/blog/tabela-de-salarios-tech-brasil-2026/"
    },
    "curriculo": "curriculos/linkedin-post-67bfd835b4b5.pdf"
+  },
+  {
+   "id": "linkedin-post-197ac368cb8e",
+   "dia": "2026-12-22",
+   "titulo": "VAGA REMOTA: ANALISTA DE DADOS PLENO",
+   "empresa": "Cinthia Daniele",
+   "contrato": "CLT",
+   "local": "Brasil",
+   "modalidade": "Remoto",
+   "plataformas": [
+    "LinkedIn (post)"
+   ],
+   "link": "https://www.linkedin.com/feed/",
+   "links": {
+    "LinkedIn (post)": "https://www.linkedin.com/feed/"
+   },
+   "descricao": "Cinthia Daniele\n • 2º\nRecrutadora que faz candidatos gerarem entrevistas e propostas em poucos dias| Mentora de Carreira do Time JP Bradley | +10 mil entrevistas geradas para nossos clientes | Mentorados na Ambev, Boticário, Amazon e mais\nAcesse meu site\n2 h • \nSeguir\n📍 VAGA REMOTA: ANALISTA DE DADOS PLENO\n⠀\n💰 FAIXA SALARIAL DE MERCADO PARA O CARGO: R$ 6.764 a R$ 19.605 (média em torno de R$ 10.764, segundo pesquisas salariais de mercado)\n⠀\nUma datatech apaixonada por dados, que transforma informações em insights para decisões de crédito, gestão de risco e prevenção a fraudes, está contratando uma pessoa Analista de Dados para integrar e organizar dados de clientes de diferentes fontes.\n⠀\nA vaga é em regime efetivo, 100% remota e em tempo integral. As inscrições vão até 08/01/2027. Vaga também para PcD.\n⠀\nBenefícios 🎁\n-> Vale refeição e vale alimentação flexíveis\n-> Assistência médica extensível a dependentes\n-> Assistência odontológica\n-> Auxílio academia\n-> Auxílio creche para crianças de até 2 anos\n-> Seguro de vida\n-> Previdência privada\n-> PLR anual, conforme o atingimento de metas\n-> Auxílio home office para quem trabalha remotamente\n-> Universidade corporativa e parcerias com instituições de ensino\n⠀\n📌 O que você vai fazer:\n-> Extrair, carregar, transformar e integrar dados em diferentes formatos, ambientes e latências\n-> Criar pipelines de dados em nuvem e tabelas orientadas ao negócio\n-> Atuar em governança de dados, organização de bases e formação de metadados\n-> Modelar dados relacionais e não relacionais\n-> Tornar as consultas de dados mais eficientes\n-> Formar bases com a melhor informação sobre clientes\n⠀\n👤 Perfil que querem:\n-> Ensino superior completo em Matemática, Física, Estatística, Engenharias ou áreas afins\n-> Experiência com pipelines de dados e ETL em ambiente de nuvem\n-> Conhecimento em PySpark e SQL\n-> Conhecimento em R ou Python para queries e scripts\n-> Conhecimento em ferramentas de ETL, processamento de dados e data lakes\n-> Diferencial: experiência com data literacy\n⠀\nInteressado(a)? Comenta aqui embaixo \"PLENO\" e eu te mando o link direto da vaga por mensagem (DM).\n… mais\n54 reações\n54\n61 comentários\n61 comentários\n•\n1 compartilhamento\n1 compartilhamento\nGostar\nComentar\nCompartilhar\nEnviar",
+   "tipo": "analista",
+   "internacional": false,
+   "salario": {
+    "valor": "R$ 6.000 – R$ 9.000/mês",
+    "origem": "pesquisado",
+    "fonte_nome": "Estimativa de mercado por cargo e nível (JobRise 2026 / Jooble); a empresa não divulga faixa",
+    "fonte_url": "https://jobrise.io/pt/blog/tabela-de-salarios-tech-brasil-2026/"
+   },
+   "curriculo": "curriculos/linkedin-post-197ac368cb8e.pdf"
   },
   {
    "id": "indeed-9fa1493757b2f3b8",

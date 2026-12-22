@@ -1,21 +1,26 @@
 {
- "quando": "2026-12-22T20:15:30-03:00",
+ "quando": "2026-12-22T20:48:39-03:00",
  "novas": [
   {
-   "id": "indeed-7f48a29bd2c497dd",
-   "titulo": "Analista de Dados – Produtos e Estratégia Comercial",
-   "empresa": "Sylision",
-   "plataforma": "Indeed"
+   "id": "linkedin-4505457872",
+   "titulo": "Middle Data Engineer (SQL, Scala, Apache Spark)",
+   "empresa": "Exadel",
+   "plataforma": "LinkedIn"
   },
   {
-   "id": "indeed-9fa1493757b2f3b8",
-   "titulo": "Engenheiro(a) de Software Full Stack Pleno (People Analytics)",
-   "empresa": "Asaas",
-   "plataforma": "Indeed"
+   "id": "linkedin-post-197ac368cb8e",
+   "titulo": "VAGA REMOTA: ANALISTA DE DADOS PLENO",
+   "empresa": "Cinthia Daniele",
+   "plataforma": "LinkedIn (post)"
+  },
+  {
+   "id": "linkedin-post-460af7de99d7",
+   "titulo": "Banco de Talentos \\| Consultor\\(a\\) SAP SuccessFactors Data Migration",
+   "empresa": "Todas as Vagas",
+   "plataforma": "LinkedIn (post)"
   }
  ],
  "buscas": [
-  "busca_publicas.json",
-  "busca_email_ok.json"
+  "busca_local.json"
  ]
 }

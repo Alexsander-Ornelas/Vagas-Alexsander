@@ -2399,6 +2399,26 @@
 "4406923320": {
 "d": "2026-12-22",
 "v": 3
+},
+"4505457872": {
+"d": "2026-12-22",
+"v": 3
+},
+"4505472332": {
+"d": "2026-12-22",
+"v": 3
+},
+"4503523860": {
+"d": "2026-12-22",
+"v": 3
+},
+"4503525762": {
+"d": "2026-12-22",
+"v": 3
+},
+"4505449238": {
+"d": "2026-12-22",
+"v": 3
 }
 },
 "pares": {
@@ -2431,7 +2451,7 @@
 "administrador de banco de dados|Brasília, Distrito Federal, Brasil": "2026-12-22",
 "dba sql server|Brasília, Distrito Federal, Brasil": "2026-12-22",
 "dba pleno|Brasília, Distrito Federal, Brasil": "2026-12-22",
-"dba junior|Brasil": "2026-12-21",
+"dba junior|Brasil": "2026-12-22",
 "dba junior|Brasília, Distrito Federal, Brasil": "2026-12-22",
 "dba pleno|Brasil": "2026-12-22",
 "dba|Brasil": "2026-12-22",
@@ -2445,17 +2465,17 @@
 "administrador de dados|Brasil": "2026-12-22",
 "database administrator|Brasil": "2026-12-22",
 "database administrator|Brasília, Distrito Federal, Brasil": "2026-12-22",
-"database engineer|Brasil": "2026-12-21",
-"database engineer|Brasília, Distrito Federal, Brasil": "2026-12-21",
-"sql server|Brasil": "2026-12-21",
-"sql server|Brasília, Distrito Federal, Brasil": "2026-12-21",
+"database engineer|Brasil": "2026-12-22",
+"database engineer|Brasília, Distrito Federal, Brasil": "2026-12-22",
+"sql server|Brasil": "2026-12-22",
+"sql server|Brasília, Distrito Federal, Brasil": "2026-12-22",
 "dba sql server|Brasil": "2026-12-22",
-"desenvolvedor sql|Brasil": "2026-12-21",
-"desenvolvedor sql|Brasília, Distrito Federal, Brasil": "2026-12-21",
-"sql developer|Brasil": "2026-12-21",
-"sql developer|Brasília, Distrito Federal, Brasil": "2026-12-21",
+"desenvolvedor sql|Brasil": "2026-12-22",
+"desenvolvedor sql|Brasília, Distrito Federal, Brasil": "2026-12-22",
+"sql developer|Brasil": "2026-12-22",
+"sql developer|Brasília, Distrito Federal, Brasil": "2026-12-22",
 "analista sql|Brasil": "2026-12-22",
-"analista sql|Brasília, Distrito Federal, Brasil": "2026-12-21",
+"analista sql|Brasília, Distrito Federal, Brasil": "2026-12-22",
 "administrador de banco de dados sql server|Brasil": "2026-12-22",
 "administrador de banco de dados sql server|Brasília, Distrito Federal, Brasil": "2026-12-22"
 }
