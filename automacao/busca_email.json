@@ -1902,5 +1902,145 @@
   "sal": "R$ 1.100/mês",
   "link": "https://br.indeed.com/viewjob?jk=b1aaefa9a5a61134",
   "desc": "A Valloo está procurando um(a) estagiário(a) para a área de Relacionamento. A pessoa vai trabalhar com dados e ajudar a tornar o atendimento mais eficiente,…"
+ },
+ {
+  "id": "indeed-7f48a29bd2c497dd",
+  "src": [
+   "Indeed"
+  ],
+  "tit": "Analista de Dados – Produtos e Estratégia Comercial",
+  "emp": "Sylision",
+  "dia": "2026-12-22",
+  "loc_txt": "Remoto",
+  "remoto": true,
+  "sal": "",
+  "link": "https://br.indeed.com/viewjob?jk=7f48a29bd2c497dd",
+  "desc": "Ferramentas de IA para análise de dados; Propor melhorias na estrutura de dados e validar dados; Python para análise de dados; A vaga é 100% remota."
+ },
+ {
+  "id": "indeed-55078fe31c2cbea2",
+  "src": [
+   "Indeed"
+  ],
+  "tit": "BigData Data Analyst Specialist | Remote",
+  "emp": "Air Company",
+  "dia": "2026-12-22",
+  "loc_txt": "Remoto",
+  "remoto": true,
+  "sal": "",
+  "link": "https://br.indeed.com/viewjob?jk=55078fe31c2cbea2",
+  "desc": "Conhecimento em bancos de dados relacionais e não relacionais. Configurar e validar dashboards nativos do Amazon Connect e visões históricas de tempo médio de…"
+ },
+ {
+  "id": "indeed-01c5639065e6334d",
+  "src": [
+   "Indeed"
+  ],
+  "tit": "Melhor Envio I Engenheiro de Dados Sênior I Remoto",
+  "emp": "LWSA",
+  "dia": "2026-12-22",
+  "loc_txt": "Remoto",
+  "remoto": true,
+  "sal": "",
+  "link": "https://br.indeed.com/viewjob?jk=01c5639065e6334d",
+  "desc": "Desenvolvimento e manutenção de pipelines de dados; Ingestão e replicação de dados; Conhecimento em bancos de dados MySQL, Postgres e Mongo;"
+ },
+ {
+  "id": "indeed-8cb4c0e226d6dab5",
+  "src": [
+   "Indeed"
+  ],
+  "tit": "[RevOps] Engenharia de Dados Especialista | RD Station (Remoto)",
+  "emp": "TOTVS",
+  "dia": "2026-12-22",
+  "loc_txt": "Remoto",
+  "remoto": true,
+  "sal": "",
+  "link": "https://br.indeed.com/viewjob?jk=8cb4c0e226d6dab5",
+  "desc": "Conhecimento de boas práticas de engenharia, como Git, deploy, monitoramento, qualidade de dados, documentação e sustentação de soluções."
+ },
+ {
+  "id": "indeed-acd86251b07498a6",
+  "src": [
+   "Indeed"
+  ],
+  "tit": "ENGENHEIRO SAP (Pantheon Inc)",
+  "emp": "Jobbol",
+  "dia": "2026-12-22",
+  "loc_txt": "Remoto",
+  "remoto": true,
+  "sal": "",
+  "link": "https://br.indeed.com/viewjob?jk=acd86251b07498a6",
+  "desc": "Atua na prestação de serviços de tecnologia e consultoria voltados ao desenvolvimento de dashboards, integração de dados e soluções analíticas."
+ },
+ {
+  "id": "indeed-01c3985fc0bdbd3d",
+  "src": [
+   "Indeed"
+  ],
+  "tit": "Analista de QA",
+  "emp": "Leega Consultoria",
+  "dia": "2026-12-22",
+  "loc_txt": "Remoto",
+  "remoto": true,
+  "sal": "",
+  "link": "https://br.indeed.com/viewjob?jk=01c3985fc0bdbd3d",
+  "desc": "&gt;&gt; A LEEGA É PARA TODOS, ficaremos muito felizes em ter você em nosso time. Vivência com automação utilizando C#, RestSharp, NUnit, JavaScript, Playwright,…"
+ },
+ {
+  "id": "indeed-a3af65d239b6f0e6",
+  "src": [
+   "Indeed"
+  ],
+  "tit": "Profissional Estagiário de Planejamento",
+  "emp": "Radix Engenharia e Software",
+  "dia": "2026-12-22",
+  "loc_txt": "Remoto",
+  "remoto": true,
+  "sal": "",
+  "link": "https://br.indeed.com/viewjob?jk=a3af65d239b6f0e6",
+  "desc": "Convênio com instituições de ensino e cursos de idioma. Programa de Qualidade de Vida e Bem-Estar Médico consultor. Conhecimento de Excel, Word e PowerPoint."
+ },
+ {
+  "id": "indeed-55e484e0724eb4d9",
+  "src": [
+   "Indeed"
+  ],
+  "tit": "Analista de VOC Sênior",
+  "emp": "MedSênior",
+  "dia": "2026-12-22",
+  "loc_txt": "Remoto",
+  "remoto": true,
+  "sal": "",
+  "link": "https://br.indeed.com/viewjob?jk=55e484e0724eb4d9",
+  "desc": "Capacidade de análise quantitativa e qualitativa de dados, com identificação de causas raiz e priorização; Domínio de métricas de CX e metodologias de CX;"
+ },
+ {
+  "id": "indeed-9fa1493757b2f3b8",
+  "src": [
+   "Indeed"
+  ],
+  "tit": "Engenheiro(a) de Software Full Stack Pleno (People Analytics)",
+  "emp": "Asaas",
+  "dia": "2026-12-22",
+  "loc_txt": "Remoto",
+  "remoto": true,
+  "sal": "",
+  "link": "https://br.indeed.com/viewjob?jk=9fa1493757b2f3b8",
+  "desc": "Não tem problema, possibilitamos o trabalho remoto/home office. Modelar e implementar as permissões de acesso por cargo, nível hierárquico, time, período e pela…"
+ },
+ {
+  "id": "indeed-ffb46e1b6cb5fce3",
+  "src": [
+   "Indeed"
+  ],
+  "tit": "CAS | Engenharia de Software PL - Foco em Plataforma de IA",
+  "emp": "Sicredi",
+  "dia": "2026-12-22",
+  "loc_txt": "Remoto",
+  "remoto": true,
+  "sal": "",
+  "link": "https://br.indeed.com/viewjob?jk=ffb46e1b6cb5fce3",
+  "desc": "Desejável experiência em integração contínua, automação; Auxílio creche ou babá para crianças até 6 anos e 11 meses;"
  }
 ]
