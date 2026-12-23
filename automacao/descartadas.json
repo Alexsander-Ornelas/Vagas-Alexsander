@@ -1300,5 +1300,41 @@
   "chave": "coforge|sql snowflake engineer",
   "motivo": "Coforge não aceita mais candidaturas",
   "em": "2026-12-22"
+ },
+ {
+  "id": "linkedin-post-40d637a7192e",
+  "chave": "ai r|vaga remota data engineer azure databricks mid level",
+  "motivo": "duplicata: AI/R Azure Databricks já em andamento",
+  "em": "2026-12-22"
+ },
+ {
+  "id": "linkedin-post-b95cafa8de01",
+  "chave": "nerdin vagas de ti|vaga analista de bi",
+  "motivo": "Nerdin BI exige Genesys/Salesforce; excluída pelo usuário",
+  "em": "2026-12-22"
+ },
+ {
+  "id": "linkedin-post-dd6e6960961b",
+  "chave": "ana clara dos anjos|vaga remota engenheiro a de dados",
+  "motivo": "exige comentário no post; excluída pelo usuário",
+  "em": "2026-12-22"
+ },
+ {
+  "id": "linkedin-post-197ac368cb8e",
+  "chave": "cinthia daniele|vaga remota analista de dados pleno",
+  "motivo": "exige comentário no post; excluída pelo usuário",
+  "em": "2026-12-22"
+ },
+ {
+  "id": "linkedin-post-20f00ff365db",
+  "chave": "dataside|engenheiro de dados aws pleno dataside",
+  "motivo": "vaga encerrada na Dataside (link 404)",
+  "em": "2026-12-23"
+ },
+ {
+  "id": "linkedin-post-2905d60267ad",
+  "chave": "viumavaga tech hub|nova vaga engenheiro a de dados pleno remoto brasil",
+  "motivo": "mesma vaga CI&T já enviada",
+  "em": "2026-12-23"
  }
 ]

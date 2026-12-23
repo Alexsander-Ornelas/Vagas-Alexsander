@@ -265,32 +265,6 @@ window.VAGAS_DADOS = {
    "curriculo": "curriculos/linkedin-post-67bfd835b4b5.pdf"
   },
   {
-   "id": "linkedin-post-197ac368cb8e",
-   "dia": "2026-12-22",
-   "titulo": "VAGA REMOTA: ANALISTA DE DADOS PLENO",
-   "empresa": "Cinthia Daniele",
-   "contrato": "CLT",
-   "local": "Brasil",
-   "modalidade": "Remoto",
-   "plataformas": [
-    "LinkedIn (post)"
-   ],
-   "link": "https://www.linkedin.com/feed/",
-   "links": {
-    "LinkedIn (post)": "https://www.linkedin.com/feed/"
-   },
-   "descricao": "Cinthia Daniele\n • 2º\nRecrutadora que faz candidatos gerarem entrevistas e propostas em poucos dias| Mentora de Carreira do Time JP Bradley | +10 mil entrevistas geradas para nossos clientes | Mentorados na Ambev, Boticário, Amazon e mais\nAcesse meu site\n2 h • \nSeguir\n📍 VAGA REMOTA: ANALISTA DE DADOS PLENO\n⠀\n💰 FAIXA SALARIAL DE MERCADO PARA O CARGO: R$ 6.764 a R$ 19.605 (média em torno de R$ 10.764, segundo pesquisas salariais de mercado)\n⠀\nUma datatech apaixonada por dados, que transforma informações em insights para decisões de crédito, gestão de risco e prevenção a fraudes, está contratando uma pessoa Analista de Dados para integrar e organizar dados de clientes de diferentes fontes.\n⠀\nA vaga é em regime efetivo, 100% remota e em tempo integral. As inscrições vão até 08/01/2027. Vaga também para PcD.\n⠀\nBenefícios 🎁\n-> Vale refeição e vale alimentação flexíveis\n-> Assistência médica extensível a dependentes\n-> Assistência odontológica\n-> Auxílio academia\n-> Auxílio creche para crianças de até 2 anos\n-> Seguro de vida\n-> Previdência privada\n-> PLR anual, conforme o atingimento de metas\n-> Auxílio home office para quem trabalha remotamente\n-> Universidade corporativa e parcerias com instituições de ensino\n⠀\n📌 O que você vai fazer:\n-> Extrair, carregar, transformar e integrar dados em diferentes formatos, ambientes e latências\n-> Criar pipelines de dados em nuvem e tabelas orientadas ao negócio\n-> Atuar em governança de dados, organização de bases e formação de metadados\n-> Modelar dados relacionais e não relacionais\n-> Tornar as consultas de dados mais eficientes\n-> Formar bases com a melhor informação sobre clientes\n⠀\n👤 Perfil que querem:\n-> Ensino superior completo em Matemática, Física, Estatística, Engenharias ou áreas afins\n-> Experiência com pipelines de dados e ETL em ambiente de nuvem\n-> Conhecimento em PySpark e SQL\n-> Conhecimento em R ou Python para queries e scripts\n-> Conhecimento em ferramentas de ETL, processamento de dados e data lakes\n-> Diferencial: experiência com data literacy\n⠀\nInteressado(a)? Comenta aqui embaixo \"PLENO\" e eu te mando o link direto da vaga por mensagem (DM).\n… mais\n54 reações\n54\n61 comentários\n61 comentários\n•\n1 compartilhamento\n1 compartilhamento\nGostar\nComentar\nCompartilhar\nEnviar",
-   "tipo": "analista",
-   "internacional": false,
-   "salario": {
-    "valor": "R$ 6.000 – R$ 9.000/mês",
-    "origem": "pesquisado",
-    "fonte_nome": "Estimativa de mercado por cargo e nível (JobRise 2026 / Jooble); a empresa não divulga faixa",
-    "fonte_url": "https://jobrise.io/pt/blog/tabela-de-salarios-tech-brasil-2026/"
-   },
-   "curriculo": "curriculos/linkedin-post-197ac368cb8e.pdf"
-  },
-  {
    "id": "linkedin-post-8b152bbab74c",
    "dia": "2026-12-19",
    "titulo": "Analista de BI",
@@ -314,33 +288,12 @@ window.VAGAS_DADOS = {
     "fonte_nome": "Portal Salário (CAGED): Analista de BI, cargo no Brasil, todos os níveis (102.370 registros; percentis 25–75)",
     "fonte_url": "https://www.salario.com.br/profissao/analista-de-bi-business-intelligence/"
    },
-   "curriculo": "curriculos/linkedin-post-8b152bbab74c.pdf"
-  },
-  {
-   "id": "linkedin-post-b95cafa8de01",
-   "dia": "2026-12-19",
-   "titulo": "VAGA: Analista de BI",
-   "empresa": "Nerdin Vagas de TI",
-   "contrato": "CLT",
-   "local": "Brasil",
-   "modalidade": "Remoto",
-   "plataformas": [
-    "LinkedIn (post)"
-   ],
-   "link": "https://www.linkedin.com/feed/",
-   "links": {
-    "LinkedIn (post)": "https://www.linkedin.com/feed/"
-   },
-   "descricao": "Nerdin Vagas de TI\n36 min • \nSeguir\n💼 VAGA: Analista de BI\n💰 CLT - HOME OFFICE\n- Skills:\nDesenvolver e manter dashboards e relatórios gerenciais em Power BI.\nExtrair, integrar e tratar dados de diferentes fontes.\nConstruir processos de ETL e automações utilizando SQL.\n👉 Confira: nerdin.com.br/vaga/101489\nVagas de TI? Nerdin!\n… mais\n4 reações\n4\nGostar\nComentar\nCompartilhar\nEnviar",
-   "tipo": "analista",
-   "internacional": false,
-   "salario": {
-    "valor": "R$ 3.000 – R$ 7.075/mês",
-    "origem": "pesquisado",
-    "fonte_nome": "Portal Salário (CAGED): Analista de BI, cargo no Brasil, todos os níveis (102.370 registros; percentis 25–75)",
-    "fonte_url": "https://www.salario.com.br/profissao/analista-de-bi-business-intelligence/"
-   },
-   "curriculo": "curriculos/linkedin-post-b95cafa8de01.pdf"
+   "curriculo": "curriculos/linkedin-post-8b152bbab74c.pdf",
+   "candidatura": {
+    "status": "enviada",
+    "data": "2026-12-23",
+    "aplicada_em": "2026-12-23T00:08:39-03:00"
+   }
   },
   {
    "id": "linkedin-4503319357",
@@ -375,32 +328,6 @@ window.VAGAS_DADOS = {
    }
   },
   {
-   "id": "linkedin-post-dd6e6960961b",
-   "dia": "2026-12-19",
-   "titulo": "VAGA REMOTA: ENGENHEIRO(A) DE DADOS",
-   "empresa": "Ana Clara dos Anjos",
-   "contrato": "Não informado",
-   "local": "Brasil",
-   "modalidade": "Remoto",
-   "plataformas": [
-    "LinkedIn (post)"
-   ],
-   "link": "https://www.linkedin.com/feed/",
-   "links": {
-    "LinkedIn (post)": "https://www.linkedin.com/feed/"
-   },
-   "descricao": "Ana Clara dos Anjos\n • 2º\nRecrutadora que faz Candidatos saírem do zero para entrevistas e propostas em poucas semanas | Especialista de Carreira | Psicologia | +5000 oportunidades geradas para nossos clientes | Mentorados em 10 países diferentes\nAcesse meu site\n50 min • \nSeguir\n📍 VAGA REMOTA: ENGENHEIRO(A) DE DADOS\n⠀\n💰FAIXA SALARIAL DE MERCADO PARA O CARGO: Média de R$ 14.557, com faixa de R$ 9.593 a R$ 26.180. Salário da vaga não divulgado.\n⠀\nUma empresa de educação está contratando uma pessoa Engenheira de Dados, 100% remoto e em tempo integral. As inscrições vão até 18/01/2027. Vaga também para PcD.\n⠀\nBenefícios 🎁\n-> Trabalho 100% remoto e auxílio home office\n-> Vale alimentação e vale refeição\n-> Assistência médica e odontológica com mensalidade 100% paga pela empresa\n-> Wellhub (Gympass)\n⠀\n📌 O que você vai fazer:\n-> Estruturar e evoluir a arquitetura de data warehouse, data lake e lakehouse\n-> Criar e otimizar fluxos de ETL/ELT e pipelines de dados escaláveis\n-> Fazer a modelagem dimensional (Kimball)\n-> Configurar e manter a infraestrutura de dados na AWS\n-> Orquestrar fluxos de dados\n⠀\n👤 Perfil que querem:\n-> Formação superior completa ou em andamento em Computação, Matemática ou Engenharias\n-> Experiência sólida em SQL e programação (de preferência Python)\n-> Experiência com PostgreSQL e conhecimento em infraestrutura AWS\n-> Domínio de orquestração de dados com Prefect e dbt\n⠀\nInteressado(a)? Comenta aqui embaixo \"LAKEHOUSE\" e eu te mando o link direto da vaga.\n… mais\n2 reações\n2\n3 comentários\n3 comentários\nGostar\nComentar\nCompartilhar\nEnviar",
-   "tipo": "engenheiro",
-   "internacional": false,
-   "salario": {
-    "valor": "R$ 9.000 – R$ 15.000/mês",
-    "origem": "pesquisado",
-    "fonte_nome": "JobRise: Engenheiro de Dados Pleno, cargo no Brasil (CLT; faixa comum, sem amostra informada)",
-    "fonte_url": "https://jobrise.io/pt/blog/salario-engenheiro-de-dados-brasil-2026/"
-   },
-   "curriculo": "curriculos/linkedin-post-dd6e6960961b.pdf"
-  },
-  {
    "id": "linkedin-post-78da76dd2bb7",
    "dia": "2026-12-19",
    "titulo": "Engenheiro de Dados Júnior",
@@ -424,33 +351,12 @@ window.VAGAS_DADOS = {
     "fonte_nome": "JobRise: Engenheiro de Dados Júnior, cargo no Brasil (CLT; faixa comum, sem amostra informada)",
     "fonte_url": "https://jobrise.io/pt/blog/salario-engenheiro-de-dados-brasil-2026/"
    },
-   "curriculo": "curriculos/linkedin-post-78da76dd2bb7.pdf"
-  },
-  {
-   "id": "linkedin-post-2905d60267ad",
-   "dia": "2026-12-18",
-   "titulo": "NOVA VAGA | Engenheiro(a) de Dados Pleno – Remoto (Brasil)",
-   "empresa": "ViUmaVaga Tech Hub",
-   "contrato": "Não informado",
-   "local": "Brasil",
-   "modalidade": "Remoto",
-   "plataformas": [
-    "LinkedIn (post)"
-   ],
-   "link": "https://www.linkedin.com/feed/",
-   "links": {
-    "LinkedIn (post)": "https://www.linkedin.com/feed/"
-   },
-   "descricao": "ViUmaVaga Tech Hub\n7 min • \nSeguir\nNOVA VAGA | Engenheiro(a) de Dados Pleno – Remoto (Brasil)\n🧰 Pede Databricks, Azure, Python. Mais informações abaixo 👇\nRemoto (Brasil) / Engenheiro de Dados Pleno / Databricks, Azure, Python, PySpark, Airflow e SQL. Campinas para RMC.\nVeja a vaga completa e confira outras oportunidades recentes, além das ferramentas gratuitas disponíveis para você no Conecta:\nhttps://lnkd.in/dmBbhwnT\n… mais\nGostar\nComentar\nCompartilhar\nEnviar",
-   "tipo": "engenheiro",
-   "internacional": false,
-   "salario": {
-    "valor": "R$ 9.000 – R$ 13.000/mês",
-    "origem": "pesquisado",
-    "fonte_nome": "Estimativa de mercado por cargo e nível (JobRise 2026 / Jooble); a empresa não divulga faixa",
-    "fonte_url": "https://jobrise.io/pt/blog/tabela-de-salarios-tech-brasil-2026/"
-   },
-   "curriculo": "curriculos/linkedin-post-2905d60267ad.pdf"
+   "curriculo": "curriculos/linkedin-post-78da76dd2bb7.pdf",
+   "candidatura": {
+    "status": "enviada",
+    "data": "2026-12-23",
+    "aplicada_em": "2026-12-23T00:08:39-03:00"
+   }
   },
   {
    "id": "linkedin-post-850a864b567f",
@@ -476,7 +382,12 @@ window.VAGAS_DADOS = {
     "fonte_nome": "Estimativa de mercado por cargo e nível (JobRise 2026 / Jooble); a empresa não divulga faixa",
     "fonte_url": "https://jobrise.io/pt/blog/tabela-de-salarios-tech-brasil-2026/"
    },
-   "curriculo": "curriculos/linkedin-post-850a864b567f.pdf"
+   "curriculo": "curriculos/linkedin-post-850a864b567f.pdf",
+   "candidatura": {
+    "status": "enviada",
+    "data": "2026-12-23",
+    "aplicada_em": "2026-12-23T00:08:39-03:00"
+   }
   },
   {
    "id": "linkedin-post-a865a07a127d",
@@ -502,7 +413,12 @@ window.VAGAS_DADOS = {
     "fonte_nome": "Estimativa de mercado por cargo e nível (JobRise 2026 / Jooble); a empresa não divulga faixa",
     "fonte_url": "https://jobrise.io/pt/blog/tabela-de-salarios-tech-brasil-2026/"
    },
-   "curriculo": "curriculos/linkedin-post-a865a07a127d.pdf"
+   "curriculo": "curriculos/linkedin-post-a865a07a127d.pdf",
+   "candidatura": {
+    "status": "enviada",
+    "data": "2026-12-23",
+    "aplicada_em": "2026-12-23T00:08:39-03:00"
+   }
   },
   {
    "id": "linkedin-4504165145",
@@ -539,32 +455,6 @@ window.VAGAS_DADOS = {
    }
   },
   {
-   "id": "linkedin-post-20f00ff365db",
-   "dia": "2026-12-18",
-   "titulo": "Engenheiro de Dados AWS Pleno | Dataside",
-   "empresa": "Dataside",
-   "contrato": "PJ",
-   "local": "Brasil",
-   "modalidade": "Remoto",
-   "plataformas": [
-    "LinkedIn (post)"
-   ],
-   "link": "https://www.linkedin.com/feed/",
-   "links": {
-    "LinkedIn (post)": "https://www.linkedin.com/feed/"
-   },
-   "descricao": "vaguinhas\n46 min • \nSeguir\nSexta-feira com 10 vagas remotas abertas, em dados, tecnologia, produto, jurídico, vendas, finanças e mais:\n1. Engenheiro de Dados AWS Pleno | Dataside\nDados · Pleno · PJ\nhttps://lnkd.in/ddBN63Tr\n2. Engenheiro de IA Pleno | Distrito\nTecnologia · Pleno · CLT\nhttps://lnkd.in/dys8rdnw\n3. Analista DevOps Sênior | V8 Tech\nTecnologia · Sênior · CLT\nhttps://lnkd.in/d9ZZSEEe\n4. Pessoa Product Manager Pl (3425) | Starian\nProduto · Pleno · CLT (até 23/12)\nhttps://lnkd.in/d-Vt_-y3\n5. Analista de Customer Success | Pleno | Moveon Consulting\nAtendimento · Pleno · PJ\nhttps://lnkd.in/ddgqcNZz\n6. Analista Jurídico Sênior - Contratos | Zenvia\nJurídico · Sênior · CLT (pede inglês avançado e espanhol; até 08/01)\nhttps://lnkd.in/dxgr9Ssh\n7. Comprador(a) Jr - Materiais | Serviços | BP - A Beneficência Portuguesa de São Paulo\nCompras · Júnior · CLT (até 15/01)\nhttps://lnkd.in/dqgafcdA\n8. BDR | Pré-Vendas | B2B | SLG - Sales Leaders Group\nVendas · PJ (fixo mais comissão)\nhttps://lnkd.in/d7fENeBN\n9. [Expert] - Consultor Fiscal Sênior de Relacionamento - Simples Nacional e Lucro Presumido | Contabilizei\nFinanceiro · Sênior · CLT\nhttps://lnkd.in/dJmmwuH8\n10. Analista de E-commerce SR | STLFLIX Produtos Digitais\nMarketing · Sênior · PJ (até 28/02)\nhttps://lnkd.in/dV_icBNk\nConhece alguém procurando? Compartilhe. Mais vagas no primeiro comentário.\n#vagasremotas #trabalhoremoto #homeoffice #vagas #vagasti\n… mais\n2 reações\n2\n1 comentário\n1 comentário\n•\n1 compartilhamento\n1 compartilhamento\nGostar\nComentar\nCompartilhar\nEnviar",
-   "tipo": "engenheiro",
-   "internacional": false,
-   "salario": {
-    "valor": "R$ 9.000 – R$ 13.000/mês",
-    "origem": "pesquisado",
-    "fonte_nome": "Estimativa de mercado por cargo e nível (JobRise 2026 / Jooble); a empresa não divulga faixa",
-    "fonte_url": "https://jobrise.io/pt/blog/tabela-de-salarios-tech-brasil-2026/"
-   },
-   "curriculo": "curriculos/linkedin-post-20f00ff365db.pdf"
-  },
-  {
    "id": "indeed-9229f14322e7daf2",
    "dia": "2026-12-18",
    "titulo": "[Job-33096] Mid Level Data Engineer, Brazil",
@@ -594,32 +484,6 @@ window.VAGAS_DADOS = {
     "data": "2026-12-22",
     "aplicada_em": "2026-12-22T23:45:10-03:00"
    }
-  },
-  {
-   "id": "linkedin-post-40d637a7192e",
-   "dia": "2026-12-18",
-   "titulo": "Vaga remota - Data Engineer (Azure Databricks) - (Mid-Level)",
-   "empresa": "AI/R",
-   "contrato": "Não informado",
-   "local": "Brasil",
-   "modalidade": "Remoto",
-   "plataformas": [
-    "LinkedIn (post)"
-   ],
-   "link": "https://www.linkedin.com/feed/",
-   "links": {
-    "LinkedIn (post)": "https://www.linkedin.com/feed/"
-   },
-   "descricao": "Vagas Remotas - Brasil, Europa e EUA\n1 h • \nSeguir\nVaga remota - Data Engineer (Azure Databricks) - (Mid-Level)\nResponsabilidades e atribuições\nProjetar, desenvolver e manter pipelines de dados ETL/ELT.\nDesenvolver processos de ingestão, transformação e disponibilização de dados.\nIntegrar dados provenientes de sistemas legados, SAP e aplicações corporativas.\nConstruir e manter ambientes Data Lake e Lakehouse.\nParticipar da definição e evolução da arquitetura de dados.\nGarantir qualidade, segurança, governança e monitoramento dos dados.\nAtuar na sustentação e melhoria contínua de soluções em produção.\nTrabalhar em equipe ágil junto a Product Owners, Agile Masters, Analistas de BI e Cientistas de Dados.\nRequisitos e qualificações\nExperiência em Engenharia de Dados.\nSQL avançado.\nPython e PySpark.\nAzure Data Factory.\nAzure Data Lake.\nDatabricks.\nSAP Datasphere.\nExperiência com pipelines ETL/ELT.\nModelagem de Dados.\nGit.\nPráticas de CI/CD.\nConhecimentos desejáveis;\nIntegrações via APIs.\nOracle Database.\nSQL Server.\nPower BI.\nConhecimento em dados industriais ou do segmento de energia.\nCertificações Azure, Databricks ou SAP.\nLink: https://lnkd.in/d-FTJA3j\n… mais\nGostar\nComentar\nCompartilhar\nEnviar",
-   "tipo": "engenheiro",
-   "internacional": false,
-   "salario": {
-    "valor": "R$ 9.000 – R$ 13.000/mês",
-    "origem": "pesquisado",
-    "fonte_nome": "Estimativa de mercado por cargo e nível (JobRise 2026 / Jooble); a empresa não divulga faixa",
-    "fonte_url": "https://jobrise.io/pt/blog/tabela-de-salarios-tech-brasil-2026/"
-   },
-   "curriculo": "curriculos/linkedin-post-40d637a7192e.pdf"
   },
   {
    "id": "linkedin-post-996dac0e84e7",

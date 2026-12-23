@@ -1,6 +1,6 @@
 // Arquivo reescrito pela automação. Não editar à mão.
 window.STATUS_DADOS = {
- "atualizado_em": "2026-12-22T23:45:10-03:00",
+ "atualizado_em": "2026-12-23T00:08:39-03:00",
  "candidaturas": [
   {
    "titulo": "Engenheiro de Dados SR (Integração SAP)",
@@ -2907,6 +2907,70 @@ window.STATUS_DADOS = {
    "link": "https://www.linkedin.com/jobs/view/4502026234/",
    "automatica": true,
    "aplicada_em": "2026-12-22T23:45:10-03:00"
+  },
+  {
+   "titulo": "Analista de BI",
+   "empresa": "Renda Remota",
+   "local": "Brasil · Remoto",
+   "plataforma": "LinkedIn (post)",
+   "candidatura": "23/12/2026",
+   "data_aprox": "2026-12-23",
+   "status": "Aguardando retorno",
+   "etapa": "Candidatura enviada pela automação (pedido pelo site)",
+   "etapa_atual": null,
+   "etapas_total": null,
+   "observacao": "",
+   "link": "https://www.linkedin.com/feed/",
+   "automatica": true,
+   "aplicada_em": "2026-12-23T00:08:39-03:00"
+  },
+  {
+   "titulo": "Engenheiro de Dados Júnior",
+   "empresa": "Albérico Júnior",
+   "local": "Brasil · Remoto",
+   "plataforma": "LinkedIn (post)",
+   "candidatura": "23/12/2026",
+   "data_aprox": "2026-12-23",
+   "status": "Aguardando retorno",
+   "etapa": "Candidatura enviada pela automação (pedido pelo site)",
+   "etapa_atual": null,
+   "etapas_total": null,
+   "observacao": "",
+   "link": "https://www.linkedin.com/feed/",
+   "automatica": true,
+   "aplicada_em": "2026-12-23T00:08:39-03:00"
+  },
+  {
+   "titulo": "Analista de Dados (CLT) - Vaga 100% Remota",
+   "empresa": "Vagas Remotas",
+   "local": "Brasil · Remoto",
+   "plataforma": "LinkedIn (post)",
+   "candidatura": "23/12/2026",
+   "data_aprox": "2026-12-23",
+   "status": "Aguardando retorno",
+   "etapa": "Candidatura enviada pela automação (pedido pelo site)",
+   "etapa_atual": null,
+   "etapas_total": null,
+   "observacao": "",
+   "link": "https://www.linkedin.com/feed/",
+   "automatica": true,
+   "aplicada_em": "2026-12-23T00:08:39-03:00"
+  },
+  {
+   "titulo": "Engenheiro(a) de Dados Pleno – Python/IA",
+   "empresa": "TOTVS",
+   "local": "Brasil · Remoto",
+   "plataforma": "LinkedIn (post)",
+   "candidatura": "23/12/2026",
+   "data_aprox": "2026-12-23",
+   "status": "Aguardando retorno",
+   "etapa": "Candidatura enviada pela automação (pedido pelo site)",
+   "etapa_atual": null,
+   "etapas_total": null,
+   "observacao": "",
+   "link": "https://www.linkedin.com/feed/",
+   "automatica": true,
+   "aplicada_em": "2026-12-23T00:08:39-03:00"
   }
  ],
  "plataformas": [
