@@ -1,6 +1,6 @@
 // Arquivo reescrito pela automação a cada rodada. Não editar à mão.
 window.VAGAS_DADOS = {
- "atualizado_em": "2026-12-23T13:17:25-03:00",
+ "atualizado_em": "2026-12-23T16:51:52-03:00",
  "vagas": [
   {
    "id": "linkedin-4505624359",
@@ -28,6 +28,60 @@ window.VAGAS_DADOS = {
     "fonte_url": "https://jobrise.io/pt/blog/tabela-de-salarios-tech-brasil-2026/"
    },
    "curriculo": "curriculos/linkedin-4505624359.pdf"
+  },
+  {
+   "id": "linkedin-4505923870",
+   "dia": "2026-12-23",
+   "titulo": "Data Analyst",
+   "empresa": "Tort Experts",
+   "contrato": "Não informado",
+   "local": "Brasil",
+   "modalidade": "Remoto",
+   "plataformas": [
+    "LinkedIn"
+   ],
+   "link": "https://www.linkedin.com/jobs/view/4505923870/",
+   "links": {
+    "LinkedIn": "https://www.linkedin.com/jobs/view/4505923870/"
+   },
+   "descricao": "About Tort Experts\n At Tort Experts, we are redefining the landscape of performance marketing in the legal sector. Our mission is to democratize access to information for individuals who have been injured, connecting them with law firms that can truly advocate for their rights and achieve successful outcomes. As an innovative, vertically integrated legal case acquisition marketing company, we leverage cutting-edge technology, data-driven insights, and a commitment to transparency to disrupt the status quo.\nJoining Tort Experts means becoming part of a dynamic team that is passionate about making a meaningful impact. We foster a collaborative environment where creativity thrives, and every team member plays a vital role in connecting qualified claimants with the representation they deserve. If you’re looking for a workplace where your contributions can truly make a difference, and where innovation meets purpose, Tort Experts is the perfect place for you.\n About The Role\n Tort Experts runs its reporting on BigQuery, dbt and Omni, fed by Leadspedia, Salesforce, ad platforms and our own Prefect pipelines. This role sits between the data and the people who use it. You start by learning our data inside out and writing down what you find, then take on more of the day-to-day work of keeping it healthy and improving it. It touches a little of everything on the team.\n What You'll Do\n - Read our dbt project end to end: what each model does, where its data comes from, and who uses it in Omni, Retool and other tools.\n- Map our BigQuery datasets and tables: what’s used, what’s duplicated, what’s stale, and what can be retired.\n- Learn every data feed we bring in from partners, vendors, platforms and clients, and how it moves through our transformation layer.\n- Write the context: plain-English descriptions in dbt and Omni, playbooks for recurring alerts, and the business definitions Omni AI and teammates rely on.\n- Do the daily read of our data alerts and data health (alerts, freshness, dbt runs): investigate what comes up, find the root cause in BigQuery, fix it or hand it off with evidence, and write up what happened.\n- Answer questions from teams like Operations, Intake, Finance and Marketing: explain why a number looks the way it does, and say plainly what we know and what we don’t.\n- Improve our most-used Omni dashboards: learn which ones people rely on and what confuses them, and make them clearer with the team.\n- Check data quality in our key tables, and help reco",
+   "tipo": "analista",
+   "li_ap": "externa",
+   "internacional": true,
+   "salario": {
+    "valor": "US$ 2.500 – US$ 4.500/mês (vaga internacional, faixa não divulgada)",
+    "origem": "pesquisado",
+    "fonte_nome": "Referência: vaga remota de Data Engineer da Sezzle no Brasil divulga US$ 2.800–4.500/mês",
+    "fonte_url": "https://www.linkedin.com/jobs/view/4487945636/"
+   },
+   "curriculo": "curriculos/linkedin-4505923870.pdf"
+  },
+  {
+   "id": "linkedin-4505977256",
+   "dia": "2026-12-23",
+   "titulo": "Data Engineer | GxP Compliance",
+   "empresa": "Tata Consultancy Services",
+   "contrato": "Não informado",
+   "local": "Brasil",
+   "modalidade": "Remoto",
+   "plataformas": [
+    "LinkedIn (Simplificada)"
+   ],
+   "link": "https://www.linkedin.com/jobs/view/4505977256/",
+   "links": {
+    "LinkedIn (Simplificada)": "https://www.linkedin.com/jobs/view/4505977256/"
+   },
+   "descricao": "We are looking for Data Engineer | GxP Compliance who wants to learn and transform his career. \n Key Responsibilities \n - Develop and orchestrate automated ingestion and transformation pipelines (batch and streaming) across source systems including SAP, LIMS and MES.\n- Implement modular, testable transformation logic in SQL and Python, following the medallion/layered pattern into the Roche PT Common Data Layer.\n- Operationalise pipelines through CI/CD, version control and automated deployment to ensure environment stability and reproducibility.\n- Embed data-quality, lineage and monitoring controls (freshness, completeness, accuracy) to sustain a single source of truth.\n- Ensure all pipelines are compliant-by-design, honouring ALCOA+ principles and audit-trail requirements under 21 CFR Part 11 / EMA Annex 11.\n Mandatory Skills \n - Advanced SQL and Python for data engineering\n- ELT/ETL pipeline design & data modelling (dimensional / medallion)\n- Workflow orchestration & scheduling\n- CI/CD, Git branching & automated testing\n- Data quality, lineage & observability\n- Performance tuning & cost optimisation\n- Hands-on experience developing compliant data pipelines in GxP-regulated environments, ensuring data integrity, traceability, and audit trail compliance.\n- Fluent English for conversation.\n Desirable Skills \n - Develop and orchestrate automated ingestion and transformation pipelines (batch and streaming) across source systems including SAP, LIMS and MES.\n- Implement modular, testable transformation logic in SQL and Python, following the medallion/layered pattern into the Roche PT Common Data Layer.\n- Operationalise pipelines through CI/CD, version control and automated deployment to ensure environment stability and reproducibility.\n- Embed data-quality, lineage and monitoring controls (freshness, completeness, accuracy) to sustain a single source of truth.\n What can you expect from us? \n • Professional development and constant evolution of your skills, always in line with your interests. \n • Opportunities to work outside Brazil \n • A collaborative, diverse and innovative environment that encourages teamwork. \n What do we offer? \n - TCS Benefits – Brazil: \n- Health insurance \n- Dental Plan \n- Life insurance \n- Transportation vouchers \n- Meal/Food Voucher \n- Childcare assistance \n- Totalpass \n- TCS Cares – free 0800 that provides psychological assistance (24 hrs/day), legal, social and financial assistance to associates \n- Partnership with SESC \n- Reimbursemen",
+   "tipo": "engenheiro",
+   "li_ap": "simplificada",
+   "internacional": true,
+   "salario": {
+    "valor": "US$ 2.500 – US$ 4.500/mês (vaga internacional, faixa não divulgada)",
+    "origem": "pesquisado",
+    "fonte_nome": "Referência: vaga remota de Data Engineer da Sezzle no Brasil divulga US$ 2.800–4.500/mês",
+    "fonte_url": "https://www.linkedin.com/jobs/view/4487945636/"
+   },
+   "curriculo": "curriculos/linkedin-4505977256.pdf"
   },
   {
    "id": "linkedin-post-958580bbced2",
@@ -214,6 +268,32 @@ window.VAGAS_DADOS = {
     "fonte_url": "https://jobrise.io/pt/blog/tabela-de-salarios-tech-brasil-2026/"
    },
    "curriculo": "curriculos/linkedin-4503800689.pdf"
+  },
+  {
+   "id": "linkedin-post-9ac2993ea1af",
+   "dia": "2026-12-23",
+   "titulo": "Estamos contratando! Data Analyst – Help Strategy Products",
+   "empresa": "Haide Padilla",
+   "contrato": "Não informado",
+   "local": "Brasil",
+   "modalidade": "Remoto",
+   "plataformas": [
+    "LinkedIn (post)"
+   ],
+   "link": "https://www.linkedin.com/feed/",
+   "links": {
+    "LinkedIn (post)": "https://www.linkedin.com/feed/"
+   },
+   "descricao": "Haide Padilla\n • 2º\nIT Talent & People Business Partner en Ancient | The Wisdom of Technology\n1 h • \nSeguir\n📊 ¡Estamos contratando! Data Analyst – Help Strategy Products\n🌎 Ubicación: LATAM\n💻 Modalidad: Remoto\n⏰ Horario: US Eastern / Central Time (mínimo 4 horas de overlap con el equipo).\n📌 Dedicación: Tiempo completo.\n⭐ Experiencia: 4+ años en análisis de datos.\nBuscamos un Data Analyst con sólida experiencia en SQL, Snowflake y herramientas de visualización, capaz de transformar grandes volúmenes de información en insights accionables que impulsen la toma de decisiones de negocio.\nLa posición estará enfocada en el análisis de uso, resultados y satisfacción de productos, generación de reportes recurrentes y mantenimiento de dashboards para equipos de producto y liderazgo.\n🔹 Principales responsabilidades:\nAnalizar datos relacionados con uso, resultados y satisfacción de productos.\nConsultar, validar y analizar información utilizando Snowflake y SQL avanzado.\nDesarrollar y mantener dashboards en Tableau, Power BI o Looker.\nCrear reportes recurrentes y documentar definiciones de métricas.\nIdentificar tendencias, inconsistencias y problemas de calidad de datos.\nGenerar insights y recomendaciones para stakeholders y equipos de liderazgo.\nTrabajar con grandes volúmenes de información para respaldar decisiones estratégicas.\nPresentar hallazgos de manera clara a equipos técnicos y no técnicos.\nUtilizar herramientas de IA para apoyar el análisis e interpretación de datos.\n🔹 Requisitos indispensables:\n✅ 4+ años de experiencia práctica como Data Analyst.\n✅ SQL avanzado: consultas complejas, joins y transformaciones de datos.\n✅ Experiencia práctica con Snowflake.\n✅ Excel o Google Sheets avanzado (tablas dinámicas y análisis de datos).\n✅ Experiencia con Tableau, Power BI o Looker.\n✅ Experiencia en análisis de grandes volúmenes de datos y detección de tendencias.\n✅ Conocimiento de herramientas de IA o Machine Learning aplicadas al análisis de datos.\n✅ Experiencia desarrollando y manteniendo dashboards.\n✅ Capacidad para identificar problemas de calidad e integridad de datos.\n✅ Manejo de Jira, Jira Service Management y Confluence.\n✅ Habilidad para comunicar resultados y recomendaciones a stakeholders no técnicos.\n✅ Licenciatura en Analítica de Datos, Sistemas, Estadística o carrera afín (o experiencia equivalente).\n⭐ Conocimientos deseables:\nHerramientas de análisis asistido por IA: Claude, Gemini o similares.\nClasificación de datos mediante LLMs.\nExperiencia con informac",
+   "tipo": "analista",
+   "internacional": false,
+   "salario": {
+    "valor": "R$ 6.000 – R$ 9.000/mês",
+    "origem": "pesquisado",
+    "fonte_nome": "Estimativa de mercado por cargo e nível (JobRise 2026 / Jooble); a empresa não divulga faixa",
+    "fonte_url": "https://jobrise.io/pt/blog/tabela-de-salarios-tech-brasil-2026/"
+   },
+   "curriculo": "curriculos/linkedin-post-9ac2993ea1af.pdf"
   },
   {
    "id": "linkedin-post-986fe1c7a7d2",
