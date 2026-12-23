@@ -1,6 +1,6 @@
 // Arquivo reescrito pela automação. Não editar à mão.
 window.STATUS_DADOS = {
- "atualizado_em": "2026-12-17T23:48:26-03:00",
+ "atualizado_em": "2026-12-22T23:45:10-03:00",
  "candidaturas": [
   {
    "titulo": "Engenheiro de Dados SR (Integração SAP)",
@@ -2827,6 +2827,86 @@ window.STATUS_DADOS = {
    "observacao": "E-mail de linkedin.com em 18/12/2026",
    "link": "https://mail.google.com/mail/u/0/#search/Neon",
    "fonte_email": true
+  },
+  {
+   "titulo": "Engenheiro de Dados Pleno",
+   "empresa": "Grupo Criatto Rh",
+   "local": "Brasília, DF · Não informado",
+   "plataforma": "LinkedIn",
+   "candidatura": "22/12/2026",
+   "data_aprox": "2026-12-22",
+   "status": "Aguardando retorno",
+   "etapa": "Candidatura enviada pela automação (pedido pelo site)",
+   "etapa_atual": null,
+   "etapas_total": null,
+   "observacao": "",
+   "link": "https://www.linkedin.com/jobs/view/4503319357/",
+   "automatica": true,
+   "aplicada_em": "2026-12-22T23:45:10-03:00"
+  },
+  {
+   "titulo": "ANALISTA DE CIÊNCIA DE DADOS E INTELIGÊNCIA ARTIFICIAL",
+   "empresa": "Grupo Seven",
+   "local": "Brasília, DF · Não informado",
+   "plataforma": "LinkedIn",
+   "candidatura": "22/12/2026",
+   "data_aprox": "2026-12-22",
+   "status": "Aguardando retorno",
+   "etapa": "Candidatura enviada pela automação (pedido pelo site)",
+   "etapa_atual": null,
+   "etapas_total": null,
+   "observacao": "",
+   "link": "https://www.linkedin.com/jobs/view/4504165145/",
+   "automatica": true,
+   "aplicada_em": "2026-12-22T23:45:10-03:00"
+  },
+  {
+   "titulo": "[Job-33096] Mid Level Data Engineer, Brazil",
+   "empresa": "CI&T",
+   "local": "Brasil · Remoto",
+   "plataforma": "Indeed",
+   "candidatura": "22/12/2026",
+   "data_aprox": "2026-12-22",
+   "status": "Aguardando retorno",
+   "etapa": "Candidatura enviada pela automação (pedido pelo site)",
+   "etapa_atual": null,
+   "etapas_total": null,
+   "observacao": "",
+   "link": "https://br.indeed.com/viewjob?jk=9229f14322e7daf2",
+   "automatica": true,
+   "aplicada_em": "2026-12-22T23:45:10-03:00"
+  },
+  {
+   "titulo": "Engenheiro de Dados",
+   "empresa": "Rehagro - Recursos Humanos No Agronegocio Ltda",
+   "local": "Brasil · Remoto",
+   "plataforma": "Sólides",
+   "candidatura": "22/12/2026",
+   "data_aprox": "2026-12-22",
+   "status": "Aguardando retorno",
+   "etapa": "Candidatura enviada pela automação (pedido pelo site)",
+   "etapa_atual": null,
+   "etapas_total": null,
+   "observacao": "",
+   "link": "https://rehagro.vagas.solides.com.br/vaga/968662",
+   "automatica": true,
+   "aplicada_em": "2026-12-22T23:45:10-03:00"
+  },
+  {
+   "titulo": "FBS Data Analyst",
+   "empresa": "Capgemini",
+   "local": "Brasil · Remoto",
+   "plataforma": "LinkedIn (Simplificada)",
+   "candidatura": "22/12/2026",
+   "data_aprox": "2026-12-22",
+   "status": "Aguardando retorno",
+   "etapa": "Candidatura enviada pela automação (pedido pelo site)",
+   "etapa_atual": null,
+   "etapas_total": null,
+   "observacao": "",
+   "link": "https://www.linkedin.com/jobs/view/4502026234/",
+   "automatica": true,
+   "aplicada_em": "2026-12-22T23:45:10-03:00"
   }
  ],
  "plataformas": [

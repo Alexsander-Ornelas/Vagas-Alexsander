@@ -1246,5 +1246,59 @@
   "chave": "asaas|engenheiro a de software full stack pleno people analytics",
   "motivo": "Engenheiro de Software Full Stack, fora da área de dados/BI",
   "em": "2026-12-22"
+ },
+ {
+  "id": "linkedin-post-233a7b2d1fca",
+  "chave": "nerdin vaga 100907|vaga analista de dados 100 remoto",
+  "motivo": "Mesma vaga Nerdin 100907, nível Sênior (já descartada)",
+  "em": "2026-12-22"
+ },
+ {
+  "id": "linkedin-post-7b40ace9f840",
+  "chave": "cafe bugado|analista de dados junior",
+  "motivo": "Café Bugado: sem vaga de dados aplicável (já descartada antes)",
+  "em": "2026-12-22"
+ },
+ {
+  "id": "linkedin-post-c4a6cf09bcd4",
+  "chave": "summit inc|vaga data engineer remoto clt",
+  "motivo": "Summit encerrada",
+  "em": "2026-12-22"
+ },
+ {
+  "id": "linkedin-post-299cc4e22a2f",
+  "chave": "summit inc|vaga analista de bi pleno remoto clt",
+  "motivo": "Summit encerrada",
+  "em": "2026-12-22"
+ },
+ {
+  "id": "linkedin-post-c45d152edd18",
+  "chave": "summit inc|vaga analista de dados e bi pleno remoto pj",
+  "motivo": "Summit encerrada",
+  "em": "2026-12-22"
+ },
+ {
+  "id": "linkedin-post-fe8984e57586",
+  "chave": "summit inc|vaga pessoa engenheira de dados pleno remoto",
+  "motivo": "Summit encerrada",
+  "em": "2026-12-22"
+ },
+ {
+  "id": "linkedin-4504151821",
+  "chave": "tata consultancy services|data analyst",
+  "motivo": "TCS não aceita mais candidaturas",
+  "em": "2026-12-22"
+ },
+ {
+  "id": "linkedin-4504324167",
+  "chave": "coforge|data engineer snowflake databricks",
+  "motivo": "Coforge não aceita mais candidaturas",
+  "em": "2026-12-22"
+ },
+ {
+  "id": "linkedin-4504312598",
+  "chave": "coforge|sql snowflake engineer",
+  "motivo": "Coforge não aceita mais candidaturas",
+  "em": "2026-12-22"
  }
 ]

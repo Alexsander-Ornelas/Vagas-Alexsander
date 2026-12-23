@@ -291,110 +291,6 @@ window.VAGAS_DADOS = {
    "curriculo": "curriculos/linkedin-post-197ac368cb8e.pdf"
   },
   {
-   "id": "linkedin-post-7b40ace9f840",
-   "dia": "2026-12-20",
-   "titulo": "Analista de Dados Júnior",
-   "empresa": "Café Bugado",
-   "contrato": "CLT",
-   "local": "Brasil",
-   "modalidade": "Remoto",
-   "plataformas": [
-    "LinkedIn (post)"
-   ],
-   "link": "https://www.linkedin.com/feed/",
-   "links": {
-    "LinkedIn (post)": "https://www.linkedin.com/feed/"
-   },
-   "descricao": "DEVagas\n35 min • \nSeguir\n📊 [DADOS REMOTO] Analista de Dados Júnior (Tecnologia) (Comunidade Café Bugado)\n👉 https://lnkd.in/dTPA6yX8\n📍 100% Remoto (Brasil) | 💰 Regime CLT + Benefícios\n🎁 100% Trabalho Remoto\n🎁 Oportunidade de Entrada em Dados\n🛠️ Stack: SQL, Dados, BI, Excel, Python\n🚀 Candidate-se com link direto:\n👉 https://lnkd.in/dTPA6yX8\n#vagasdev #programacao #tecnologia #remoto #dev\nPara mais vagas acesse: https://lnkd.in/dnVqKi5w\n… mais\nGostar\nComentar\nCompartilhar\nEnviar\nOs comentários foram desabilitados nesta publicação. Você ainda pode reagir ou compartilhá-la.",
-   "tipo": "analista",
-   "internacional": false,
-   "salario": {
-    "valor": "R$ 3.000 – R$ 5.000/mês",
-    "origem": "pesquisado",
-    "fonte_nome": "Tera: Analista de Dados Júnior, cargo no Brasil (CLT; sem amostra informada)",
-    "fonte_url": "https://somostera.com/blog/salario-de-analista-de-dados"
-   },
-   "curriculo": "curriculos/linkedin-post-7b40ace9f840.pdf"
-  },
-  {
-   "id": "linkedin-post-c45d152edd18",
-   "dia": "2026-12-19",
-   "titulo": "Vaga: \"Analista de Dados e BI Pleno\" · Remoto · PJ",
-   "empresa": "Summit Inc.",
-   "contrato": "PJ",
-   "local": "Brasil",
-   "modalidade": "Remoto",
-   "plataformas": [
-    "LinkedIn (post)"
-   ],
-   "link": "https://www.linkedin.com/feed/",
-   "links": {
-    "LinkedIn (post)": "https://www.linkedin.com/feed/"
-   },
-   "descricao": "Summit Inc.\n2 h • \nSeguir\nVaga: \"Analista de Dados e BI Pleno\" · Remoto · PJ\nCandidate-se: https://lnkd.in/eBubJmqP\nA vaga é para atuar em uma empresa de tecnologia focada em soluções de inteligência artificial aplicadas à transformação de dados em ações de negócio. O profissional ocupará o cargo de Analista de Dados e BI, atuando como a ponte principal entre os dados e a tomada de decisão estratégica dos clientes.\nRequisitos:\n• Experiência em Python utilizando pandas, numpy e notebooks.\n• Domínio de SQL aplicado a consultas e otimização básica.\n• Autonomia técnica compatível com o nível pleno.\nBenefícios: Vale-refeição e vale-alimentação flexíveis · Plano de saúde · Plano odontológico · Auxílio para bem-estar físico e mental\nSiga o LinkedIn da Summit para mais oportunidades!\n… mais\n2 reações\n2\nGostar\nComentar\nCompartilhar\nEnviar",
-   "tipo": "analista",
-   "internacional": false,
-   "salario": {
-    "valor": "R$ 5.500 – R$ 8.000/mês",
-    "origem": "pesquisado",
-    "fonte_nome": "Tera: Analista de Dados Pleno, cargo no Brasil (CLT; sem amostra informada)",
-    "fonte_url": "https://somostera.com/blog/salario-de-analista-de-dados"
-   },
-   "curriculo": "curriculos/linkedin-post-c45d152edd18.pdf"
-  },
-  {
-   "id": "linkedin-post-299cc4e22a2f",
-   "dia": "2026-12-19",
-   "titulo": "Vaga: \"Analista de BI Pleno\" · Remoto · CLT",
-   "empresa": "Summit Inc.",
-   "contrato": "CLT",
-   "local": "Brasil",
-   "modalidade": "Remoto",
-   "plataformas": [
-    "LinkedIn (post)"
-   ],
-   "link": "https://www.linkedin.com/feed/",
-   "links": {
-    "LinkedIn (post)": "https://www.linkedin.com/feed/"
-   },
-   "descricao": "Summit Inc.\n5 h • \nSeguir\nVaga: \"Analista de BI Pleno\" · Remoto · CLT\nCandidate-se: https://lnkd.in/ejMkmmka\nA posição é para atuar em uma empresa voltada para digitalização industrial, com foco em soluções para eficiência operacional, redução de consumo de energia e suporte à transição energética através da descarbonização. O profissional fará parte de uma equipe dedicada a gerar impacto positivo em clientes globais.\nRequisitos:\n• Superior Completo em Sistemas de Informação, Engenharia da Computação ou Ciência da Computação ou curso correlato.\n• Experiência em criação de dashboards, criação e validação de regras da ferramenta.\n• Experiência em dashboards com conexão com outros sistemas (externos).\nBenefícios: Vale alimentação e refeição · Auxílio home office · Plano de saúde · Plano odontológico\nSiga o LinkedIn da Summit para mais oportunidades!\n… mais\nGostar\nComentar\nCompartilhar\nEnviar",
-   "tipo": "analista",
-   "internacional": false,
-   "salario": {
-    "valor": "R$ 6.000 – R$ 9.000/mês",
-    "origem": "pesquisado",
-    "fonte_nome": "Estimativa de mercado por cargo e nível (JobRise 2026 / Jooble); a empresa não divulga faixa",
-    "fonte_url": "https://jobrise.io/pt/blog/tabela-de-salarios-tech-brasil-2026/"
-   },
-   "curriculo": "curriculos/linkedin-post-299cc4e22a2f.pdf"
-  },
-  {
-   "id": "linkedin-post-fe8984e57586",
-   "dia": "2026-12-19",
-   "titulo": "Vaga: \"Pessoa Engenheira de Dados Pleno\" · Remoto",
-   "empresa": "Summit Inc.",
-   "contrato": "Não informado",
-   "local": "Brasil",
-   "modalidade": "Remoto",
-   "plataformas": [
-    "LinkedIn (post)"
-   ],
-   "link": "https://www.linkedin.com/feed/",
-   "links": {
-    "LinkedIn (post)": "https://www.linkedin.com/feed/"
-   },
-   "descricao": "Summit Inc.\n6 h • \nSeguir\nVaga: \"Pessoa Engenheira de Dados Pleno\" · Remoto\nCandidate-se: https://lnkd.in/eEJ7DdXJ\nA vaga é para uma consultoria especializada em Analytics, Inteligência Artificial, Machine Learning e Inteligência Artificial Generativa, com foco em traduzir problemas complexos para soluções e produtos estratégicos. O profissional irá atuar com extração, transformação e carga de grandes volumes de dados em diferentes clientes e contextos tecnológicos.\nRequisitos:\n• Conhecimento avançado em Linguagem SQL (PostgreSQL, MySQL, SQL Server, BigQuery, Trino, Presto, Apache Drill, Athena).\n• Conhecimento intermediário/avançado em linguagens de programação como Python, Scala, Java e R.\n• Conhecimento intermediário em ferramentas de versionamento e GitOps (Git, Github, GitLab, CI/CD).\nBenefícios: Plano de saúde · Vale-refeição · Participação nos resultados\nSiga o LinkedIn da Summit para mais oportunidades!\n… mais\nGostar\nComentar\nCompartilhar\nEnviar",
-   "tipo": "engenheiro",
-   "internacional": false,
-   "salario": {
-    "valor": "R$ 9.000 – R$ 15.000/mês",
-    "origem": "pesquisado",
-    "fonte_nome": "JobRise: Engenheiro de Dados Pleno, cargo no Brasil (CLT; faixa comum, sem amostra informada)",
-    "fonte_url": "https://jobrise.io/pt/blog/salario-engenheiro-de-dados-brasil-2026/"
-   },
-   "curriculo": "curriculos/linkedin-post-fe8984e57586.pdf"
-  },
-  {
    "id": "linkedin-post-8b152bbab74c",
    "dia": "2026-12-19",
    "titulo": "Analista de BI",
@@ -471,61 +367,12 @@ window.VAGAS_DADOS = {
     "fonte_nome": "Estimativa de mercado por cargo e nível (JobRise 2026 / Jooble); a empresa não divulga faixa",
     "fonte_url": "https://jobrise.io/pt/blog/tabela-de-salarios-tech-brasil-2026/"
    },
-   "curriculo": "curriculos/linkedin-4503319357.pdf"
-  },
-  {
-   "id": "linkedin-4504324167",
-   "dia": "2026-12-19",
-   "titulo": "Data Engineer - Snowflake/Databricks",
-   "empresa": "Coforge",
-   "contrato": "Não informado",
-   "local": "Brasil",
-   "modalidade": "Remoto",
-   "plataformas": [
-    "LinkedIn"
-   ],
-   "link": "https://www.linkedin.com/jobs/view/4504324167/",
-   "links": {
-    "LinkedIn": "https://www.linkedin.com/jobs/view/4504324167/"
-   },
-   "descricao": "Job Title: Data Engineer - Snowflake/Databricks\n Key Skills: Snowflake, Databricks, SQL, AWS, Python\n Location: Brazil\n Mode: Remote\nWe at Coforge are hiring Data Engineer - Snowflake/Databricks with the following skill set.\n Key Responsibilities\n - Design, develop, and maintain scalable data pipelines using Snowflake and AWS services.\n- Collaborate with data analysts and business stakeholders to understand data requirements and deliver actionable insights.\n- Implement data integration solutions using Databricks for data processing and transformation.\n- Monitor and optimize data workflows to ensure high performance and reliability.\n- Participate in code reviews and contribute to best practices in data engineering.\n- Document data processes and maintain clear communication with team members and stakeholders.\n- Stay updated with the latest trends and technologies in data engineering and cloud computing.\n Required Skills & Qualifications\n - Strong expertise in Snowflake, including data modeling, ETL processes, and performance tuning.\n- Basic experience with Databricks for data processing and analytics.\n- Proficiency in SQL and data querying languages.\n- Experience with AWS services such as S3, Lambda, and Redshift.\n- Familiarity with data warehousing concepts and best practices.\n Preferred Skills\n - Knowledge of Python or Scala for data manipulation and analysis.\n- Experience with data visualization tools such as Tableau or Power BI.\n- Understanding of data governance and security best practices.\n- Experience working in an Agile development environment.\n Posted On: 5-11-2026\n At Coforge, we hire professionals based solely on their skills and do not discriminate based on age, disability, religion, gender, sexual orientation, socioeconomic status, or nationality.",
-   "tipo": "engenheiro",
-   "li_ap": "externa",
-   "internacional": true,
-   "salario": {
-    "valor": "US$ 2.500 – US$ 4.500/mês (vaga internacional, faixa não divulgada)",
-    "origem": "pesquisado",
-    "fonte_nome": "Referência: vaga remota de Data Engineer da Sezzle no Brasil divulga US$ 2.800–4.500/mês",
-    "fonte_url": "https://www.linkedin.com/jobs/view/4487945636/"
-   },
-   "curriculo": "curriculos/linkedin-4504324167.pdf"
-  },
-  {
-   "id": "linkedin-4504312598",
-   "dia": "2026-12-19",
-   "titulo": "SQL & Snowflake Engineer",
-   "empresa": "Coforge",
-   "contrato": "Não informado",
-   "local": "Brasil",
-   "modalidade": "Remoto",
-   "plataformas": [
-    "LinkedIn"
-   ],
-   "link": "https://www.linkedin.com/jobs/view/4504312598/",
-   "links": {
-    "LinkedIn": "https://www.linkedin.com/jobs/view/4504312598/"
-   },
-   "descricao": "Job Title: SQL & Snowflake Engineer\n Key Skills: Snowflake, SQL, Dbt, AWS, IaC, Python\n Location: Brazil\n Mode: Remote\nWe at Coforge are hiring SQL & Snowflake Engineer with the following skill set.\n Key Responsibilities\n - Digest requirements from the engineering team and specify the implementation of complex SQL queries and dbt models.\n- Build, test, and maintain scalable ELT transformation pipelines using dbt.\n- Manage and configure Snowflake data infrastructure (virtual warehouses, RBAC/access controls, resource monitors, and performance tuning).\n- Analyze and map underlying data schemas within Snowflake to support application logic.\n- Optimize SQL performance and Snowflake infrastructure costs for large-scale data retrieval and reporting.\n- Follow Agile processes and participate actively in data exploration phases.\n- Participate in technical discussions, data quality reviews, and schema design sessions.\n Required Skills & Qualifications\n - Solid experience with Snowflake architecture, infrastructure management (warehousing, RBAC, cost optimization), and data sharing.\n- Hands-on experience with dbt (data modeling, lineage, testing, and transformations).\n- Strong proficiency in Advanced SQL (CTEs, Window Functions, Stored Procedures).\n- Familiarity with ELT processes and data ingestion tools.\n- Solid experience with version control for database scripts and data pipelines (Git, Liquibase, or dbt).\n Preferred Skills\n - Cloud infrastructure knowledge (AWS/Azure/GCP) regarding data storage (S3/Blob) and IAM.\n- Exposure to Infrastructure as Code (IaC) tools (e.g., Terraform) for provisioning cloud or Snowflake resources.\n- Experience with Python or scripting for data manipulation and infrastructure automation.\n- Familiarity with semi-structured data (JSON, Parquet) within Snowflake.\n Posted On: 5-11-2026\n At Coforge, we hire professionals based solely on their skills and do not discriminate based on age, disability, religion, gender, sexual orientation, socioeconomic status, or nationality.",
-   "tipo": "engenheiro",
-   "li_ap": "externa",
-   "internacional": true,
-   "salario": {
-    "valor": "US$ 2.500 – US$ 4.500/mês (vaga internacional, faixa não divulgada)",
-    "origem": "pesquisado",
-    "fonte_nome": "Referência: vaga remota de Data Engineer da Sezzle no Brasil divulga US$ 2.800–4.500/mês",
-    "fonte_url": "https://www.linkedin.com/jobs/view/4487945636/"
-   },
-   "curriculo": "curriculos/linkedin-4504312598.pdf"
+   "curriculo": "curriculos/linkedin-4503319357.pdf",
+   "candidatura": {
+    "status": "enviada",
+    "data": "2026-12-22",
+    "aplicada_em": "2026-12-22T23:45:10-03:00"
+   }
   },
   {
    "id": "linkedin-post-dd6e6960961b",
@@ -632,33 +479,6 @@ window.VAGAS_DADOS = {
    "curriculo": "curriculos/linkedin-post-850a864b567f.pdf"
   },
   {
-   "id": "linkedin-4504151821",
-   "dia": "2026-12-18",
-   "titulo": "Data Analyst",
-   "empresa": "Tata Consultancy Services",
-   "contrato": "Não informado",
-   "local": "Brasil",
-   "modalidade": "Remoto",
-   "plataformas": [
-    "LinkedIn (Simplificada)"
-   ],
-   "link": "https://www.linkedin.com/jobs/view/4504151821/",
-   "links": {
-    "LinkedIn (Simplificada)": "https://www.linkedin.com/jobs/view/4504151821/"
-   },
-   "descricao": "Come to one of the biggest IT Services companies in the world!! Here you can transform your career! \n Why to join TCS? Here at TCS we believe that people make the difference, that's why we live a culture of unlimited learning full of opportunities for improvement and mutual development. The ideal scenario to expand ideas through the right tools, contributing to our success in a collaborative environment. \n We are looking for Data Analyst who wants to learn and transform his career. \n Key Responsibilities \n • Analyze and interpret manufacturing, quality, supply-chain and regulatory data to surface trends, anomalies and opportunities.\n • Build and maintain dashboards, reports and visualisations that give PT leadership data-backed decision support.\n • Profile source data during Diagnose, assessing quality, volume and latency, and flagging gaps against requirements.\n • Automate recurring analytics (e.g., CPP/CQA trending for APQR) to reduce manual effort and human error.\n • Ensure reporting adheres to governance standards and traceable, validated data sources. \n Mandatory Skills \n - Transforms curated data into actionable insight for PT stakeholders, \n- building the analytics, dashboards and trending that power use cases such as DPM, E2E Lead Time and APQR. \n- Bridges raw data and business decisions through clear, accurate and compliant reporting. \n What can you expect from us? \n • Professional development and constant evolution of your skills, always in line with your interests. \n • Opportunities to work outside Brazil \n • A collaborative, diverse and innovative environment that encourages teamwork. \n What do we offer? \n - TCS Benefits – Brazil: \n- Health insurance \n- Dental Plan \n- Life insurance \n- Transportation vouchers \n- Meal/Food Voucher \n- Childcare assistance \n- Totalpass \n- TCS Cares – free 0800 that provides psychological assistance (24 hrs/day), legal, social and financial assistance to associates \n- Partnership with SESC \n- Reimbursement of Certifications \n- Free TCS Learning Portal – Online courses and live training \n- International experience opportunity \n- Discount Partnership with Universities and Language Schools \n- Bring Your Buddy – By referring people you become eligible to receive a bonus for each hire \n- TCS Gems – Recognition for performance \n- Xcelerate – Free Mentoring Career Platform \n At TATA Consultancy Services we promote an inclusive culture, we always work for equity. This applies to Gender, People with Disabilities, LGBTQIA+, ",
-   "tipo": "analista",
-   "li_ap": "simplificada",
-   "internacional": true,
-   "salario": {
-    "valor": "US$ 2.500 – US$ 4.500/mês (vaga internacional, faixa não divulgada)",
-    "origem": "pesquisado",
-    "fonte_nome": "Referência: vaga remota de Data Engineer da Sezzle no Brasil divulga US$ 2.800–4.500/mês",
-    "fonte_url": "https://www.linkedin.com/jobs/view/4487945636/"
-   },
-   "curriculo": "curriculos/linkedin-4504151821.pdf"
-  },
-  {
    "id": "linkedin-post-a865a07a127d",
    "dia": "2026-12-18",
    "titulo": "Engenheiro(a) de Dados Pleno – Python/IA",
@@ -683,58 +503,6 @@ window.VAGAS_DADOS = {
     "fonte_url": "https://jobrise.io/pt/blog/tabela-de-salarios-tech-brasil-2026/"
    },
    "curriculo": "curriculos/linkedin-post-a865a07a127d.pdf"
-  },
-  {
-   "id": "linkedin-post-c4a6cf09bcd4",
-   "dia": "2026-12-18",
-   "titulo": "Vaga: \"Data Engineer\" · Remoto · CLT",
-   "empresa": "Summit Inc.",
-   "contrato": "CLT",
-   "local": "Brasil",
-   "modalidade": "Remoto",
-   "plataformas": [
-    "LinkedIn (post)"
-   ],
-   "link": "https://www.linkedin.com/feed/",
-   "links": {
-    "LinkedIn (post)": "https://www.linkedin.com/feed/"
-   },
-   "descricao": "Summit Inc.\n24 min • \nSeguir\nVaga: \"Data Engineer\" · Remoto · CLT\nCandidate-se: https://lnkd.in/dzKSTrQU\nA vaga é para atuar como Engenheiro de Dados em um cliente externo de uma consultoria. O profissional será responsável por contribuir tecnicamente com a evolução de arquiteturas, processos e soluções de negócio através de uma engenharia de dados sólida, colaborativa e analítica.\nRequisitos:\n• Experiência comprovada em engenharia de dados, com ênfase em ambientes de grande escala e integração com Databricks.\n• Domínio de Power BI como ferramenta de visualização de dados, com capacidade de desenvolver dashboards e relatórios robustos.\n• Domínio de linguagens de programação e ferramentas de manipulação de dados, como SQL, Python e tecnologias de big data.\nBenefícios: Vale-alimentação e vale-refeição flexível · Plano de saúde · Plano odontológico · Programa de convênio com academias\nSiga o LinkedIn da Summit para mais oportunidades!\n… mais\nGostar\nComentar\nCompartilhar\nEnviar",
-   "tipo": "engenheiro",
-   "internacional": false,
-   "salario": {
-    "valor": "R$ 9.000 – R$ 13.000/mês",
-    "origem": "pesquisado",
-    "fonte_nome": "Estimativa de mercado por cargo e nível (JobRise 2026 / Jooble); a empresa não divulga faixa",
-    "fonte_url": "https://jobrise.io/pt/blog/tabela-de-salarios-tech-brasil-2026/"
-   },
-   "curriculo": "curriculos/linkedin-post-c4a6cf09bcd4.pdf"
-  },
-  {
-   "id": "linkedin-post-233a7b2d1fca",
-   "dia": "2026-12-18",
-   "titulo": "VAGA: Analista de Dados - 100% REMOTO",
-   "empresa": "Nerdin (vaga 100907)",
-   "contrato": "Não informado",
-   "local": "Brasil",
-   "modalidade": "Remoto",
-   "plataformas": [
-    "LinkedIn (post)"
-   ],
-   "link": "https://www.linkedin.com/feed/",
-   "links": {
-    "LinkedIn (post)": "https://www.linkedin.com/feed/"
-   },
-   "descricao": "Nerdin Vagas de TI\n4 h • \nSeguir\n💼 VAGA: Analista de Dados - 100% REMOTO\n- Skills:\nAtuar no desenvolvimento e evolução de soluções de engenharia de dados, conectando necessidades de negócio e soluções técnicas, garantindo dados confiáveis, disponíveis e adequados para análises e tomada de decisão.\nDesenvolver e otimizar pipelines e integrações utilizando SQL.\n👉 Confira: nerdin.com.br/vaga/100907\nVagas de TI? Nerdin!\n… mais\n9 reações\n9\n1 comentário\n1 comentário\nGostar\nComentar\nCompartilhar\nEnviar",
-   "tipo": "analista",
-   "internacional": false,
-   "salario": {
-    "valor": "R$ 6.000 – R$ 9.000/mês",
-    "origem": "pesquisado",
-    "fonte_nome": "Estimativa de mercado por cargo e nível (JobRise 2026 / Jooble); a empresa não divulga faixa",
-    "fonte_url": "https://jobrise.io/pt/blog/tabela-de-salarios-tech-brasil-2026/"
-   },
-   "curriculo": "curriculos/linkedin-post-233a7b2d1fca.pdf"
   },
   {
    "id": "linkedin-4504165145",
@@ -763,7 +531,12 @@ window.VAGAS_DADOS = {
     "fonte_nome": "Estimativa de mercado por cargo e nível (JobRise 2026 / Jooble); a empresa não divulga faixa",
     "fonte_url": "https://jobrise.io/pt/blog/tabela-de-salarios-tech-brasil-2026/"
    },
-   "curriculo": "curriculos/linkedin-4504165145.pdf"
+   "curriculo": "curriculos/linkedin-4504165145.pdf",
+   "candidatura": {
+    "status": "enviada",
+    "data": "2026-12-22",
+    "aplicada_em": "2026-12-22T23:45:10-03:00"
+   }
   },
   {
    "id": "linkedin-post-20f00ff365db",
@@ -815,7 +588,12 @@ window.VAGAS_DADOS = {
     "fonte_nome": "Estimativa de mercado por cargo e nível (JobRise 2026 / Jooble); a empresa não divulga faixa",
     "fonte_url": "https://jobrise.io/pt/blog/tabela-de-salarios-tech-brasil-2026/"
    },
-   "curriculo": "curriculos/indeed-9229f14322e7daf2.pdf"
+   "curriculo": "curriculos/indeed-9229f14322e7daf2.pdf",
+   "candidatura": {
+    "status": "enviada",
+    "data": "2026-12-22",
+    "aplicada_em": "2026-12-22T23:45:10-03:00"
+   }
   },
   {
    "id": "linkedin-post-40d637a7192e",
@@ -960,7 +738,12 @@ window.VAGAS_DADOS = {
     "fonte_nome": "Estimativa de mercado por cargo e nível (JobRise 2026 / Jooble); a empresa não divulga faixa",
     "fonte_url": "https://jobrise.io/pt/blog/tabela-de-salarios-tech-brasil-2026/"
    },
-   "curriculo": "curriculos/solides-968662.pdf"
+   "curriculo": "curriculos/solides-968662.pdf",
+   "candidatura": {
+    "status": "enviada",
+    "data": "2026-12-22",
+    "aplicada_em": "2026-12-22T23:45:10-03:00"
+   }
   },
   {
    "id": "linkedin-post-3d1ffac38072",
@@ -1113,7 +896,12 @@ window.VAGAS_DADOS = {
     "fonte_nome": "Referência: vaga remota de Data Engineer da Sezzle no Brasil divulga US$ 2.800–4.500/mês",
     "fonte_url": "https://www.linkedin.com/jobs/view/4487945636/"
    },
-   "curriculo": "curriculos/linkedin-4502026234.pdf"
+   "curriculo": "curriculos/linkedin-4502026234.pdf",
+   "candidatura": {
+    "status": "enviada",
+    "data": "2026-12-22",
+    "aplicada_em": "2026-12-22T23:45:10-03:00"
+   }
   },
   {
    "id": "gupy-13049442",
