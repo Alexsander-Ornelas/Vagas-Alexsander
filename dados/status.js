@@ -2964,13 +2964,29 @@ window.STATUS_DADOS = {
    "candidatura": "23/12/2026",
    "data_aprox": "2026-12-23",
    "status": "Aguardando retorno",
-   "etapa": "Candidatura enviada pela automação (pedido pelo site)",
+   "etapa": "Candidatura confirmada",
    "etapa_atual": null,
    "etapas_total": null,
-   "observacao": "",
+   "observacao": "E-mail de TOTVS RH ATRAÇÃO DE TALENTOS em 22/12/2026",
    "link": "https://www.linkedin.com/feed/",
    "automatica": true,
-   "aplicada_em": "2026-12-23T00:08:39-03:00"
+   "aplicada_em": "2026-12-23T00:08:39-03:00",
+   "fonte_email": true
+  },
+  {
+   "titulo": "*ANALISTA",
+   "empresa": "Grupo Seven",
+   "local": "",
+   "plataforma": "empregare.com",
+   "candidatura": "",
+   "data_aprox": "2026-12-22",
+   "status": "Aguardando retorno",
+   "etapa": "Candidatura confirmada",
+   "etapa_atual": null,
+   "etapas_total": null,
+   "observacao": "E-mail de Grupo Seven em 22/12/2026",
+   "link": "https://mail.google.com/mail/u/0/#search/Grupo%20Seven",
+   "fonte_email": true
   }
  ],
  "plataformas": [
@@ -3007,5 +3023,5 @@ window.STATUS_DADOS = {
    "conectada": true
   }
  ],
- "email_lido_em": "Gmail, lido em 21/12/2026 às 00:15"
+ "email_lido_em": "Gmail, lido em 23/12/2026 às 00:15"
 };
