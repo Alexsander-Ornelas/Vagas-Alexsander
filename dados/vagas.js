@@ -1,6 +1,6 @@
 // Arquivo reescrito pela automação a cada rodada. Não editar à mão.
 window.VAGAS_DADOS = {
- "atualizado_em": "2026-12-23T17:36:54-03:00",
+ "atualizado_em": "2026-12-23T20:15:31-03:00",
  "vagas": [
   {
    "id": "linkedin-4505624359",
@@ -187,6 +187,32 @@ window.VAGAS_DADOS = {
     "fonte_url": "https://jobrise.io/pt/blog/tabela-de-salarios-tech-brasil-2026/"
    },
    "curriculo": "curriculos/linkedin-4505620437.pdf"
+  },
+  {
+   "id": "indeed-edb498bfff1b1584",
+   "dia": "2026-12-23",
+   "titulo": "ENGENHEIRO DE DADOS (Bluesix Consultoria)",
+   "empresa": "Jobbol",
+   "contrato": "Não informado",
+   "local": "Brasil",
+   "modalidade": "Remoto",
+   "plataformas": [
+    "Indeed"
+   ],
+   "link": "https://br.indeed.com/viewjob?jk=edb498bfff1b1584",
+   "links": {
+    "Indeed": "https://br.indeed.com/viewjob?jk=edb498bfff1b1584"
+   },
+   "descricao": "Estruturar e manter fluxos de dados para apoiar o uso consistente das informações pela equipe.\n\nDescrição completa no link da vaga (Indeed).",
+   "tipo": "engenheiro",
+   "internacional": false,
+   "salario": {
+    "valor": "R$ 9.000 – R$ 13.000/mês",
+    "origem": "pesquisado",
+    "fonte_nome": "Estimativa de mercado por cargo e nível (JobRise 2026 / Jooble); a empresa não divulga faixa",
+    "fonte_url": "https://jobrise.io/pt/blog/tabela-de-salarios-tech-brasil-2026/"
+   },
+   "curriculo": "curriculos/indeed-edb498bfff1b1584.pdf"
   },
   {
    "id": "linkedin-4505944513",
