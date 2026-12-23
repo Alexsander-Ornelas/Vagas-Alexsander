@@ -1222,5 +1222,29 @@
   "chave": "chainlink labs|software engineer data",
   "motivo": "Cargo de engenharia de software (Data Feeds/blockchain), não é dados/BI",
   "em": "2026-12-20"
+ },
+ {
+  "id": "linkedin-post-460af7de99d7",
+  "chave": "todas as vagas|banco de talentos consultor a sap successfactors data migration",
+  "motivo": "Post compilado de vagas (SAP SuccessFactors/diversas), não é cargo de dados/BI",
+  "em": "2026-12-22"
+ },
+ {
+  "id": "linkedin-post-cd84773cfc8c",
+  "chave": "pedro luiz|analista de dados jr engenheiro de dados jr desenvolvedor full stack jr",
+  "motivo": "Post de candidato buscando emprego, não é vaga",
+  "em": "2026-12-22"
+ },
+ {
+  "id": "linkedin-post-65762ea78c01",
+  "chave": "guiamaneiro vagas remotas|engenheiro a de software full stack pleno people analytics guiamaneiro vagas",
+  "motivo": "Engenheiro de Software Full Stack, fora da área de dados/BI",
+  "em": "2026-12-22"
+ },
+ {
+  "id": "indeed-9fa1493757b2f3b8",
+  "chave": "asaas|engenheiro a de software full stack pleno people analytics",
+  "motivo": "Engenheiro de Software Full Stack, fora da área de dados/BI",
+  "em": "2026-12-22"
  }
 ]

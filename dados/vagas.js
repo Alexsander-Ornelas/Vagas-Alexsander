@@ -55,32 +55,6 @@ window.VAGAS_DADOS = {
    "curriculo": "curriculos/linkedin-post-09eee29b31d7.pdf"
   },
   {
-   "id": "linkedin-post-460af7de99d7",
-   "dia": "2026-12-22",
-   "titulo": "Banco de Talentos \\| Consultor\\(a\\) SAP SuccessFactors Data Migration",
-   "empresa": "Todas as Vagas",
-   "contrato": "Não informado",
-   "local": "Brasil",
-   "modalidade": "Remoto",
-   "plataformas": [
-    "LinkedIn (post)"
-   ],
-   "link": "https://www.linkedin.com/feed/",
-   "links": {
-    "LinkedIn (post)": "https://www.linkedin.com/feed/"
-   },
-   "descricao": "Todas as Vagas\n16 min • \nSeguir\n💼 AS MELHORES VAGAS DO DIA — Edição de Hoje \\(22/12/2026\\)\nCuradoria exclusiva com as principais posições abertas no mercado corporativo e de tecnologia \\(100% Remotas e Híbridas\\):\n1. 🔹 Analista Sistemas Pl\n🏢 Riachuelo · 100% Remoto\n🔗 https://lnkd.in/exQvi_EY\n2. 🔹 Analista de Faturamento Pleno - Temporário\n🏢 Zenvia Jobs · 100% Remoto\n🔗 https://lnkd.in/eixjpGMz\n3. 🔹 Analista Funcional pleno\n🏢 mazzatech · 100% Remoto\n🔗 https://lnkd.in/eHfgUYvg\n4. 🔹 Auxiliar Jurídico \\| Contencioso Cível - CMP\n🏢 TozziniFreire Advogados · 100% Remoto\n🔗 https://lnkd.in/e8R_RbFe\n5. 🔹 Engenheiro\\(a\\) de IA \\(Python & Soluções com IA\\) Sênior\n🏢 Semantix · 100% Remoto\n🔗 https://lnkd.in/eSy8N5C8\n6. 🔹 Profissional Analista de Engenharia de Automação Senior\n🏢 Radix · 100% Remoto\n🔗 https://lnkd.in/enX3sHiH\n7. 🔹 Banco de Talentos \\| Consultor\\(a\\) SAP SuccessFactors Data Migration\n🏢 Deloitte · 100% Remoto\n🔗 https://lnkd.in/enD5zVQx\n8. 🔹 Cloud Engineer Sênior\n🏢 Neogrid Carreiras · 100% Remoto\n🔗 https://lnkd.in/eXwNq9ad\n9. 🔹 Pessoa Coordenadora de Desenvolvimento de Software \\| Dados e Cloud\n🏢 Starian · 100% Remoto\n🔗 https://lnkd.in/en8wA7w4\n10. 🔹 Engenheiro de Dados Especialista\n🏢 Framework · 100% Remoto\n🔗 https://lnkd.in/edGJQNKk\n11. 🔹 Arquiteto de Dados Sr\n🏢 AM53 Tech Recruitment · 100% Remoto\n🔗 https://lnkd.in/es6dBdnB\n🔎 Explore e filtre mais de 78 mil vagas gratuitas em nosso portal:\nhttps://lnkd.in/ejkR_Gg9\n📲 Entre no Canal Oficial no WhatsApp para não perder novas vagas diárias:\nhttps://lnkd.in/eFGAS3KM\n#TodasAsVagas #MelhoresVagasDoDia #VagasRemotas #TrabalhoRemoto #HomeOffice #Emprego #Carreira #VagasTech\n… mais\nGostar\nComentar\nCompartilhar\nEnviar",
-   "tipo": "analista",
-   "internacional": false,
-   "salario": {
-    "valor": "R$ 6.000 – R$ 9.000/mês",
-    "origem": "pesquisado",
-    "fonte_nome": "Estimativa de mercado por cargo e nível (JobRise 2026 / Jooble); a empresa não divulga faixa",
-    "fonte_url": "https://jobrise.io/pt/blog/tabela-de-salarios-tech-brasil-2026/"
-   },
-   "curriculo": "curriculos/linkedin-post-460af7de99d7.pdf"
-  },
-  {
    "id": "linkedin-post-a34e9b224b41",
    "dia": "2026-12-22",
    "titulo": "R$ 5.000,00 / mês] Analista de Dados Júnior (100% Remoto)",
@@ -99,10 +73,10 @@ window.VAGAS_DADOS = {
    "tipo": "analista",
    "internacional": false,
    "salario": {
-    "valor": "R$ 4.000 – R$ 6.000/mês",
+    "valor": "R$ 5.000/mês",
     "origem": "pesquisado",
-    "fonte_nome": "Estimativa de mercado por cargo e nível (JobRise 2026 / Jooble); a empresa não divulga faixa",
-    "fonte_url": "https://jobrise.io/pt/blog/tabela-de-salarios-tech-brasil-2026/"
+    "fonte_nome": "Divulgado na própria publicação (SóRemoto Vagas)",
+    "fonte_url": ""
    },
    "curriculo": "curriculos/linkedin-post-a34e9b224b41.pdf"
   },
@@ -185,32 +159,6 @@ window.VAGAS_DADOS = {
    "curriculo": "curriculos/linkedin-post-2b00dcb990a1.pdf"
   },
   {
-   "id": "linkedin-post-cd84773cfc8c",
-   "dia": "2026-12-22",
-   "titulo": "Analista de dados Jr., Engenheiro de dados Jr. Desenvolvedor Full-Stack Jr.",
-   "empresa": "Pedro Luiz",
-   "contrato": "Não informado",
-   "local": "Brasil",
-   "modalidade": "Remoto",
-   "plataformas": [
-    "LinkedIn (post)"
-   ],
-   "link": "https://www.linkedin.com/feed/",
-   "links": {
-    "LinkedIn (post)": "https://www.linkedin.com/feed/"
-   },
-   "descricao": "Pedro Luiz\n • 3º e +\nAnalista de dados Jr., Engenheiro de dados Jr. Desenvolvedor Full-Stack Jr.\n44 min • \nSeguir\nBoa tarde, pessoal!\nEstou em busca de uma nova oportunidade profissional na área de Tecnologia da Informação.\nSou bacharel em Ciência da Computação e possuo experiência prática com desenvolvimento de software, Engenharia de Dados e Business Intelligence.\nTenho interesse em oportunidades como:\n- Desenvolvedor Full Stack / Back-end Jr;\n- Analista de Dados / BI Jr;\n- Engenheiro de Dados Jr;\n- Analista de Sistemas / TI.\nConhecimentos em SQL, Python, Power BI, DAX, Databricks, Azure, PHP, Laravel e JavaScript.\nEstou aberto a oportunidades presenciais na região de Monte Mor e Campinas, híbridas ou 100% remotas.\nSe sua empresa está contratando ou você conhece alguma oportunidade, ficarei muito grato por uma indicação ou compartilhamento!\nObrigado a todos!\nAmbev / Ambev Tech / Renault / Bosch Brasil / CI&T / IBM / Kyndryl / Samsung Electronics / John Deere / Deloitte / Capgemini / Sensedia / Daitan Solutions / CPQD / SiDi / Venturus / Instituto de Pesquisas ELDORADO / Thomson Reuters Brasil / BRP / BYD Brasil / @Accenture / Stefanini Brasil / NTT DATA / GFT Technologies / Zup Innovation / TOTVS / Mercado Livre / Nubank / BairesDev / TIVIT / Thoughtworks / Agibank / Matera / Sankhya / IOB, uma marca do Grupo IOB / Facti / ART IT Intelligent Technology T / Sodimac\n#OpenToWork #VagasTI #Tecnologia #Desenvolvimento #PowerBI #AnaliseDeDados\n… mais\nGostar\nComentar\nCompartilhar\nEnviar",
-   "tipo": "engenheiro",
-   "internacional": false,
-   "salario": {
-    "valor": "R$ 5.000 – R$ 7.000/mês",
-    "origem": "pesquisado",
-    "fonte_nome": "Estimativa de mercado por cargo e nível (JobRise 2026 / Jooble); a empresa não divulga faixa",
-    "fonte_url": "https://jobrise.io/pt/blog/tabela-de-salarios-tech-brasil-2026/"
-   },
-   "curriculo": "curriculos/linkedin-post-cd84773cfc8c.pdf"
-  },
-  {
    "id": "linkedin-post-ef51342d6842",
    "dia": "2026-12-22",
    "titulo": "VAGA ABERTA - Engenheiro de Dados - Remoto",
@@ -262,32 +210,6 @@ window.VAGAS_DADOS = {
     "fonte_url": "https://www.linkedin.com/jobs/view/4487945636/"
    },
    "curriculo": "curriculos/linkedin-4505442802.pdf"
-  },
-  {
-   "id": "linkedin-post-65762ea78c01",
-   "dia": "2026-12-22",
-   "titulo": "Engenheiro(a) de Software Full Stack Pleno (People Analytics) - GuiaManeiro Vagas",
-   "empresa": "GuiaManeiro Vagas Remotas",
-   "contrato": "CLT",
-   "local": "Brasil",
-   "modalidade": "Remoto",
-   "plataformas": [
-    "LinkedIn (post)"
-   ],
-   "link": "https://www.linkedin.com/feed/",
-   "links": {
-    "LinkedIn (post)": "https://www.linkedin.com/feed/"
-   },
-   "descricao": "GuiaManeiro Vagas Remotas\nTiago Vasconcelos • 2º\n27 min • \nParticipar\nVaga remota: Engenheiro(a) de Software Full Stack Pleno (People Analytics) no Asaas. Atuação 100% remota no Brasil, CLT em tempo integral, com front-end moderno, APIs REST e bancos de dados relacionais. Confira os detalhes e candidate-se pelo GuiaManeiro: https://lnkd.in/dHX_aQiG\n… mais\nEngenheiro(a) de Software Full Stack Pleno (People Analytics) - GuiaManeiro Vagas\nEngenheiro(a) de Software Full Stack Pleno (People Analytics) - GuiaManeiro Vagas\nguiamaneiro.com.br\n0 \n1 compartilhamento\n1 compartilhamento\nGostar\nComentar\nCompartilhar\nEnviar",
-   "tipo": "engenheiro",
-   "internacional": false,
-   "salario": {
-    "valor": "R$ 9.000 – R$ 13.000/mês",
-    "origem": "pesquisado",
-    "fonte_nome": "Estimativa de mercado por cargo e nível (JobRise 2026 / Jooble); a empresa não divulga faixa",
-    "fonte_url": "https://jobrise.io/pt/blog/tabela-de-salarios-tech-brasil-2026/"
-   },
-   "curriculo": "curriculos/linkedin-post-65762ea78c01.pdf"
   },
   {
    "id": "linkedin-4505457872",
@@ -367,32 +289,6 @@ window.VAGAS_DADOS = {
     "fonte_url": "https://jobrise.io/pt/blog/tabela-de-salarios-tech-brasil-2026/"
    },
    "curriculo": "curriculos/linkedin-post-197ac368cb8e.pdf"
-  },
-  {
-   "id": "indeed-9fa1493757b2f3b8",
-   "dia": "2026-12-22",
-   "titulo": "Engenheiro(a) de Software Full Stack Pleno (People Analytics)",
-   "empresa": "Asaas",
-   "contrato": "Não informado",
-   "local": "Brasil",
-   "modalidade": "Remoto",
-   "plataformas": [
-    "Indeed"
-   ],
-   "link": "https://br.indeed.com/viewjob?jk=9fa1493757b2f3b8",
-   "links": {
-    "Indeed": "https://br.indeed.com/viewjob?jk=9fa1493757b2f3b8"
-   },
-   "descricao": "Não tem problema, possibilitamos o trabalho remoto/home office. Modelar e implementar as permissões de acesso por cargo, nível hierárquico, time, período e pela…\n\nDescrição completa no link da vaga (Indeed).",
-   "tipo": "engenheiro",
-   "internacional": false,
-   "salario": {
-    "valor": "R$ 9.000 – R$ 13.000/mês",
-    "origem": "pesquisado",
-    "fonte_nome": "Estimativa de mercado por cargo e nível (JobRise 2026 / Jooble); a empresa não divulga faixa",
-    "fonte_url": "https://jobrise.io/pt/blog/tabela-de-salarios-tech-brasil-2026/"
-   },
-   "curriculo": "curriculos/indeed-9fa1493757b2f3b8.pdf"
   },
   {
    "id": "linkedin-post-7b40ace9f840",
