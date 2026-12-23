@@ -1,6 +1,6 @@
 // Arquivo reescrito pela automação a cada rodada. Não editar à mão.
 window.VAGAS_DADOS = {
- "atualizado_em": "2026-12-23T05:07:50-03:00",
+ "atualizado_em": "2026-12-23T08:48:04-03:00",
  "vagas": [
   {
    "id": "linkedin-4505624359",
@@ -54,6 +54,32 @@ window.VAGAS_DADOS = {
     "fonte_url": "https://jobrise.io/pt/blog/tabela-de-salarios-tech-brasil-2026/"
    },
    "curriculo": "curriculos/linkedin-post-958580bbced2.pdf"
+  },
+  {
+   "id": "linkedin-post-ca986a138c27",
+   "dia": "2026-12-23",
+   "titulo": "URGÊNCIA TECH] Analista de Dados Júnior (Stefanini Group) - Encerra hoje!",
+   "empresa": "SóRemoto Vagas",
+   "contrato": "Não informado",
+   "local": "Brasil",
+   "modalidade": "Remoto",
+   "plataformas": [
+    "LinkedIn (post)"
+   ],
+   "link": "https://www.linkedin.com/feed/",
+   "links": {
+    "LinkedIn (post)": "https://www.linkedin.com/feed/"
+   },
+   "descricao": "SóRemoto Vagas\n3 h • \nSeguir\n⚡ [URGÊNCIA TECH] Analista de Dados Júnior (Stefanini Group) - Encerra hoje!\n👉 Garanta sua vaga: https://lnkd.in/djktnR-K\n🔥 Processo seletivo acelerado | Início Imediato\n📍 Remoto\n🏃 Candidate-se antes que encerre: https://lnkd.in/djktnR-K\n#vagasremotas #homeoffice #trabalhoremoto #soremoto #vagas\n🔗 Mais vagas 100% remotas em: https://lnkd.in/d-bgCjTS\n… mais\nGostar\nComentar\nCompartilhar\nEnviar\nOs comentários foram desabilitados nesta publicação. Você ainda pode reagir ou compartilhá-la.",
+   "tipo": "analista",
+   "internacional": false,
+   "salario": {
+    "valor": "R$ 4.000 – R$ 6.000/mês",
+    "origem": "pesquisado",
+    "fonte_nome": "Estimativa de mercado por cargo e nível (JobRise 2026 / Jooble); a empresa não divulga faixa",
+    "fonte_url": "https://jobrise.io/pt/blog/tabela-de-salarios-tech-brasil-2026/"
+   },
+   "curriculo": "curriculos/linkedin-post-ca986a138c27.pdf"
   },
   {
    "id": "linkedin-4505620437",
