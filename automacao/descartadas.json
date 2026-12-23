@@ -1336,5 +1336,65 @@
   "chave": "viumavaga tech hub|nova vaga engenheiro a de dados pleno remoto brasil",
   "motivo": "mesma vaga CI&T já enviada",
   "em": "2026-12-23"
+ },
+ {
+  "id": "linkedin-post-67bfd835b4b5",
+  "chave": "devagas|dados remoto analista de dados junior tecnologia comunidade cafe bugado",
+  "motivo": "Repetida: Café Bugado, já descartada antes (sem vaga de dados aplicável)",
+  "em": "2026-12-23"
+ },
+ {
+  "id": "linkedin-post-bed2fde040c5",
+  "chave": "vagas remotas|analista de dados clt emprego 100 remoto",
+  "motivo": "Duplicada: mesma vaga da DTI Digital (Vagas Remotas), já enviada em candidatura anterior",
+  "em": "2026-12-23"
+ },
+ {
+  "id": "linkedin-post-d847da7264e9",
+  "chave": "soremoto vagas|100 home office analista de dados",
+  "motivo": "Duplicada: mesma vaga da DTI Digital (SóRemoto), já enviada em candidatura anterior",
+  "em": "2026-12-23"
+ },
+ {
+  "id": "linkedin-post-ef51342d6842",
+  "chave": "nathaly brito|vaga aberta engenheiro de dados remoto",
+  "motivo": "Fora do nível: link oficial (Gateware) é Engenheiro de Dados SR (sênior)",
+  "em": "2026-12-23"
+ },
+ {
+  "id": "linkedin-post-2b00dcb990a1",
+  "chave": "rdv robo de vagas|vaga remota engenheiro a de dados remoto",
+  "motivo": "Duplicada: mesma vaga da Mesha Tecnologia já enviada (linkedin-4494726103)",
+  "em": "2026-12-23"
+ },
+ {
+  "id": "linkedin-post-a34e9b224b41",
+  "chave": "soremoto vagas|r 5 000 00 mes analista de dados junior 100 remoto",
+  "motivo": "Duplicada: vaga da 200dev (Analista de Dados Júnior), já enviada por e-mail",
+  "em": "2026-12-23"
+ },
+ {
+  "id": "indeed-7f48a29bd2c497dd",
+  "chave": "sylision|analista de dados produtos e estrategia comercial",
+  "motivo": "Duplicada: mesma vaga da Viacerta Financeira (gupy-12941708), já enviada",
+  "em": "2026-12-23"
+ },
+ {
+  "id": "linkedin-4505442802",
+  "chave": "matrix usa|data engineer",
+  "motivo": "Incompatível: exige espanhol (Spanish is Must) e Hadoop/Airflow/Kubernetes",
+  "em": "2026-12-23"
+ },
+ {
+  "id": "linkedin-4505457872",
+  "chave": "exadel|middle data engineer sql scala apache spark",
+  "motivo": "Incompatível: exige experiência profissional prática em Scala",
+  "em": "2026-12-23"
+ },
+ {
+  "id": "linkedin-post-09eee29b31d7",
+  "chave": "vagas home office brasil|engenheiro de dados pleno spread tecnologia",
+  "motivo": "Duplicada: mesma vaga da Spread (gupy-12949320), já enviada em 29/11 e congelada pela empresa",
+  "em": "2026-12-23"
  }
 ]
