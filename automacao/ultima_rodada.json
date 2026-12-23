@@ -1,26 +1,8 @@
 {
- "quando": "2026-12-23T16:51:52-03:00",
- "novas": [
-  {
-   "id": "linkedin-4505923870",
-   "titulo": "Data Analyst",
-   "empresa": "Tort Experts",
-   "plataforma": "LinkedIn"
-  },
-  {
-   "id": "linkedin-4505977256",
-   "titulo": "Data Engineer | GxP Compliance",
-   "empresa": "Tata Consultancy Services",
-   "plataforma": "LinkedIn (Simplificada)"
-  },
-  {
-   "id": "linkedin-post-9ac2993ea1af",
-   "titulo": "Estamos contratando! Data Analyst – Help Strategy Products",
-   "empresa": "Haide Padilla",
-   "plataforma": "LinkedIn (post)"
-  }
- ],
+ "quando": "2026-12-23T17:36:54-03:00",
+ "novas": [],
  "buscas": [
-  "busca_local.json"
+  "busca_publicas.json",
+  "busca_email_ok.json"
  ]
 }
