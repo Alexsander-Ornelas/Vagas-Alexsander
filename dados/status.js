@@ -2836,14 +2836,15 @@ window.STATUS_DADOS = {
    "plataforma": "LinkedIn",
    "candidatura": "22/12/2026",
    "data_aprox": "2026-12-22",
-   "status": "Aguardando retorno",
-   "etapa": "Candidatura enviada pela automação (pedido pelo site)",
+   "status": "Banco de talentos",
+   "etapa": "Seu currículo está no banco de talentos da empresa",
    "etapa_atual": null,
    "etapas_total": null,
-   "observacao": "",
+   "observacao": "E-mail de linkedin.com em 23/12/2026",
    "link": "https://www.linkedin.com/jobs/view/4503319357/",
    "automatica": true,
-   "aplicada_em": "2026-12-22T23:45:10-03:00"
+   "aplicada_em": "2026-12-22T23:45:10-03:00",
+   "fonte_email": true
   },
   {
    "titulo": "ANALISTA DE CIÊNCIA DE DADOS E INTELIGÊNCIA ARTIFICIAL",
@@ -3024,5 +3025,5 @@ window.STATUS_DADOS = {
    "conectada": true
   }
  ],
- "email_lido_em": "Gmail, lido em 23/12/2026 às 12:15"
+ "email_lido_em": "Gmail, lido em 23/12/2026 às 16:15"
 };
