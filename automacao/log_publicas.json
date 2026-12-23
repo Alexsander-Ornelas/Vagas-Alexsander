@@ -19,31 +19,31 @@
  },
  "brutas": {
   "Gupy": {
-   "n": 323,
+   "n": 321,
    "mais_recente": "2026-12-22"
   }
  },
  "total_aprovadas": 0,
- "ultima_ok": "2026-12-22",
+ "ultima_ok": "2026-12-23",
  "descartes": {
+  "local": {
+   "n": 12,
+   "ex": [
+    "ANALISTA DE DADOS E RELACIONAMENTO FINANCEIRO JÚNIOR | BELO ",
+    "Analista de Dados II",
+    "Analista Pleno de Qualidade e Dados | Consignado",
+    "Analista de Dados PL ",
+    "PESSOA ANALISTA DE SOLUÇÕES E DADOS DE TI PL"
+   ]
+  },
   "cargo/nível": {
-   "n": 81,
+   "n": 85,
    "ex": [
     "Analista Engenharia Dados Sênior",
     "0911-  Analista de Dados (Foco em ML/IA) - Sicredi União MS/",
     "Analista de Dados Sênior ",
     "Analista de Inteligência de Dados Sr - Randon Unidade - Arar",
     "Analista de Inteligência de Dados Sênior (Controladoria) - R"
-   ]
-  },
-  "local": {
-   "n": 11,
-   "ex": [
-    "Analista de Dados II",
-    "Analista Pleno de Qualidade e Dados | Consignado",
-    "Analista de Dados PL ",
-    "PESSOA ANALISTA DE SOLUÇÕES E DADOS DE TI PL",
-    "Banco de Talentos - 13060730 - Engenheiro de Dados Pleno"
    ]
   },
   "pcd": {
