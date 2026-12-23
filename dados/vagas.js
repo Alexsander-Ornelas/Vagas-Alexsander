@@ -1,7 +1,87 @@
 // Arquivo reescrito pela automação a cada rodada. Não editar à mão.
 window.VAGAS_DADOS = {
- "atualizado_em": "2026-12-23T04:15:35-03:00",
+ "atualizado_em": "2026-12-23T05:07:50-03:00",
  "vagas": [
+  {
+   "id": "linkedin-4505624359",
+   "dia": "2026-12-23",
+   "titulo": "Analista Business Intelligence Junior | Devlog",
+   "empresa": "iFood",
+   "contrato": "Não informado",
+   "local": "Brasil",
+   "modalidade": "Remoto",
+   "plataformas": [
+    "LinkedIn"
+   ],
+   "link": "https://www.linkedin.com/jobs/view/4505624359/",
+   "links": {
+    "LinkedIn": "https://www.linkedin.com/jobs/view/4505624359/"
+   },
+   "descricao": "Nosso modo de fazer no time\n Aqui, BI é diferente. Com um olhar equilibrado entre dados e negócios, somos responsáveis por transformar desafios estratégicos em soluções concretas — usando dados, tecnologia e inteligência artificial.\nRecebemos problemas reais do planejamento estratégico e conduzimos projetos de transformação com começo, meio e fim. A cada ciclo, novos temas surgem, novas áreas entram em jogo e novas conexões precisam ser construídas.\nNa rotina, estruturamos hipóteses, investigamos cenários, conectamos diferentes áreas e transformamos análises em decisões. Tudo isso com autonomia senso de dono e espaço real para gerar impacto.\n Seu Cardápio Diário\n - Estruturar problemas complexos e transformá-los em hipóteses investigáveis;\n- Construir análises, diagnósticos e dashboards para apoiar decisões estratégicas;\n- Conduzir projetos de transformação de ponta a ponta, do diagnóstico à transição para o time de negócio;\n- Conectar dados, processos e áreas (produto, logística, dados, comercial) para gerar impacto real;\n- Comunicar insights com clareza por meio de storytelling com dados e gestão de stakeholders;\n- Atuar em projetos variados a cada ciclo — incluindo incentivos financeiros com gamificação e investigações de fraude na plataforma.\n Ingredientes que buscamos\n - Perfil equilibrado entre dados e negócios, com forte capacidade analítica; \n- Habilidade para estruturar problemas, levantar hipóteses e apresentar conclusões com clareza; \n- Boa comunicação e facilidade para colaborar com diferentes áreas; \n- Repertório de storytelling com dados; \n- Proatividade, senso de dono e obsessão genuína pelos processos do negócio;Conhecimento básico em IA generativa. \n Será um diferencial\n - SQL e/ou Python;\n- Experiência em consultoria, empresa júnior ou grupos acadêmicos;\n Sobre nós\n No iFood, acreditamos na força da diversidade para gerar #Inovação e atingir #Resultados incríveis, por isso, não fazemos distinção para candidatos com deficiência, gênero, orientação sexual, raça/etnia, idade, origem, constituição familiar e estética. Temos grupos compostos por foodlovers voluntários, onde falamos sobre Raça, Gênero, LGBTQI+ e PcD. Queremos ser a empresa onde pessoas escolham como lugar para se desenvolver e contribuir para a realização de sonhos, #AllTogether.\nConheça nossas iniciativas →\n Você tem fome de que?\n Nós, FoodLovers, temos fome de inovação e resultado. Buscamos sempre fazer o nosso melhor, pensando \"fora da caixa\" e atuando com agilidade e respon",
+   "tipo": "analista",
+   "li_ap": "externa",
+   "internacional": false,
+   "salario": {
+    "valor": "R$ 4.000 – R$ 6.000/mês",
+    "origem": "pesquisado",
+    "fonte_nome": "Estimativa de mercado por cargo e nível (JobRise 2026 / Jooble); a empresa não divulga faixa",
+    "fonte_url": "https://jobrise.io/pt/blog/tabela-de-salarios-tech-brasil-2026/"
+   },
+   "curriculo": "curriculos/linkedin-4505624359.pdf"
+  },
+  {
+   "id": "linkedin-post-958580bbced2",
+   "dia": "2026-12-23",
+   "titulo": "URGÊNCIA TECH] Analista de Dados Júnior - Encerra hoje!",
+   "empresa": "SóRemoto Vagas",
+   "contrato": "Não informado",
+   "local": "Brasil",
+   "modalidade": "Remoto",
+   "plataformas": [
+    "LinkedIn (post)"
+   ],
+   "link": "https://www.linkedin.com/feed/",
+   "links": {
+    "LinkedIn (post)": "https://www.linkedin.com/feed/"
+   },
+   "descricao": "SóRemoto Vagas\n2 h • \nSeguir\n⚡ [URGÊNCIA TECH] Analista de Dados Júnior - Encerra hoje!\n👉 Garanta sua vaga: https://lnkd.in/dbYvprFW\n🔥 Processo seletivo acelerado | Início Imediato\n📍 Remoto\n🛠️ Stack: Dados\n🏃 Candidate-se antes que encerre: https://lnkd.in/dbYvprFW\n#vagasremotas #homeoffice #trabalhoremoto #soremoto #vagas\n🔗 Mais vagas 100% remotas em: https://lnkd.in/d-bgCjTS\n… mais\n1 reação\n1\nGostar\nComentar\nCompartilhar\nEnviar\nOs comentários foram desabilitados nesta publicação. Você ainda pode reagir ou compartilhá-la.",
+   "tipo": "analista",
+   "internacional": false,
+   "salario": {
+    "valor": "R$ 4.000 – R$ 6.000/mês",
+    "origem": "pesquisado",
+    "fonte_nome": "Estimativa de mercado por cargo e nível (JobRise 2026 / Jooble); a empresa não divulga faixa",
+    "fonte_url": "https://jobrise.io/pt/blog/tabela-de-salarios-tech-brasil-2026/"
+   },
+   "curriculo": "curriculos/linkedin-post-958580bbced2.pdf"
+  },
+  {
+   "id": "linkedin-4505620437",
+   "dia": "2026-12-23",
+   "titulo": "Engenheiro de Dados",
+   "empresa": "Jobbol",
+   "contrato": "Não informado",
+   "local": "Brasília, DF",
+   "modalidade": "Não informado",
+   "plataformas": [
+    "LinkedIn"
+   ],
+   "link": "https://www.linkedin.com/jobs/view/4505620437/",
+   "links": {
+    "LinkedIn": "https://www.linkedin.com/jobs/view/4505620437/"
+   },
+   "descricao": "Empresa de Consultoria em RH busca profissional Engenheiro de Dados em Brasília.\nA Bluesix é uma empresa especializada em soluções tecnológicas e inovação digital. Oferecemos serviços de desenvolvimento de software e consultoria em tecnologia da informação.\n Responsabilidades\n Estruturar e manter fluxos de dados para apoiar o uso consistente das informações pela equipe. Apoiar a integração entre diferentes fontes de dados, garantindo organização e disponibilidade para análise. Realizar acompanhamento da qualidade e da integridade dos dados ao longo dos processos de tratamento e armazenamento. Colaborar com equipes internas para atender necessidades de informação e apoiar a evolução das soluções de dados.\nAtuações anteriores em Arquiteto de Dados, Cientista de Dados, Analista de Dados ou Engenheiro de Big Data podem indicar afinidade com algumas das atividades desta posição.\n Requisitos Desejáveis\n Escolaridade: Ensino superior completo\n Experiência: Necessário experiência\n Remuneração e Benefícios\n - Salário: Enviar pretensão salarial\n- Benefícios a combinar\n Informações Adicionais\n - Contrato: Home Office. Modalidade 100% remota. Candidatos de Águas Claras, Taguatinga, Samambaia ou Sobradinho também são considerados para esta vaga.\n- Período: Tempo Integral\n- Jornada: A combinar",
+   "tipo": "engenheiro",
+   "li_ap": "externa",
+   "internacional": false,
+   "salario": {
+    "valor": "R$ 9.000 – R$ 13.000/mês",
+    "origem": "pesquisado",
+    "fonte_nome": "Estimativa de mercado por cargo e nível (JobRise 2026 / Jooble); a empresa não divulga faixa",
+    "fonte_url": "https://jobrise.io/pt/blog/tabela-de-salarios-tech-brasil-2026/"
+   },
+   "curriculo": "curriculos/linkedin-4505620437.pdf"
+  },
   {
    "id": "linkedin-post-8b152bbab74c",
    "dia": "2026-12-19",

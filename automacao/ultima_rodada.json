@@ -1,8 +1,26 @@
 {
- "quando": "2026-12-23T04:15:35-03:00",
- "novas": [],
+ "quando": "2026-12-23T05:07:50-03:00",
+ "novas": [
+  {
+   "id": "linkedin-4505620437",
+   "titulo": "Engenheiro de Dados",
+   "empresa": "Jobbol",
+   "plataforma": "LinkedIn"
+  },
+  {
+   "id": "linkedin-4505624359",
+   "titulo": "Analista Business Intelligence Junior | Devlog",
+   "empresa": "iFood",
+   "plataforma": "LinkedIn"
+  },
+  {
+   "id": "linkedin-post-958580bbced2",
+   "titulo": "URGÊNCIA TECH] Analista de Dados Júnior - Encerra hoje!",
+   "empresa": "SóRemoto Vagas",
+   "plataforma": "LinkedIn (post)"
+  }
+ ],
  "buscas": [
-  "busca_publicas.json",
-  "busca_email_ok.json"
+  "busca_local.json"
  ]
 }
