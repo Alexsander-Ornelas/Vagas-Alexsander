@@ -1,5 +1,5 @@
 {
- "desde": "2026-12-21",
+ "desde": "2026-12-22",
  "plataformas": {
   "Gupy": {
    "ok": true,
@@ -8,7 +8,7 @@
   },
   "Sólides": {
    "ok": true,
-   "requisicoes": 40,
+   "requisicoes": 35,
    "aprovadas": 0
   },
   "Trampos": {
@@ -20,36 +20,30 @@
  "brutas": {
   "Gupy": {
    "n": 321,
-   "mais_recente": "2026-12-22"
+   "mais_recente": "2026-12-23"
   }
  },
  "total_aprovadas": 0,
  "ultima_ok": "2026-12-23",
  "descartes": {
+  "cargo/nível": {
+   "n": 39,
+   "ex": [
+    "Analista de Dados Sênior",
+    "Analista Engenharia Dados Sênior",
+    "0911-  Analista de Dados (Foco em ML/IA) - Sicredi União MS/",
+    "Analista de Dados Sênior ",
+    "Engenheiro de Dados Sênior"
+   ]
+  },
   "local": {
-   "n": 12,
+   "n": 7,
    "ex": [
     "ANALISTA DE DADOS E RELACIONAMENTO FINANCEIRO JÚNIOR | BELO ",
     "Analista de Dados II",
     "Analista Pleno de Qualidade e Dados | Consignado",
     "Analista de Dados PL ",
     "PESSOA ANALISTA DE SOLUÇÕES E DADOS DE TI PL"
-   ]
-  },
-  "cargo/nível": {
-   "n": 85,
-   "ex": [
-    "Analista Engenharia Dados Sênior",
-    "0911-  Analista de Dados (Foco em ML/IA) - Sicredi União MS/",
-    "Analista de Dados Sênior ",
-    "Analista de Inteligência de Dados Sr - Randon Unidade - Arar",
-    "Analista de Inteligência de Dados Sênior (Controladoria) - R"
-   ]
-  },
-  "pcd": {
-   "n": 1,
-   "ex": [
-    "Pessoa Engenheira de Dados Pleno -  Vaga exclusiva para pess"
    ]
   }
  }

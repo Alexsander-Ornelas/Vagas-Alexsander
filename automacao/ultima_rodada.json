@@ -1,14 +1,8 @@
 {
- "quando": "2026-12-23T08:48:04-03:00",
- "novas": [
-  {
-   "id": "linkedin-post-ca986a138c27",
-   "titulo": "URGÊNCIA TECH] Analista de Dados Júnior (Stefanini Group) - Encerra hoje!",
-   "empresa": "SóRemoto Vagas",
-   "plataforma": "LinkedIn (post)"
-  }
- ],
+ "quando": "2026-12-23T11:48:37-03:00",
+ "novas": [],
  "buscas": [
-  "busca_local.json"
+  "busca_publicas.json",
+  "busca_email_ok.json"
  ]
 }
