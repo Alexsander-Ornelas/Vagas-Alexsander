@@ -1703,14 +1703,15 @@ window.STATUS_DADOS = {
    "plataforma": "LinkedIn",
    "candidatura": "08/12/2026",
    "data_aprox": "2026-12-08",
-   "status": "Aguardando retorno",
-   "etapa": "Candidatura enviada pela automação (pedido pelo site)",
+   "status": "Banco de talentos",
+   "etapa": "Seu currículo está no banco de talentos da empresa",
    "etapa_atual": null,
    "etapas_total": null,
-   "observacao": "",
+   "observacao": "E-mail de vtex.com.br em 23/12/2026",
    "link": "https://www.linkedin.com/jobs/view/4474968083/",
    "automatica": true,
-   "aplicada_em": "2026-12-08T14:44:09-03:00"
+   "aplicada_em": "2026-12-08T14:44:09-03:00",
+   "fonte_email": true
   },
   {
    "titulo": "Data Engineer",
@@ -2788,11 +2789,11 @@ window.STATUS_DADOS = {
    "plataforma": "LinkedIn",
    "candidatura": "17/12/2026",
    "data_aprox": "2026-12-17",
-   "status": "Não avançou",
-   "etapa": "Candidatura recusada",
+   "status": "Em andamento",
+   "etapa": "Entrevista solicitado(a) (23/12/2026)",
    "etapa_atual": null,
    "etapas_total": null,
-   "observacao": "E-mail de linkedin.com em 20/12/2026",
+   "observacao": "E-mail de Karina Misiuk Munhos em 23/12/2026",
    "link": "https://www.linkedin.com/jobs/view/4502134859/",
    "automatica": true,
    "aplicada_em": "2026-12-17T23:48:26-03:00",
@@ -3023,5 +3024,5 @@ window.STATUS_DADOS = {
    "conectada": true
   }
  ],
- "email_lido_em": "Gmail, lido em 23/12/2026 às 00:15"
+ "email_lido_em": "Gmail, lido em 23/12/2026 às 12:15"
 };
