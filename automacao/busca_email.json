@@ -2000,5 +2000,89 @@
   "sal": "",
   "link": "https://br.indeed.com/viewjob?jk=778e92f95bf8557c",
   "desc": "Na M. Dias Branco, acreditamos que a qualidade de vida no trabalho e o desenvolvimento das pessoas são essenciais para o nosso sucesso."
+ },
+ {
+  "id": "indeed-edb498bfff1b1584",
+  "src": [
+   "Indeed"
+  ],
+  "tit": "ENGENHEIRO DE DADOS (Bluesix Consultoria)",
+  "emp": "Jobbol",
+  "dia": "2026-12-23",
+  "loc_txt": "Remoto",
+  "remoto": true,
+  "sal": "",
+  "link": "https://br.indeed.com/viewjob?jk=edb498bfff1b1584",
+  "desc": "Estruturar e manter fluxos de dados para apoiar o uso consistente das informações pela equipe."
+ },
+ {
+  "id": "indeed-85378b9798136b43",
+  "src": [
+   "Indeed"
+  ],
+  "tit": "Analista de CX Sênior com foco em CRM e Dados (CLT) | Remoto",
+  "emp": "Gran",
+  "dia": "2026-12-23",
+  "loc_txt": "Remoto",
+  "remoto": true,
+  "sal": "",
+  "link": "https://br.indeed.com/viewjob?jk=85378b9798136b43",
+  "desc": "Experiência com plataformas de CRM, como Salesforce Marketing Cloudou similares. Ensino superior completo em Estatística, Matemática, Ciência de Dados,…"
+ },
+ {
+  "id": "indeed-6809a641c6ccc666",
+  "src": [
+   "Indeed"
+  ],
+  "tit": "ANALISTA JR OPERACOES E MONITORAMENTO LOGISTICO",
+  "emp": "iFood",
+  "dia": "2026-12-23",
+  "loc_txt": "Remoto",
+  "remoto": true,
+  "sal": "",
+  "link": "https://br.indeed.com/viewjob?jk=6809a641c6ccc666",
+  "desc": "Disponibilidade para atuação em plantões nos finais de semana e períodos críticos. Executar extrações e automações de análises e rotinas com SQL e scripts,…"
+ },
+ {
+  "id": "indeed-1ed33fa692c26ea3",
+  "src": [
+   "Indeed"
+  ],
+  "tit": "[Suporte] Analista de Suporte Técnico Pleno | Logística Recintos Aduaneiros (Remoto)",
+  "emp": "TOTVS",
+  "dia": "2026-12-23",
+  "loc_txt": "Remoto",
+  "remoto": true,
+  "sal": "",
+  "link": "https://br.indeed.com/viewjob?jk=1ed33fa692c26ea3",
+  "desc": "Conhecimento em lógica de programação e bancos de dados (SQL intermediário, Oracle e MySQL). Conhecimento em integrações com sistemas governamentais (Siscomex e…"
+ },
+ {
+  "id": "indeed-5be92b05319797c6",
+  "src": [
+   "Indeed"
+  ],
+  "tit": "Pessoa Analista de Suporte de Infraestrutura de TI - Suporte N1 (Remoto) - Afirmativa para PcD - 8668",
+  "emp": "Starian",
+  "dia": "2026-12-23",
+  "loc_txt": "Remoto",
+  "remoto": true,
+  "sal": "",
+  "link": "https://br.indeed.com/viewjob?jk=5be92b05319797c6",
+  "desc": "Experiência com ferramentas de acesso remoto e de abertura de chamados. Vaga exclusiva para pessoas com deficiência (PCD), em modelo Híbrido, para integrar o…"
+ },
+ {
+  "id": "indeed-3d788d07055f42af",
+  "src": [
+   "Indeed"
+  ],
+  "tit": "Analista Financeiro(a)",
+  "emp": "Dot Digital Group",
+  "dia": "2026-12-23",
+  "loc_txt": "Remoto",
+  "remoto": true,
+  "sal": "",
+  "link": "https://br.indeed.com/viewjob?jk=3d788d07055f42af",
+  "desc": "Verba de Sophia de R$ 2.000,00 (auxílio educação); Vivência com ferramentas de RPA (Robotic Process Automation) ou IA aplicada a processos financeiros."
  }
 ]
