@@ -1,8 +1,7 @@
 {
- "quando": "2026-12-23T00:17:41-03:00",
+ "quando": "2026-12-23T00:48:58-03:00",
  "novas": [],
  "buscas": [
-  "busca_publicas.json",
-  "busca_email_ok.json"
+  "busca_local.json"
  ]
 }
