@@ -2042,5 +2042,117 @@
   "sal": "",
   "link": "https://br.indeed.com/viewjob?jk=ffb46e1b6cb5fce3",
   "desc": "Desejável experiência em integração contínua, automação; Auxílio creche ou babá para crianças até 6 anos e 11 meses;"
+ },
+ {
+  "id": "indeed-02e6197b8574b45f",
+  "src": [
+   "Indeed"
+  ],
+  "tit": "ENGENHEIRO SAP (Pantheon Inc)",
+  "emp": "Jobbol",
+  "dia": "2026-12-22",
+  "loc_txt": "Remoto",
+  "remoto": true,
+  "sal": "",
+  "link": "https://br.indeed.com/viewjob?jk=02e6197b8574b45f",
+  "desc": "Apoiar a análise de necessidades de negócio e a tradução dessas demandas em soluções aderentes ao ambiente SAP."
+ },
+ {
+  "id": "indeed-481bff64f84b3323",
+  "src": [
+   "Indeed"
+  ],
+  "tit": "Analista de Redes e de Comunicação de Dados - Pleno (Vaga inclui PCD)",
+  "emp": "THS Tecnologia",
+  "dia": "2026-12-22",
+  "loc_txt": "Remoto",
+  "remoto": true,
+  "sal": "R$ 7.384,26/mês",
+  "link": "https://br.indeed.com/viewjob?jk=481bff64f84b3323",
+  "desc": "E) Planejar e administrar ambientes virtualizados e em nuvem, abrangendo plataformas como VMware, Hyper-V, AWS, Azure e Google Cloud, alinhando requisitos de…"
+ },
+ {
+  "id": "indeed-582878a1258a8515",
+  "src": [
+   "Indeed"
+  ],
+  "tit": "Analista Administrativo Pleno",
+  "emp": "Mooven",
+  "dia": "2026-12-22",
+  "loc_txt": "Remoto",
+  "remoto": true,
+  "sal": "",
+  "link": "https://br.indeed.com/viewjob?jk=582878a1258a8515",
+  "desc": "Conhecimento em sistemas ERP, preferencialmente SAP. O que nos move: três valores guiam o nosso dia a dia. Conhecimento em mapeamento de processos e regras de…"
+ },
+ {
+  "id": "indeed-14f7ca78b4d6dde8",
+  "src": [
+   "Indeed"
+  ],
+  "tit": "Analista de Remuneração e Analytics Sr.",
+  "emp": "Cibra",
+  "dia": "2026-12-22",
+  "loc_txt": "Remoto",
+  "remoto": true,
+  "sal": "",
+  "link": "https://br.indeed.com/viewjob?jk=14f7ca78b4d6dde8",
+  "desc": "Elaborar, consolidar e acompanhar o orçamento e o dimensionamento de pessoal, realizando projeções, simulações e análises, de acordo com as diretrizes da Cibra."
+ },
+ {
+  "id": "indeed-170fdb7fc72c3e07",
+  "src": [
+   "Indeed"
+  ],
+  "tit": "Analista QA Junior",
+  "emp": "MTP Métodos e Tecnologia – Brasil",
+  "dia": "2026-12-22",
+  "loc_txt": "Remoto",
+  "remoto": true,
+  "sal": "",
+  "link": "https://br.indeed.com/viewjob?jk=170fdb7fc72c3e07",
+  "desc": "Executar scripts de testes automatizados em sistemas web e mobile, contemplando testes funcionais, integrados e de aceitação;"
+ },
+ {
+  "id": "indeed-69917dbed1b8f7f0",
+  "src": [
+   "Indeed"
+  ],
+  "tit": "Analista de Sistemas de Automação - Pleno (Vaga inclui PCD)",
+  "emp": "THS Tecnologia",
+  "dia": "2026-12-22",
+  "loc_txt": "Remoto",
+  "remoto": true,
+  "sal": "R$ 8.755,20/mês",
+  "link": "https://br.indeed.com/viewjob?jk=69917dbed1b8f7f0",
+  "desc": "B) Denvolver e manter pipelines CI/CD com Jenkins, GitLab CI/CD, GitHub Actions ou Argo CD, garantindo versionamento, testes automatizados e entregas contínuas…"
+ },
+ {
+  "id": "indeed-33d9cf56d1a107a3",
+  "src": [
+   "Indeed"
+  ],
+  "tit": "Analista de Treinamento",
+  "emp": "5C Company LLC",
+  "dia": "2026-12-21",
+  "loc_txt": "Remoto",
+  "remoto": true,
+  "sal": "R$ 4.000/mês",
+  "link": "https://br.indeed.com/viewjob?jk=33d9cf56d1a107a3",
+  "desc": "Conduzir integração, nesting, treinamentos de vendas e sessões de reciclagem para Representantes de Vendas. Experiência anterior com docência, treinamento ou…"
+ },
+ {
+  "id": "indeed-dbe2063e8d380237",
+  "src": [
+   "Indeed"
+  ],
+  "tit": "[Fiscal] Analista Fiscal Pleno",
+  "emp": "CONTABILIZEI",
+  "dia": "2026-12-21",
+  "loc_txt": "Remoto",
+  "remoto": true,
+  "sal": "",
+  "link": "https://br.indeed.com/viewjob?jk=dbe2063e8d380237",
+  "desc": "Analisar processos, procedimentos e riscos tributarios envolvendo a operação fiscal resultando em mais eficiencia e assertividade nas atividades desenvolvidas…"
  }
 ]
