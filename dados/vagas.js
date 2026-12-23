@@ -1,6 +1,6 @@
 // Arquivo reescrito pela automação a cada rodada. Não editar à mão.
 window.VAGAS_DADOS = {
- "atualizado_em": "2026-12-23T11:48:37-03:00",
+ "atualizado_em": "2026-12-23T13:17:25-03:00",
  "vagas": [
   {
    "id": "linkedin-4505624359",
@@ -82,6 +82,32 @@ window.VAGAS_DADOS = {
    "curriculo": "curriculos/linkedin-post-ca986a138c27.pdf"
   },
   {
+   "id": "linkedin-post-ef4effd286d7",
+   "dia": "2026-12-23",
+   "titulo": "Experiência técnica em dados ou como DBA.",
+   "empresa": "Recruta | Vagas Home Office",
+   "contrato": "CLT",
+   "local": "Brasil",
+   "modalidade": "Remoto",
+   "plataformas": [
+    "LinkedIn (post)"
+   ],
+   "link": "https://www.linkedin.com/feed/",
+   "links": {
+    "LinkedIn (post)": "https://www.linkedin.com/feed/"
+   },
+   "descricao": "Recruta | Vagas Home Office\n9 min • \nSeguir\nPessoa Coordenadora de Desenvolvimento de Software | Dados e Cloud | Starian\nModalidade: 100% Remoto\nContratação: Efetivo (CLT)\nPublicação: 22/12/2026\nPrazo de inscrição: 31/12/2026\nVaga também para PcD\nAtividades:\nLiderar e desenvolver equipes de tecnologia por meio de mentorias, feedbacks e planos de desenvolvimento.\nAcompanhar indicadores de desempenho, metas, SLAs, orçamento e métricas de produto.\nGerenciar atividades de sustentação e integração com equipes de Suporte.\nApoiar iniciativas de infraestrutura, cloud, segurança e dados.\nAlinhar resultados e estratégias com stakeholders.\nPromover qualidade, colaboração, inovação e melhoria contínua.\nIncentivar o uso de Inteligência Artificial para otimizar processos e resultados.\nRequisitos:\nFormação em TI ou áreas correlatas.\nExperiência na liderança de equipes de tecnologia, incluindo profissionais seniores.\nConhecimento ou experiência em dados, bancos de dados, infraestrutura e cloud.\nVivência com equipes multidisciplinares e metodologias ágeis.\nConhecimento em qualidade de código e arquitetura de software.\nExperiência com gestão de indicadores e metas.\nConhecimento ou interesse em tecnologias de Inteligência Artificial.\nDiferenciais:\nExperiência técnica em dados ou como DBA.\nVivência com construção ou evolução de Data Lake.\nExperiência com sustentação, plataformas, segurança e gestão de SLAs.\nLiderança de equipes com aproximadamente 20 pessoas.\nConhecimento em SaaS ou indústria da construção civil.\nBenefícios:\nVale-alimentação/refeição.\nPlano de saúde e odontológico.\nAuxílio home office.\nParticipação nos Lucros e Resultados.\nVoucher para Kit Setup.\nSeguro de vida e Day Off de aniversário.\nGoGood, Conexa e programas de saúde e bem-estar.\nParcerias e descontos.\nInscreva-se: https://lnkd.in/g-Yhprgf\n⚠️ Importante: apenas divulgamos as vagas. Inscrições e dúvidas devem ser tratadas diretamente com as empresas.\nSiga a página para mais vagas: Recruta | Vagas Home Office\n… mais\nPessoa Coordenadora de Desenvolvimento de Software | Dados e Cloud (Remoto) - 4642\nPessoa Coordenadora de Desenvolvimento de Software | Dados e Cloud (Remoto) - 4642\nstarian.gupy.io\nGostar\nComentar\nCompartilhar\nEnviar",
+   "tipo": "dba",
+   "internacional": false,
+   "salario": {
+    "valor": "R$ 7.000 – R$ 10.000/mês",
+    "origem": "pesquisado",
+    "fonte_nome": "Estimativa de mercado por cargo e nível (JobRise 2026 / Jooble); a empresa não divulga faixa",
+    "fonte_url": "https://jobrise.io/pt/blog/tabela-de-salarios-tech-brasil-2026/"
+   },
+   "curriculo": "curriculos/linkedin-post-ef4effd286d7.pdf"
+  },
+  {
    "id": "linkedin-4505620437",
    "dia": "2026-12-23",
    "titulo": "Engenheiro de Dados",
@@ -107,6 +133,113 @@ window.VAGAS_DADOS = {
     "fonte_url": "https://jobrise.io/pt/blog/tabela-de-salarios-tech-brasil-2026/"
    },
    "curriculo": "curriculos/linkedin-4505620437.pdf"
+  },
+  {
+   "id": "linkedin-4505944513",
+   "dia": "2026-12-23",
+   "titulo": "Data Engineer - Remote Work",
+   "empresa": "INDI Staffing Services",
+   "contrato": "Não informado",
+   "local": "Brasil",
+   "modalidade": "Remoto",
+   "plataformas": [
+    "LinkedIn (Simplificada)"
+   ],
+   "link": "https://www.linkedin.com/jobs/view/4505944513/",
+   "links": {
+    "LinkedIn (Simplificada)": "https://www.linkedin.com/jobs/view/4505944513/"
+   },
+   "descricao": "At INDI, we're passionate about empowering individuals and businesses worldwide. Our cutting-edge recruiters connect leading companies with top talent, fostering a dynamic environment where innovation thrives. Join us in shaping the future of work.\n Overview of the role:\n We are looking for a Data Engineer to join our Analyst team and participate in different projects made up of multicultural teams distributed throughout the world. We are looking for proactive people, team players passionate about programming in this language and oriented to provide the best experience to the end user. This is an excellent opportunity for those professionals looking to develop in one of the fastest-growing companies in the industry!\n Key responsibilities:\n - Collaborate with stakeholders to understand reporting requirements, finding and querying data sources to obtain the necessary data.\n - Cleanse and massage data into the desired shape, creating Tableau datasets, reports, and dashboards as needed.\n - Present the finished product and solicit comments from stakeholders.\n - Deploy data, reports, and dashboards to Tableau; create reports based on analyst parameters.\n - Upkeep and processing of SQL Server SPs and queries.\n Requirements:\n - +3 years of experience as a Data Engineer.\n - Knowledge of Tableau administration, licensing, security, and deployment, as well as at least one year of prior work experience with Tableau.\n - A thorough comprehension of the ideas involved in relational data modeling.\n - Strong analytic skills, hands-on approach, and the ability to execute on promises.\n - Strong organizational abilities, as well as a methodical approach to implementation, support, and documentation.\n - Advanced English proficiency.\n Benefits:\n - Flexibility: Choose where and how you work for enhanced creativity and innovation.\n - Tailored Compensation: Personalize your earnings to suit your financial goals.\n - Tech-Driven Tools: Access cutting-edge resources for seamless collaboration and productivity.\n - Autonomous Workflow: Take control of your schedule to achieve work-life balance.\n - Well-being: Enjoy generous leave policies for rest and rejuvenation.\n - Diversity & Inclusion: Thrive in a diverse and inclusive environment.\n - Collaboration: Engage with industry leaders for collective growth.\n - Development: Access mentorship and growth opportunities for continuous advancement.\n If you are interested in being part of a team composed of the best professionals and working 10",
+   "tipo": "engenheiro",
+   "li_ap": "simplificada",
+   "internacional": true,
+   "salario": {
+    "valor": "US$ 2.500 – US$ 4.500/mês (vaga internacional, faixa não divulgada)",
+    "origem": "pesquisado",
+    "fonte_nome": "Referência: vaga remota de Data Engineer da Sezzle no Brasil divulga US$ 2.800–4.500/mês",
+    "fonte_url": "https://www.linkedin.com/jobs/view/4487945636/"
+   },
+   "curriculo": "curriculos/linkedin-4505944513.pdf"
+  },
+  {
+   "id": "linkedin-4505942541",
+   "dia": "2026-12-23",
+   "titulo": "Business Intelligence Analyst - Remote Work",
+   "empresa": "INDI Staffing Services",
+   "contrato": "Não informado",
+   "local": "Brasil",
+   "modalidade": "Remoto",
+   "plataformas": [
+    "LinkedIn (Simplificada)"
+   ],
+   "link": "https://www.linkedin.com/jobs/view/4505942541/",
+   "links": {
+    "LinkedIn (Simplificada)": "https://www.linkedin.com/jobs/view/4505942541/"
+   },
+   "descricao": "At INDI, we're passionate about empowering individuals and businesses worldwide. Our cutting-edge recruiters connect leading companies with top talent, fostering a dynamic environment where innovation thrives. Join us in shaping the future of work.\n Overview of the role:\n We are looking for a Business Intelligence Analyst to join our team. This professional will be responsible for taking raw information – numbers or qualitative data sets – and constructing narratives that help our business colleagues to make better decisions. The primary goal of this position is to take large volumes of complex data, extract insights, and help solve problems.\n Key responsibilities:\n - Work with stakeholders to understand reporting needs, identifying and querying data sources to get the required data.\n - Cleanse and massage data into the shape required, creating Tableau datasets, reports, and dashboards to meet requirements.\n - Present and gather feedback from stakeholders on the finished product.\n - Deploy data, reports, and dashboards to Tableau; develop reports according to analyst-defined specifications\n - Conduct technical training.\n - Maintain and document the operational environment.\n - Maintain and process SQL Server SPs and queries.\n Requirements:\n - At least 3 years of experience developing Business Intelligence dashboards and reports, analyzing, and visualizing data.\n - An understanding of Tableau administration, licensing, security, and deployment, and at least 1 year of previous work experience using Tableau.\n - A solid understanding of the concepts involved in modeling relational data.\n - Strong analytic skills, with a hands-on approach with the ability to deliver commitments.\n - Superior organizational skills, with a disciplined approach to implementation, support, and documentation.\n - Experience with ETL of data from a variety of sources using SSIS, Python, or similar technologies (is a plus).\n - Knowledge of SQL Server database architecture (components and processes of the database) and/or experience with creating tabular data models in SQL Server (is a plus).\n - Advanced English level.\n Benefits:\n - Flexibility: Choose where and how you work for enhanced creativity and innovation.\n - Tailored Compensation: Personalize your earnings to suit your financial goals.\n - Tech-Driven Tools: Access cutting-edge resources for seamless collaboration and productivity.\n - Autonomous Workflow: Take control of your schedule to achieve work-life balance.\n - Well-being: E",
+   "tipo": "analista",
+   "li_ap": "simplificada",
+   "internacional": true,
+   "salario": {
+    "valor": "US$ 2.500 – US$ 4.500/mês (vaga internacional, faixa não divulgada)",
+    "origem": "pesquisado",
+    "fonte_nome": "Referência: vaga remota de Data Engineer da Sezzle no Brasil divulga US$ 2.800–4.500/mês",
+    "fonte_url": "https://www.linkedin.com/jobs/view/4487945636/"
+   },
+   "curriculo": "curriculos/linkedin-4505942541.pdf"
+  },
+  {
+   "id": "linkedin-4503800689",
+   "dia": "2026-12-23",
+   "titulo": "22421-Administrador de Dados",
+   "empresa": "Hitss Brasil",
+   "contrato": "Não informado",
+   "local": "Brasil",
+   "modalidade": "Remoto",
+   "plataformas": [
+    "LinkedIn"
+   ],
+   "link": "https://www.linkedin.com/jobs/view/4503800689/",
+   "links": {
+    "LinkedIn": "https://www.linkedin.com/jobs/view/4503800689/"
+   },
+   "descricao": "Na Hitss, a inovação é o nosso combustível, a curiosidade é o nosso motor e o respeito pelo cliente é o nosso guia. Se você é movido pela paixão em criar soluções tecnológicas disruptivas, se busca constantemente desafios que ampliem os limites do possível e se acredita que colocar o cliente em primeiro lugar é a chave para o sucesso, então você está no lugar certo.\nQueremos pessoas que se destaquem, que pensem fora da caixa e estejam dispostas a desbravar novos horizontes. Aqui, cada ideia é valorizada, cada pergunta é incentivada e cada desafio é encarado como uma oportunidade de aprendizado e crescimento.\nJunte-se a nós e faça parte de uma cultura vibrante, onde a inovação é alimentada pela curiosidade incessante e onde o respeito pelo cliente permeia todas as nossas ações. Aqui, você terá a liberdade de explorar suas habilidades, colaborar com mentes brilhantes e transformar o futuro da tecnologia.\nSe você está pronto para fazer parte de uma empresa que acredita que o talento é a chave para o sucesso, envie seu currículo e junte-se à nossa equipe.\nEstamos ansiosos para conhecer você e impulsionar juntos a próxima geração de soluções tecnológicas.\n Venha ser um Hit!\n Responsabilidades e atribuições\n - Projetar modelos de dados nos níveis conceitual, lógico e físico;\n- Acompanhar e orientar equipes durante as atividades de modelagem de dados;\n- Avaliar modelos de dados desenvolvidos pelas equipes de desenvolvimento;\n- Apoiar a identificação e utilização de informações corporativas e compartilhadas;\n- Disseminar os conceitos das entidades representadas nos modelos de dados;\n- Manter atualizados os repositórios de modelos de dados e metadados;\n- Propor melhorias e mudanças na arquitetura corporativa de dados;\n- Realizar análises de impacto das alterações propostas nos modelos de dados corporativos e compartilhados;\n- Elaborar relatórios técnicos e pareceres sobre a utilização de metadados nos níveis conceitual e lógico;\n- Apoiar atividades relacionadas à qualidade de dados e gestão de dados mestres e de referência;\n- Contribuir para a elaboração de vocabulários e glossários corporativos, metodologias de gestão e governança de dados e demais documentos relacionados à gestão de dados.\n Requisitos e qualificações\n Requisitos necessários:\n - Graduação completa em curso de nível superior na área de Tecnologia ou correlata à atuação profissional;\n- Diploma de Pós-graduação em TI; Ou em caso de não possuir pós-graduação;\n- Conhecimento em banco de dados Oracle e/",
+   "tipo": "dba",
+   "li_ap": "externa",
+   "internacional": false,
+   "salario": {
+    "valor": "R$ 7.000 – R$ 10.000/mês",
+    "origem": "pesquisado",
+    "fonte_nome": "Estimativa de mercado por cargo e nível (JobRise 2026 / Jooble); a empresa não divulga faixa",
+    "fonte_url": "https://jobrise.io/pt/blog/tabela-de-salarios-tech-brasil-2026/"
+   },
+   "curriculo": "curriculos/linkedin-4503800689.pdf"
+  },
+  {
+   "id": "linkedin-post-986fe1c7a7d2",
+   "dia": "2026-12-23",
+   "titulo": "Engenheiro de Dados — Foursys — Remoto (Brasil) — https://lnkd.in/dyYHj6DX",
+   "empresa": "Código Carioca",
+   "contrato": "Não informado",
+   "local": "Brasil",
+   "modalidade": "Remoto",
+   "plataformas": [
+    "LinkedIn (post)"
+   ],
+   "link": "https://www.linkedin.com/feed/",
+   "links": {
+    "LinkedIn (post)": "https://www.linkedin.com/feed/"
+   },
+   "descricao": "Código Carioca\nIrving Merath • 2º\n3 h • \nParticipar\n[Quarta é dia de Engenharia] Vagas de dados, cloud, DevOps, SRE e ML — Rio + Remoto\n1. Analista de Infraestrutura de TI Pl — Vibra — Rio de Janeiro — https://lnkd.in/dg2RDxf7\n2. Engenheiro(a) de Dados Cloud Sr — EY — Rio de Janeiro — https://lnkd.in/deP4vn7n\n3. Analista DevOps (SRE) — Instant Solutions — Rio (híbrido) — https://lnkd.in/dzcxqJtu\n4. Analista de Infraestrutura Cloud Azure Pleno — Thera Consulting — Rio (híbrido) — https://lnkd.in/dwizFB6S\n5. Coordenador(a) de Engenharia de Dados — Afya — Híbrido (RJ, SP ou BH) — https://lnkd.in/dPv-kRTY\n6. SRE Engineer — Verity — Remoto (Brasil) — https://lnkd.in/dHHcp3M3\n7. Engenheiro de Machine Learning — Inmetrics — Remoto (Brasil) — https://lnkd.in/dnSy76uy\n8. Engenheiro de Dados — Foursys — Remoto (Brasil) — https://lnkd.in/dyYHj6DX\n9. DataOps Engineer Pleno — Dataside — Remoto — https://lnkd.in/dHcat732\n10. Engenheiro DevOps Pleno — Qualificar TI — Remoto — https://lnkd.in/dyMMiTUF\n11. Pipeline - Engenheiro de IA — EY — Rio de Janeiro (presencial) — https://lnkd.in/d4AgkNzE\n12. Junior DevOps Engineer (IoT) — Sigma Software — Brasil (remoto) — https://lnkd.in/d-4HuVx4\nSua empresa está contratando em engenharia de dados, cloud, DevOps ou SRE? Publique aqui no grupo na próxima quarta ou comente abaixo.\nAmanhã: Análise de dados.\n#VagasRio #Tecnologia #RioDeJaneiro\n… mais\nJunior DevOps Engineer (IoT) \nSigma Software\nBrasil (Remoto)\nVer vaga\n3 ex-alunos da instituição trabalham aqui\n2 reações\n2\nGostar\nComentar\nCompartilhar\nEnviar",
+   "tipo": "engenheiro",
+   "internacional": false,
+   "salario": {
+    "valor": "R$ 9.000 – R$ 13.000/mês",
+    "origem": "pesquisado",
+    "fonte_nome": "Estimativa de mercado por cargo e nível (JobRise 2026 / Jooble); a empresa não divulga faixa",
+    "fonte_url": "https://jobrise.io/pt/blog/tabela-de-salarios-tech-brasil-2026/"
+   },
+   "curriculo": "curriculos/linkedin-post-986fe1c7a7d2.pdf"
   },
   {
    "id": "linkedin-post-8b152bbab74c",

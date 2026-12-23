@@ -1,8 +1,38 @@
 {
- "quando": "2026-12-23T11:48:37-03:00",
- "novas": [],
+ "quando": "2026-12-23T13:17:25-03:00",
+ "novas": [
+  {
+   "id": "linkedin-4503800689",
+   "titulo": "22421-Administrador de Dados",
+   "empresa": "Hitss Brasil",
+   "plataforma": "LinkedIn"
+  },
+  {
+   "id": "linkedin-4505944513",
+   "titulo": "Data Engineer - Remote Work",
+   "empresa": "INDI Staffing Services",
+   "plataforma": "LinkedIn (Simplificada)"
+  },
+  {
+   "id": "linkedin-4505942541",
+   "titulo": "Business Intelligence Analyst - Remote Work",
+   "empresa": "INDI Staffing Services",
+   "plataforma": "LinkedIn (Simplificada)"
+  },
+  {
+   "id": "linkedin-post-986fe1c7a7d2",
+   "titulo": "Engenheiro de Dados — Foursys — Remoto (Brasil) — https://lnkd.in/dyYHj6DX",
+   "empresa": "Código Carioca",
+   "plataforma": "LinkedIn (post)"
+  },
+  {
+   "id": "linkedin-post-ef4effd286d7",
+   "titulo": "Experiência técnica em dados ou como DBA.",
+   "empresa": "Recruta | Vagas Home Office",
+   "plataforma": "LinkedIn (post)"
+  }
+ ],
  "buscas": [
-  "busca_publicas.json",
-  "busca_email_ok.json"
+  "busca_local.json"
  ]
 }
