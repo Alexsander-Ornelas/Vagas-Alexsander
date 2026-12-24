@@ -1,32 +1,8 @@
 {
- "quando": "2026-12-24T01:03:53-03:00",
- "novas": [
-  {
-   "id": "linkedin-4506111804",
-   "titulo": "Administrador de Banco de Dados",
-   "empresa": "Digisystem",
-   "plataforma": "LinkedIn"
-  },
-  {
-   "id": "linkedin-4505947322",
-   "titulo": "ETL/Data Engineer - Remote Work",
-   "empresa": "INDI Staffing Services",
-   "plataforma": "LinkedIn (Simplificada)"
-  },
-  {
-   "id": "linkedin-post-bab071282c3a",
-   "titulo": "100% HOME OFFICE] DADOS REMOTO] Analista de Dados Júnior (Stefanini Group) (DEVagas)",
-   "empresa": "SóRemoto Vagas",
-   "plataforma": "LinkedIn (post)"
-  },
-  {
-   "id": "linkedin-post-3a0e2fbe93ed",
-   "titulo": "VAGA: DBA - Administrador de Banco de Dados",
-   "empresa": "Herbert Perazzelli",
-   "plataforma": "LinkedIn (post)"
-  }
- ],
+ "quando": "2026-12-24T04:15:46-03:00",
+ "novas": [],
  "buscas": [
-  "busca_local.json"
+  "busca_publicas.json",
+  "busca_email_ok.json"
  ]
 }
