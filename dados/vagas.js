@@ -1,6 +1,6 @@
 // Arquivo reescrito pela automação a cada rodada. Não editar à mão.
 window.VAGAS_DADOS = {
- "atualizado_em": "2026-12-24T00:10:54-03:00",
+ "atualizado_em": "2026-12-24T00:15:32-03:00",
  "vagas": [
   {
    "id": "linkedin-4505624359",
@@ -320,6 +320,32 @@ window.VAGAS_DADOS = {
     "fonte_url": "https://jobrise.io/pt/blog/tabela-de-salarios-tech-brasil-2026/"
    },
    "curriculo": "curriculos/linkedin-post-986fe1c7a7d2.pdf"
+  },
+  {
+   "id": "indeed-357df5b4dc98be88",
+   "dia": "2026-12-23",
+   "titulo": "Engenheiro/a de Analytics Pleno",
+   "empresa": "Banco BV",
+   "contrato": "Não informado",
+   "local": "Brasil",
+   "modalidade": "Remoto",
+   "plataformas": [
+    "Indeed"
+   ],
+   "link": "https://br.indeed.com/viewjob?jk=357df5b4dc98be88",
+   "links": {
+    "Indeed": "https://br.indeed.com/viewjob?jk=357df5b4dc98be88"
+   },
+   "descricao": "Conhecimento no desenvolvimento de sustentação de pipelines de dados ETL/ELT. Sólidos conhecimentos em SQL e lógica de programação.\n\nDescrição completa no link da vaga (Indeed).",
+   "tipo": "engenheiro",
+   "internacional": false,
+   "salario": {
+    "valor": "R$ 9.000 – R$ 13.000/mês",
+    "origem": "pesquisado",
+    "fonte_nome": "Estimativa de mercado por cargo e nível (JobRise 2026 / Jooble); a empresa não divulga faixa",
+    "fonte_url": "https://jobrise.io/pt/blog/tabela-de-salarios-tech-brasil-2026/"
+   },
+   "curriculo": "curriculos/indeed-357df5b4dc98be88.pdf"
   },
   {
    "id": "linkedin-post-8b152bbab74c",

@@ -1,6 +1,13 @@
 {
- "quando": "2026-12-24T00:10:54-03:00",
- "novas": [],
+ "quando": "2026-12-24T00:15:32-03:00",
+ "novas": [
+  {
+   "id": "indeed-357df5b4dc98be88",
+   "titulo": "Engenheiro/a de Analytics Pleno",
+   "empresa": "Banco BV",
+   "plataforma": "Indeed"
+  }
+ ],
  "buscas": [
   "busca_publicas.json",
   "busca_email_ok.json"
