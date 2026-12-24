@@ -1,26 +1,8 @@
 {
- "quando": "2026-12-23T21:11:57-03:00",
- "novas": [
-  {
-   "id": "linkedin-post-727457ef58a2",
-   "titulo": "Engenheiro de Dados Júnior – Home Office",
-   "empresa": "Elisângela Barros Matias",
-   "plataforma": "LinkedIn (post)"
-  },
-  {
-   "id": "linkedin-post-1bd5ee0da2ce",
-   "titulo": "VAGA: DBA - Administrador de Banco de Dados",
-   "empresa": "Herbert Durante Perazzelli",
-   "plataforma": "LinkedIn (post)"
-  },
-  {
-   "id": "linkedin-post-08a2776f87e5",
-   "titulo": "VAGA: DBA - Administrador de Banco de Dados",
-   "empresa": "Nerdin Vagas de TI",
-   "plataforma": "LinkedIn (post)"
-  }
- ],
+ "quando": "2026-12-24T00:10:54-03:00",
+ "novas": [],
  "buscas": [
-  "busca_local.json"
+  "busca_publicas.json",
+  "busca_email_ok.json"
  ]
 }
