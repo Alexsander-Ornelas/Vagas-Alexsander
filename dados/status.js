@@ -2990,6 +2990,21 @@ window.STATUS_DADOS = {
    "observacao": "E-mail de Grupo Seven em 22/12/2026",
    "link": "https://mail.google.com/mail/u/0/#search/Grupo%20Seven",
    "fonte_email": true
+  },
+  {
+   "titulo": "Engenheiro(a) de Dados Junior",
+   "empresa": "Lojas Quero-Quero",
+   "local": "",
+   "plataforma": "Pandapé",
+   "candidatura": "",
+   "data_aprox": "2026-12-23",
+   "status": "Aguardando retorno",
+   "etapa": "Candidatura feita por você (confirmação por e-mail em 23/12)",
+   "etapa_atual": null,
+   "etapas_total": null,
+   "observacao": "",
+   "link": "https://mail.google.com/mail/u/0/#search/Lojas%20Quero-Quero",
+   "fonte_email": true
   }
  ],
  "plataformas": [

@@ -136,58 +136,6 @@ window.VAGAS_DADOS = {
    "curriculo": "curriculos/linkedin-post-ca986a138c27.pdf"
   },
   {
-   "id": "linkedin-post-ef4effd286d7",
-   "dia": "2026-12-23",
-   "titulo": "Experiência técnica em dados ou como DBA.",
-   "empresa": "Recruta | Vagas Home Office",
-   "contrato": "CLT",
-   "local": "Brasil",
-   "modalidade": "Remoto",
-   "plataformas": [
-    "LinkedIn (post)"
-   ],
-   "link": "https://www.linkedin.com/feed/",
-   "links": {
-    "LinkedIn (post)": "https://www.linkedin.com/feed/"
-   },
-   "descricao": "Recruta | Vagas Home Office\n9 min • \nSeguir\nPessoa Coordenadora de Desenvolvimento de Software | Dados e Cloud | Starian\nModalidade: 100% Remoto\nContratação: Efetivo (CLT)\nPublicação: 22/12/2026\nPrazo de inscrição: 31/12/2026\nVaga também para PcD\nAtividades:\nLiderar e desenvolver equipes de tecnologia por meio de mentorias, feedbacks e planos de desenvolvimento.\nAcompanhar indicadores de desempenho, metas, SLAs, orçamento e métricas de produto.\nGerenciar atividades de sustentação e integração com equipes de Suporte.\nApoiar iniciativas de infraestrutura, cloud, segurança e dados.\nAlinhar resultados e estratégias com stakeholders.\nPromover qualidade, colaboração, inovação e melhoria contínua.\nIncentivar o uso de Inteligência Artificial para otimizar processos e resultados.\nRequisitos:\nFormação em TI ou áreas correlatas.\nExperiência na liderança de equipes de tecnologia, incluindo profissionais seniores.\nConhecimento ou experiência em dados, bancos de dados, infraestrutura e cloud.\nVivência com equipes multidisciplinares e metodologias ágeis.\nConhecimento em qualidade de código e arquitetura de software.\nExperiência com gestão de indicadores e metas.\nConhecimento ou interesse em tecnologias de Inteligência Artificial.\nDiferenciais:\nExperiência técnica em dados ou como DBA.\nVivência com construção ou evolução de Data Lake.\nExperiência com sustentação, plataformas, segurança e gestão de SLAs.\nLiderança de equipes com aproximadamente 20 pessoas.\nConhecimento em SaaS ou indústria da construção civil.\nBenefícios:\nVale-alimentação/refeição.\nPlano de saúde e odontológico.\nAuxílio home office.\nParticipação nos Lucros e Resultados.\nVoucher para Kit Setup.\nSeguro de vida e Day Off de aniversário.\nGoGood, Conexa e programas de saúde e bem-estar.\nParcerias e descontos.\nInscreva-se: https://lnkd.in/g-Yhprgf\n⚠️ Importante: apenas divulgamos as vagas. Inscrições e dúvidas devem ser tratadas diretamente com as empresas.\nSiga a página para mais vagas: Recruta | Vagas Home Office\n… mais\nPessoa Coordenadora de Desenvolvimento de Software | Dados e Cloud (Remoto) - 4642\nPessoa Coordenadora de Desenvolvimento de Software | Dados e Cloud (Remoto) - 4642\nstarian.gupy.io\nGostar\nComentar\nCompartilhar\nEnviar",
-   "tipo": "dba",
-   "internacional": false,
-   "salario": {
-    "valor": "R$ 7.000 – R$ 10.000/mês",
-    "origem": "pesquisado",
-    "fonte_nome": "Estimativa de mercado por cargo e nível (JobRise 2026 / Jooble); a empresa não divulga faixa",
-    "fonte_url": "https://jobrise.io/pt/blog/tabela-de-salarios-tech-brasil-2026/"
-   },
-   "curriculo": "curriculos/linkedin-post-ef4effd286d7.pdf"
-  },
-  {
-   "id": "linkedin-post-08a2776f87e5",
-   "dia": "2026-12-23",
-   "titulo": "VAGA: DBA - Administrador de Banco de Dados",
-   "empresa": "Nerdin Vagas de TI",
-   "contrato": "Não informado",
-   "local": "Brasil",
-   "modalidade": "Remoto",
-   "plataformas": [
-    "LinkedIn (post)"
-   ],
-   "link": "https://www.linkedin.com/feed/",
-   "links": {
-    "LinkedIn (post)": "https://www.linkedin.com/feed/"
-   },
-   "descricao": "Nerdin Vagas de TI\n10 min • \nSeguir\n🚨 VAGA: DBA - Administrador de Banco de Dados\nR$14.000,00 - R$18.265,00 - 100% HOME OFFICE\n- Skills:\nGerenciar e manter banco de dados;\nCriar esquemas eficientes e garantir a integridade dos dados;\nEscrever e otimizar consultas SQL;\nMonitorar e otimizar o desempenho do banco de dados;\nImplementar estratégias de backup, recuperação e segurança de dados.\n👉 Confira: nerdin.com.br/vaga/101557\n💼 Vagas Home Office (+300): nerdin.com.br/vagas?UF=HO\nVagas de TI? Nerdin!\n… mais\nGostar\nComentar\nCompartilhar\nEnviar",
-   "tipo": "dba",
-   "internacional": false,
-   "salario": {
-    "valor": "R$ 7.000 – R$ 10.000/mês",
-    "origem": "pesquisado",
-    "fonte_nome": "Estimativa de mercado por cargo e nível (JobRise 2026 / Jooble); a empresa não divulga faixa",
-    "fonte_url": "https://jobrise.io/pt/blog/tabela-de-salarios-tech-brasil-2026/"
-   },
-   "curriculo": "curriculos/linkedin-post-08a2776f87e5.pdf"
-  },
-  {
    "id": "linkedin-4505620437",
    "dia": "2026-12-23",
    "titulo": "Engenheiro de Dados",
@@ -207,38 +155,12 @@ window.VAGAS_DADOS = {
    "li_ap": "externa",
    "internacional": false,
    "salario": {
-    "valor": "R$ 9.000 – R$ 13.000/mês",
+    "valor": "R$ 13.036/mês (média)",
     "origem": "pesquisado",
-    "fonte_nome": "Estimativa de mercado por cargo e nível (JobRise 2026 / Jooble); a empresa não divulga faixa",
-    "fonte_url": "https://jobrise.io/pt/blog/tabela-de-salarios-tech-brasil-2026/"
+    "fonte_nome": "Salário.com.br (CAGED, 12 meses): Engenheiro de Dados em Brasília/DF (média; faixa não divulgada)",
+    "fonte_url": "https://www.salario.com.br/profissao/engenheiro-de-dados-cbo-212205/brasilia-df/"
    },
    "curriculo": "curriculos/linkedin-4505620437.pdf"
-  },
-  {
-   "id": "indeed-edb498bfff1b1584",
-   "dia": "2026-12-23",
-   "titulo": "ENGENHEIRO DE DADOS (Bluesix Consultoria)",
-   "empresa": "Jobbol",
-   "contrato": "Não informado",
-   "local": "Brasil",
-   "modalidade": "Remoto",
-   "plataformas": [
-    "Indeed"
-   ],
-   "link": "https://br.indeed.com/viewjob?jk=edb498bfff1b1584",
-   "links": {
-    "Indeed": "https://br.indeed.com/viewjob?jk=edb498bfff1b1584"
-   },
-   "descricao": "Estruturar e manter fluxos de dados para apoiar o uso consistente das informações pela equipe.\n\nDescrição completa no link da vaga (Indeed).",
-   "tipo": "engenheiro",
-   "internacional": false,
-   "salario": {
-    "valor": "R$ 9.000 – R$ 13.000/mês",
-    "origem": "pesquisado",
-    "fonte_nome": "Estimativa de mercado por cargo e nível (JobRise 2026 / Jooble); a empresa não divulga faixa",
-    "fonte_url": "https://jobrise.io/pt/blog/tabela-de-salarios-tech-brasil-2026/"
-   },
-   "curriculo": "curriculos/indeed-edb498bfff1b1584.pdf"
   },
   {
    "id": "linkedin-4505944513",
@@ -320,32 +242,6 @@ window.VAGAS_DADOS = {
     "fonte_url": "https://jobrise.io/pt/blog/tabela-de-salarios-tech-brasil-2026/"
    },
    "curriculo": "curriculos/linkedin-4503800689.pdf"
-  },
-  {
-   "id": "linkedin-post-1bd5ee0da2ce",
-   "dia": "2026-12-23",
-   "titulo": "VAGA: DBA - Administrador de Banco de Dados",
-   "empresa": "Herbert Durante Perazzelli",
-   "contrato": "Não informado",
-   "local": "Brasil",
-   "modalidade": "Remoto",
-   "plataformas": [
-    "LinkedIn (post)"
-   ],
-   "link": "https://www.linkedin.com/feed/",
-   "links": {
-    "LinkedIn (post)": "https://www.linkedin.com/feed/"
-   },
-   "descricao": "Herbert Durante Perazzelli\n • 2º\nDBA SQL Server MCSA - Analista Desenvolvedor T-SQL\n10 min • \nSeguir\n🚨 VAGA: DBA - Administrador de Banco de Dados\nR$14.000,00 - R$18.265,00 - 100% HOME OFFICE\n- Skills:\nGerenciar e manter banco de dados;\nCriar esquemas eficientes e garantir a integridade dos dados;\nEscrever e otimizar consultas SQL;\nMonitorar e otimizar o desempenho do banco de dados;\nImplementar estratégias de backup, recuperação e segurança de dados.\n👉 Confira: nerdin.com.br/vaga/101557\n💼 Vagas Home Office (+300): nerdin.com.br/vagas?UF=HO\nVagas de TI? Nerdin!\n… mais\nGostar\nComentar\nCompartilhar\nEnviar\nSomente suas conexões podem comentar esta publicação. Você ainda pode reagir ou compartilhá-la.",
-   "tipo": "dba",
-   "internacional": false,
-   "salario": {
-    "valor": "R$ 7.000 – R$ 10.000/mês",
-    "origem": "pesquisado",
-    "fonte_nome": "Estimativa de mercado por cargo e nível (JobRise 2026 / Jooble); a empresa não divulga faixa",
-    "fonte_url": "https://jobrise.io/pt/blog/tabela-de-salarios-tech-brasil-2026/"
-   },
-   "curriculo": "curriculos/linkedin-post-1bd5ee0da2ce.pdf"
   },
   {
    "id": "linkedin-post-9ac2993ea1af",

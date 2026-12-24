@@ -1396,5 +1396,29 @@
   "chave": "vagas home office brasil|engenheiro de dados pleno spread tecnologia",
   "motivo": "Duplicada: mesma vaga da Spread (gupy-12949320), já enviada em 29/11 e congelada pela empresa",
   "em": "2026-12-23"
+ },
+ {
+  "id": "linkedin-post-08a2776f87e5",
+  "chave": "nerdin vagas de ti|vaga dba administrador de banco de dados",
+  "motivo": "DBA (administrador de banco de dados), não é dados/BI",
+  "em": "2026-12-23"
+ },
+ {
+  "id": "linkedin-post-1bd5ee0da2ce",
+  "chave": "herbert durante perazzelli|vaga dba administrador de banco de dados",
+  "motivo": "DBA, repetida da outra publicação",
+  "em": "2026-12-23"
+ },
+ {
+  "id": "linkedin-post-ef4effd286d7",
+  "chave": "recruta vagas home office|experiencia tecnica em dados ou como dba",
+  "motivo": "Coordenação de desenvolvimento de software, não é cargo de dados Júnior/Pleno",
+  "em": "2026-12-23"
+ },
+ {
+  "id": "indeed-edb498bfff1b1584",
+  "chave": "jobbol|engenheiro de dados bluesix consultoria",
+  "motivo": "Repetida: mesma vaga Engenheiro de Dados Bluesix/Jobbol do LinkedIn (Brasília)",
+  "em": "2026-12-23"
  }
 ]
