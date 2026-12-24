@@ -1,6 +1,6 @@
 // Arquivo reescrito pela automação a cada rodada. Não editar à mão.
 window.VAGAS_DADOS = {
- "atualizado_em": "2026-12-24T11:48:28-03:00",
+ "atualizado_em": "2026-12-24T12:54:34-03:00",
  "vagas": [
   {
    "id": "linkedin-post-bab071282c3a",
@@ -27,6 +27,59 @@ window.VAGAS_DADOS = {
     "fonte_url": "https://jobrise.io/pt/blog/tabela-de-salarios-tech-brasil-2026/"
    },
    "curriculo": "curriculos/linkedin-post-bab071282c3a.pdf"
+  },
+  {
+   "id": "linkedin-post-e3bff1baeea8",
+   "dia": "2026-12-24",
+   "titulo": "DADOS REMOTO] Analista de Dados (100% Home Office)",
+   "empresa": "SóRemoto Vagas",
+   "contrato": "CLT",
+   "local": "Brasil",
+   "modalidade": "Remoto",
+   "plataformas": [
+    "LinkedIn (post)"
+   ],
+   "link": "https://www.linkedin.com/feed/",
+   "links": {
+    "LinkedIn (post)": "https://www.linkedin.com/feed/"
+   },
+   "descricao": "SóRemoto Vagas\n15 min • \nSeguir\n📊 [DADOS REMOTO] Analista de Dados (100% Home Office)\n👉 https://lnkd.in/dA6pNFed\n📍 100% Home Office (Brasil) | 💰 Regime CLT + Benefícios\n🎁 R$ 890,00 Vale Refeição e/ou Vale alimentação\n🎁 R$ 120,00 Auxílio home office\n🛠️ Stack: Dados, SQL, Power BI, Python\n🚀 Candidate-se com link direto:\n👉 https://lnkd.in/dA6pNFed\n#vagasremotas #homeoffice #trabalhoremoto #soremoto #vagas\n🔗 Mais vagas 100% remotas em: https://lnkd.in/d-bgCjTS\n… mais\nGostar\nComentar\nCompartilhar\nEnviar\nOs comentários foram desabilitados nesta publicação. Você ainda pode reagir ou compartilhá-la.",
+   "tipo": "analista",
+   "internacional": false,
+   "salario": {
+    "valor": "R$ 6.000 – R$ 9.000/mês",
+    "origem": "pesquisado",
+    "fonte_nome": "Estimativa de mercado por cargo e nível (JobRise 2026 / Jooble); a empresa não divulga faixa",
+    "fonte_url": "https://jobrise.io/pt/blog/tabela-de-salarios-tech-brasil-2026/"
+   },
+   "curriculo": "curriculos/linkedin-post-e3bff1baeea8.pdf"
+  },
+  {
+   "id": "linkedin-4496921637",
+   "dia": "2026-12-24",
+   "titulo": "Software Engineer - Database - Bitnomial",
+   "empresa": "Payward",
+   "contrato": "Não informado",
+   "local": "Brasil",
+   "modalidade": "Remoto",
+   "plataformas": [
+    "LinkedIn"
+   ],
+   "link": "https://www.linkedin.com/jobs/view/4496921637/",
+   "links": {
+    "LinkedIn": "https://www.linkedin.com/jobs/view/4496921637/"
+   },
+   "descricao": "Building the Future of Open Finance\n Payward - the parent company behind Kraken, NinjaTrader, Breakout, xStocks, Payward Services and CF Benchmarks - has spent the last 15 years building one of the most modern and globally accessible financial infrastructure platforms in the industry, built to advance an open, global financial system.\n The team\n Bitnomial is building the next generation US-based global derivatives exchange, starting with digital assets and progressively expanding to encompass a full spectrum of commodities worldwide. Bitnomial operates a US CFTC regulated exchange (DCM), clearinghouse (DCO), and brokerage (FCM). It offers a range of crypto-settled derivatives, including futures, options, and a suite of live perpetual futures, used by brokers, hedge funds, institutions, and trading firms around the world.\nBitnomial's exchange, clearinghouse, and brokerage systems are written largely in Haskell. In this role you will build the services and data models that record every order, fill, and settlement at a CFTC-regulated exchange and clearinghouse, with the database as a first-class part of the design. You will build features across these systems and design the schema, queries, and migrations behind them.\n The opportunity\n - Build, test, and ship well-typed, well-reviewed features and fixes in Haskell services across the exchange, clearinghouse, and brokerage\n- Understand the order, trade, clearing, and settlement flows end to end\n- Design schema, constraints, and indexes for new features, using exact numeric types and audit trails so financial values cannot drift\n- Write migrations that are lock-safe and reversible on large tables, and review the migrations of other engineers\n- Read execution plans, find slow queries from production metrics, and fix the cause in the query, the index, or the access pattern\n- Monitor systems, respond to alerts, and support daily operations such as settlement cycles\n- Fix the cause of production issues and write down what you learned\n What You Bring\n - 3+ years of professional software engineering experience with a functional or strongly typed programming language such as Haskell, Rust, or C++\n- Strong SQL and PostgreSQL skills, including transactions and isolation levels\n- Solid computer science fundamentals, including data structures, concurrency, and distributed systems: replication, consistency, retries and idempotency, and how services keep shared data correct when parts fail\n- Willingness to take part in on-c",
+   "tipo": "dba",
+   "li_ap": "externa",
+   "internacional": true,
+   "salario": {
+    "valor": "US$ 2.500 – US$ 4.500/mês (vaga internacional, faixa não divulgada)",
+    "origem": "pesquisado",
+    "fonte_nome": "Referência: vaga remota de Data Engineer da Sezzle no Brasil divulga US$ 2.800–4.500/mês",
+    "fonte_url": "https://www.linkedin.com/jobs/view/4487945636/"
+   },
+   "curriculo": "curriculos/linkedin-4496921637.pdf"
   },
   {
    "id": "linkedin-post-40e10a2430c2",
@@ -106,6 +159,32 @@ window.VAGAS_DADOS = {
     "fonte_url": "https://jobrise.io/pt/blog/tabela-de-salarios-tech-brasil-2026/"
    },
    "curriculo": "curriculos/linkedin-4506111804.pdf"
+  },
+  {
+   "id": "linkedin-post-0aca439a4ee2",
+   "dia": "2026-12-24",
+   "titulo": "DADOS REMOTO] Planner – Consultor(a) de Dados (Analista Pleno)",
+   "empresa": "DEVagas",
+   "contrato": "CLT",
+   "local": "Brasil",
+   "modalidade": "Remoto",
+   "plataformas": [
+    "LinkedIn (post)"
+   ],
+   "link": "https://www.linkedin.com/feed/",
+   "links": {
+    "LinkedIn (post)": "https://www.linkedin.com/feed/"
+   },
+   "descricao": "DEVagas\n32 min • \nSeguir\n📊 [DADOS REMOTO] Planner – Consultor(a) de Dados (Analista Pleno)\n👉 https://lnkd.in/dUkkkS6G\n📍 Rio de Janeiro / RJ | 💰 Regime CLT + Benefícios\n🎁 Planner – Consultor(a) (Dados – Analista Pleno) - Rio de Janeiro, RJ\n🛠️ Stack: Dados, Analytics, BI, Planejamento\n🚀 Candidate-se com link direto:\n👉 https://lnkd.in/dUkkkS6G\n#vagasdev #programacao #tecnologia #remoto #dev\nPara mais vagas acesse: https://lnkd.in/dnVqKi5w\n… mais\nGostar\nComentar\nCompartilhar\nEnviar\nOs comentários foram desabilitados nesta publicação. Você ainda pode reagir ou compartilhá-la.",
+   "tipo": "analista",
+   "internacional": false,
+   "salario": {
+    "valor": "R$ 6.000 – R$ 9.000/mês",
+    "origem": "pesquisado",
+    "fonte_nome": "Estimativa de mercado por cargo e nível (JobRise 2026 / Jooble); a empresa não divulga faixa",
+    "fonte_url": "https://jobrise.io/pt/blog/tabela-de-salarios-tech-brasil-2026/"
+   },
+   "curriculo": "curriculos/linkedin-post-0aca439a4ee2.pdf"
   },
   {
    "id": "linkedin-post-6bd03885cf03",
