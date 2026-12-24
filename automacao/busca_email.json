@@ -1,145 +1,5 @@
 [
  {
-  "id": "indeed-fe37f1f90b4466c5",
-  "src": [
-   "Indeed"
-  ],
-  "tit": "Analista de Planejamento Financeiro Pleno (FP&A)",
-  "emp": "Rêve",
-  "dia": "2026-12-16",
-  "loc_txt": "Brasília, DF",
-  "remoto": false,
-  "sal": "R$ 7.000/mês",
-  "link": "https://br.indeed.com/viewjob?jk=fe37f1f90b4466c5",
-  "desc": "Elaborar, acompanhar e atualizar o orçamento anual e as projeções financeiras (forecast), considerando as necessidades e particularidades das diferentes áreas…"
- },
- {
-  "id": "indeed-b9e0a3d9de4f5bdd",
-  "src": [
-   "Indeed"
-  ],
-  "tit": "22525-DBA Baixa Plataforma",
-  "emp": "Hitss Brasil",
-  "dia": "2026-12-16",
-  "loc_txt": "Brasília, DF",
-  "remoto": false,
-  "sal": "",
-  "link": "https://br.indeed.com/viewjob?jk=b9e0a3d9de4f5bdd",
-  "desc": "Administrar, sustentar e manter bases de dados em ambientes multiplataforma; Troubleshooting e resolução de incidentes e problemas relacionados a bancos de…"
- },
- {
-  "id": "indeed-c73f16ad2d630f4d",
-  "src": [
-   "Indeed"
-  ],
-  "tit": "GERENTE DE PRODUTO (Act Digital)",
-  "emp": "Jobbol",
-  "dia": "2026-12-16",
-  "loc_txt": "Sobradinho, DF",
-  "remoto": false,
-  "sal": "",
-  "link": "https://br.indeed.com/viewjob?jk=c73f16ad2d630f4d",
-  "desc": "Empresa de consultoria em tecnologia da informação busca profissional Gerente de Produto em Sobradinho. A Act Digital é uma multinacional presente em 13…"
- },
- {
-  "id": "indeed-14c49ffb41f62342",
-  "src": [
-   "Indeed"
-  ],
-  "tit": "Analista de Customer Service II - Colaboração",
-  "emp": "M. Dias Branco",
-  "dia": "2026-12-16",
-  "loc_txt": "Brasília, DF",
-  "remoto": false,
-  "sal": "",
-  "link": "https://br.indeed.com/viewjob?jk=14c49ffb41f62342",
-  "desc": "Na M. Dias Branco, acreditamos que a qualidade de vida no trabalho e o desenvolvimento das pessoas são essenciais para o nosso sucesso."
- },
- {
-  "id": "indeed-9dc82aec9567fa21",
-  "src": [
-   "Indeed"
-  ],
-  "tit": "Analista de Controladoria SR",
-  "emp": "CENTRO COOPERATIVO SICOOB",
-  "dia": "2026-12-16",
-  "loc_txt": "Brasília, DF",
-  "remoto": false,
-  "sal": "",
-  "link": "https://br.indeed.com/viewjob?jk=9dc82aec9567fa21",
-  "desc": "Pós-graduação ou MBA em Controladoria, Finanças, Gestão Empresarial, Planejamento Financeiro ou áreas correlatas;"
- },
- {
-  "id": "indeed-485943067062c459",
-  "src": [
-   "Indeed"
-  ],
-  "tit": "Ajudante Geral DPA - Brasilia/DF",
-  "emp": "BUNGE",
-  "dia": "2026-12-16",
-  "loc_txt": "Brasília, DF",
-  "remoto": false,
-  "sal": "",
-  "link": "https://br.indeed.com/viewjob?jk=485943067062c459",
-  "desc": "Auxiliar nas rotinas diárias e dar suporte às solicitações da gestão, executando tarefas administrativas e operacionais conforme demanda."
- },
- {
-  "id": "indeed-1eda2c17aba1c9f4",
-  "src": [
-   "Indeed"
-  ],
-  "tit": "Consultor Negócios Pleno 8H - Shopping Conjunto Nacional - DF | Exclusiva para pessoas com deficiência",
-  "emp": "Vem Pra Vivo!",
-  "dia": "2026-12-16",
-  "loc_txt": "Brasília, DF",
-  "remoto": false,
-  "sal": "",
-  "link": "https://br.indeed.com/viewjob?jk=1eda2c17aba1c9f4",
-  "desc": "Um ambiente de trabalho aberto, transparente, que inspira confiança e autodesenvolvimento. Realizar atendimento consultivo, identificando as necessidades dos…"
- },
- {
-  "id": "indeed-f8f704c7dc7c45a8",
-  "src": [
-   "Indeed"
-  ],
-  "tit": "Analista de Business Intelligence Sr.",
-  "emp": "iFood",
-  "dia": "2026-12-16",
-  "loc_txt": "Remoto",
-  "remoto": true,
-  "sal": "",
-  "link": "https://br.indeed.com/viewjob?jk=f8f704c7dc7c45a8",
-  "desc": "Perfil híbrido e analítico: Sólida experiência em SQL e Python, arquitetura/modelagem de dados e desenvolvimento prático com IA (prompt engineering, criação de…"
- },
- {
-  "id": "indeed-6df6917932240e58",
-  "src": [
-   "Indeed"
-  ],
-  "tit": "Engenheiro de Dados e IA",
-  "emp": "CredAluga",
-  "dia": "2026-12-16",
-  "loc_txt": "Remoto",
-  "remoto": true,
-  "sal": "",
-  "link": "https://br.indeed.com/viewjob?jk=6df6917932240e58",
-  "desc": "Apoiar a operação diária de engenharia de dados, garantindo o monitoramento, a manutenção e a ingestão e transformação básica de fontes de dados, enquanto…"
- },
- {
-  "id": "indeed-da06c248604374da",
-  "src": [
-   "Indeed"
-  ],
-  "tit": "Engenheiro(a) de Dados Sênior - AI & GenAI",
-  "emp": "Magazine Luiza",
-  "dia": "2026-12-16",
-  "loc_txt": "Remoto",
-  "remoto": true,
-  "sal": "",
-  "link": "https://br.indeed.com/viewjob?jk=da06c248604374da",
-  "desc": "Empresa com alta taxa de resposta Experiência sólida em Engenharia de Dados e arquitetura de soluções. Experiência com Google Cloud Platform (GCP), especialmente BigQuery."
- },
- {
   "id": "indeed-22d80e1f409f9033",
   "src": [
    "Indeed"
@@ -378,20 +238,6 @@
   "desc": "Experiência com integração de dados de sistemas SAP ERP; Experiência com desenvolvimento de processos ETL/ELT e integração de dados;"
  },
  {
-  "id": "indeed-71013ebc5b2eff82",
-  "src": [
-   "Indeed"
-  ],
-  "tit": "Engenheiro de Dados AWS Pleno - Remoto",
-  "emp": "Dataside",
-  "dia": "2026-12-16",
-  "loc_txt": "Remoto",
-  "remoto": true,
-  "sal": "",
-  "link": "https://br.indeed.com/viewjob?jk=71013ebc5b2eff82",
-  "desc": "O Engenheiro de Dados Pleno na Dataside tem autonomia para entregar soluções de alta complexidade em projetos de engenharia de dados."
- },
- {
   "id": "indeed-8b7a97fffc9ad934",
   "src": [
    "Indeed"
@@ -404,34 +250,6 @@
   "sal": "R$ 6.500/mês",
   "link": "https://br.indeed.com/viewjob?jk=8b7a97fffc9ad934",
   "desc": "Experiência em desenvolvimento com Python e Large Language Models (LLMs). Conhecimentos em OpenAI GPT-4/5 API, LangChain, JSON e Prompt Engineering."
- },
- {
-  "id": "indeed-8c8fc69d5e74f23b",
-  "src": [
-   "Indeed"
-  ],
-  "tit": "Pessoa Desenvolvedora Backend C# (Pleno/Sênior)",
-  "emp": "Way2 Technology",
-  "dia": "2026-12-16",
-  "loc_txt": "Remoto",
-  "remoto": true,
-  "sal": "",
-  "link": "https://br.indeed.com/viewjob?jk=8c8fc69d5e74f23b",
-  "desc": "Vivência com protocolos de medidores de energia como Modbus, ABNT, DLMS, ANSI, entre outros. Desenvolver e manter serviços backend em C# (.NET Framework e ."
- },
- {
-  "id": "indeed-e99de56e25b9ac7f",
-  "src": [
-   "Indeed"
-  ],
-  "tit": "Pessoa Gestora de Projetos Pleno",
-  "emp": "Attus Procuradoria Digital",
-  "dia": "2026-12-16",
-  "loc_txt": "Remoto",
-  "remoto": true,
-  "sal": "",
-  "link": "https://br.indeed.com/viewjob?jk=e99de56e25b9ac7f",
-  "desc": "Elaborar e manter atas executivas, status reports, dashboards, indicadores de desempenho, planos de ação, registros de decisão e logs de risco e questões."
  },
  {
   "id": "indeed-ede357ccb3682493",
@@ -504,20 +322,6 @@
   "desc": "Acompanhar o levantamento e a validação das horas dedicadas aos projetos. SAP R/3 e SAP BW."
  },
  {
-  "id": "indeed-63fbbc2f498c7906",
-  "src": [
-   "Indeed"
-  ],
-  "tit": "[Job - 32943] Senior Data Analyst, Brazil",
-  "emp": "CI&T",
-  "dia": "2026-12-16",
-  "loc_txt": "Remoto",
-  "remoto": true,
-  "sal": "",
-  "link": "https://br.indeed.com/viewjob?jk=63fbbc2f498c7906",
-  "desc": "Modela dados em estrutura dimensional, aplicando conceitos de data warehouse e datamarts para suportar análises de negócio."
- },
- {
   "id": "indeed-a81876514a5c32ca",
   "src": [
    "Indeed"
@@ -586,20 +390,6 @@
   "sal": "",
   "link": "https://br.indeed.com/viewjob?jk=f9cc86648c5e78f8",
   "desc": "Persistência e manipulação de dados em bancos de dados relacionais; Desenvolver aplicações web utilizando Java, Spring Boot e Angular, seguindo boas práticas de…"
- },
- {
-  "id": "indeed-bc1995249ddabaa6",
-  "src": [
-   "Indeed"
-  ],
-  "tit": "Analista de Eventos (Remote)",
-  "emp": "Involves",
-  "dia": "2026-12-16",
-  "loc_txt": "Remoto",
-  "remoto": true,
-  "sal": "",
-  "link": "https://br.indeed.com/viewjob?jk=bc1995249ddabaa6",
-  "desc": "Inovadora. Com garra e vontade de dominar o mundo quando o assunto é trade marketing. Na Involves o Marketing é responsável pela maioria dos contatos que…"
  },
  {
   "id": "indeed-2655cdd582821649",
@@ -700,20 +490,6 @@
   "desc": "Garantir que os agentes de IA respeitam as permissões de acesso nos sistemas SAP e de Gestão Documental. Capacidade de trabalhar eficazmente com stakeholders…"
  },
  {
-  "id": "indeed-a45d12fffce3ed62",
-  "src": [
-   "Indeed"
-  ],
-  "tit": "Forward Deployed Engineer Sênior | Remoto",
-  "emp": "Dataside",
-  "dia": "2026-12-16",
-  "loc_txt": "Remoto",
-  "remoto": true,
-  "sal": "",
-  "link": "https://br.indeed.com/viewjob?jk=a45d12fffce3ed62",
-  "desc": "Auxílio médico: ajuda de custo mensal para apoiar na contratação do seu plano de saúde. Terapia online 100% custeada pela empresa, porque saúde mental importa."
- },
- {
   "id": "indeed-aaafef6c171ee139",
   "src": [
    "Indeed"
@@ -812,20 +588,6 @@
   "desc": "Conectar o nosso propósito ao seu é o que transforma a pecuária de ponta a ponta. Realizar intervenções técnicas para resolver problemas de não conformidade;"
  },
  {
-  "id": "indeed-e83f951d49dc92af",
-  "src": [
-   "Indeed"
-  ],
-  "tit": "Pessoa Analista de Infraestrutura Sr (Remoto) - 0764",
-  "emp": "Starian",
-  "dia": "2026-12-16",
-  "loc_txt": "Remoto",
-  "remoto": true,
-  "sal": "",
-  "link": "https://br.indeed.com/viewjob?jk=e83f951d49dc92af",
-  "desc": "Experiência prática com IA generativa no ciclo de infraestrutura (IaC, troubleshooting, automação, documentação), com exemplos concretos de ganho."
- },
- {
   "id": "indeed-2e6ca681a6269972",
   "src": [
    "Indeed"
@@ -852,20 +614,6 @@
   "sal": "",
   "link": "https://br.indeed.com/viewjob?jk=52103a053e424558",
   "desc": "Conhecimento de SQL para consulta e validação de dados; Somos o Grupo OLX, um marketplace de classificados 100% digital que conecta mais de 70 milhões de…"
- },
- {
-  "id": "indeed-aeef8d8220f6d5d4",
-  "src": [
-   "Indeed"
-  ],
-  "tit": "Profissional Analista de Planejamento Estratégico Sr",
-  "emp": "Radix Engenharia e Software",
-  "dia": "2026-12-16",
-  "loc_txt": "Remoto",
-  "remoto": true,
-  "sal": "",
-  "link": "https://br.indeed.com/viewjob?jk=aeef8d8220f6d5d4",
-  "desc": "Parceria com empresa de coworkings no Brasil. Clube de Vantagens com descontos em diversos parceiros. Experiência com BI, modelagem de cenários ou consultoria…"
  },
  {
   "id": "indeed-4e3efcf2b1e958b3",
@@ -2084,5 +1832,47 @@
   "sal": "",
   "link": "https://br.indeed.com/viewjob?jk=3d788d07055f42af",
   "desc": "Verba de Sophia de R$ 2.000,00 (auxílio educação); Vivência com ferramentas de RPA (Robotic Process Automation) ou IA aplicada a processos financeiros."
+ },
+ {
+  "id": "indeed-357df5b4dc98be88",
+  "src": [
+   "Indeed"
+  ],
+  "tit": "Engenheiro/a de Analytics Pleno",
+  "emp": "Banco BV",
+  "dia": "2026-12-23",
+  "loc_txt": "Remoto",
+  "remoto": true,
+  "sal": "",
+  "link": "https://br.indeed.com/viewjob?jk=357df5b4dc98be88",
+  "desc": "Conhecimento no desenvolvimento de sustentação de pipelines de dados ETL/ELT. Sólidos conhecimentos em SQL e lógica de programação."
+ },
+ {
+  "id": "indeed-f9736e41a3bcb124",
+  "src": [
+   "Indeed"
+  ],
+  "tit": "Cientista de Dados Pleno – Magalu Entregas",
+  "emp": "Magazine Luiza",
+  "dia": "2026-12-23",
+  "loc_txt": "Remoto",
+  "remoto": true,
+  "sal": "",
+  "link": "https://br.indeed.com/viewjob?jk=f9736e41a3bcb124",
+  "desc": "Empresa com alta taxa de resposta O Luizalabs é o motor tecnológico do Magazine Luiza, impulsionando soluções inovadoras que transformam o varejo."
+ },
+ {
+  "id": "indeed-1087c06747cad4b5",
+  "src": [
+   "Indeed"
+  ],
+  "tit": "Profissional de Coordenação de Projetos (Dados)",
+  "emp": "Radix Engenharia e Software",
+  "dia": "2026-12-23",
+  "loc_txt": "Remoto",
+  "remoto": true,
+  "sal": "",
+  "link": "https://br.indeed.com/viewjob?jk=1087c06747cad4b5",
+  "desc": "Experiência em programas de transformação digital de grande porte, especialmente no setor de manufatura ou em ambientes de indústria médica, healthcare ou life…"
  }
 ]
