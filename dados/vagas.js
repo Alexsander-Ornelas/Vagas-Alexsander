@@ -189,32 +189,6 @@ window.VAGAS_DADOS = {
    "curriculo": "curriculos/linkedin-post-958580bbced2.pdf"
   },
   {
-   "id": "linkedin-post-ca986a138c27",
-   "dia": "2026-12-23",
-   "titulo": "URGÊNCIA TECH] Analista de Dados Júnior (Stefanini Group) - Encerra hoje!",
-   "empresa": "SóRemoto Vagas",
-   "contrato": "Não informado",
-   "local": "Brasil",
-   "modalidade": "Remoto",
-   "plataformas": [
-    "LinkedIn (post)"
-   ],
-   "link": "https://www.linkedin.com/feed/",
-   "links": {
-    "LinkedIn (post)": "https://www.linkedin.com/feed/"
-   },
-   "descricao": "SóRemoto Vagas\n3 h • \nSeguir\n⚡ [URGÊNCIA TECH] Analista de Dados Júnior (Stefanini Group) - Encerra hoje!\n👉 Garanta sua vaga: https://lnkd.in/djktnR-K\n🔥 Processo seletivo acelerado | Início Imediato\n📍 Remoto\n🏃 Candidate-se antes que encerre: https://lnkd.in/djktnR-K\n#vagasremotas #homeoffice #trabalhoremoto #soremoto #vagas\n🔗 Mais vagas 100% remotas em: https://lnkd.in/d-bgCjTS\n… mais\nGostar\nComentar\nCompartilhar\nEnviar\nOs comentários foram desabilitados nesta publicação. Você ainda pode reagir ou compartilhá-la.",
-   "tipo": "analista",
-   "internacional": false,
-   "salario": {
-    "valor": "R$ 4.000 – R$ 6.000/mês",
-    "origem": "pesquisado",
-    "fonte_nome": "Estimativa de mercado por cargo e nível (JobRise 2026 / Jooble); a empresa não divulga faixa",
-    "fonte_url": "https://jobrise.io/pt/blog/tabela-de-salarios-tech-brasil-2026/"
-   },
-   "curriculo": "curriculos/linkedin-post-ca986a138c27.pdf"
-  },
-  {
    "id": "linkedin-4505620437",
    "dia": "2026-12-23",
    "titulo": "Engenheiro de Dados",
@@ -321,33 +295,6 @@ window.VAGAS_DADOS = {
     "fonte_url": "https://www.linkedin.com/jobs/view/4487945636/"
    },
    "curriculo": "curriculos/linkedin-4505947322.pdf"
-  },
-  {
-   "id": "linkedin-4503800689",
-   "dia": "2026-12-23",
-   "titulo": "22421-Administrador de Dados",
-   "empresa": "Hitss Brasil",
-   "contrato": "Não informado",
-   "local": "Brasil",
-   "modalidade": "Remoto",
-   "plataformas": [
-    "LinkedIn"
-   ],
-   "link": "https://www.linkedin.com/jobs/view/4503800689/",
-   "links": {
-    "LinkedIn": "https://www.linkedin.com/jobs/view/4503800689/"
-   },
-   "descricao": "Na Hitss, a inovação é o nosso combustível, a curiosidade é o nosso motor e o respeito pelo cliente é o nosso guia. Se você é movido pela paixão em criar soluções tecnológicas disruptivas, se busca constantemente desafios que ampliem os limites do possível e se acredita que colocar o cliente em primeiro lugar é a chave para o sucesso, então você está no lugar certo.\nQueremos pessoas que se destaquem, que pensem fora da caixa e estejam dispostas a desbravar novos horizontes. Aqui, cada ideia é valorizada, cada pergunta é incentivada e cada desafio é encarado como uma oportunidade de aprendizado e crescimento.\nJunte-se a nós e faça parte de uma cultura vibrante, onde a inovação é alimentada pela curiosidade incessante e onde o respeito pelo cliente permeia todas as nossas ações. Aqui, você terá a liberdade de explorar suas habilidades, colaborar com mentes brilhantes e transformar o futuro da tecnologia.\nSe você está pronto para fazer parte de uma empresa que acredita que o talento é a chave para o sucesso, envie seu currículo e junte-se à nossa equipe.\nEstamos ansiosos para conhecer você e impulsionar juntos a próxima geração de soluções tecnológicas.\n Venha ser um Hit!\n Responsabilidades e atribuições\n - Projetar modelos de dados nos níveis conceitual, lógico e físico;\n- Acompanhar e orientar equipes durante as atividades de modelagem de dados;\n- Avaliar modelos de dados desenvolvidos pelas equipes de desenvolvimento;\n- Apoiar a identificação e utilização de informações corporativas e compartilhadas;\n- Disseminar os conceitos das entidades representadas nos modelos de dados;\n- Manter atualizados os repositórios de modelos de dados e metadados;\n- Propor melhorias e mudanças na arquitetura corporativa de dados;\n- Realizar análises de impacto das alterações propostas nos modelos de dados corporativos e compartilhados;\n- Elaborar relatórios técnicos e pareceres sobre a utilização de metadados nos níveis conceitual e lógico;\n- Apoiar atividades relacionadas à qualidade de dados e gestão de dados mestres e de referência;\n- Contribuir para a elaboração de vocabulários e glossários corporativos, metodologias de gestão e governança de dados e demais documentos relacionados à gestão de dados.\n Requisitos e qualificações\n Requisitos necessários:\n - Graduação completa em curso de nível superior na área de Tecnologia ou correlata à atuação profissional;\n- Diploma de Pós-graduação em TI; Ou em caso de não possuir pós-graduação;\n- Conhecimento em banco de dados Oracle e/",
-   "tipo": "dba",
-   "li_ap": "externa",
-   "internacional": false,
-   "salario": {
-    "valor": "R$ 7.000 – R$ 10.000/mês",
-    "origem": "pesquisado",
-    "fonte_nome": "Estimativa de mercado por cargo e nível (JobRise 2026 / Jooble); a empresa não divulga faixa",
-    "fonte_url": "https://jobrise.io/pt/blog/tabela-de-salarios-tech-brasil-2026/"
-   },
-   "curriculo": "curriculos/linkedin-4503800689.pdf"
   },
   {
    "id": "linkedin-post-9ac2993ea1af",

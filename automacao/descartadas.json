@@ -1420,5 +1420,17 @@
   "chave": "jobbol|engenheiro de dados bluesix consultoria",
   "motivo": "Repetida: mesma vaga Engenheiro de Dados Bluesix/Jobbol do LinkedIn (Brasília)",
   "em": "2026-12-23"
+ },
+ {
+  "id": "linkedin-4503800689",
+  "chave": "hitss brasil|22421 administrador de dados",
+  "motivo": "Fora do padrão: vaga híbrida em Campinas/SP (só remoto fora de Brasília) - conferido no LinkedIn",
+  "em": "2026-12-24"
+ },
+ {
+  "id": "linkedin-post-ca986a138c27",
+  "chave": "soremoto vagas|urgencia tech analista de dados junior stefanini group encerra hoje",
+  "motivo": "Duplicada: mesma vaga de Stefanini Group - Analista de Dados Júnior (linkedin-post-bab071282c3a); ambos os posts da SóRemoto apontam para o mesmo link",
+  "em": "2026-12-24"
  }
 ]
