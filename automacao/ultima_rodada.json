@@ -1,26 +1,8 @@
 {
- "quando": "2026-12-24T12:54:34-03:00",
- "novas": [
-  {
-   "id": "linkedin-4496921637",
-   "titulo": "Software Engineer - Database - Bitnomial",
-   "empresa": "Payward",
-   "plataforma": "LinkedIn"
-  },
-  {
-   "id": "linkedin-post-e3bff1baeea8",
-   "titulo": "DADOS REMOTO] Analista de Dados (100% Home Office)",
-   "empresa": "SóRemoto Vagas",
-   "plataforma": "LinkedIn (post)"
-  },
-  {
-   "id": "linkedin-post-0aca439a4ee2",
-   "titulo": "DADOS REMOTO] Planner – Consultor(a) de Dados (Analista Pleno)",
-   "empresa": "DEVagas",
-   "plataforma": "LinkedIn (post)"
-  }
- ],
+ "quando": "2026-12-24T17:36:17-03:00",
+ "novas": [],
  "buscas": [
-  "busca_local.json"
+  "busca_publicas.json",
+  "busca_email_ok.json"
  ]
 }

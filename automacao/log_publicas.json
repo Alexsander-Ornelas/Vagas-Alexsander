@@ -8,7 +8,7 @@
   },
   "Sólides": {
    "ok": true,
-   "requisicoes": 33,
+   "requisicoes": 34,
    "aprovadas": 0
   },
   "Trampos": {
@@ -19,7 +19,7 @@
  },
  "brutas": {
   "Gupy": {
-   "n": 317,
+   "n": 315,
    "mais_recente": "2026-12-23"
   }
  },
@@ -27,7 +27,7 @@
  "ultima_ok": "2026-12-24",
  "descartes": {
   "cargo/nível": {
-   "n": 18,
+   "n": 22,
    "ex": [
     "ANALISTA DE DADOS BI SÊNIOR - INDICADORES E PERFORMANCE | HI",
     "Analista de Dados Sênior",
