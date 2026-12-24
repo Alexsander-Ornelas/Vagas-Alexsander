@@ -1,7 +1,86 @@
 // Arquivo reescrito pela automação a cada rodada. Não editar à mão.
 window.VAGAS_DADOS = {
- "atualizado_em": "2026-12-24T00:15:32-03:00",
+ "atualizado_em": "2026-12-24T01:03:52-03:00",
  "vagas": [
+  {
+   "id": "linkedin-post-bab071282c3a",
+   "dia": "2026-12-24",
+   "titulo": "100% HOME OFFICE] DADOS REMOTO] Analista de Dados Júnior (Stefanini Group) (DEVagas)",
+   "empresa": "SóRemoto Vagas",
+   "contrato": "Não informado",
+   "local": "Brasil",
+   "modalidade": "Remoto",
+   "plataformas": [
+    "LinkedIn (post)"
+   ],
+   "link": "https://www.linkedin.com/feed/",
+   "links": {
+    "LinkedIn (post)": "https://www.linkedin.com/feed/"
+   },
+   "descricao": "SóRemoto Vagas\n1 h • \nSeguir\n🏠 [100% HOME OFFICE] DADOS REMOTO] Analista de Dados Júnior (Stefanini Group) (DEVagas)\n👉 Candidatura imediata: https://lnkd.in/dxQJWSGd\n💰 [FAIXA SALARIAL NO LINK] DADOS REMOTO] Analista de Dados Júnior (Stefanini Group) (DEVagas)\n👉 Ver detalhes e aplicar: https://lnkd.in/dPnriH4B\n📍 Remoto / Brasil | 💼 Contratação Imediata\n🚀 Candidatura rápida no portal: https://lnkd.in/dPnriH4B\n#vagasremotas #homeoffice #trabalhoremoto #soremoto #vagas\n🔗 Mais vagas 100% remotas em: https://lnkd.in/d-bgCjTS\n… mais\nGostar\nComentar\nCompartilhar\nEnviar\nOs comentários foram desabilitados nesta publicação. Você ainda pode reagir ou compartilhá-la.",
+   "tipo": "analista",
+   "internacional": false,
+   "salario": {
+    "valor": "R$ 4.000 – R$ 6.000/mês",
+    "origem": "pesquisado",
+    "fonte_nome": "Estimativa de mercado por cargo e nível (JobRise 2026 / Jooble); a empresa não divulga faixa",
+    "fonte_url": "https://jobrise.io/pt/blog/tabela-de-salarios-tech-brasil-2026/"
+   },
+   "curriculo": "curriculos/linkedin-post-bab071282c3a.pdf"
+  },
+  {
+   "id": "linkedin-post-3a0e2fbe93ed",
+   "dia": "2026-12-24",
+   "titulo": "VAGA: DBA - Administrador de Banco de Dados",
+   "empresa": "Herbert Perazzelli",
+   "contrato": "Não informado",
+   "local": "Brasil",
+   "modalidade": "Remoto",
+   "plataformas": [
+    "LinkedIn (post)"
+   ],
+   "link": "https://www.linkedin.com/feed/",
+   "links": {
+    "LinkedIn (post)": "https://www.linkedin.com/feed/"
+   },
+   "descricao": "Herbert Perazzelli\n • 2º\nDivulgação de Vagas | Nerdin & Remotin\n4 h • \nSeguir\n🚨 VAGA: DBA - Administrador de Banco de Dados\nR$14.000,00 - R$18.265,00 - 100% HOME OFFICE\n- Skills:\nGerenciar e manter banco de dados;\nCriar esquemas eficientes e garantir a integridade dos dados;\nEscrever e otimizar consultas SQL;\nMonitorar e otimizar o desempenho do banco de dados;\nImplementar estratégias de backup, recuperação e segurança de dados.\n👉 Confira: nerdin.com.br/vaga/101557\n💼 Vagas Home Office (+300): nerdin.com.br/vagas?UF=HO\nVagas de TI? Nerdin!\n… mais\n9 reações\n9\n1 comentário\n1 comentário\nGostar\nComentar\nCompartilhar\nEnviar",
+   "tipo": "dba",
+   "internacional": false,
+   "salario": {
+    "valor": "R$ 7.000 – R$ 10.000/mês",
+    "origem": "pesquisado",
+    "fonte_nome": "Estimativa de mercado por cargo e nível (JobRise 2026 / Jooble); a empresa não divulga faixa",
+    "fonte_url": "https://jobrise.io/pt/blog/tabela-de-salarios-tech-brasil-2026/"
+   },
+   "curriculo": "curriculos/linkedin-post-3a0e2fbe93ed.pdf"
+  },
+  {
+   "id": "linkedin-4506111804",
+   "dia": "2026-12-24",
+   "titulo": "Administrador de Banco de Dados",
+   "empresa": "Digisystem",
+   "contrato": "Não informado",
+   "local": "Brasília, DF",
+   "modalidade": "Não informado",
+   "plataformas": [
+    "LinkedIn"
+   ],
+   "link": "https://www.linkedin.com/jobs/view/4506111804/",
+   "links": {
+    "LinkedIn": "https://www.linkedin.com/jobs/view/4506111804/"
+   },
+   "descricao": "Formação\n Curso Superior Completo em TIC ou Curso Superior em qualquer área acompanhado de Curso de Especialização na área de TIC.\nEXPERIÊNCIA PROFISSIONAL\n4 (quatro) anos de experiência em Administração de Dados;\n1 (um) ano de experiência em ferramentas para gestão de dados (ciclo de vida de dados, replicações de dados real time e mascaramento de dados); e 2 (dois) anos de experiência com ferramentas de ETL e integração de dados.\nCERTIFICAÇÕES/TREINAMENTOS\nCertificação Data Governance Foundation ou equivalente (DESEJÁVEL);\nCertificação MCSA - SQL Server 2014 ou superior ou equivalente (DESEJÁVEL); e\nCapacitação de pelo menos 24h em Administração de Dados.\nATIVIDADES\n - Apoiar na auditoria, na análise e na revisão de documentação relativas à modelagem de dados;\n- Construir queries;\n- Apoiar na manutenção de repositório de metadados;\n- Manter esquemas de banco de dados;\n- Elaborar e manter modelo de dados;\n- Apoiar a elaboração e a definição de política de segurança do Banco de Dados;\n- Realizar apuração especial;\n- Confeccionar e manter documentação e procedimentos técnicos;\n- Validar modelos de dados quanto às melhores práticas de modelagem;\n- Desenvolver, executar, testar e documentar rotinas de ETL;\n- Instalar, configurar, otimizar, parametrizar ferramenta ETL;\n ATIVIDADES ESPECÍFICAS A SEREM EXECUTADAS\n - Identificar vulnerabilidades em servidores, sistemas, aplicações e rede a fim de garantir maior segurança e integridade dos dados;\n- Monitorar a segurança e implementação de processos e políticas de proteção;\n- Planejar atividades e operação de serviços de tecnologia da informação com foco na segurança do ambiente computacional;\n- Administrar as demandas e garantir a segurança da informação;\n- Manter e criar regras de firewall;\n- Tratar de segmentação de rede;\n- Apoiar demais serviços de rede;\n- Manter e melhorar ferramentas de antivírus, malwares, Spam entre outras;\n- Criar ou manter infraestrutura de logs centralizado;\n- Criar e manter infraestrutura de NAP e NAC;\n- Realizar análise de risco;\n- Apoiar o tratamento de incidente;\n- Implementar ações de segurança definidas pela Contratante;\n- Implementar ações e recomendações dos órgãos de controle e de segurança Institucional e cibernética;\n- Realizar ações para operacionalizar a política de segurança da Contratante;\n- Implementar as aplicações das políticas públicas;\n- Manter as boas práticas do fabricante e de compliance das políticas de segurança vigente;\n- Sugerir melhorias de infraestrutura;\n- At",
+   "tipo": "dba",
+   "li_ap": "externa",
+   "internacional": false,
+   "salario": {
+    "valor": "R$ 7.000 – R$ 10.000/mês",
+    "origem": "pesquisado",
+    "fonte_nome": "Estimativa de mercado por cargo e nível (JobRise 2026 / Jooble); a empresa não divulga faixa",
+    "fonte_url": "https://jobrise.io/pt/blog/tabela-de-salarios-tech-brasil-2026/"
+   },
+   "curriculo": "curriculos/linkedin-4506111804.pdf"
+  },
   {
    "id": "linkedin-4505624359",
    "dia": "2026-12-23",
@@ -215,6 +294,33 @@ window.VAGAS_DADOS = {
     "fonte_url": "https://www.linkedin.com/jobs/view/4487945636/"
    },
    "curriculo": "curriculos/linkedin-4505942541.pdf"
+  },
+  {
+   "id": "linkedin-4505947322",
+   "dia": "2026-12-23",
+   "titulo": "ETL/Data Engineer - Remote Work",
+   "empresa": "INDI Staffing Services",
+   "contrato": "Não informado",
+   "local": "Brasil",
+   "modalidade": "Remoto",
+   "plataformas": [
+    "LinkedIn (Simplificada)"
+   ],
+   "link": "https://www.linkedin.com/jobs/view/4505947322/",
+   "links": {
+    "LinkedIn (Simplificada)": "https://www.linkedin.com/jobs/view/4505947322/"
+   },
+   "descricao": "At INDI, we're passionate about empowering individuals and businesses worldwide. Our cutting-edge recruiters connect leading companies with top talent, fostering a dynamic environment where innovation thrives. Join us in shaping the future of work.\n Overview of the Role\n The ETL/Data Engineer will design and implement sophisticated data processing systems and ETL pipelines, transforming raw data into actionable business insights through advanced technical expertise and strategic data architecture.\n Key Responsibilities:\n - Designing, developing, and maintaining scalable ETL pipelines and data processing systems with advanced technical proficiency.\n - Building and optimizing data architectures that support efficient data extraction, transformation, and loading processes.\n - Implementing data quality checks and monitoring systems to ensure accuracy and reliability.\n - Collaborating with data analysts and business teams to understand requirements and deliver solutions.\n - Optimizing data storage and retrieval processes for improved performance and cost-effectiveness.\n - Troubleshooting and resolving complex data pipeline issues while maintaining system stability.\n Requirements:\n - Experience: 3+ years in ETL development, data engineering, or related fields\n - Programming: Strong knowledge of SQL, Python, and data processing frameworks\n - Cloud Platforms: Experience with data warehousing concepts and cloud-based data platforms\n - Database Design: Understanding of data modeling and performance optimization\n - Version Control: Familiarity with version control systems and data pipeline orchestration tools\n - Data Quality: Knowledge of data quality assurance and monitoring best practices\n - Language: Advanced level of English\n Benefits:\n - Flexibility: Choose where and how you work for enhanced creativity and innovation.\n - Tailored Compensation: Personalize your earnings to suit your financial goals.\n - Tech-Driven Tools: Access cutting-edge resources for seamless collaboration and productivity.\n - Autonomous Workflow: Take control of your schedule to achieve work-life balance.\n - Well-being: Enjoy generous leave policies for rest and rejuvenation.\n - Diversity & Inclusion: Thrive in a diverse and inclusive environment.\n - Collaboration: Engage with industry leaders for collective growth.\n - Development: Access mentorship and growth opportunities for continuous advancement.\n If you are interested in being part of a team composed of the best professionals and work",
+   "tipo": "engenheiro",
+   "li_ap": "simplificada",
+   "internacional": true,
+   "salario": {
+    "valor": "US$ 2.500 – US$ 4.500/mês (vaga internacional, faixa não divulgada)",
+    "origem": "pesquisado",
+    "fonte_nome": "Referência: vaga remota de Data Engineer da Sezzle no Brasil divulga US$ 2.800–4.500/mês",
+    "fonte_url": "https://www.linkedin.com/jobs/view/4487945636/"
+   },
+   "curriculo": "curriculos/linkedin-4505947322.pdf"
   },
   {
    "id": "linkedin-4503800689",
