@@ -1,20 +1,8 @@
 {
- "quando": "2026-12-24T08:52:51-03:00",
- "novas": [
-  {
-   "id": "linkedin-post-6bd03885cf03",
-   "titulo": "Engenheiro de Dados Júnior, Home Office; e",
-   "empresa": "Bárbara M.",
-   "plataforma": "LinkedIn (post)"
-  },
-  {
-   "id": "linkedin-post-40e10a2430c2",
-   "titulo": "Engenheiro de Dados AWS - Home office",
-   "empresa": "Marcio Ricardo dos Santos Costa",
-   "plataforma": "LinkedIn (post)"
-  }
- ],
+ "quando": "2026-12-24T11:48:28-03:00",
+ "novas": [],
  "buscas": [
-  "busca_local.json"
+  "busca_publicas.json",
+  "busca_email_ok.json"
  ]
 }

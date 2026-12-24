@@ -1,5 +1,5 @@
 {
- "desde": "2026-12-22",
+ "desde": "2026-12-23",
  "plataformas": {
   "Gupy": {
    "ok": true,
@@ -8,7 +8,7 @@
   },
   "Sólides": {
    "ok": true,
-   "requisicoes": 44,
+   "requisicoes": 33,
    "aprovadas": 0
   },
   "Trampos": {
@@ -19,7 +19,7 @@
  },
  "brutas": {
   "Gupy": {
-   "n": 316,
+   "n": 317,
    "mais_recente": "2026-12-23"
   }
  },
@@ -27,13 +27,13 @@
  "ultima_ok": "2026-12-24",
  "descartes": {
   "cargo/nível": {
-   "n": 89,
+   "n": 18,
    "ex": [
     "ANALISTA DE DADOS BI SÊNIOR - INDICADORES E PERFORMANCE | HI",
     "Analista de Dados Sênior",
-    "Analista Engenharia Dados Sênior",
-    "0911-  Analista de Dados (Foco em ML/IA) - Sicredi União MS/",
-    "Analista de Dados Sênior "
+    "Engenheiro de Dados Sênior",
+    "ANALISTA BI SR",
+    " Especialista de Engenharia de Dados"
    ]
   },
   "pcd": {
@@ -43,13 +43,9 @@
    ]
   },
   "local": {
-   "n": 7,
+   "n": 1,
    "ex": [
-    "ANALISTA DE DADOS E RELACIONAMENTO FINANCEIRO JÚNIOR | BELO ",
-    "Analista de Dados II",
-    "Analista Pleno de Qualidade e Dados | Consignado",
-    "Analista de Dados PL ",
-    "PESSOA ANALISTA DE SOLUÇÕES E DADOS DE TI PL"
+    "Engenheiro de Dados "
    ]
   }
  }
