@@ -1,6 +1,6 @@
 // Arquivo reescrito pela automação a cada rodada. Não editar à mão.
 window.VAGAS_DADOS = {
- "atualizado_em": "2026-12-23T20:15:31-03:00",
+ "atualizado_em": "2026-12-23T21:11:57-03:00",
  "vagas": [
   {
    "id": "linkedin-4505624359",
@@ -162,6 +162,32 @@ window.VAGAS_DADOS = {
    "curriculo": "curriculos/linkedin-post-ef4effd286d7.pdf"
   },
   {
+   "id": "linkedin-post-08a2776f87e5",
+   "dia": "2026-12-23",
+   "titulo": "VAGA: DBA - Administrador de Banco de Dados",
+   "empresa": "Nerdin Vagas de TI",
+   "contrato": "Não informado",
+   "local": "Brasil",
+   "modalidade": "Remoto",
+   "plataformas": [
+    "LinkedIn (post)"
+   ],
+   "link": "https://www.linkedin.com/feed/",
+   "links": {
+    "LinkedIn (post)": "https://www.linkedin.com/feed/"
+   },
+   "descricao": "Nerdin Vagas de TI\n10 min • \nSeguir\n🚨 VAGA: DBA - Administrador de Banco de Dados\nR$14.000,00 - R$18.265,00 - 100% HOME OFFICE\n- Skills:\nGerenciar e manter banco de dados;\nCriar esquemas eficientes e garantir a integridade dos dados;\nEscrever e otimizar consultas SQL;\nMonitorar e otimizar o desempenho do banco de dados;\nImplementar estratégias de backup, recuperação e segurança de dados.\n👉 Confira: nerdin.com.br/vaga/101557\n💼 Vagas Home Office (+300): nerdin.com.br/vagas?UF=HO\nVagas de TI? Nerdin!\n… mais\nGostar\nComentar\nCompartilhar\nEnviar",
+   "tipo": "dba",
+   "internacional": false,
+   "salario": {
+    "valor": "R$ 7.000 – R$ 10.000/mês",
+    "origem": "pesquisado",
+    "fonte_nome": "Estimativa de mercado por cargo e nível (JobRise 2026 / Jooble); a empresa não divulga faixa",
+    "fonte_url": "https://jobrise.io/pt/blog/tabela-de-salarios-tech-brasil-2026/"
+   },
+   "curriculo": "curriculos/linkedin-post-08a2776f87e5.pdf"
+  },
+  {
    "id": "linkedin-4505620437",
    "dia": "2026-12-23",
    "titulo": "Engenheiro de Dados",
@@ -296,6 +322,32 @@ window.VAGAS_DADOS = {
    "curriculo": "curriculos/linkedin-4503800689.pdf"
   },
   {
+   "id": "linkedin-post-1bd5ee0da2ce",
+   "dia": "2026-12-23",
+   "titulo": "VAGA: DBA - Administrador de Banco de Dados",
+   "empresa": "Herbert Durante Perazzelli",
+   "contrato": "Não informado",
+   "local": "Brasil",
+   "modalidade": "Remoto",
+   "plataformas": [
+    "LinkedIn (post)"
+   ],
+   "link": "https://www.linkedin.com/feed/",
+   "links": {
+    "LinkedIn (post)": "https://www.linkedin.com/feed/"
+   },
+   "descricao": "Herbert Durante Perazzelli\n • 2º\nDBA SQL Server MCSA - Analista Desenvolvedor T-SQL\n10 min • \nSeguir\n🚨 VAGA: DBA - Administrador de Banco de Dados\nR$14.000,00 - R$18.265,00 - 100% HOME OFFICE\n- Skills:\nGerenciar e manter banco de dados;\nCriar esquemas eficientes e garantir a integridade dos dados;\nEscrever e otimizar consultas SQL;\nMonitorar e otimizar o desempenho do banco de dados;\nImplementar estratégias de backup, recuperação e segurança de dados.\n👉 Confira: nerdin.com.br/vaga/101557\n💼 Vagas Home Office (+300): nerdin.com.br/vagas?UF=HO\nVagas de TI? Nerdin!\n… mais\nGostar\nComentar\nCompartilhar\nEnviar\nSomente suas conexões podem comentar esta publicação. Você ainda pode reagir ou compartilhá-la.",
+   "tipo": "dba",
+   "internacional": false,
+   "salario": {
+    "valor": "R$ 7.000 – R$ 10.000/mês",
+    "origem": "pesquisado",
+    "fonte_nome": "Estimativa de mercado por cargo e nível (JobRise 2026 / Jooble); a empresa não divulga faixa",
+    "fonte_url": "https://jobrise.io/pt/blog/tabela-de-salarios-tech-brasil-2026/"
+   },
+   "curriculo": "curriculos/linkedin-post-1bd5ee0da2ce.pdf"
+  },
+  {
    "id": "linkedin-post-9ac2993ea1af",
    "dia": "2026-12-23",
    "titulo": "Estamos contratando! Data Analyst – Help Strategy Products",
@@ -320,6 +372,32 @@ window.VAGAS_DADOS = {
     "fonte_url": "https://jobrise.io/pt/blog/tabela-de-salarios-tech-brasil-2026/"
    },
    "curriculo": "curriculos/linkedin-post-9ac2993ea1af.pdf"
+  },
+  {
+   "id": "linkedin-post-727457ef58a2",
+   "dia": "2026-12-23",
+   "titulo": "Engenheiro de Dados Júnior – Home Office",
+   "empresa": "Elisângela Barros Matias",
+   "contrato": "Não informado",
+   "local": "Brasil",
+   "modalidade": "Remoto",
+   "plataformas": [
+    "LinkedIn (post)"
+   ],
+   "link": "https://www.linkedin.com/feed/update/urn:li:share:7541445645707055105/",
+   "links": {
+    "LinkedIn (post)": "https://www.linkedin.com/feed/update/urn:li:share:7541445645707055105/"
+   },
+   "descricao": "Elisângela Barros Matias\n • 2º\nConsultora de Carreira | Currículos Estratégicos e ATS | LinkedIn Estratégico | Posicionamento Profissional | Recolocação | Preparação para Entrevistas\n3 h • \nSeguir\n🚀 SYSMANAGER | 24 VAGAS ABERTAS PARA COMEÇAR 2027!\nA SysManager, empresa certificada pelo Great Place to Work (GPTW), está com 24 oportunidades em diferentes áreas e níveis de senioridade, incluindo vagas em home office e presenciais.\n💻 DESENVOLVIMENTO E ENGENHARIA – 6 VAGAS\n* Desenvolvedor Full Stack Sênior – Home Office (2 vagas)\n* Desenvolvedor Full Stack Sênior – Presencial\n* Desenvolvedor Full Stack Júnior – Presencial\n* Engenheiro de Software Sênior – Home Office\n* Estagiário de TI – Presencial\n⚙️ INFRAESTRUTURA, DEVOPS E OBSERVABILIDADE – 3 VAGAS\n* Analista DevOps Sênior – Home Office\n* Especialista em Observabilidade Sênior – Presencial\n* Analista de Gestão de Identidades (IAM), Operação e Sustentação Sênior – Presencial\n🏗️ ARQUITETURA – 3 VAGAS\n* Arquiteto Corporativo Sênior – Presencial\n* Arquiteto de Plataformas Sênior – Presencial\n* Arquiteto de Aplicações Sênior – Home Office\n🤖 DADOS, INTELIGÊNCIA ARTIFICIAL E LIDERANÇA – 3 VAGAS\n* Cientista de Dados Sênior – Presencial\n* Engenheiro de Dados Júnior – Home Office\n* Diretor de Tecnologia & IA – Presencial\n📊 GESTÃO, QUALIDADE E EXPERIÊNCIA – 5 VAGAS\n* Gerente de Projetos Sênior – Home Office\n* Gerente de Projetos de Infraestrutura Sênior – Home Office\n* Analista de QA Sênior – Home Office, com possibilidade de modelo híbrido\n* Analista de Gestão de Mudança Pleno – Home Office\n* Analista de Experiência do Usuário Sênior – Presencial\n👥 PESSOAS, OPERAÇÕES E COMERCIAL – 4 VAGAS\n* Analista de Treinamento e Desenvolvimento (T&D) Sênior – Presencial\n* Especialista WFM Sênior – Presencial\n* Account Executive Sênior – Presencial (2 vagas)\n📩 Candidaturas:\nAcesse o portal de carreiras da SysManager, confira os requisitos de cada oportunidade e candidate-se:\n🔗 https://lnkd.in/djviQqQA⁠￼\n📢 Divulgação original: Ezequiel Santos – Diretor Corporativo da SysManager.\n⚠️ Não faço parte dos processos seletivos. Estou apenas compartilhando as oportunidades para ampliar seu alcance e contribuir com a recolocação profissional.\nQue 2027 seja um ano de novas oportunidades e conquistas profissionais! 🚀\nCompartilhe com sua rede de contatos!\n#Vagas #Oportunidades #SysManager #HomeOffice #VagasRemotas #Tecnologia #GestaoDeProjetos #Desenvolvimento #DevOps #InteligenciaArtificial #Infraestrutura #RecursosHumanos #Comercial #Carreira",
+   "tipo": "engenheiro",
+   "internacional": false,
+   "salario": {
+    "valor": "R$ 5.000 – R$ 7.000/mês",
+    "origem": "pesquisado",
+    "fonte_nome": "Estimativa de mercado por cargo e nível (JobRise 2026 / Jooble); a empresa não divulga faixa",
+    "fonte_url": "https://jobrise.io/pt/blog/tabela-de-salarios-tech-brasil-2026/"
+   },
+   "curriculo": "curriculos/linkedin-post-727457ef58a2.pdf"
   },
   {
    "id": "linkedin-post-986fe1c7a7d2",
