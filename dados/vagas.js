@@ -3,33 +3,6 @@ window.VAGAS_DADOS = {
  "atualizado_em": "2026-12-24T17:36:17-03:00",
  "vagas": [
   {
-   "id": "linkedin-4506111804",
-   "dia": "2026-12-24",
-   "titulo": "Administrador de Banco de Dados",
-   "empresa": "Digisystem",
-   "contrato": "Não informado",
-   "local": "Brasília, DF",
-   "modalidade": "Não informado",
-   "plataformas": [
-    "LinkedIn"
-   ],
-   "link": "https://www.linkedin.com/jobs/view/4506111804/",
-   "links": {
-    "LinkedIn": "https://www.linkedin.com/jobs/view/4506111804/"
-   },
-   "descricao": "Formação\n Curso Superior Completo em TIC ou Curso Superior em qualquer área acompanhado de Curso de Especialização na área de TIC.\nEXPERIÊNCIA PROFISSIONAL\n4 (quatro) anos de experiência em Administração de Dados;\n1 (um) ano de experiência em ferramentas para gestão de dados (ciclo de vida de dados, replicações de dados real time e mascaramento de dados); e 2 (dois) anos de experiência com ferramentas de ETL e integração de dados.\nCERTIFICAÇÕES/TREINAMENTOS\nCertificação Data Governance Foundation ou equivalente (DESEJÁVEL);\nCertificação MCSA - SQL Server 2014 ou superior ou equivalente (DESEJÁVEL); e\nCapacitação de pelo menos 24h em Administração de Dados.\nATIVIDADES\n - Apoiar na auditoria, na análise e na revisão de documentação relativas à modelagem de dados;\n- Construir queries;\n- Apoiar na manutenção de repositório de metadados;\n- Manter esquemas de banco de dados;\n- Elaborar e manter modelo de dados;\n- Apoiar a elaboração e a definição de política de segurança do Banco de Dados;\n- Realizar apuração especial;\n- Confeccionar e manter documentação e procedimentos técnicos;\n- Validar modelos de dados quanto às melhores práticas de modelagem;\n- Desenvolver, executar, testar e documentar rotinas de ETL;\n- Instalar, configurar, otimizar, parametrizar ferramenta ETL;\n ATIVIDADES ESPECÍFICAS A SEREM EXECUTADAS\n - Identificar vulnerabilidades em servidores, sistemas, aplicações e rede a fim de garantir maior segurança e integridade dos dados;\n- Monitorar a segurança e implementação de processos e políticas de proteção;\n- Planejar atividades e operação de serviços de tecnologia da informação com foco na segurança do ambiente computacional;\n- Administrar as demandas e garantir a segurança da informação;\n- Manter e criar regras de firewall;\n- Tratar de segmentação de rede;\n- Apoiar demais serviços de rede;\n- Manter e melhorar ferramentas de antivírus, malwares, Spam entre outras;\n- Criar ou manter infraestrutura de logs centralizado;\n- Criar e manter infraestrutura de NAP e NAC;\n- Realizar análise de risco;\n- Apoiar o tratamento de incidente;\n- Implementar ações de segurança definidas pela Contratante;\n- Implementar ações e recomendações dos órgãos de controle e de segurança Institucional e cibernética;\n- Realizar ações para operacionalizar a política de segurança da Contratante;\n- Implementar as aplicações das políticas públicas;\n- Manter as boas práticas do fabricante e de compliance das políticas de segurança vigente;\n- Sugerir melhorias de infraestrutura;\n- At",
-   "tipo": "dba",
-   "li_ap": "externa",
-   "internacional": false,
-   "salario": {
-    "valor": "R$ 7.000 – R$ 10.000/mês",
-    "origem": "pesquisado",
-    "fonte_nome": "Estimativa de mercado por cargo e nível (JobRise 2026 / Jooble); a empresa não divulga faixa",
-    "fonte_url": "https://jobrise.io/pt/blog/tabela-de-salarios-tech-brasil-2026/"
-   },
-   "curriculo": "curriculos/linkedin-4506111804.pdf"
-  },
-  {
    "id": "linkedin-post-6bd03885cf03",
    "dia": "2026-12-24",
    "titulo": "Engenheiro de Dados Júnior, Home Office; e",
@@ -53,7 +26,12 @@ window.VAGAS_DADOS = {
     "fonte_nome": "Estimativa de mercado por cargo e nível (JobRise 2026 / Jooble); a empresa não divulga faixa",
     "fonte_url": "https://jobrise.io/pt/blog/tabela-de-salarios-tech-brasil-2026/"
    },
-   "curriculo": "curriculos/linkedin-post-6bd03885cf03.pdf"
+   "curriculo": "curriculos/linkedin-post-6bd03885cf03.pdf",
+   "candidatura": {
+    "status": "enviada",
+    "data": "2026-12-24",
+    "aplicada_em": "2026-12-24T18:06:47-03:00"
+   }
   },
   {
    "id": "linkedin-4505624359",
@@ -80,7 +58,12 @@ window.VAGAS_DADOS = {
     "fonte_nome": "Estimativa de mercado por cargo e nível (JobRise 2026 / Jooble); a empresa não divulga faixa",
     "fonte_url": "https://jobrise.io/pt/blog/tabela-de-salarios-tech-brasil-2026/"
    },
-   "curriculo": "curriculos/linkedin-4505624359.pdf"
+   "curriculo": "curriculos/linkedin-4505624359.pdf",
+   "candidatura": {
+    "status": "enviada",
+    "data": "2026-12-24",
+    "aplicada_em": "2026-12-24T18:06:47-03:00"
+   }
   },
   {
    "id": "linkedin-4505923870",
@@ -107,7 +90,12 @@ window.VAGAS_DADOS = {
     "fonte_nome": "Referência: vaga remota de Data Engineer da Sezzle no Brasil divulga US$ 2.800–4.500/mês",
     "fonte_url": "https://www.linkedin.com/jobs/view/4487945636/"
    },
-   "curriculo": "curriculos/linkedin-4505923870.pdf"
+   "curriculo": "curriculos/linkedin-4505923870.pdf",
+   "candidatura": {
+    "status": "enviada",
+    "data": "2026-12-24",
+    "aplicada_em": "2026-12-24T18:06:47-03:00"
+   }
   },
   {
    "id": "linkedin-4505620437",
@@ -134,85 +122,12 @@ window.VAGAS_DADOS = {
     "fonte_nome": "Salário.com.br (CAGED, 12 meses): Engenheiro de Dados em Brasília/DF (média; faixa não divulgada)",
     "fonte_url": "https://www.salario.com.br/profissao/engenheiro-de-dados-cbo-212205/brasilia-df/"
    },
-   "curriculo": "curriculos/linkedin-4505620437.pdf"
-  },
-  {
-   "id": "linkedin-post-9ac2993ea1af",
-   "dia": "2026-12-23",
-   "titulo": "Estamos contratando! Data Analyst – Help Strategy Products",
-   "empresa": "Haide Padilla",
-   "contrato": "Não informado",
-   "local": "Brasil",
-   "modalidade": "Remoto",
-   "plataformas": [
-    "LinkedIn (post)"
-   ],
-   "link": "https://www.linkedin.com/feed/",
-   "links": {
-    "LinkedIn (post)": "https://www.linkedin.com/feed/"
-   },
-   "descricao": "Haide Padilla\n • 2º\nIT Talent & People Business Partner en Ancient | The Wisdom of Technology\n1 h • \nSeguir\n📊 ¡Estamos contratando! Data Analyst – Help Strategy Products\n🌎 Ubicación: LATAM\n💻 Modalidad: Remoto\n⏰ Horario: US Eastern / Central Time (mínimo 4 horas de overlap con el equipo).\n📌 Dedicación: Tiempo completo.\n⭐ Experiencia: 4+ años en análisis de datos.\nBuscamos un Data Analyst con sólida experiencia en SQL, Snowflake y herramientas de visualización, capaz de transformar grandes volúmenes de información en insights accionables que impulsen la toma de decisiones de negocio.\nLa posición estará enfocada en el análisis de uso, resultados y satisfacción de productos, generación de reportes recurrentes y mantenimiento de dashboards para equipos de producto y liderazgo.\n🔹 Principales responsabilidades:\nAnalizar datos relacionados con uso, resultados y satisfacción de productos.\nConsultar, validar y analizar información utilizando Snowflake y SQL avanzado.\nDesarrollar y mantener dashboards en Tableau, Power BI o Looker.\nCrear reportes recurrentes y documentar definiciones de métricas.\nIdentificar tendencias, inconsistencias y problemas de calidad de datos.\nGenerar insights y recomendaciones para stakeholders y equipos de liderazgo.\nTrabajar con grandes volúmenes de información para respaldar decisiones estratégicas.\nPresentar hallazgos de manera clara a equipos técnicos y no técnicos.\nUtilizar herramientas de IA para apoyar el análisis e interpretación de datos.\n🔹 Requisitos indispensables:\n✅ 4+ años de experiencia práctica como Data Analyst.\n✅ SQL avanzado: consultas complejas, joins y transformaciones de datos.\n✅ Experiencia práctica con Snowflake.\n✅ Excel o Google Sheets avanzado (tablas dinámicas y análisis de datos).\n✅ Experiencia con Tableau, Power BI o Looker.\n✅ Experiencia en análisis de grandes volúmenes de datos y detección de tendencias.\n✅ Conocimiento de herramientas de IA o Machine Learning aplicadas al análisis de datos.\n✅ Experiencia desarrollando y manteniendo dashboards.\n✅ Capacidad para identificar problemas de calidad e integridad de datos.\n✅ Manejo de Jira, Jira Service Management y Confluence.\n✅ Habilidad para comunicar resultados y recomendaciones a stakeholders no técnicos.\n✅ Licenciatura en Analítica de Datos, Sistemas, Estadística o carrera afín (o experiencia equivalente).\n⭐ Conocimientos deseables:\nHerramientas de análisis asistido por IA: Claude, Gemini o similares.\nClasificación de datos mediante LLMs.\nExperiencia con informac",
-   "tipo": "analista",
-   "internacional": false,
-   "salario": {
-    "valor": "R$ 6.000 – R$ 9.000/mês",
-    "origem": "pesquisado",
-    "fonte_nome": "Estimativa de mercado por cargo e nível (JobRise 2026 / Jooble); a empresa não divulga faixa",
-    "fonte_url": "https://jobrise.io/pt/blog/tabela-de-salarios-tech-brasil-2026/"
-   },
-   "curriculo": "curriculos/linkedin-post-9ac2993ea1af.pdf"
-  },
-  {
-   "id": "linkedin-post-986fe1c7a7d2",
-   "dia": "2026-12-23",
-   "titulo": "Engenheiro de Dados — Foursys — Remoto (Brasil) — https://lnkd.in/dyYHj6DX",
-   "empresa": "Código Carioca",
-   "contrato": "Não informado",
-   "local": "Brasil",
-   "modalidade": "Remoto",
-   "plataformas": [
-    "LinkedIn (post)"
-   ],
-   "link": "https://www.linkedin.com/feed/",
-   "links": {
-    "LinkedIn (post)": "https://www.linkedin.com/feed/"
-   },
-   "descricao": "Código Carioca\nIrving Merath • 2º\n3 h • \nParticipar\n[Quarta é dia de Engenharia] Vagas de dados, cloud, DevOps, SRE e ML — Rio + Remoto\n1. Analista de Infraestrutura de TI Pl — Vibra — Rio de Janeiro — https://lnkd.in/dg2RDxf7\n2. Engenheiro(a) de Dados Cloud Sr — EY — Rio de Janeiro — https://lnkd.in/deP4vn7n\n3. Analista DevOps (SRE) — Instant Solutions — Rio (híbrido) — https://lnkd.in/dzcxqJtu\n4. Analista de Infraestrutura Cloud Azure Pleno — Thera Consulting — Rio (híbrido) — https://lnkd.in/dwizFB6S\n5. Coordenador(a) de Engenharia de Dados — Afya — Híbrido (RJ, SP ou BH) — https://lnkd.in/dPv-kRTY\n6. SRE Engineer — Verity — Remoto (Brasil) — https://lnkd.in/dHHcp3M3\n7. Engenheiro de Machine Learning — Inmetrics — Remoto (Brasil) — https://lnkd.in/dnSy76uy\n8. Engenheiro de Dados — Foursys — Remoto (Brasil) — https://lnkd.in/dyYHj6DX\n9. DataOps Engineer Pleno — Dataside — Remoto — https://lnkd.in/dHcat732\n10. Engenheiro DevOps Pleno — Qualificar TI — Remoto — https://lnkd.in/dyMMiTUF\n11. Pipeline - Engenheiro de IA — EY — Rio de Janeiro (presencial) — https://lnkd.in/d4AgkNzE\n12. Junior DevOps Engineer (IoT) — Sigma Software — Brasil (remoto) — https://lnkd.in/d-4HuVx4\nSua empresa está contratando em engenharia de dados, cloud, DevOps ou SRE? Publique aqui no grupo na próxima quarta ou comente abaixo.\nAmanhã: Análise de dados.\n#VagasRio #Tecnologia #RioDeJaneiro\n… mais\nJunior DevOps Engineer (IoT) \nSigma Software\nBrasil (Remoto)\nVer vaga\n3 ex-alunos da instituição trabalham aqui\n2 reações\n2\nGostar\nComentar\nCompartilhar\nEnviar",
-   "tipo": "engenheiro",
-   "internacional": false,
-   "salario": {
-    "valor": "R$ 9.000 – R$ 13.000/mês",
-    "origem": "pesquisado",
-    "fonte_nome": "Estimativa de mercado por cargo e nível (JobRise 2026 / Jooble); a empresa não divulga faixa",
-    "fonte_url": "https://jobrise.io/pt/blog/tabela-de-salarios-tech-brasil-2026/"
-   },
-   "curriculo": "curriculos/linkedin-post-986fe1c7a7d2.pdf"
-  },
-  {
-   "id": "indeed-357df5b4dc98be88",
-   "dia": "2026-12-23",
-   "titulo": "Engenheiro/a de Analytics Pleno",
-   "empresa": "Banco BV",
-   "contrato": "Não informado",
-   "local": "Brasil",
-   "modalidade": "Remoto",
-   "plataformas": [
-    "Indeed"
-   ],
-   "link": "https://br.indeed.com/viewjob?jk=357df5b4dc98be88",
-   "links": {
-    "Indeed": "https://br.indeed.com/viewjob?jk=357df5b4dc98be88"
-   },
-   "descricao": "Conhecimento no desenvolvimento de sustentação de pipelines de dados ETL/ELT. Sólidos conhecimentos em SQL e lógica de programação.\n\nDescrição completa no link da vaga (Indeed).",
-   "tipo": "engenheiro",
-   "internacional": false,
-   "salario": {
-    "valor": "R$ 9.000 – R$ 13.000/mês",
-    "origem": "pesquisado",
-    "fonte_nome": "Estimativa de mercado por cargo e nível (JobRise 2026 / Jooble); a empresa não divulga faixa",
-    "fonte_url": "https://jobrise.io/pt/blog/tabela-de-salarios-tech-brasil-2026/"
-   },
-   "curriculo": "curriculos/indeed-357df5b4dc98be88.pdf"
+   "curriculo": "curriculos/linkedin-4505620437.pdf",
+   "candidatura": {
+    "status": "enviada",
+    "data": "2026-12-24",
+    "aplicada_em": "2026-12-24T18:06:47-03:00"
+   }
   },
   {
    "id": "linkedin-post-8b152bbab74c",

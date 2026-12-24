@@ -1,6 +1,6 @@
 // Arquivo reescrito pela automação. Não editar à mão.
 window.STATUS_DADOS = {
- "atualizado_em": "2026-12-23T00:08:39-03:00",
+ "atualizado_em": "2026-12-24T18:06:47-03:00",
  "candidaturas": [
   {
    "titulo": "Engenheiro de Dados SR (Integração SAP)",
@@ -3005,6 +3005,70 @@ window.STATUS_DADOS = {
    "observacao": "",
    "link": "https://mail.google.com/mail/u/0/#search/Lojas%20Quero-Quero",
    "fonte_email": true
+  },
+  {
+   "titulo": "Engenheiro de Dados Júnior, Home Office; e",
+   "empresa": "Bárbara M.",
+   "local": "Brasil · Remoto",
+   "plataforma": "LinkedIn (post)",
+   "candidatura": "24/12/2026",
+   "data_aprox": "2026-12-24",
+   "status": "Aguardando retorno",
+   "etapa": "Candidatura enviada pela automação (pedido pelo site)",
+   "etapa_atual": null,
+   "etapas_total": null,
+   "observacao": "",
+   "link": "https://www.linkedin.com/feed/",
+   "automatica": true,
+   "aplicada_em": "2026-12-24T18:06:47-03:00"
+  },
+  {
+   "titulo": "Analista Business Intelligence Junior | Devlog",
+   "empresa": "iFood",
+   "local": "Brasil · Remoto",
+   "plataforma": "LinkedIn",
+   "candidatura": "24/12/2026",
+   "data_aprox": "2026-12-24",
+   "status": "Aguardando retorno",
+   "etapa": "Candidatura enviada pela automação (pedido pelo site)",
+   "etapa_atual": null,
+   "etapas_total": null,
+   "observacao": "",
+   "link": "https://www.linkedin.com/jobs/view/4505624359/",
+   "automatica": true,
+   "aplicada_em": "2026-12-24T18:06:47-03:00"
+  },
+  {
+   "titulo": "Data Analyst",
+   "empresa": "Tort Experts",
+   "local": "Brasil · Remoto",
+   "plataforma": "LinkedIn",
+   "candidatura": "24/12/2026",
+   "data_aprox": "2026-12-24",
+   "status": "Aguardando retorno",
+   "etapa": "Candidatura enviada pela automação (pedido pelo site)",
+   "etapa_atual": null,
+   "etapas_total": null,
+   "observacao": "",
+   "link": "https://www.linkedin.com/jobs/view/4505923870/",
+   "automatica": true,
+   "aplicada_em": "2026-12-24T18:06:47-03:00"
+  },
+  {
+   "titulo": "Engenheiro de Dados",
+   "empresa": "Jobbol",
+   "local": "Brasília, DF · Não informado",
+   "plataforma": "LinkedIn",
+   "candidatura": "24/12/2026",
+   "data_aprox": "2026-12-24",
+   "status": "Aguardando retorno",
+   "etapa": "Candidatura enviada pela automação (pedido pelo site)",
+   "etapa_atual": null,
+   "etapas_total": null,
+   "observacao": "",
+   "link": "https://www.linkedin.com/jobs/view/4505620437/",
+   "automatica": true,
+   "aplicada_em": "2026-12-24T18:06:47-03:00"
   }
  ],
  "plataformas": [
