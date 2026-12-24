@@ -1432,5 +1432,77 @@
   "chave": "soremoto vagas|urgencia tech analista de dados junior stefanini group encerra hoje",
   "motivo": "Duplicada: mesma vaga de Stefanini Group - Analista de Dados Júnior (linkedin-post-bab071282c3a); ambos os posts da SóRemoto apontam para o mesmo link",
   "em": "2026-12-24"
+ },
+ {
+  "id": "linkedin-post-958580bbced2",
+  "chave": "soremoto vagas|urgencia tech analista de dados junior encerra hoje",
+  "motivo": "Duplicada: mesma vaga Analista de Dados Júnior da Stefanini, já descartada (encerrada no portal)",
+  "em": "2026-12-24"
+ },
+ {
+  "id": "linkedin-post-bab071282c3a",
+  "chave": "soremoto vagas|100 home office dados remoto analista de dados junior stefanini group devagas",
+  "motivo": "Stefanini Júnior (DEVagas): vaga encerrada no portal, já descartada antes",
+  "em": "2026-12-24"
+ },
+ {
+  "id": "linkedin-post-e3bff1baeea8",
+  "chave": "soremoto vagas|dados remoto analista de dados 100 home office",
+  "motivo": "Duplicada: mesma vaga da DTI Digital (R$ 890 VR / R$ 120 home office), já enviada",
+  "em": "2026-12-24"
+ },
+ {
+  "id": "linkedin-4505977256",
+  "chave": "tata consultancy services|data engineer gxp compliance",
+  "motivo": "Fora do perfil: Data Engineer GxP (SAP, LIMS, setor farmacêutico), sem experiência na área",
+  "em": "2026-12-24"
+ },
+ {
+  "id": "linkedin-4496921637",
+  "chave": "payward|software engineer database bitnomial",
+  "motivo": "Cargo fora: Software Engineer - Database (Payward/Bitnomial), não é dados/BI/DBA do perfil",
+  "em": "2026-12-24"
+ },
+ {
+  "id": "linkedin-post-0aca439a4ee2",
+  "chave": "devagas|dados remoto planner consultor a de dados analista pleno",
+  "motivo": "Fora do local: Planner/Consultor de Dados é no Rio de Janeiro/RJ (não é remota nem em Brasília)",
+  "em": "2026-12-24"
+ },
+ {
+  "id": "linkedin-4505944513",
+  "chave": "indi staffing services|data engineer remote work",
+  "motivo": "Incompatível: exige +3 anos como Data Engineer e Tableau (sem experiência em Tableau)",
+  "em": "2026-12-24"
+ },
+ {
+  "id": "linkedin-4505942541",
+  "chave": "indi staffing services|business intelligence analyst remote work",
+  "motivo": "Incompatível: exige 3+ anos em BI com Tableau (sem experiência em Tableau)",
+  "em": "2026-12-24"
+ },
+ {
+  "id": "linkedin-4505947322",
+  "chave": "indi staffing services|etl data engineer remote work",
+  "motivo": "Incompatível: exige inglês avançado (inglês Intermediário II) e 3+ anos em ETL",
+  "em": "2026-12-24"
+ },
+ {
+  "id": "linkedin-post-727457ef58a2",
+  "chave": "elisangela barros matias|engenheiro de dados junior home office",
+  "motivo": "Duplicada: mesma vaga Engenheiro de Dados Júnior da SysManager (post da Bárbara M. mantido)",
+  "em": "2026-12-24"
+ },
+ {
+  "id": "linkedin-post-3a0e2fbe93ed",
+  "chave": "herbert perazzelli|vaga dba administrador de banco de dados",
+  "motivo": "Fora do nível: DBA Gaudium exige mais de 5 anos como DBA (MySQL, Redis, MongoDB, Clickhouse), sem nível no título",
+  "em": "2026-12-24"
+ },
+ {
+  "id": "linkedin-post-40e10a2430c2",
+  "chave": "marcio ricardo dos santos costa|engenheiro de dados aws home office",
+  "motivo": "Fora do nível: Engenheiro de Dados AWS da Dataside é sênior (liderança técnica, Spark avançado)",
+  "em": "2026-12-24"
  }
 ]
