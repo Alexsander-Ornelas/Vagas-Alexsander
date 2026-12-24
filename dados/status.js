@@ -1266,10 +1266,10 @@ window.STATUS_DADOS = {
    "candidatura": "01/12/2026",
    "data_aprox": "2026-12-01",
    "status": "Aguardando retorno",
-   "etapa": "Áudios enviados por você pelo WhatsApp (pedido da empresa); aguardando retorno",
+   "etapa": "Candidatura confirmada",
    "etapa_atual": null,
    "etapas_total": null,
-   "observacao": "Atualizado em 15/12/2026 a seu pedido",
+   "observacao": "E-mail de Kerolyn Rocha em 24/12/2026",
    "link": "https://www.linkedin.com/jobs/view/4492824149/",
    "automatica": true,
    "aplicada_em": "2026-12-01T12:20:39-03:00",
@@ -3041,5 +3041,5 @@ window.STATUS_DADOS = {
    "conectada": true
   }
  ],
- "email_lido_em": "Gmail, lido em 23/12/2026 às 16:15"
+ "email_lido_em": "Gmail, lido em 24/12/2026 às 14:15"
 };
