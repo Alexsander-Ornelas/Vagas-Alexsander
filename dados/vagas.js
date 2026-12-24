@@ -1,6 +1,6 @@
 // Arquivo reescrito pela automação a cada rodada. Não editar à mão.
 window.VAGAS_DADOS = {
- "atualizado_em": "2026-12-24T04:54:17-03:00",
+ "atualizado_em": "2026-12-24T08:52:51-03:00",
  "vagas": [
   {
    "id": "linkedin-post-bab071282c3a",
@@ -27,6 +27,32 @@ window.VAGAS_DADOS = {
     "fonte_url": "https://jobrise.io/pt/blog/tabela-de-salarios-tech-brasil-2026/"
    },
    "curriculo": "curriculos/linkedin-post-bab071282c3a.pdf"
+  },
+  {
+   "id": "linkedin-post-40e10a2430c2",
+   "dia": "2026-12-24",
+   "titulo": "Engenheiro de Dados AWS - Home office",
+   "empresa": "Marcio Ricardo dos Santos Costa",
+   "contrato": "Não informado",
+   "local": "Brasil",
+   "modalidade": "Remoto",
+   "plataformas": [
+    "LinkedIn (post)"
+   ],
+   "link": "https://www.linkedin.com/feed/",
+   "links": {
+    "LinkedIn (post)": "https://www.linkedin.com/feed/"
+   },
+   "descricao": "Marcio Ricardo dos Santos Costa\n • 3º e +\nTrabalhador Portuário Multifuncional na ICTSI RIO BRASIL 1\n2 h • \nSeguir\nVagas de emprego - RJ - 23/12\n1. Estágio em Arquitetura e Urbanismo - São Gonçalo, RJ\nhttps://lnkd.in/duH5Pb25\n2. Estágio de Nível Médio - Niterói, RJ\nhttps://lnkd.in/dMBc36gp\n3. Aprendiz – Rio de Janeiro, RJ - Rio de Janeiro, RJ\nhttps://lnkd.in/dnR2Xq2i\n4. Aprendiz – Petrópolis, RJ - Petrópolis, RJ\nhttps://lnkd.in/dGdeVERM\n5. Aprendiz – Duque de Caxias, RJ - Duque de Caxias, RJ\nhttps://lnkd.in/d7hKGZrf\n6. Aprendiz – São Pedro da Aldeia, RJ - São Pedro da Aldeia, RJ\nhttps://lnkd.in/duR9YCNn\n7. Ajudante de Distribuição – Rio das Ostras, RJ - Rio das Ostras, RJ\nhttps://lnkd.in/dBKae3Fr\n8. Desenvolvedor Full Stack Sênior - Home office\nhttps://lnkd.in/dVD2fEkc\n9. Cientista de Dados - Home office\nhttps://lnkd.in/dTa5b8_v\n10. Engenheiro de Dados AWS - Home office\nhttps://lnkd.in/dw25X3J9\n11. Analista de Dataviz - Home office\nhttps://lnkd.in/dgfaQrCu\n12. Engenheiro de Dados Azure Sênior - Home office\nhttps://lnkd.in/dBir8e5U\n13. Estágio de Nível Médio - Nova Friburgo, RJ\nhttps://lnkd.in/dTsY6qHC\n14. Estágio em Setor de Desenvolvimento, Dados e Portfólio de TI - Rio de Janeiro, RJ\nhttps://lnkd.in/dGMmUFKV\n… mais\nGostar\nComentar\nCompartilhar\nEnviar",
+   "tipo": "engenheiro",
+   "internacional": false,
+   "salario": {
+    "valor": "R$ 9.000 – R$ 13.000/mês",
+    "origem": "pesquisado",
+    "fonte_nome": "Estimativa de mercado por cargo e nível (JobRise 2026 / Jooble); a empresa não divulga faixa",
+    "fonte_url": "https://jobrise.io/pt/blog/tabela-de-salarios-tech-brasil-2026/"
+   },
+   "curriculo": "curriculos/linkedin-post-40e10a2430c2.pdf"
   },
   {
    "id": "linkedin-post-3a0e2fbe93ed",
@@ -80,6 +106,32 @@ window.VAGAS_DADOS = {
     "fonte_url": "https://jobrise.io/pt/blog/tabela-de-salarios-tech-brasil-2026/"
    },
    "curriculo": "curriculos/linkedin-4506111804.pdf"
+  },
+  {
+   "id": "linkedin-post-6bd03885cf03",
+   "dia": "2026-12-24",
+   "titulo": "Engenheiro de Dados Júnior, Home Office; e",
+   "empresa": "Bárbara M.",
+   "contrato": "Não informado",
+   "local": "Brasil",
+   "modalidade": "Remoto",
+   "plataformas": [
+    "LinkedIn (post)"
+   ],
+   "link": "https://www.linkedin.com/feed/",
+   "links": {
+    "LinkedIn (post)": "https://www.linkedin.com/feed/"
+   },
+   "descricao": "Bárbara M.\n • 2º\nDiretora de Empregabilidade e Estratégia de Carreira | LinkedIn e GUPY EXPERT | Engenharia de Dados voltada a Recolocação Profissional | Banco de Talentos 20k\n12 min • \nSeguir\n💼 3 VAGAS - DADOS, IA E LIDERANÇA - SYSMANAGER\nEmpresa: SysManager\n📍 Home Office e Presencial | Local do presencial não informado no anúncio\n🏆 Empresa certificada pelo GPTW (Great Place to Work)\nÁrea: Dados, IA e Liderança\nOPORTUNIDADES:\n🔸 Cientista de Dados Sênior, Presencial;\n🔸 Engenheiro de Dados Júnior, Home Office; e\n🔸 Diretor de Tecnologia & IA Sênior, Presencial.\nREQUISITOS E BENEFÍCIOS:\n🔸 Conferir cada vaga no link.\n❎ Vaga destinada apenas candidatos\n🚫 Dispenso prospecção de Head e Jobhunters\nCOMO SE CANDIDATAR?\n🔸Candidatura obrigatória pelo link, salve:\nhttps://lnkd.in/djviQqQA\n🔸Não recebemos CV no WhatsApp, destinado somente a Mentoria.\n📆 Data da divulgação: 24/12/2026\nSou Bárbara M. GUPY EXPERT, Especialista em Estratégia de Carreira, Diretora de um Banco de Talentos na região de Sorocaba, Brasil.\nTenho 17 anos de experiência em grandes multinacionais.\n👉 Siga meu perfil: posto vagas reais e estratégias de recolocação todos os dias.\nTrabalho com:\n✅ Engenharia de Dados focada em Recolocação Profissional;\n✅ CV e LinkedIn Magnéticos, que atraem recrutadores e te posicionam como referência na sua área; e\n✅ Gupy Magnético, otimizado para você ser encontrado, lido e chamado para entrevistas.\nA cada perfil reestruturado, é vida nova profissional.\n🔸 CURTA, COMPARTILHE e MARQUE alguém que precisa dessa oportunidade!\nPrecisa de Mentoria?\nCanal exclusivo no WhatsApp: https://lnkd.in/djGAb8Hg\n🔎 Palavras-chave: Cientista de Dados • Engenheiro de Dados • Diretor de Tecnologia • Inteligência Artificial\n#Vagas #CientistaDeDados #EngenheiroDeDados #DiretorDeTecnologia #Dados #IA #InteligenciaArtificial #Tecnologia #TI #SysManager #GPTW #HomeOffice #Presencial #OpenToWork #BarbaraOportunidades #CorrenteDoBem #LinkedIn #Carreira\n… mais\nVagas\nVagas\nsysmanager.global\nGostar\nComentar\nCompartilhar\nEnviar",
+   "tipo": "engenheiro",
+   "internacional": false,
+   "salario": {
+    "valor": "R$ 5.000 – R$ 7.000/mês",
+    "origem": "pesquisado",
+    "fonte_nome": "Estimativa de mercado por cargo e nível (JobRise 2026 / Jooble); a empresa não divulga faixa",
+    "fonte_url": "https://jobrise.io/pt/blog/tabela-de-salarios-tech-brasil-2026/"
+   },
+   "curriculo": "curriculos/linkedin-post-6bd03885cf03.pdf"
   },
   {
    "id": "linkedin-4505624359",
