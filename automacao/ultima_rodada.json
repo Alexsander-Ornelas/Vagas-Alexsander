@@ -1,8 +1,20 @@
 {
- "quando": "2026-12-25T14:39:23-03:00",
- "novas": [],
+ "quando": "2026-12-25T16:50:23-03:00",
+ "novas": [
+  {
+   "id": "linkedin-post-5dbec9f5e5cb",
+   "titulo": "BI Engineer - Home office",
+   "empresa": "Marcio Ricardo dos Santos Costa",
+   "plataforma": "LinkedIn (post)"
+  },
+  {
+   "id": "linkedin-post-7b318901ceef",
+   "titulo": "CONTINUA ABERTA — ANALISTA DE DADOS PLENO",
+   "empresa": "RDV - Robo de Vagas",
+   "plataforma": "LinkedIn (post)"
+  }
+ ],
  "buscas": [
-  "busca_publicas.json",
-  "busca_email_ok.json"
+  "busca_local.json"
  ]
 }

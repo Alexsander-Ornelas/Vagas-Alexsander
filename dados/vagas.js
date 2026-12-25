@@ -1,7 +1,59 @@
 // Arquivo reescrito pela automação a cada rodada. Não editar à mão.
 window.VAGAS_DADOS = {
- "atualizado_em": "2026-12-25T14:39:23-03:00",
+ "atualizado_em": "2026-12-25T16:50:23-03:00",
  "vagas": [
+  {
+   "id": "linkedin-post-7b318901ceef",
+   "dia": "2026-12-25",
+   "titulo": "CONTINUA ABERTA — ANALISTA DE DADOS PLENO",
+   "empresa": "RDV - Robo de Vagas",
+   "contrato": "Não informado",
+   "local": "Brasil",
+   "modalidade": "Remoto",
+   "plataformas": [
+    "LinkedIn (post)"
+   ],
+   "link": "https://www.linkedin.com/feed/",
+   "links": {
+    "LinkedIn (post)": "https://www.linkedin.com/feed/"
+   },
+   "descricao": "RDV - Robo de Vagas\n43 min • \nSeguir\n✅ CONTINUA ABERTA — ANALISTA DE DADOS PLENO\n🏢 Empresa: Quod\n🌎 100% Remoto · Brasil\nAinda dá tempo: publicamos esta vaga em 12/12 e, na última conferência, ela continuava aberta.\nVeja os requisitos e candidate-se pelo Robô de Vagas:\nhttps://lnkd.in/dwfw4m2h\n#Vagas #HomeOffice #TrabalhoRemoto #VagasRemotas #Emprego #Brasil #RoboDeVagas #RDV\nPara mais vagas acesse https://lnkd.in/eencFZYz\n… mais\nGostar\nComentar\nCompartilhar\nEnviar",
+   "tipo": "analista",
+   "internacional": false,
+   "salario": {
+    "valor": "R$ 6.000 – R$ 9.000/mês",
+    "origem": "pesquisado",
+    "fonte_nome": "Estimativa de mercado por cargo e nível (JobRise 2026 / Jooble); a empresa não divulga faixa",
+    "fonte_url": "https://jobrise.io/pt/blog/tabela-de-salarios-tech-brasil-2026/"
+   },
+   "curriculo": "curriculos/linkedin-post-7b318901ceef.pdf"
+  },
+  {
+   "id": "linkedin-post-5dbec9f5e5cb",
+   "dia": "2026-12-25",
+   "titulo": "BI Engineer - Home office",
+   "empresa": "Marcio Ricardo dos Santos Costa",
+   "contrato": "Não informado",
+   "local": "Brasil",
+   "modalidade": "Remoto",
+   "plataformas": [
+    "LinkedIn (post)"
+   ],
+   "link": "https://www.linkedin.com/feed/",
+   "links": {
+    "LinkedIn (post)": "https://www.linkedin.com/feed/"
+   },
+   "descricao": "Marcio Ricardo dos Santos Costa\n • 3º e +\nTrabalhador Portuário Multifuncional na ICTSI RIO BRASIL 1\n2 h • \nSeguir\nVagas de emprego - RJ - 24/12\n1. Estágio em Administração - Angra dos Reis, RJ\nhttps://lnkd.in/dd8f-Mn8\n2. Jovem Aprendiz – Administrativo - Cabo Frio, RJ\nhttps://lnkd.in/dv_vse2R\n3. Psicopedagoga – Angra dos Reis - Angra dos Reis, RJ\nhttps://lnkd.in/dnYhS5qS\n4. Operador de Varredeira - Rio de Janeiro, RJ\nhttps://lnkd.in/dWUYwvV4\n5. Operador de Caixa- PcD – Rio de Janeiro, RJ - Rio de Janeiro, RJ\nhttps://lnkd.in/dKm6NzKg\n6. Recruta Smart – Especialista de Projetos de Arquitetura - Home office\nhttps://lnkd.in/dTNKUv_s\n7. BI Engineer - Home office\nhttps://lnkd.in/dJfF3dHe\n8. Técnico Mecânico de Guindaste - Rio de Janeiro\nhttps://lnkd.in/dWd_UF88\n9. Técnico(a) de Segurança do Trabalho – Pleno - São José dos Campos, SP\nhttps://lnkd.in/dy4AxBdt\n10. Engenheiro de Inteligência Artificial (IA) – Senior - Home office\nhttps://lnkd.in/dgXkbA4V\n11. Supervisor Relacionamento - Home office\nhttps://lnkd.in/d4xY6Rte\n12. Analista de Melhoria Contínua Sênior - Home office\nhttps://lnkd.in/dfyZQkS5\n13. Operador de Teleatendimento - Barra Mansa, RJ\nhttps://lnkd.in/dUBQzpRD\n14. Motorista de Tranferência- Noturno - Barra Mansa, RJ\nhttps://lnkd.in/dB_gdzie\n… mais\nGostar\nComentar\nCompartilhar\nEnviar",
+   "tipo": "engenheiro",
+   "internacional": false,
+   "salario": {
+    "valor": "R$ 9.000 – R$ 13.000/mês",
+    "origem": "pesquisado",
+    "fonte_nome": "Estimativa de mercado por cargo e nível (JobRise 2026 / Jooble); a empresa não divulga faixa",
+    "fonte_url": "https://jobrise.io/pt/blog/tabela-de-salarios-tech-brasil-2026/"
+   },
+   "curriculo": "curriculos/linkedin-post-5dbec9f5e5cb.pdf"
+  },
   {
    "id": "indeed-7969f0350d407bb2",
    "dia": "2026-12-25",
