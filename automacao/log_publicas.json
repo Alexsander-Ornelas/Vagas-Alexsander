@@ -1,5 +1,5 @@
 {
- "desde": "2026-12-23",
+ "desde": "2026-12-24",
  "plataformas": {
   "Gupy": {
    "ok": true,
@@ -8,7 +8,7 @@
   },
   "Sólides": {
    "ok": true,
-   "requisicoes": 34,
+   "requisicoes": 29,
    "aprovadas": 0
   },
   "Trampos": {
@@ -27,25 +27,10 @@
  "ultima_ok": "2026-12-25",
  "descartes": {
   "cargo/nível": {
-   "n": 23,
+   "n": 2,
    "ex": [
-    "ANALISTA DE DADOS BI SÊNIOR - INDICADORES E PERFORMANCE | HI",
-    "Analista de Dados Sênior",
-    "Engenheiro de Dados Sênior",
-    "ANALISTA BI SR",
-    " Especialista de Engenharia de Dados"
-   ]
-  },
-  "pcd": {
-   "n": 1,
-   "ex": [
-    "Analista de Dados & Analytics Sênior"
-   ]
-  },
-  "local": {
-   "n": 1,
-   "ex": [
-    "Engenheiro de Dados "
+    "Analista de Mídia",
+    "Estagiário(a) em Marketing"
    ]
   }
  }
