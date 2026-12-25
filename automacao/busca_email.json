@@ -1734,5 +1734,89 @@
   "sal": "",
   "link": "https://br.indeed.com/viewjob?jk=4550929d7d4ea80a",
   "desc": "Descrição e Responsabilidades: Horário: seg a sexta | 07:30-17:54 | Int. 12:00-14:00 Nível: Profissional Regime de contratação: Efetivo – CLT Atendimento e…"
+ },
+ {
+  "id": "indeed-242517af3d5e1ee1",
+  "src": [
+   "Indeed"
+  ],
+  "tit": "Analista de Identidades e Recertificação | Pleno",
+  "emp": "VEM SER #GENTEALGAR",
+  "dia": "2026-12-24",
+  "loc_txt": "Remoto",
+  "remoto": true,
+  "sal": "",
+  "link": "https://br.indeed.com/viewjob?jk=242517af3d5e1ee1",
+  "desc": "Conhecimentos adquiridos por cursos de gestão de identidades, Excel avançado e SQL. Experiência prática com ferramentas de IGA."
+ },
+ {
+  "id": "indeed-a2dac93bb9921660",
+  "src": [
+   "Indeed"
+  ],
+  "tit": "Pessoa Engenheira de Cibersegurança Júnior",
+  "emp": "Efí",
+  "dia": "2026-12-24",
+  "loc_txt": "Remoto",
+  "remoto": true,
+  "sal": "",
+  "link": "https://br.indeed.com/viewjob?jk=a2dac93bb9921660",
+  "desc": "Ensino superior completo em cursos relacionados à Tecnologia da Informação ou Cibersegurança; Conhecimentos básicos em segurança da informação, redes de…"
+ },
+ {
+  "id": "indeed-7710c711673affb8",
+  "src": [
+   "Indeed"
+  ],
+  "tit": "Engenheiro de Inteligência Artificial (IA) - Senior",
+  "emp": "BIP Brasil",
+  "dia": "2026-12-24",
+  "loc_txt": "Remoto",
+  "remoto": true,
+  "sal": "",
+  "link": "https://br.indeed.com/viewjob?jk=7710c711673affb8",
+  "desc": "Conhecimento de LLMs, engenharia de prompts, embeddings, busca vetorial e RAG. Cada BIPer assume o protagonismo na construção de um futuro melhor, reconhecendo…"
+ },
+ {
+  "id": "indeed-842568e1e49e4fd6",
+  "src": [
+   "Indeed"
+  ],
+  "tit": "Analista de Exposição e Testes | Pleno",
+  "emp": "VEM SER #GENTEALGAR",
+  "dia": "2026-12-25",
+  "loc_txt": "Remoto",
+  "remoto": true,
+  "sal": "",
+  "link": "https://br.indeed.com/viewjob?jk=842568e1e49e4fd6",
+  "desc": "Conhecimentos relacionados às certificações Security+ ou eJPT. Estar Sempre Junto é o que nos move!!!"
+ },
+ {
+  "id": "indeed-0dca8412c4cbac64",
+  "src": [
+   "Indeed"
+  ],
+  "tit": "Desenvolvedor(a) Back-end - Customização",
+  "emp": "Incentivar",
+  "dia": "2026-12-24",
+  "loc_txt": "Remoto",
+  "remoto": true,
+  "sal": "R$ 895/mês",
+  "link": "https://br.indeed.com/viewjob?jk=0dca8412c4cbac64",
+  "desc": "Conhecimento de autenticação, autorização e boas práticas de segurança (OWASP, LGPD). E para o alto nível de engajamento na plataforma, atuamos com uma agência…"
+ },
+ {
+  "id": "indeed-ed05b3b2284558e8",
+  "src": [
+   "Indeed"
+  ],
+  "tit": "Desenvolvedor(a) Front-end - Customização",
+  "emp": "Incentivar",
+  "dia": "2026-12-24",
+  "loc_txt": "Remoto",
+  "remoto": true,
+  "sal": "R$ 895/mês",
+  "link": "https://br.indeed.com/viewjob?jk=ed05b3b2284558e8",
+  "desc": "É uma vaga nova, criada para formar um time interno dedicado a essas entregas. Desenvolver e manter interfaces web em React.js, Next.js e TypeScript para as…"
  }
 ]
