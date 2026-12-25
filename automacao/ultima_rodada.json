@@ -1,6 +1,13 @@
 {
- "quando": "2026-12-25T00:15:35-03:00",
- "novas": [],
+ "quando": "2026-12-25T02:15:34-03:00",
+ "novas": [
+  {
+   "id": "indeed-7969f0350d407bb2",
+   "titulo": "Analista de Estratégias Educacionais (Dados)",
+   "empresa": "CENTRO COOPERATIVO SICOOB",
+   "plataforma": "Indeed"
+  }
+ ],
  "buscas": [
   "busca_publicas.json",
   "busca_email_ok.json"

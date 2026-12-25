@@ -1,7 +1,33 @@
 // Arquivo reescrito pela automação a cada rodada. Não editar à mão.
 window.VAGAS_DADOS = {
- "atualizado_em": "2026-12-25T00:15:35-03:00",
+ "atualizado_em": "2026-12-25T02:15:34-03:00",
  "vagas": [
+  {
+   "id": "indeed-7969f0350d407bb2",
+   "dia": "2026-12-25",
+   "titulo": "Analista de Estratégias Educacionais (Dados)",
+   "empresa": "CENTRO COOPERATIVO SICOOB",
+   "contrato": "Não informado",
+   "local": "Brasília, DF",
+   "modalidade": "Não informado",
+   "plataformas": [
+    "Indeed"
+   ],
+   "link": "https://br.indeed.com/viewjob?jk=7969f0350d407bb2",
+   "links": {
+    "Indeed": "https://br.indeed.com/viewjob?jk=7969f0350d407bb2"
+   },
+   "descricao": "Estruturar e gerenciar bases de dados, dashboards, relatórios e indicadores da Universidade. Vivência no segmento financeiro ou no cooperativismo de crédito.\n\nDescrição completa no link da vaga (Indeed).",
+   "tipo": "analista",
+   "internacional": false,
+   "salario": {
+    "valor": "R$ 6.000 – R$ 9.000/mês",
+    "origem": "pesquisado",
+    "fonte_nome": "Estimativa de mercado por cargo e nível (JobRise 2026 / Jooble); a empresa não divulga faixa",
+    "fonte_url": "https://jobrise.io/pt/blog/tabela-de-salarios-tech-brasil-2026/"
+   },
+   "curriculo": "curriculos/indeed-7969f0350d407bb2.pdf"
+  },
   {
    "id": "linkedin-post-6bd03885cf03",
    "dia": "2026-12-24",
