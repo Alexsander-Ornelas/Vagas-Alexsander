@@ -1,6 +1,6 @@
 // Arquivo reescrito pela automação a cada rodada. Não editar à mão.
 window.VAGAS_DADOS = {
- "atualizado_em": "2026-12-24T22:15:32-03:00",
+ "atualizado_em": "2026-12-25T00:00:32-03:00",
  "vagas": [
   {
    "id": "linkedin-post-6bd03885cf03",
