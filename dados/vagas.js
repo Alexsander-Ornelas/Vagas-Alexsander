@@ -1,7 +1,59 @@
 // Arquivo reescrito pela automação a cada rodada. Não editar à mão.
 window.VAGAS_DADOS = {
- "atualizado_em": "2026-12-25T20:24:43-03:00",
+ "atualizado_em": "2026-12-25T20:51:51-03:00",
  "vagas": [
+  {
+   "id": "linkedin-post-afe7f4fa1df1",
+   "dia": "2026-12-25",
+   "titulo": "Vaga remota: Engenheiro(a) de Dados na Jump.",
+   "empresa": "Tiago Vasconcelos",
+   "contrato": "Não informado",
+   "local": "Brasil",
+   "modalidade": "Remoto",
+   "plataformas": [
+    "LinkedIn (post)"
+   ],
+   "link": "https://www.linkedin.com/feed/",
+   "links": {
+    "LinkedIn (post)": "https://www.linkedin.com/feed/"
+   },
+   "descricao": "Tiago Vasconcelos\n • 2º\nDesenvolvedor para iOS da empresa Celos Apps\n3 h • \nSeguir\nVaga remota: Engenheiro(a) de Dados na Jump.\nA Jump está com oportunidade em trabalho remoto para engenharia de dados. A função envolve desenvolver pipelines, organizar bases e garantir dados confiáveis para análises e produtos.\nConfira os detalhes da vaga e candidate-se pelo GuiaManeiro: https://lnkd.in/dzhaZ4xw\n#vagasremotas #homeoffice #empregos\n… mais\nEngenheiro(a) de Dados - GuiaManeiro Vagas\nEngenheiro(a) de Dados - GuiaManeiro Vagas\nguiamaneiro.com.br\nGostar\nComentar\nCompartilhar\nEnviar",
+   "tipo": "engenheiro",
+   "internacional": false,
+   "salario": {
+    "valor": "R$ 9.000 – R$ 13.000/mês",
+    "origem": "pesquisado",
+    "fonte_nome": "Estimativa de mercado por cargo e nível (JobRise 2026 / Jooble); a empresa não divulga faixa",
+    "fonte_url": "https://jobrise.io/pt/blog/tabela-de-salarios-tech-brasil-2026/"
+   },
+   "curriculo": "curriculos/linkedin-post-afe7f4fa1df1.pdf"
+  },
+  {
+   "id": "linkedin-post-5154bc576e63",
+   "dia": "2026-12-25",
+   "titulo": "Vaga remota: Analista de Dados Pl - Process Mining na BIP Brasil.",
+   "empresa": "Tiago Vasconcelos",
+   "contrato": "Não informado",
+   "local": "Brasil",
+   "modalidade": "Remoto",
+   "plataformas": [
+    "LinkedIn (post)"
+   ],
+   "link": "https://www.linkedin.com/feed/",
+   "links": {
+    "LinkedIn (post)": "https://www.linkedin.com/feed/"
+   },
+   "descricao": "Tiago Vasconcelos\n • 2º\nDesenvolvedor para iOS da empresa Celos Apps\n1 h • \nSeguir\nVaga remota: Analista de Dados Pl - Process Mining na BIP Brasil.\nA BIP Brasil está com oportunidade em trabalho remoto para análise de dados com foco em mineração de processos. A função envolve estudar fluxos operacionais com dados, identificar gargalos e apoiar melhorias de eficiência.\nConfira os detalhes da vaga e candidate-se pelo GuiaManeiro: https://lnkd.in/dCUh6naN\n#vagasremotas #homeoffice #empregos\n… mais\nAnalista de Dados Pl - Process Mining - GuiaManeiro Vagas\nAnalista de Dados Pl - Process Mining - GuiaManeiro Vagas\nguiamaneiro.com.br\nGostar\nComentar\nCompartilhar\nEnviar",
+   "tipo": "analista",
+   "internacional": false,
+   "salario": {
+    "valor": "R$ 6.000 – R$ 9.000/mês",
+    "origem": "pesquisado",
+    "fonte_nome": "Estimativa de mercado por cargo e nível (JobRise 2026 / Jooble); a empresa não divulga faixa",
+    "fonte_url": "https://jobrise.io/pt/blog/tabela-de-salarios-tech-brasil-2026/"
+   },
+   "curriculo": "curriculos/linkedin-post-5154bc576e63.pdf"
+  },
   {
    "id": "linkedin-post-7b318901ceef",
    "dia": "2026-12-25",
