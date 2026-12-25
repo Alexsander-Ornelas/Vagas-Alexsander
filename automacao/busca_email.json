@@ -2000,5 +2000,61 @@
   "sal": "R$ 2.000 – R$ 2.050/mês",
   "link": "https://br.indeed.com/viewjob?jk=4f313e825192369f",
   "desc": "Descrição e Responsabilidades: Horário: Segunda a sexta de 08h as 18h Nível: Profissional Regime de contratação: Efetivo – CLT Capturar, digitalizar,…"
+ },
+ {
+  "id": "indeed-46d3a1f668122876",
+  "src": [
+   "Indeed"
+  ],
+  "tit": "3833: Analista DBA Pleno/Sênior",
+  "emp": "mazzatech",
+  "dia": "2026-12-23",
+  "loc_txt": "Remoto",
+  "remoto": true,
+  "sal": "",
+  "link": "https://br.indeed.com/viewjob?jk=46d3a1f668122876",
+  "desc": "Otimização de banco de dados. Troubleshooting e resolução de problemas em banco de dados. Execução de queries, updates e análise de scripts SQL."
+ },
+ {
+  "id": "indeed-bebe5a7f5423a33f",
+  "src": [
+   "Indeed"
+  ],
+  "tit": "Analista de Atendimento e Automação",
+  "emp": "Helppi",
+  "dia": "2026-12-23",
+  "loc_txt": "Remoto",
+  "remoto": true,
+  "sal": "",
+  "link": "https://br.indeed.com/viewjob?jk=bebe5a7f5423a33f",
+  "desc": "Buscamos alguém que chegue com conhecimento técnico de Zendesk e resolva as demandas com autonomia desde o início. Indicadores no Zendesk Explore."
+ },
+ {
+  "id": "indeed-af9bd73f90521c82",
+  "src": [
+   "Indeed"
+  ],
+  "tit": "Analista de Manutenção Jr. | Agendamento",
+  "emp": "Infleet",
+  "dia": "2026-12-24",
+  "loc_txt": "Remoto",
+  "remoto": true,
+  "sal": "",
+  "link": "https://br.indeed.com/viewjob?jk=af9bd73f90521c82",
+  "desc": "Uso prático de ferramentas de IA generativa (Claude, ChatGPT ou similares) no trabalho, com exemplos concretos de aplicação; Day Off no mês do seu aniversário;"
+ },
+ {
+  "id": "indeed-2fd4482e26de339c",
+  "src": [
+   "Indeed"
+  ],
+  "tit": "Cientista de Dados SR - Prevenção a Fraudes | Remoto",
+  "emp": "Objective",
+  "dia": "2026-12-22",
+  "loc_txt": "Remoto",
+  "remoto": true,
+  "sal": "",
+  "link": "https://br.indeed.com/viewjob?jk=2fd4482e26de339c",
+  "desc": "Experiência em todo o ciclo de vida de soluções de Machine Learning, do planejamento à produção; Conhecimento em nuvem (AWS, GCP ou Azure), incluindo…"
  }
 ]
