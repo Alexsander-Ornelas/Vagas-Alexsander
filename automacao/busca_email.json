@@ -1818,5 +1818,33 @@
   "sal": "R$ 895/mês",
   "link": "https://br.indeed.com/viewjob?jk=ed05b3b2284558e8",
   "desc": "É uma vaga nova, criada para formar um time interno dedicado a essas entregas. Desenvolver e manter interfaces web em React.js, Next.js e TypeScript para as…"
+ },
+ {
+  "id": "indeed-31e703765285dab7",
+  "src": [
+   "Indeed"
+  ],
+  "tit": "ARQUITETO DE DADOS SÊNIOR (Decision)",
+  "emp": "Jobbol",
+  "dia": "2026-12-24",
+  "loc_txt": "Remoto",
+  "remoto": true,
+  "sal": "",
+  "link": "https://br.indeed.com/viewjob?jk=31e703765285dab7",
+  "desc": "Consultoria de recursos humanos especializada em TI busca profissional Arquiteto de Dados Sênior em Manaus. A Decision é uma empresa fundada em 1999,…"
+ },
+ {
+  "id": "indeed-c395780a04e5e0a7",
+  "src": [
+   "Indeed"
+  ],
+  "tit": "Analista de Crédito I- Foco em Políticas de Crédito",
+  "emp": "Central Ailos",
+  "dia": "2026-12-24",
+  "loc_txt": "Remoto",
+  "remoto": true,
+  "sal": "",
+  "link": "https://br.indeed.com/viewjob?jk=c395780a04e5e0a7",
+  "desc": "Conhecimentos Intermediário em SQL para realização de consultas e manipulação de informações. Apoiar o desenvolvimento, a implementação e a sustentação das…"
  }
 ]
