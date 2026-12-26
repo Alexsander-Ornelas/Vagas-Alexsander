@@ -1,6 +1,6 @@
 // Arquivo reescrito pela automação a cada rodada. Não editar à mão.
 window.VAGAS_DADOS = {
- "atualizado_em": "2026-12-26T13:50:17-03:00",
+ "atualizado_em": "2026-12-26T16:48:30-03:00",
  "vagas": [
   {
    "id": "linkedin-post-2e91c23328dd",
@@ -131,6 +131,33 @@ window.VAGAS_DADOS = {
     "fonte_url": "https://jobrise.io/pt/blog/tabela-de-salarios-tech-brasil-2026/"
    },
    "curriculo": "curriculos/linkedin-post-e00bb5744fb8.pdf"
+  },
+  {
+   "id": "linkedin-4498863375",
+   "dia": "2026-12-26",
+   "titulo": "Associate Database Administrator (SQL Server, Oracle)",
+   "empresa": "Exadel",
+   "contrato": "Não informado",
+   "local": "Brasil",
+   "modalidade": "Remoto",
+   "plataformas": [
+    "LinkedIn"
+   ],
+   "link": "https://www.linkedin.com/jobs/view/4498863375/",
+   "links": {
+    "LinkedIn": "https://www.linkedin.com/jobs/view/4498863375/"
+   },
+   "descricao": "Why Join Exadel\n We’re an AI-first global tech company with 25+ years of engineering leadership, 2,000+ team members, and 500+ active projects powering Fortune 500 clients, including HBO, Microsoft, Google, and Starbucks.\nFrom AI platforms to digital transformation, we partner with enterprise leaders to build what’s next.\nWhat powers it all? Our people are ambitious, collaborative, and constantly evolving.\n About The Client\n A major Brazilian financial institution specializing in investment banking, wealth management, and corporate lending. The customer develops secure digital banking platforms and financial solutions to serve a diverse global client base.\n What You’ll Do\n - Plan, develop, and execute technical support activities for users and database infrastructure\n- Provide database support remotely and on-site as required\n- Register, analyze, diagnose, prioritize, and resolve database-related requests and incidents\n- Provide users with technical guidance, clarification, and status updates\n- Troubleshoot database issues and escalate critical incidents when necessary\n- Support database implementations, migrations, upgrades, and technology-transfer activities\n- Perform preventive and corrective maintenance to ensure database stability and availability\n- Monitor the performance, capacity, health, and availability of database management systems\n- Identify potential performance, storage, security, and availability issues before they affect operations\n- Administer and configure SQL Server and Oracle environments following established standards\n- Support backup, restoration, storage, recovery, and contingency procedures\n- Apply database security requirements and access-control best practices\n- Meet established SLAs for response times, escalations, incident resolution, and downtime notifications\n- Support production, testing, and development environments\n- Update and maintain technical documentation, procedures, and operational records\n- Collaborate with infrastructure, development, security, and support teams\n- Participate in knowledge-sharing and continuous-improvement activities\n What You Bring\n - Previous experience or practical knowledge of database administration\n- Experience supporting production, testing, and development environments\n- Working knowledge of both SQL Server and Oracle\n- Understanding of database administration, configuration, maintenance, and monitoring\n- Knowledge of backup and storage solutions\n- Understanding of backup, restoration, re",
+   "tipo": "dba",
+   "li_ap": "externa",
+   "internacional": true,
+   "salario": {
+    "valor": "US$ 2.500 – US$ 4.500/mês (vaga internacional, faixa não divulgada)",
+    "origem": "pesquisado",
+    "fonte_nome": "Referência: vaga remota de Data Engineer da Sezzle no Brasil divulga US$ 2.800–4.500/mês",
+    "fonte_url": "https://www.linkedin.com/jobs/view/4487945636/"
+   },
+   "curriculo": "curriculos/linkedin-4498863375.pdf"
   },
   {
    "id": "linkedin-post-afe7f4fa1df1",
