@@ -1,32 +1,8 @@
 {
- "quando": "2026-12-26T01:01:02-03:00",
- "novas": [
-  {
-   "id": "linkedin-4480774447",
-   "titulo": "Associate Data Analyst (New Graduate, Thai Speaking) (Marketing Analytics, Bangkok Based)",
-   "empresa": "Agoda",
-   "plataforma": "LinkedIn (Simplificada)"
-  },
-  {
-   "id": "linkedin-4505618297",
-   "titulo": "C# Infrastructure Engineer - Data Pipelines",
-   "empresa": "Alignerr",
-   "plataforma": "LinkedIn"
-  },
-  {
-   "id": "linkedin-post-af20403e8c5f",
-   "titulo": "Vaga remota: Engenheiro(a) de Dados na Jump.",
-   "empresa": "Tiago Vasconcelos",
-   "plataforma": "LinkedIn (post)"
-  },
-  {
-   "id": "linkedin-post-cc613f27a0bd",
-   "titulo": "CONTINUA ABERTA — ANALISTA DE DADOS – PRODUTOS E ESTRATÉGIA COMERCIAL",
-   "empresa": "RDV - Robo de Vagas",
-   "plataforma": "LinkedIn (post)"
-  }
- ],
+ "quando": "2026-12-26T04:15:29-03:00",
+ "novas": [],
  "buscas": [
-  "busca_local.json"
+  "busca_publicas.json",
+  "busca_email_ok.json"
  ]
 }
