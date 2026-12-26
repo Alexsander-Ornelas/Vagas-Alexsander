@@ -1,9 +1,21 @@
 {
- "quando": "2026-12-26T09:04:31-03:00",
+ "quando": "2026-12-26T12:46:36-03:00",
  "novas": [
   {
-   "id": "linkedin-post-2e91c23328dd",
-   "titulo": "DADOS REMOTO] Analista de Dados Pleno (Process Mining) (BIP Brasil)",
+   "id": "linkedin-post-c486bf784732",
+   "titulo": "CONTINUA ABERTA — ENGENHEIRO DE DADOS DATABRICKS/KAFKA PL REMOTE",
+   "empresa": "RDV - Robo de Vagas",
+   "plataforma": "LinkedIn (post)"
+  },
+  {
+   "id": "linkedin-post-e00bb5744fb8",
+   "titulo": "Engenheiro/a de Analytics Pleno — Banco BV (remoto)",
+   "empresa": "Numfave",
+   "plataforma": "LinkedIn (post)"
+  },
+  {
+   "id": "linkedin-post-6d09988a3071",
+   "titulo": "DADOS REMOTO] ANALISTA DE DADOS PLENO (Quod)",
    "empresa": "SóRemoto Vagas",
    "plataforma": "LinkedIn (post)"
   }
