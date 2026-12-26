@@ -1,8 +1,14 @@
 {
- "quando": "2026-12-26T06:45:02-03:00",
- "novas": [],
+ "quando": "2026-12-26T09:04:31-03:00",
+ "novas": [
+  {
+   "id": "linkedin-post-2e91c23328dd",
+   "titulo": "DADOS REMOTO] Analista de Dados Pleno (Process Mining) (BIP Brasil)",
+   "empresa": "SóRemoto Vagas",
+   "plataforma": "LinkedIn (post)"
+  }
+ ],
  "buscas": [
-  "busca_publicas.json",
-  "busca_email_ok.json"
+  "busca_local.json"
  ]
 }

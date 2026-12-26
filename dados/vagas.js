@@ -1,7 +1,33 @@
 // Arquivo reescrito pela automação a cada rodada. Não editar à mão.
 window.VAGAS_DADOS = {
- "atualizado_em": "2026-12-26T06:45:02-03:00",
+ "atualizado_em": "2026-12-26T09:04:31-03:00",
  "vagas": [
+  {
+   "id": "linkedin-post-2e91c23328dd",
+   "dia": "2026-12-26",
+   "titulo": "DADOS REMOTO] Analista de Dados Pleno (Process Mining) (BIP Brasil)",
+   "empresa": "SóRemoto Vagas",
+   "contrato": "CLT",
+   "local": "Brasil",
+   "modalidade": "Remoto",
+   "plataformas": [
+    "LinkedIn (post)"
+   ],
+   "link": "https://www.linkedin.com/feed/",
+   "links": {
+    "LinkedIn (post)": "https://www.linkedin.com/feed/"
+   },
+   "descricao": "SóRemoto Vagas\n29 min • \nSeguir\n📊 [DADOS REMOTO] Analista de Dados Pleno (Process Mining) (BIP Brasil)\n👉 https://lnkd.in/d2sRXufA\n📍 100% Home Office (Brasil) | 💰 Regime CLT + Benefícios\n🎁 100% Home Office Nacional\n🎁 Candidatura Direta Sem Intermediários\n🛠️ Stack: Process Mining, Análise de dados\n🚀 Candidate-se com link direto:\n👉 https://lnkd.in/d2sRXufA\n#vagasremotas #homeoffice #trabalhoremoto #soremoto #vagas\n🔗 Mais vagas 100% remotas em: https://lnkd.in/d-bgCjTS\n… mais\nGostar\nComentar\nCompartilhar\nEnviar\nOs comentários foram desabilitados nesta publicação. Você ainda pode reagir ou compartilhá-la.",
+   "tipo": "analista",
+   "internacional": false,
+   "salario": {
+    "valor": "R$ 6.000 – R$ 9.000/mês",
+    "origem": "pesquisado",
+    "fonte_nome": "Estimativa de mercado por cargo e nível (JobRise 2026 / Jooble); a empresa não divulga faixa",
+    "fonte_url": "https://jobrise.io/pt/blog/tabela-de-salarios-tech-brasil-2026/"
+   },
+   "curriculo": "curriculos/linkedin-post-2e91c23328dd.pdf"
+  },
   {
    "id": "linkedin-post-cc613f27a0bd",
    "dia": "2026-12-26",
