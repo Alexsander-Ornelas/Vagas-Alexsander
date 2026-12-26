@@ -1,215 +1,5 @@
 [
  {
-  "id": "indeed-2fac89b0de7574e2",
-  "src": [
-   "Indeed"
-  ],
-  "tit": "Analista de Inteligência de Dados - Sênior",
-  "emp": "CENTRO COOPERATIVO SICOOB",
-  "dia": "2026-12-18",
-  "loc_txt": "Brasília, DF",
-  "remoto": false,
-  "sal": "",
-  "link": "https://br.indeed.com/viewjob?jk=2fac89b0de7574e2",
-  "desc": "Ensino Superior Completo em Administração, Ciências Econômicas, Ciências Contábeis, Estatística, Engenharia de Produção ou áreas relacionadas;"
- },
- {
-  "id": "indeed-54cc6718c209385f",
-  "src": [
-   "Indeed"
-  ],
-  "tit": "Gerente de Operações",
-  "emp": "B2HR Inteligência em Gestão de Pessoas",
-  "dia": "2026-12-18",
-  "loc_txt": "Brasília, DF",
-  "remoto": false,
-  "sal": "",
-  "link": "https://br.indeed.com/viewjob?jk=54cc6718c209385f",
-  "desc": "Atuar como braço direito da diretoria, garantindo a execução dos processos e das estratégias da empresa para o alcance dos resultados estabelecidos;"
- },
- {
-  "id": "indeed-8e6801224291d17d",
-  "src": [
-   "Indeed"
-  ],
-  "tit": "Analista em Plano Tático de Recuperação de Desastres (1 vaga) (Home Based) - [Open to internal and external applicants]",
-  "emp": "United Nations Development Programme (UNDP)",
-  "dia": "2026-12-18",
-  "loc_txt": "Brasília, DF",
-  "remoto": false,
-  "sal": "",
-  "link": "https://br.indeed.com/viewjob?jk=8e6801224291d17d",
-  "desc": "In line with the commitment to safeguard capacity and support personnel already in the Organization, a majority of UNDP UNCDF/UNV vacancies are advertised using…"
- },
- {
-  "id": "indeed-141479488f1bdefd",
-  "src": [
-   "Indeed"
-  ],
-  "tit": "Analista de Recrutamento e Seleção",
-  "emp": "EMPREGARE.com",
-  "dia": "2026-12-18",
-  "loc_txt": "Brasília, DF",
-  "remoto": false,
-  "sal": "",
-  "link": "https://br.indeed.com/viewjob?jk=141479488f1bdefd",
-  "desc": "Resiliência para lidar com pressão, mudanças, frustrações e processos que não saem conforme o planejado;"
- },
- {
-  "id": "indeed-03134d5980ea3b94",
-  "src": [
-   "Indeed"
-  ],
-  "tit": "Analista Financeiro",
-  "emp": "DOSSEL AMBIENTAL CONSULTORIA E PROJETOS LTDA",
-  "dia": "2026-12-18",
-  "loc_txt": "Brasília, DF",
-  "remoto": false,
-  "sal": "",
-  "link": "https://br.indeed.com/viewjob?jk=03134d5980ea3b94",
-  "desc": "Executar o lançamento de notas de contratos e despesas, por meio do registro no sistema financeiro e ferramentas como Teams, para garantir o correto…"
- },
- {
-  "id": "indeed-84d01a4578b0f503",
-  "src": [
-   "Indeed"
-  ],
-  "tit": "Analista de BI - Inbetta Esteio / RS",
-  "emp": "Oportunidades InBetta",
-  "dia": "2026-12-18",
-  "loc_txt": "Remoto",
-  "remoto": true,
-  "sal": "",
-  "link": "https://br.indeed.com/viewjob?jk=84d01a4578b0f503",
-  "desc": "Desenvolver e manter pipelines de ingestão e transformação de dados (ETL/ELT). SQL sólido (consultas, junções, funções de janela) e noções de bancos relacionais…"
- },
- {
-  "id": "indeed-9229f14322e7daf2",
-  "src": [
-   "Indeed"
-  ],
-  "tit": "[Job-33096] Mid Level Data Engineer, Brazil",
-  "emp": "CI&T",
-  "dia": "2026-12-18",
-  "loc_txt": "Remoto",
-  "remoto": true,
-  "sal": "",
-  "link": "https://br.indeed.com/viewjob?jk=9229f14322e7daf2",
-  "desc": "Apoiar Provas de Conceito (PoCs) e a execução de modelos de Machine Learning por meio da preparação e do enriquecimento de bases de dados."
- },
- {
-  "id": "indeed-24df2cd8893d6415",
-  "src": [
-   "Indeed"
-  ],
-  "tit": "ENGENHEIRO DE PLATAFORMA DE TI (GeorgiaTEK Systems)",
-  "emp": "Jobbol",
-  "dia": "2026-12-18",
-  "loc_txt": "Remoto",
-  "remoto": true,
-  "sal": "",
-  "link": "https://br.indeed.com/viewjob?jk=24df2cd8893d6415",
-  "desc": "Promover uma cultura automation-first e o uso prático de ferramentas de IA para acelerar entregas com validação técnica rigorosa."
- },
- {
-  "id": "indeed-47b1b463737ad1b6",
-  "src": [
-   "Indeed"
-  ],
-  "tit": "| Snowflake Data Engineer | Senior",
-  "emp": "GX2",
-  "dia": "2026-12-18",
-  "loc_txt": "Remoto",
-  "remoto": true,
-  "sal": "",
-  "link": "https://br.indeed.com/viewjob?jk=47b1b463737ad1b6",
-  "desc": "Experiência com integração de dados de sistemas SAP ERP; Experiência com desenvolvimento de processos ETL/ELT e integração de dados;"
- },
- {
-  "id": "indeed-8b7a97fffc9ad934",
-  "src": [
-   "Indeed"
-  ],
-  "tit": "LLM ENGINEER (ENGENHEIRO DE IA / LARGE LANGUAGE MODELS) (REMOTO)",
-  "emp": "iTRTech Group",
-  "dia": "2026-12-18",
-  "loc_txt": "Remoto",
-  "remoto": true,
-  "sal": "R$ 6.500/mês",
-  "link": "https://br.indeed.com/viewjob?jk=8b7a97fffc9ad934",
-  "desc": "Experiência em desenvolvimento com Python e Large Language Models (LLMs). Conhecimentos em OpenAI GPT-4/5 API, LangChain, JSON e Prompt Engineering."
- },
- {
-  "id": "indeed-ede357ccb3682493",
-  "src": [
-   "Indeed"
-  ],
-  "tit": "Pessoa Desenvolvedora Fullstack (Python + Angular)",
-  "emp": "MJV Innovation",
-  "dia": "2026-12-18",
-  "loc_txt": "Remoto",
-  "remoto": true,
-  "sal": "",
-  "link": "https://br.indeed.com/viewjob?jk=ede357ccb3682493",
-  "desc": "Buscamos um(a) Desenvolvedor(a) Fullstack completo(a) com sólida experiência em Python e Angular para integrar nosso time de engenharia."
- },
- {
-  "id": "indeed-4fa1847af53033cc",
-  "src": [
-   "Indeed"
-  ],
-  "tit": "Analista de Sustentação AEM (Java /Vue.js) | Junior (Remoto)",
-  "emp": "Air Company",
-  "dia": "2026-12-18",
-  "loc_txt": "Remoto",
-  "remoto": true,
-  "sal": "",
-  "link": "https://br.indeed.com/viewjob?jk=4fa1847af53033cc",
-  "desc": "A AI/R é uma empresa de tecnologia que leva Agentic AI para o centro das operações de grandes players do mercado. Conhecimento em Adobe I/O e GraphQL;"
- },
- {
-  "id": "indeed-bef0d07af6817469",
-  "src": [
-   "Indeed"
-  ],
-  "tit": "PESSOA ANALISTA DE REQUISITOS SÊNIOR (REMOTO)",
-  "emp": "Pitang",
-  "dia": "2026-12-18",
-  "loc_txt": "Remoto",
-  "remoto": true,
-  "sal": "",
-  "link": "https://br.indeed.com/viewjob?jk=bef0d07af6817469",
-  "desc": "Base técnica para dialogar com o time de desenvolvimento sobre a solução (integrações, APIs, banco de dados)."
- },
- {
-  "id": "indeed-4e1c588982120115",
-  "src": [
-   "Indeed"
-  ],
-  "tit": "DESENVOLVEDOR SR - FOCO EM QUALIDADE DE IA",
-  "emp": "Betha Sistemas",
-  "dia": "2026-12-18",
-  "loc_txt": "Remoto",
-  "remoto": true,
-  "sal": "",
-  "link": "https://br.indeed.com/viewjob?jk=4e1c588982120115",
-  "desc": "Conhecimento em segurança da informação, qualidade de software e frameworks de testes; Ensino Superior ou Técnico Completo em Ciência da Computação, Engenharia…"
- },
- {
-  "id": "indeed-dbd409aa5aaf2f24",
-  "src": [
-   "Indeed"
-  ],
-  "tit": "DataOps Engineer Pleno (Remoto)",
-  "emp": "Dataside",
-  "dia": "2026-12-18",
-  "loc_txt": "Remoto",
-  "remoto": true,
-  "sal": "",
-  "link": "https://br.indeed.com/viewjob?jk=dbd409aa5aaf2f24",
-  "desc": "Controle de acesso e políticas de segurança. Gestão de incidentes e análise de causa raiz. Atuar na otimização de performance, escalabilidade e custos de…"
- },
- {
   "id": "indeed-383d96608220a39d",
   "src": [
    "Indeed"
@@ -222,34 +12,6 @@
   "sal": "",
   "link": "https://br.indeed.com/viewjob?jk=383d96608220a39d",
   "desc": "Experiência prática com algoritmos de Machine Learning. Nosso time está em busca de CIENTISTA DE DADOS ESPECIALISTA para contribuir com o Futuro da Riachuelo e…"
- },
- {
-  "id": "indeed-11c209878cf3c21b",
-  "src": [
-   "Indeed"
-  ],
-  "tit": "SENIOR DATA & AI GOVERNANCE SPECIALIST (REMOTO)",
-  "emp": "iTRTech Group",
-  "dia": "2026-12-18",
-  "loc_txt": "Remoto",
-  "remoto": true,
-  "sal": "R$ 275 – R$ 300 por dia",
-  "link": "https://br.indeed.com/viewjob?jk=11c209878cf3c21b",
-  "desc": "Garantir que os agentes de IA respeitam as permissões de acesso nos sistemas SAP e de Gestão Documental. Capacidade de trabalhar eficazmente com stakeholders…"
- },
- {
-  "id": "indeed-f31e31a97feb2b4d",
-  "src": [
-   "Indeed"
-  ],
-  "tit": "Gerente de Projetos Sênior",
-  "emp": "MJV Innovation",
-  "dia": "2026-12-18",
-  "loc_txt": "Remoto",
-  "remoto": true,
-  "sal": "",
-  "link": "https://br.indeed.com/viewjob?jk=f31e31a97feb2b4d",
-  "desc": "Experiência em projetos de Machine Learning, IA Generativa, automação inteligente ou soluções baseadas em IA. Gerenciar projetos relacionados a Dados, Business…"
  },
  {
   "id": "indeed-78318f25a338b58c",
@@ -278,20 +40,6 @@
   "sal": "R$ 7.000 – R$ 8.000/mês",
   "link": "https://br.indeed.com/viewjob?jk=4e3efcf2b1e958b3",
   "desc": "Desenvolver e implementar soluções utilizando LLMs (Large Language Models). Conhecimentos ou experiência em Ciência de Dados e desenvolvimento de soluções…"
- },
- {
-  "id": "indeed-2f9f1d3cc92651bb",
-  "src": [
-   "Indeed"
-  ],
-  "tit": "Analista de Dados Sr",
-  "emp": "MIRANTE TECNOLOGIA",
-  "dia": "2026-12-18",
-  "loc_txt": "Brasília, DF",
-  "remoto": false,
-  "sal": "",
-  "link": "https://br.indeed.com/viewjob?jk=2f9f1d3cc92651bb",
-  "desc": "Conhecimento em práticas de segurança da informação e LGPD aplicadas ao tratamento de dados. Engenharia de Dados: manipulação de grandes volumes de dados,…"
  },
  {
   "id": "indeed-d5bfd4b8e53d1eaf",
@@ -336,48 +84,6 @@
   "desc": "Coletar, extrair, limpar e consolidar bases de dados de diferentes fontes (planilhas, sistemas ou bancos). Engenharia, Administração ou áreas afins."
  },
  {
-  "id": "indeed-8ded31482e7c00e0",
-  "src": [
-   "Indeed"
-  ],
-  "tit": "Técnico de Suporte para CD",
-  "emp": "Professional Service",
-  "dia": "2026-12-18",
-  "loc_txt": "Brasília, DF",
-  "remoto": false,
-  "sal": "R$ 4.000 – R$ 5.200/mês",
-  "link": "https://br.indeed.com/viewjob?jk=8ded31482e7c00e0",
-  "desc": "Acionar operadoras ou fornecedores quando necessário. Conhecimento em computadores, Windows, pacote Office. Encaminhar aplicações não homologadas para avaliação…"
- },
- {
-  "id": "indeed-8ce1d72d7c9cb561",
-  "src": [
-   "Indeed"
-  ],
-  "tit": "Desenvolvedor Node.js Sênior | Híbrido em Brasília",
-  "emp": "MIRANTE TECNOLOGIA",
-  "dia": "2026-12-18",
-  "loc_txt": "Brasília, DF",
-  "remoto": false,
-  "sal": "",
-  "link": "https://br.indeed.com/viewjob?jk=8ce1d72d7c9cb561",
-  "desc": "Conhecimento em modelagem de bancos de dados, DML e DDL. Experiência com bancos de dados relacionais (SQL) e não relacionais (NoSQL). O que oferecemos a você."
- },
- {
-  "id": "indeed-2b22df2275965076",
-  "src": [
-   "Indeed"
-  ],
-  "tit": "Lider Escolar - Brasília DF",
-  "emp": "HUMUS Consultoria",
-  "dia": "2026-12-18",
-  "loc_txt": "Brasília, DF",
-  "remoto": false,
-  "sal": "",
-  "link": "https://br.indeed.com/viewjob?jk=2b22df2275965076",
-  "desc": "Planejamento estratégico e gestão por resultados: construção de planos, metas, indicadores e rituais de acompanhamento (análise de dados)."
- },
- {
   "id": "indeed-68bbd821fad27be7",
   "src": [
    "Indeed"
@@ -390,48 +96,6 @@
   "sal": "",
   "link": "https://br.indeed.com/viewjob?jk=68bbd821fad27be7",
   "desc": "Profissional será responsável pelo suporte administrativo do pátio, trabalhando em conjunto com o Supervisor de Pátio. Salário: Compativel com o Mercado."
- },
- {
-  "id": "indeed-be0fd4b833d0a780",
-  "src": [
-   "Indeed"
-  ],
-  "tit": "Aprendiz",
-  "emp": "SER CLINICA DE ATENCAO INTERDISCIPLINAR EM SAUDE MENTAL LTDA",
-  "dia": "2026-12-18",
-  "loc_txt": "Brasília, DF",
-  "remoto": false,
-  "sal": "R$ 741,47/mês",
-  "link": "https://br.indeed.com/viewjob?jk=be0fd4b833d0a780",
-  "desc": "Disponibilidade para trabalhar 4 a 6 horas diárias; Regime de contratação: Efetivo – CLT. Como Aprendiz, você terá a oportunidade de desenvolver habilidades e…"
- },
- {
-  "id": "indeed-76a226594a8d2d39",
-  "src": [
-   "Indeed"
-  ],
-  "tit": "Engenheiro de Dados Sênior (4857)",
-  "emp": "Keep Simple",
-  "dia": "2026-12-18",
-  "loc_txt": "Remoto",
-  "remoto": true,
-  "sal": "",
-  "link": "https://br.indeed.com/viewjob?jk=76a226594a8d2d39",
-  "desc": "Somos uma empresa de consultoria em TI com mais de 10 anos no mercado e contamos com um time de especialistas em recrutamento tech."
- },
- {
-  "id": "indeed-d9e96cc6aeea0dc8",
-  "src": [
-   "Indeed"
-  ],
-  "tit": "Analista de Infraestrutura Cloud Sênior",
-  "emp": "Mooven",
-  "dia": "2026-12-18",
-  "loc_txt": "Remoto",
-  "remoto": true,
-  "sal": "",
-  "link": "https://br.indeed.com/viewjob?jk=d9e96cc6aeea0dc8",
-  "desc": "Experiência no setor de seguros, financeiro ou ambientes regulados. O que nos move: três valores guiam o nosso dia a dia."
  },
  {
   "id": "indeed-61b2ddfb6d804eeb",
@@ -460,48 +124,6 @@
   "sal": "",
   "link": "https://br.indeed.com/viewjob?jk=30ad9466c9c2d28e",
   "desc": "Habilidade para análise de logs, troubleshooting e investigação de problemas; Desenvolver, manter e evoluir cenários de automação de testes utilizando…"
- },
- {
-  "id": "indeed-dc6569403d65a9c7",
-  "src": [
-   "Indeed"
-  ],
-  "tit": "ANALISTA PLANEJAMENTO AERONAUTAS PL - MATRIZ",
-  "emp": "Azul Linhas Aéreas Brasileiras",
-  "dia": "2026-12-18",
-  "loc_txt": "Remoto",
-  "remoto": true,
-  "sal": "",
-  "link": "https://br.indeed.com/viewjob?jk=dc6569403d65a9c7",
-  "desc": "Somos uma empresa de Pessoas para Pessoas com mais de 15 mil Tripulantes apaixonados em cuidar dos nossos Clientes e conectar pessoas por meio de experiências…"
- },
- {
-  "id": "indeed-488bd8d87ea917bc",
-  "src": [
-   "Indeed"
-  ],
-  "tit": "| Salesforce Developer | Senior",
-  "emp": "GX2",
-  "dia": "2026-12-18",
-  "loc_txt": "Remoto",
-  "remoto": true,
-  "sal": "",
-  "link": "https://br.indeed.com/viewjob?jk=488bd8d87ea917bc",
-  "desc": "Experiência com Salesforce Flow e automação de processos de negócio; Hub de conteúdo autoral segmentado por trilhas de conhecimento (IA, QA, Agilidade, Design…"
- },
- {
-  "id": "indeed-18d46874793b6fcb",
-  "src": [
-   "Indeed"
-  ],
-  "tit": "Especialista I - Projetos",
-  "emp": "Sistema Indústria - CNI SESI SENAI IEL - Departamento Nacional",
-  "dia": "2026-12-18",
-  "loc_txt": "Brasília, DF",
-  "remoto": false,
-  "sal": "",
-  "link": "https://br.indeed.com/viewjob?jk=18d46874793b6fcb",
-  "desc": "Projetos de nuvem, dados, plataformas ou IA; Identificar dependências entre frentes (obra, energia, datacenter, nuvem, dados, IA, contratações) e o caminho…"
  },
  {
   "id": "indeed-c125bdb9c9965c3a",
@@ -714,20 +336,6 @@
   "desc": "Participar de comitês de arquitetura e revisões de design. Influência sem autoridade, convencendo times com argumentos de risco e de negócio."
  },
  {
-  "id": "indeed-b0ed245fcc81dcc1",
-  "src": [
-   "Indeed"
-  ],
-  "tit": "SENIOR AI SOLUTION ARCHITECT / GENAI ARCHITECT (REMOTO)",
-  "emp": "iTRTech Group",
-  "dia": "2026-12-18",
-  "loc_txt": "Remoto",
-  "remoto": true,
-  "sal": "R$ 300 – R$ 325 por dia",
-  "link": "https://br.indeed.com/viewjob?jk=b0ed245fcc81dcc1",
-  "desc": "Experiência comprovada na conceção e implementação de soluções empresariais de IA. Conhecimentos de ambientes de IA cloud, híbridos e on-premises."
- },
- {
   "id": "indeed-f7d281d77186c8e0",
   "src": [
    "Indeed"
@@ -740,20 +348,6 @@
   "sal": "R$ 25.000 – R$ 30.000/mês",
   "link": "https://br.indeed.com/viewjob?jk=f7d281d77186c8e0",
   "desc": "*Graduação em Ciência da Computação, Engenharia ou experiência prática equivalente.*."
- },
- {
-  "id": "indeed-c3e6d72aaaacf9c7",
-  "src": [
-   "Indeed"
-  ],
-  "tit": "QA Automation Sênior — Salesforce - Remota",
-  "emp": "Brivia",
-  "dia": "2026-12-18",
-  "loc_txt": "Remoto",
-  "remoto": true,
-  "sal": "",
-  "link": "https://br.indeed.com/viewjob?jk=c3e6d72aaaacf9c7",
-  "desc": "Conhecimento em desenvolvimento e manutenção de suítes de testes automatizados. Ensino superior completo ou em andamento em Ciência da Computação, Sistemas de…"
  },
  {
   "id": "indeed-39281213aa261ad5",
@@ -824,20 +418,6 @@
   "sal": "",
   "link": "https://br.indeed.com/viewjob?jk=b7deff7ced520279",
   "desc": "Atuar na análise e no suporte aos processos de compras, estoque e movimentação de materiais, alinhando as necessidades do negócio às práticas do módulo SAP MM."
- },
- {
-  "id": "indeed-40ebf54ed484f440",
-  "src": [
-   "Indeed"
-  ],
-  "tit": "BDR/SDR EM PROSPECÇÃO DE COMPRA - Sem experiência (Nexa Performance)",
-  "emp": "Jobbol",
-  "dia": "2026-12-18",
-  "loc_txt": "Remoto",
-  "remoto": true,
-  "sal": "R$ 1.500/mês",
-  "link": "https://br.indeed.com/viewjob?jk=40ebf54ed484f440",
-  "desc": "Prospectar ativamente pessoas e empresas com o perfil certo, pelos canais aprendidos na Jornada de entrada, Qualificar e diagnosticar cada conversa, entendendo…"
  },
  {
   "id": "indeed-37b682b23ef06e30",
@@ -1526,20 +1106,6 @@
   "desc": "Experiência com faturamento, contas a receber ou atendimento no setor elétrico; Atenção aos detalhes, organização e facilidade para lidar com números;"
  },
  {
-  "id": "indeed-143e5cbd21085dcd",
-  "src": [
-   "Indeed"
-  ],
-  "tit": "Jovem Aprendiz - Departamento Pessoal",
-  "emp": "T & S ENGENHARIA",
-  "dia": "2026-12-18",
-  "loc_txt": "Brasília, DF",
-  "remoto": false,
-  "sal": "R$ 76.157 por ano",
-  "link": "https://br.indeed.com/viewjob?jk=143e5cbd21085dcd",
-  "desc": "Buscamos um(a) Jovem Aprendiz para integrar a equipe de Departamento Pessoal, atuando no suporte direto às rotinas operacionais e administrativas do setor. É…"
- },
- {
   "id": "indeed-a2e973b394d975d6",
   "src": [
    "Indeed"
@@ -1846,5 +1412,131 @@
   "sal": "",
   "link": "https://br.indeed.com/viewjob?jk=c395780a04e5e0a7",
   "desc": "Conhecimentos Intermediário em SQL para realização de consultas e manipulação de informações. Apoiar o desenvolvimento, a implementação e a sustentação das…"
+ },
+ {
+  "id": "indeed-dbfae1e3c628845e",
+  "src": [
+   "Indeed"
+  ],
+  "tit": "Analista de Controladoria Sênior",
+  "emp": "VTC LOG",
+  "dia": "2026-12-24",
+  "loc_txt": "Brasília, DF",
+  "remoto": false,
+  "sal": "R$ 5.500,00 – R$ 5.586,98/mês",
+  "link": "https://br.indeed.com/viewjob?jk=dbfae1e3c628845e",
+  "desc": "Conhecimento em SQL para extração e tratamento de dados. Conhecimento em orçamento empresarial (Budget e Forecast)."
+ },
+ {
+  "id": "indeed-b5c9b2f693463ed5",
+  "src": [
+   "Indeed"
+  ],
+  "tit": "Analista de Administração Comercial II - 11957",
+  "emp": "Senior Sistemas",
+  "dia": "2026-12-25",
+  "loc_txt": "Brasília, DF",
+  "remoto": false,
+  "sal": "",
+  "link": "https://br.indeed.com/viewjob?jk=b5c9b2f693463ed5",
+  "desc": "Experiência na utilização de dados e ferramentas digitais para melhoria de processos. Analisar e acompanhar as informações registradas no CRM, garantindo a…"
+ },
+ {
+  "id": "indeed-5a6ff5c9efe8b88a",
+  "src": [
+   "Indeed"
+  ],
+  "tit": "Assessor Clinico - Diálise (Região Centro Oeste e Norte)",
+  "emp": "B. Braun Group",
+  "dia": "2026-12-24",
+  "loc_txt": "Brasília, DF",
+  "remoto": false,
+  "sal": "",
+  "link": "https://br.indeed.com/viewjob?jk=5a6ff5c9efe8b88a",
+  "desc": "Uma barreira de defesa contra a entrada da concorrência. Experiência em Diálise Clínica ( HD / HDF ) / Hospitalar / UTI. Pacote Office com Excel intermediário."
+ },
+ {
+  "id": "indeed-94b1bab7ba14d8ed",
+  "src": [
+   "Indeed"
+  ],
+  "tit": "Analista Pré Vendas III - TEMPORÁRIO",
+  "emp": "VEM SER #GENTEALGAR",
+  "dia": "2026-12-24",
+  "loc_txt": "Brasília, DF",
+  "remoto": false,
+  "sal": "",
+  "link": "https://br.indeed.com/viewjob?jk=94b1bab7ba14d8ed",
+  "desc": "Ensino superior completo em Engenharia Elétrica, Engenharia de Telecomunicações, Ciência da Computação, Análise de Sistemas ou áreas correlatas."
+ },
+ {
+  "id": "indeed-b03f146fdbf73b5e",
+  "src": [
+   "Indeed"
+  ],
+  "tit": "Consultor(a) de Negócios Júnior",
+  "emp": "Handle",
+  "dia": "2026-12-24",
+  "loc_txt": "Brasília, DF",
+  "remoto": false,
+  "sal": "",
+  "link": "https://br.indeed.com/viewjob?jk=b03f146fdbf73b5e",
+  "desc": "Formação na área de Negócios, Marketing/Propaganda ou Saúde. Vale-Transporte para apoiar você no deslocamento de casa para o trabalho."
+ },
+ {
+  "id": "indeed-4790b62fffff8497",
+  "src": [
+   "Indeed"
+  ],
+  "tit": "Representante Nutricao JR | VN11 | Brasília - DF",
+  "emp": "Nestlé",
+  "dia": "2026-12-23",
+  "loc_txt": "Brasília, DF",
+  "remoto": false,
+  "sal": "",
+  "link": "https://br.indeed.com/viewjob?jk=4790b62fffff8497",
+  "desc": "Em nosso núcleo, temos um ambiente diverso e inclusivo, com pessoas apaixonadas, movidas pelo propósito de melhorar a qualidade de vida e contribuir para um…"
+ },
+ {
+  "id": "indeed-d36677baf8c3fba8",
+  "src": [
+   "Indeed"
+  ],
+  "tit": "ATENDENTE DE DROGARIA - SEM EXPERIÊNCIA - DP FILIAL GUARÁ II",
+  "emp": "Grupo DPSP – Drogarias Pacheco São Paulo",
+  "dia": "2026-12-18",
+  "loc_txt": "Brasília, DF",
+  "remoto": false,
+  "sal": "",
+  "link": "https://br.indeed.com/viewjob?jk=d36677baf8c3fba8",
+  "desc": "Realizar a reposição de mercadorias, garantindo a disponibilidade e organização dos produtos na loja; Ter 18 anos ou mais; O que esperamos de você:"
+ },
+ {
+  "id": "indeed-29122e21b1f45331",
+  "src": [
+   "Indeed"
+  ],
+  "tit": "AMBEV I Vendedor(a) Externo Sênior - Representante de Vendas (CDD BRASÍLIA)",
+  "emp": "Ambev",
+  "dia": "2026-12-24",
+  "loc_txt": "Brasília, DF",
+  "remoto": false,
+  "sal": "",
+  "link": "https://br.indeed.com/viewjob?jk=29122e21b1f45331",
+  "desc": "Possuir CNH B ou AB definitiva, com menos de 16 pontos e nenhuma multa gravíssima nos últimos 12 meses. Consumir nossos produtos com um super desconto (é isso…"
+ },
+ {
+  "id": "indeed-c4e4ffe7f2cfe2a4",
+  "src": [
+   "Indeed"
+  ],
+  "tit": "Recepcionista",
+  "emp": "CLINICAS INTELIGENTES",
+  "dia": "2026-12-24",
+  "loc_txt": "Núcleo Bandeirante, DF",
+  "remoto": false,
+  "sal": "",
+  "link": "https://br.indeed.com/viewjob?jk=c4e4ffe7f2cfe2a4",
+  "desc": "A partir de R$ 1.621 por mês Folga fixa na quarta e domingo*. Alimentação no restaurante próximo a clínica. Estamos em busca de um profissional responsável pelo agendamento de visitas e…"
  }
 ]
