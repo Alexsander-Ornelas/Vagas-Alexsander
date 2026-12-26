@@ -1,8 +1,20 @@
 {
- "quando": "2026-12-26T19:44:45-03:00",
- "novas": [],
+ "quando": "2026-12-26T20:56:49-03:00",
+ "novas": [
+  {
+   "id": "linkedin-post-fa35167630b7",
+   "titulo": "CONTINUA ABERTA — ENGENHEIRO DE DADOS E IA",
+   "empresa": "RDV - Robo de Vagas",
+   "plataforma": "LinkedIn (post)"
+  },
+  {
+   "id": "linkedin-post-881a374caa30",
+   "titulo": "100% HOME OFFICE] Analista de CRM Jr (CREDITS BRASIL GESTAO E INTELIGENCIA DE DADOS LTDA)",
+   "empresa": "DEVagas",
+   "plataforma": "LinkedIn (post)"
+  }
+ ],
  "buscas": [
-  "busca_publicas.json",
-  "busca_email_ok.json"
+  "busca_local.json"
  ]
 }

@@ -1,6 +1,6 @@
 // Arquivo reescrito pela automação a cada rodada. Não editar à mão.
 window.VAGAS_DADOS = {
- "atualizado_em": "2026-12-26T19:44:45-03:00",
+ "atualizado_em": "2026-12-26T20:56:48-03:00",
  "vagas": [
   {
    "id": "linkedin-post-2e91c23328dd",
@@ -107,6 +107,32 @@ window.VAGAS_DADOS = {
    "curriculo": "curriculos/linkedin-post-c486bf784732.pdf"
   },
   {
+   "id": "linkedin-post-fa35167630b7",
+   "dia": "2026-12-26",
+   "titulo": "CONTINUA ABERTA — ENGENHEIRO DE DADOS E IA",
+   "empresa": "RDV - Robo de Vagas",
+   "contrato": "Não informado",
+   "local": "Brasil",
+   "modalidade": "Remoto",
+   "plataformas": [
+    "LinkedIn (post)"
+   ],
+   "link": "https://www.linkedin.com/feed/",
+   "links": {
+    "LinkedIn (post)": "https://www.linkedin.com/feed/"
+   },
+   "descricao": "RDV - Robo de Vagas\n2 h • \nSeguir\n✅ CONTINUA ABERTA — ENGENHEIRO DE DADOS E IA\n🏢 Empresa: CredAluga\n🌎 100% Remoto · Brasil\nAinda dá tempo: publicamos esta vaga em 16/12 e, na última conferência, ela continuava aberta.\nVeja os requisitos e candidate-se pelo Robô de Vagas:\nhttps://lnkd.in/dkRYTKx7\n#Vagas #HomeOffice #TrabalhoRemoto #VagasRemotas #Emprego #Brasil #RoboDeVagas #RDV\nPara mais vagas acesse https://lnkd.in/eencFZYz\n… mais\nGostar\nComentar\nCompartilhar\nEnviar",
+   "tipo": "engenheiro",
+   "internacional": false,
+   "salario": {
+    "valor": "R$ 9.000 – R$ 13.000/mês",
+    "origem": "pesquisado",
+    "fonte_nome": "Estimativa de mercado por cargo e nível (JobRise 2026 / Jooble); a empresa não divulga faixa",
+    "fonte_url": "https://jobrise.io/pt/blog/tabela-de-salarios-tech-brasil-2026/"
+   },
+   "curriculo": "curriculos/linkedin-post-fa35167630b7.pdf"
+  },
+  {
    "id": "linkedin-post-e00bb5744fb8",
    "dia": "2026-12-26",
    "titulo": "Engenheiro/a de Analytics Pleno — Banco BV (remoto)",
@@ -158,6 +184,32 @@ window.VAGAS_DADOS = {
     "fonte_url": "https://www.linkedin.com/jobs/view/4487945636/"
    },
    "curriculo": "curriculos/linkedin-4498863375.pdf"
+  },
+  {
+   "id": "linkedin-post-881a374caa30",
+   "dia": "2026-12-26",
+   "titulo": "100% HOME OFFICE] Analista de CRM Jr (CREDITS BRASIL GESTAO E INTELIGENCIA DE DADOS LTDA)",
+   "empresa": "DEVagas",
+   "contrato": "Não informado",
+   "local": "Brasil",
+   "modalidade": "Remoto",
+   "plataformas": [
+    "LinkedIn (post)"
+   ],
+   "link": "https://www.linkedin.com/feed/",
+   "links": {
+    "LinkedIn (post)": "https://www.linkedin.com/feed/"
+   },
+   "descricao": "DEVagas\n3 h • \nSeguir\n🏠 [100% HOME OFFICE] Analista de CRM Jr (CREDITS BRASIL GESTAO E INTELIGENCIA DE DADOS LTDA)\n👉 Inscreva-se direto: https://lnkd.in/dewg5Zeb\n💼 Atuação 100% Remota (Qualquer lugar do Brasil)\n💰 Salário atrativo + Benefícios\n🛠️ Stack: CRM, Dados, Marketing\n🚀 Vaga aberta hoje, aplique antes de encerrar: https://lnkd.in/dewg5Zeb\n#vagasdev #programacao #tecnologia #remoto #dev\nPara mais vagas acesse: https://lnkd.in/dnVqKi5w\n… mais\nGostar\nComentar\nCompartilhar\nEnviar\nOs comentários foram desabilitados nesta publicação. Você ainda pode reagir ou compartilhá-la.",
+   "tipo": "analista",
+   "internacional": false,
+   "salario": {
+    "valor": "R$ 4.000 – R$ 6.000/mês",
+    "origem": "pesquisado",
+    "fonte_nome": "Estimativa de mercado por cargo e nível (JobRise 2026 / Jooble); a empresa não divulga faixa",
+    "fonte_url": "https://jobrise.io/pt/blog/tabela-de-salarios-tech-brasil-2026/"
+   },
+   "curriculo": "curriculos/linkedin-post-881a374caa30.pdf"
   },
   {
    "id": "linkedin-post-afe7f4fa1df1",
