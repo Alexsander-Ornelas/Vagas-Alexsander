@@ -1,6 +1,6 @@
 // Arquivo reescrito pela automação a cada rodada. Não editar à mão.
 window.VAGAS_DADOS = {
- "atualizado_em": "2026-12-25T20:51:51-03:00",
+ "atualizado_em": "2026-12-25T22:15:31-03:00",
  "vagas": [
   {
    "id": "linkedin-post-afe7f4fa1df1",
@@ -53,32 +53,6 @@ window.VAGAS_DADOS = {
     "fonte_url": "https://jobrise.io/pt/blog/tabela-de-salarios-tech-brasil-2026/"
    },
    "curriculo": "curriculos/linkedin-post-5154bc576e63.pdf"
-  },
-  {
-   "id": "linkedin-post-7b318901ceef",
-   "dia": "2026-12-25",
-   "titulo": "Analista de Dados Pleno",
-   "empresa": "Quod",
-   "contrato": "Não informado",
-   "local": "Brasil",
-   "modalidade": "Remoto",
-   "plataformas": [
-    "LinkedIn (post)"
-   ],
-   "link": "https://www.linkedin.com/feed/",
-   "links": {
-    "LinkedIn (post)": "https://www.linkedin.com/feed/"
-   },
-   "descricao": "RDV - Robo de Vagas\n43 min • \nSeguir\n✅ CONTINUA ABERTA — ANALISTA DE DADOS PLENO\n🏢 Empresa: Quod\n🌎 100% Remoto · Brasil\nAinda dá tempo: publicamos esta vaga em 12/12 e, na última conferência, ela continuava aberta.\nVeja os requisitos e candidate-se pelo Robô de Vagas:\nhttps://lnkd.in/dwfw4m2h\n#Vagas #HomeOffice #TrabalhoRemoto #VagasRemotas #Emprego #Brasil #RoboDeVagas #RDV\nPara mais vagas acesse https://lnkd.in/eencFZYz\n… mais\nGostar\nComentar\nCompartilhar\nEnviar",
-   "tipo": "analista",
-   "internacional": false,
-   "salario": {
-    "valor": "R$ 6.000 – R$ 9.000/mês",
-    "origem": "pesquisado",
-    "fonte_nome": "Estimativa de mercado por cargo e nível (JobRise 2026 / Jooble); a empresa não divulga faixa",
-    "fonte_url": "https://jobrise.io/pt/blog/tabela-de-salarios-tech-brasil-2026/"
-   },
-   "curriculo": "curriculos/linkedin-post-7b318901ceef.pdf"
   },
   {
    "id": "linkedin-post-6bd03885cf03",
