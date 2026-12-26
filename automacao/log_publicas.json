@@ -8,7 +8,7 @@
   },
   "Sólides": {
    "ok": true,
-   "requisicoes": 29,
+   "requisicoes": 31,
    "aprovadas": 0
   },
   "Trampos": {
@@ -27,9 +27,12 @@
  "ultima_ok": "2026-12-26",
  "descartes": {
   "cargo/nível": {
-   "n": 2,
+   "n": 5,
    "ex": [
+    "[Banco de Talentos] Analista de Treinamento & Desenvolviment",
+    "Analista de CRM com Foco em Salesforce",
     "Analista de Mídia",
+    "Executivo de Novos Negócios - Body Shop - Inglês Fluente",
     "Estagiário(a) em Marketing"
    ]
   }
