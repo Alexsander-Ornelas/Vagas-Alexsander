@@ -1,7 +1,59 @@
 // Arquivo reescrito pela automação a cada rodada. Não editar à mão.
 window.VAGAS_DADOS = {
- "atualizado_em": "2026-12-25T22:15:31-03:00",
+ "atualizado_em": "2026-12-26T01:01:02-03:00",
  "vagas": [
+  {
+   "id": "linkedin-post-af20403e8c5f",
+   "dia": "2026-12-26",
+   "titulo": "Vaga remota: Engenheiro(a) de Dados na Jump.",
+   "empresa": "Tiago Vasconcelos",
+   "contrato": "Não informado",
+   "local": "Brasil",
+   "modalidade": "Remoto",
+   "plataformas": [
+    "LinkedIn (post)"
+   ],
+   "link": "https://www.linkedin.com/feed/",
+   "links": {
+    "LinkedIn (post)": "https://www.linkedin.com/feed/"
+   },
+   "descricao": "Tiago Vasconcelos\n • 2º\nDesenvolvedor para iOS da empresa Celos Apps\n7 h • \nSeguir\nVaga remota: Engenheiro(a) de Dados na Jump.\nA Jump está com oportunidade em trabalho remoto para engenharia de dados. A função envolve desenvolver pipelines, organizar bases e garantir dados confiáveis para análises e produtos.\nConfira os detalhes da vaga e candidate-se pelo GuiaManeiro: https://lnkd.in/dzhaZ4xw\n#vagasremotas #homeoffice #empregos\n… mais\nEngenheiro(a) de Dados - GuiaManeiro Vagas\nEngenheiro(a) de Dados - GuiaManeiro Vagas\nguiamaneiro.com.br\nGostar\nComentar\nCompartilhar\nEnviar",
+   "tipo": "engenheiro",
+   "internacional": false,
+   "salario": {
+    "valor": "R$ 9.000 – R$ 13.000/mês",
+    "origem": "pesquisado",
+    "fonte_nome": "Estimativa de mercado por cargo e nível (JobRise 2026 / Jooble); a empresa não divulga faixa",
+    "fonte_url": "https://jobrise.io/pt/blog/tabela-de-salarios-tech-brasil-2026/"
+   },
+   "curriculo": "curriculos/linkedin-post-af20403e8c5f.pdf"
+  },
+  {
+   "id": "linkedin-post-cc613f27a0bd",
+   "dia": "2026-12-26",
+   "titulo": "CONTINUA ABERTA — ANALISTA DE DADOS – PRODUTOS E ESTRATÉGIA COMERCIAL",
+   "empresa": "RDV - Robo de Vagas",
+   "contrato": "Não informado",
+   "local": "Brasil",
+   "modalidade": "Remoto",
+   "plataformas": [
+    "LinkedIn (post)"
+   ],
+   "link": "https://www.linkedin.com/feed/",
+   "links": {
+    "LinkedIn (post)": "https://www.linkedin.com/feed/"
+   },
+   "descricao": "RDV - Robo de Vagas\n3 h • \nSeguir\n✅ CONTINUA ABERTA — ANALISTA DE DADOS – PRODUTOS E ESTRATÉGIA COMERCIAL\n🏢 Empresa: Viacerta Financeira\n🌎 100% Remoto · Brasil\nAinda dá tempo: publicamos esta vaga em 15/12 e, na última conferência, ela continuava aberta.\nVeja os requisitos e candidate-se pelo Robô de Vagas:\nhttps://lnkd.in/dgTU3DgB\n#Vagas #HomeOffice #TrabalhoRemoto #VagasRemotas #Emprego #Brasil #RoboDeVagas #RDV\nPara mais vagas acesse https://lnkd.in/eencFZYz\n… mais\n1 reação\n1\nGostar\nComentar\nCompartilhar\nEnviar",
+   "tipo": "analista",
+   "internacional": false,
+   "salario": {
+    "valor": "R$ 6.000 – R$ 9.000/mês",
+    "origem": "pesquisado",
+    "fonte_nome": "Estimativa de mercado por cargo e nível (JobRise 2026 / Jooble); a empresa não divulga faixa",
+    "fonte_url": "https://jobrise.io/pt/blog/tabela-de-salarios-tech-brasil-2026/"
+   },
+   "curriculo": "curriculos/linkedin-post-cc613f27a0bd.pdf"
+  },
   {
    "id": "linkedin-post-afe7f4fa1df1",
    "dia": "2026-12-25",
@@ -84,6 +136,33 @@ window.VAGAS_DADOS = {
     "data": "2026-12-24",
     "aplicada_em": "2026-12-24T18:06:47-03:00"
    }
+  },
+  {
+   "id": "linkedin-4480774447",
+   "dia": "2026-12-24",
+   "titulo": "Associate Data Analyst (New Graduate, Thai Speaking) (Marketing Analytics, Bangkok Based)",
+   "empresa": "Agoda",
+   "contrato": "Não informado",
+   "local": "Brasília, DF",
+   "modalidade": "Não informado",
+   "plataformas": [
+    "LinkedIn (Simplificada)"
+   ],
+   "link": "https://www.linkedin.com/jobs/view/4480774447/",
+   "links": {
+    "LinkedIn (Simplificada)": "https://www.linkedin.com/jobs/view/4480774447/"
+   },
+   "descricao": "About Agoda \n At Agoda, we bridge the world through travel. Our story began in 2005, when two lifelong friends and entrepreneurs, driven by their passion for travel, launched Agoda to make it easier for everyone to explore the world.  \n Today, we are part of Booking Holdings [NASDAQ: BKNG], with a diverse team of over 7,000 people from 90 countries, working together in offices around the globe. Every day, we connect people to destinations and experiences, with our great deals across our millions of hotels and holiday properties, flights, and experiences worldwide.\n No two days are the same at Agoda. Data and technology are at the heart of our culture, fueling our curiosity and innovation. If you’re ready to begin your best journey and help build travel for the world, join us.\n Get to Know our  Team:     \n The Performance Marketing Team of Agoda is a world leader in online marketing. This department is highly data-driven and focused on developing at-scale marketing programs that improve the lifetime value of Agoda customers through measurable marketing programs and channels. The team is a blend of the best analysts, marketing strategists, and data scientists in the world. The marketing leadership at Agoda have deep experience in data science, product, strategy, and other marketing fields and have built an organization that thrives on data, creative ideas, and technology. The Performance Marketing Team also fosters a great learning environment. You will be able to learn and grow by working closely with experts from a variety of backgrounds from all over the world.\n In this Role, you’ll get  to:     \n - Search: Experiment with text ads, bidding, and campaign structures on Google, Bing, Baidu, Naver, and other search engines. Adapt to new product features and roll out changes from successful tests.\n- Display: Test, analyze, and optimize campaigns on Facebook, Twitter, Instagram, and others.\n- Modeling: Analyze the vast amounts of data generated by experiments, develop models we can use for optimization, and build dashboards for account managers.\n What you’ll Need to  Succeed:     \n - Bachelor’s Degree or higher from top university in a quantitative subject (computer science, mathematics, economics, engineering, statistics or science)\n- Fresh graduation are welcome (0-1 years of experience)\n- Ability to communicate fluently in English\n- Basic business acumen\n- Proficient in statistics and Excel\n- Exposure to data tools (SAS, R, SPSS, Python, VBA, SQL, Tableau)\n",
+   "tipo": "analista",
+   "li_ap": "simplificada",
+   "internacional": true,
+   "salario": {
+    "valor": "US$ 2.500 – US$ 4.500/mês (vaga internacional, faixa não divulgada)",
+    "origem": "pesquisado",
+    "fonte_nome": "Referência: vaga remota de Data Engineer da Sezzle no Brasil divulga US$ 2.800–4.500/mês",
+    "fonte_url": "https://www.linkedin.com/jobs/view/4487945636/"
+   },
+   "curriculo": "curriculos/linkedin-4480774447.pdf"
   },
   {
    "id": "linkedin-4505624359",
@@ -180,6 +259,33 @@ window.VAGAS_DADOS = {
     "data": "2026-12-24",
     "aplicada_em": "2026-12-24T18:06:47-03:00"
    }
+  },
+  {
+   "id": "linkedin-4505618297",
+   "dia": "2026-12-23",
+   "titulo": "C# Infrastructure Engineer - Data Pipelines",
+   "empresa": "Alignerr",
+   "contrato": "Não informado",
+   "local": "Brasil",
+   "modalidade": "Remoto",
+   "plataformas": [
+    "LinkedIn"
+   ],
+   "link": "https://www.linkedin.com/jobs/view/4505618297/",
+   "links": {
+    "LinkedIn": "https://www.linkedin.com/jobs/view/4505618297/"
+   },
+   "descricao": "C# Infrastructure Engineer — Data Pipelines (AI Training)\n About The Role\n What if your expertise in C# and systems engineering could directly shape the infrastructure powering the next generation of AI? We're looking for a Senior C# Full-Stack Engineer to design and build the high-performance data pipelines, annotation tooling, and evaluation systems that leading AI labs depend on to train and improve their models.\nThis is a fully remote contract role working on real production systems at the cutting edge of AI research. If you thrive on solving hard infrastructure problems and want your work to have genuine, measurable impact — this is the role for you.\n - Organization: Alignerr\n- Type: Hourly Contract\n- Location: Remote\n- Commitment: 20–40 hours/week\n What You'll Do\n - Design, build, and optimize high-performance C# systems supporting AI data pipelines and model evaluation workflows\n- Develop full-stack tooling and backend services for large-scale data annotation, validation, and quality control\n- Improve reliability, performance, and resilience across existing C# codebases\n- Identify bottlenecks and edge cases in data and system behavior — then implement scalable, production-ready fixes\n- Collaborate with data, research, and engineering teams to support model training and evaluation infrastructure\n- Participate in synchronous design reviews to iterate on architecture and implementation decisions\n Who You Are\n - Native or fluent English speaker with clear written and verbal communication skills\n- Full-stack developer with a strong systems programming background\n- 5+ years of professional experience writing production-grade C#\n- Deep experience building streaming data pipelines using asynchronous streams and reactive programming concepts\n- Proven ability to optimize I/O-bound operations and implement resilient retry policies for distributed data ingestion\n- Self-directed and reliable — you can own complex work across a 20–40 hour weekly commitment\n Nice to Have\n - Prior experience with data annotation, data quality, or model evaluation systems\n- Familiarity with AI/ML workflows, model training pipelines, or benchmarking infrastructure\n- Experience with distributed systems or developer tooling at scale\n Why Join Us\n - Work directly with leading AI research labs on real, high-impact production systems\n- Fully remote and asynchronous-friendly — work from wherever you do your best thinking\n- Freelance autonomy with the substance and structure of meaningful, ",
+   "tipo": "engenheiro",
+   "li_ap": "externa",
+   "internacional": true,
+   "salario": {
+    "valor": "US$ 2.500 – US$ 4.500/mês (vaga internacional, faixa não divulgada)",
+    "origem": "pesquisado",
+    "fonte_nome": "Referência: vaga remota de Data Engineer da Sezzle no Brasil divulga US$ 2.800–4.500/mês",
+    "fonte_url": "https://www.linkedin.com/jobs/view/4487945636/"
+   },
+   "curriculo": "curriculos/linkedin-4505618297.pdf"
   },
   {
    "id": "linkedin-post-8b152bbab74c",
