@@ -1528,5 +1528,17 @@
   "chave": "digisystem|administrador de banco de dados",
   "motivo": "Digisystem DBA: foco infra/seguranca, 4 anos adm. de dados",
   "em": "2026-12-24"
+ },
+ {
+  "id": "linkedin-post-5dbec9f5e5cb",
+  "chave": "marcio ricardo dos santos costa|bi engineer home office",
+  "motivo": "Item de lista genérica de vagas, sem empresa, nível nem confirmação de remoto",
+  "em": "2026-12-25"
+ },
+ {
+  "id": "indeed-7969f0350d407bb2",
+  "chave": "centro cooperativo sicoob|analista de estrategias educacionais dados",
+  "motivo": "Cargo de estratégias educacionais, não é cargo de dados/BI",
+  "em": "2026-12-25"
  }
 ]

@@ -5,8 +5,8 @@ window.VAGAS_DADOS = {
   {
    "id": "linkedin-post-afe7f4fa1df1",
    "dia": "2026-12-25",
-   "titulo": "Vaga remota: Engenheiro(a) de Dados na Jump.",
-   "empresa": "Tiago Vasconcelos",
+   "titulo": "Engenheiro(a) de Dados",
+   "empresa": "Jump",
    "contrato": "Não informado",
    "local": "Brasil",
    "modalidade": "Remoto",
@@ -31,8 +31,8 @@ window.VAGAS_DADOS = {
   {
    "id": "linkedin-post-5154bc576e63",
    "dia": "2026-12-25",
-   "titulo": "Vaga remota: Analista de Dados Pl - Process Mining na BIP Brasil.",
-   "empresa": "Tiago Vasconcelos",
+   "titulo": "Analista de Dados Pl - Process Mining",
+   "empresa": "BIP Brasil",
    "contrato": "Não informado",
    "local": "Brasil",
    "modalidade": "Remoto",
@@ -57,8 +57,8 @@ window.VAGAS_DADOS = {
   {
    "id": "linkedin-post-7b318901ceef",
    "dia": "2026-12-25",
-   "titulo": "CONTINUA ABERTA — ANALISTA DE DADOS PLENO",
-   "empresa": "RDV - Robo de Vagas",
+   "titulo": "Analista de Dados Pleno",
+   "empresa": "Quod",
    "contrato": "Não informado",
    "local": "Brasil",
    "modalidade": "Remoto",
@@ -79,58 +79,6 @@ window.VAGAS_DADOS = {
     "fonte_url": "https://jobrise.io/pt/blog/tabela-de-salarios-tech-brasil-2026/"
    },
    "curriculo": "curriculos/linkedin-post-7b318901ceef.pdf"
-  },
-  {
-   "id": "linkedin-post-5dbec9f5e5cb",
-   "dia": "2026-12-25",
-   "titulo": "BI Engineer - Home office",
-   "empresa": "Marcio Ricardo dos Santos Costa",
-   "contrato": "Não informado",
-   "local": "Brasil",
-   "modalidade": "Remoto",
-   "plataformas": [
-    "LinkedIn (post)"
-   ],
-   "link": "https://www.linkedin.com/feed/",
-   "links": {
-    "LinkedIn (post)": "https://www.linkedin.com/feed/"
-   },
-   "descricao": "Marcio Ricardo dos Santos Costa\n • 3º e +\nTrabalhador Portuário Multifuncional na ICTSI RIO BRASIL 1\n2 h • \nSeguir\nVagas de emprego - RJ - 24/12\n1. Estágio em Administração - Angra dos Reis, RJ\nhttps://lnkd.in/dd8f-Mn8\n2. Jovem Aprendiz – Administrativo - Cabo Frio, RJ\nhttps://lnkd.in/dv_vse2R\n3. Psicopedagoga – Angra dos Reis - Angra dos Reis, RJ\nhttps://lnkd.in/dnYhS5qS\n4. Operador de Varredeira - Rio de Janeiro, RJ\nhttps://lnkd.in/dWUYwvV4\n5. Operador de Caixa- PcD – Rio de Janeiro, RJ - Rio de Janeiro, RJ\nhttps://lnkd.in/dKm6NzKg\n6. Recruta Smart – Especialista de Projetos de Arquitetura - Home office\nhttps://lnkd.in/dTNKUv_s\n7. BI Engineer - Home office\nhttps://lnkd.in/dJfF3dHe\n8. Técnico Mecânico de Guindaste - Rio de Janeiro\nhttps://lnkd.in/dWd_UF88\n9. Técnico(a) de Segurança do Trabalho – Pleno - São José dos Campos, SP\nhttps://lnkd.in/dy4AxBdt\n10. Engenheiro de Inteligência Artificial (IA) – Senior - Home office\nhttps://lnkd.in/dgXkbA4V\n11. Supervisor Relacionamento - Home office\nhttps://lnkd.in/d4xY6Rte\n12. Analista de Melhoria Contínua Sênior - Home office\nhttps://lnkd.in/dfyZQkS5\n13. Operador de Teleatendimento - Barra Mansa, RJ\nhttps://lnkd.in/dUBQzpRD\n14. Motorista de Tranferência- Noturno - Barra Mansa, RJ\nhttps://lnkd.in/dB_gdzie\n… mais\nGostar\nComentar\nCompartilhar\nEnviar",
-   "tipo": "engenheiro",
-   "internacional": false,
-   "salario": {
-    "valor": "R$ 9.000 – R$ 13.000/mês",
-    "origem": "pesquisado",
-    "fonte_nome": "Estimativa de mercado por cargo e nível (JobRise 2026 / Jooble); a empresa não divulga faixa",
-    "fonte_url": "https://jobrise.io/pt/blog/tabela-de-salarios-tech-brasil-2026/"
-   },
-   "curriculo": "curriculos/linkedin-post-5dbec9f5e5cb.pdf"
-  },
-  {
-   "id": "indeed-7969f0350d407bb2",
-   "dia": "2026-12-25",
-   "titulo": "Analista de Estratégias Educacionais (Dados)",
-   "empresa": "CENTRO COOPERATIVO SICOOB",
-   "contrato": "Não informado",
-   "local": "Brasília, DF",
-   "modalidade": "Não informado",
-   "plataformas": [
-    "Indeed"
-   ],
-   "link": "https://br.indeed.com/viewjob?jk=7969f0350d407bb2",
-   "links": {
-    "Indeed": "https://br.indeed.com/viewjob?jk=7969f0350d407bb2"
-   },
-   "descricao": "Estruturar e gerenciar bases de dados, dashboards, relatórios e indicadores da Universidade. Vivência no segmento financeiro ou no cooperativismo de crédito.\n\nDescrição completa no link da vaga (Indeed).",
-   "tipo": "analista",
-   "internacional": false,
-   "salario": {
-    "valor": "R$ 6.000 – R$ 9.000/mês",
-    "origem": "pesquisado",
-    "fonte_nome": "Estimativa de mercado por cargo e nível (JobRise 2026 / Jooble); a empresa não divulga faixa",
-    "fonte_url": "https://jobrise.io/pt/blog/tabela-de-salarios-tech-brasil-2026/"
-   },
-   "curriculo": "curriculos/indeed-7969f0350d407bb2.pdf"
   },
   {
    "id": "linkedin-post-6bd03885cf03",
