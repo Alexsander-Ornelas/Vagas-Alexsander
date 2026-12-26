@@ -1540,5 +1540,35 @@
   "chave": "centro cooperativo sicoob|analista de estrategias educacionais dados",
   "motivo": "Cargo de estratégias educacionais, não é cargo de dados/BI",
   "em": "2026-12-25"
+ },
+ {
+  "id": "linkedin-4480774447",
+  "chave": "agoda|associate data analyst new graduate thai speaking marketing analytics bangkok based",
+  "motivo": "Fora do padrão: Agoda, vaga baseada em Bangkok (Thai speaking, new graduate), não remota no Brasil",
+  "em": "2026-12-26"
+ },
+ {
+  "id": "linkedin-4505618297",
+  "chave": "alignerr|c infrastructure engineer data pipelines",
+  "motivo": "Fora do padrão: Alignerr, Senior C# Full-Stack Engineer (cargo fora de dados/BI e nível Sênior)",
+  "em": "2026-12-26"
+ },
+ {
+  "id": "linkedin-post-af20403e8c5f",
+  "chave": "tiago vasconcelos|vaga remota engenheiro a de dados na jump",
+  "motivo": "Duplicada: mesma vaga de Jump - Engenheiro(a) de Dados (linkedin-post-afe7f4fa1df1)",
+  "em": "2026-12-26"
+ },
+ {
+  "id": "linkedin-4502134859",
+  "chave": "ai r|data engineer databricks pl remoto",
+  "motivo": "Duplicada: mesma vaga de AI/R (Air Company) - Data Engineer Databricks PL (gupy-13017929)",
+  "em": "2026-12-26"
+ },
+ {
+  "id": "linkedin-post-04230842201e",
+  "chave": "nao informada via viumavaga|analista de dados junior",
+  "motivo": "Duplicada: mesma vaga de 200dev (linkedin-post-ffbe49e6063a)",
+  "em": "2026-12-26"
  }
 ]
