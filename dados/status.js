@@ -2352,14 +2352,15 @@ window.STATUS_DADOS = {
    "plataforma": "Gupy",
    "candidatura": "13/12/2026",
    "data_aprox": "2026-12-13",
-   "status": "Aguardando retorno",
-   "etapa": "Candidatura enviada pela automação (pedido pelo site)",
+   "status": "Vaga cancelada",
+   "etapa": "Vaga encerrada pela empresa (Gupy, conferido em 26/12/2026)",
    "etapa_atual": 1,
    "etapas_total": 6,
-   "observacao": "",
+   "observacao": "Gupy em 26/12: vaga encerrada pela empresa",
    "link": "https://compass.gupy.io/job/eyJqb2JJZCI6MTI5ODk2NzMsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=",
    "automatica": true,
-   "aplicada_em": "2026-12-13T14:56:16-03:00"
+   "aplicada_em": "2026-12-13T14:56:16-03:00",
+   "fonte_email": true
   },
   {
    "titulo": "Analista em Governança de Dados IA - Pipeline",
@@ -2466,13 +2467,14 @@ window.STATUS_DADOS = {
    "candidatura": "17/12/2026",
    "data_aprox": "2026-12-17",
    "status": "Aguardando retorno",
-   "etapa": "Candidatura enviada pela automação (pedido pelo site)",
+   "etapa": "Vaga congelada pela empresa (Gupy, conferido em 26/12/2026)",
    "etapa_atual": null,
    "etapas_total": null,
-   "observacao": "",
+   "observacao": "Sem ação sua; aguardar a empresa retomar",
    "link": "https://fcamara.gupy.io/job/eyJqb2JJZCI6MTMwNDQxNTcsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=",
    "automatica": true,
-   "aplicada_em": "2026-12-17T22:32:56-03:00"
+   "aplicada_em": "2026-12-17T22:32:56-03:00",
+   "fonte_email": true
   },
   {
    "titulo": "Analista de BI.",
@@ -3049,7 +3051,7 @@ window.STATUS_DADOS = {
    "etapa": "Fazer o teste Wonderlic que vem após a candidatura (e-mail de 24/12/2026)",
    "etapa_atual": null,
    "etapas_total": null,
-   "observacao": "Confirmar no site da Tort Experts (Rippling) se o Wonderlic já foi feito; sem ele a candidatura não é analisada",
+   "observacao": "E-mail de 24/12: o Wonderlic vem logo após a candidatura; sem confirmação de que foi feito. Conferir no site da Tort Experts (Rippling)",
    "link": "https://www.linkedin.com/jobs/view/4505923870/",
    "automatica": true,
    "aplicada_em": "2026-12-24T18:06:47-03:00",
