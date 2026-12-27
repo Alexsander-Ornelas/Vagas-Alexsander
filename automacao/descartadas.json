@@ -1588,5 +1588,17 @@
   "chave": "devagas|100 home office analista de crm jr credits brasil gestao e inteligencia de dados ltda",
   "motivo": "Analista de CRM, fora de dados/BI",
   "em": "2026-12-26"
+ },
+ {
+  "id": "linkedin-post-420a9e8d2c4d",
+  "chave": "tiago vasconcelos|vaga remota engenheiro de dados na jump",
+  "motivo": "Duplicada: mesma vaga de Jump (linkedin-post-afe7f4fa1df1); link do GuiaManeiro dava 404",
+  "em": "2026-12-27"
+ },
+ {
+  "id": "linkedin-post-4224153b79dc",
+  "chave": "numfave|engenheiro a de analytics pleno banco bv remoto",
+  "motivo": "Duplicada: mesma vaga de Banco BV (linkedin-post-e00bb5744fb8); empresa era o agregador Numfave",
+  "em": "2026-12-27"
  }
 ]
