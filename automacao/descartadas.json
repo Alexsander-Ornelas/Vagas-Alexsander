@@ -1600,5 +1600,41 @@
   "chave": "numfave|engenheiro a de analytics pleno banco bv remoto",
   "motivo": "Duplicada: mesma vaga de Banco BV (linkedin-post-e00bb5744fb8); empresa era o agregador Numfave",
   "em": "2026-12-27"
+ },
+ {
+  "id": "linkedin-post-c486bf784732",
+  "chave": "air company|engenheiro de dados databricks kafka pl",
+  "motivo": "Air Company Databricks/Kafka PL: ja candidatado em 13/12 (em andamento)",
+  "em": "2026-12-27"
+ },
+ {
+  "id": "linkedin-post-e00bb5744fb8",
+  "chave": "banco bv|engenheiro a de analytics pleno",
+  "motivo": "Banco BV: mesma vaga ja descartada (exige CPF/RG/declaracoes)",
+  "em": "2026-12-27"
+ },
+ {
+  "id": "linkedin-post-d3504435e1c4",
+  "chave": "ana clara dos anjos|experiencia como data engineer ou em funcao similar",
+  "motivo": "Engenheiro de Dados Senior (fora do nivel)",
+  "em": "2026-12-27"
+ },
+ {
+  "id": "linkedin-post-c198f2ff135d",
+  "chave": "glauco coreixas|engenheiro de dados analytics e automacao 100 home office",
+  "motivo": "Nucleo Engenharia: exige formacao superior em Engenharia (voce e Ciencia da Computacao)",
+  "em": "2026-12-27"
+ },
+ {
+  "id": "linkedin-post-afe7f4fa1df1",
+  "chave": "jump|engenheiro a de dados",
+  "motivo": "Jump: nivel especialista (dbt, GCP/BigQuery solidos); link so libera seguindo Instagram",
+  "em": "2026-12-27"
+ },
+ {
+  "id": "linkedin-post-5154bc576e63",
+  "chave": "bip brasil|analista de dados pl process mining",
+  "motivo": "BIP Process Mining: exige experiencia comprovada em Process Mining (Celonis/UiPath); link so libera seguindo Instagram",
+  "em": "2026-12-27"
  }
 ]
