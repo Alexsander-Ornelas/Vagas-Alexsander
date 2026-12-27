@@ -1,38 +1,12 @@
 // Arquivo reescrito pela automação a cada rodada. Não editar à mão.
 window.VAGAS_DADOS = {
- "atualizado_em": "2026-12-26T20:56:48-03:00",
+ "atualizado_em": "2026-12-26T22:15:32-03:00",
  "vagas": [
   {
-   "id": "linkedin-post-6d09988a3071",
+   "id": "linkedin-post-e00bb5744fb8",
    "dia": "2026-12-26",
-   "titulo": "Analista de Dados Pleno",
-   "empresa": "Quod",
-   "contrato": "CLT",
-   "local": "Brasil",
-   "modalidade": "Remoto",
-   "plataformas": [
-    "LinkedIn (post)"
-   ],
-   "link": "https://www.linkedin.com/feed/",
-   "links": {
-    "LinkedIn (post)": "https://www.linkedin.com/feed/"
-   },
-   "descricao": "SóRemoto Vagas\n1 h • \nSeguir\n📊 [DADOS REMOTO] ANALISTA DE DADOS PLENO (Quod)\n👉 https://lnkd.in/detgmdgT\n📍 100% Remoto · Brasil | 💰 Regime CLT / PJ + Benefícios\n🎁 100% Home Office Nacional\n🎁 Candidatura Direta Sem Intermediários\n🛠️ Stack: Análise de Dados\n🚀 Candidate-se com link direto:\n👉 https://lnkd.in/detgmdgT\n#vagasremotas #homeoffice #trabalhoremoto #soremoto #vagas\n🔗 Mais vagas 100% remotas em: https://lnkd.in/d-bgCjTS\n… mais\nGostar\nComentar\nCompartilhar\nEnviar\nOs comentários foram desabilitados nesta publicação. Você ainda pode reagir ou compartilhá-la.",
-   "tipo": "analista",
-   "internacional": false,
-   "salario": {
-    "valor": "R$ 6.000 – R$ 9.000/mês",
-    "origem": "pesquisado",
-    "fonte_nome": "Estimativa de mercado por cargo e nível (JobRise 2026 / Jooble); a empresa não divulga faixa",
-    "fonte_url": "https://jobrise.io/pt/blog/tabela-de-salarios-tech-brasil-2026/"
-   },
-   "curriculo": "curriculos/linkedin-post-6d09988a3071.pdf"
-  },
-  {
-   "id": "linkedin-post-cc613f27a0bd",
-   "dia": "2026-12-26",
-   "titulo": "Analista de Dados – Produtos e Estratégia Comercial",
-   "empresa": "Viacerta Financeira",
+   "titulo": "Engenheiro/a de Analytics Pleno",
+   "empresa": "Banco BV",
    "contrato": "Não informado",
    "local": "Brasil",
    "modalidade": "Remoto",
@@ -43,16 +17,16 @@ window.VAGAS_DADOS = {
    "links": {
     "LinkedIn (post)": "https://www.linkedin.com/feed/"
    },
-   "descricao": "RDV - Robo de Vagas\n3 h • \nSeguir\n✅ CONTINUA ABERTA — ANALISTA DE DADOS – PRODUTOS E ESTRATÉGIA COMERCIAL\n🏢 Empresa: Viacerta Financeira\n🌎 100% Remoto · Brasil\nAinda dá tempo: publicamos esta vaga em 15/12 e, na última conferência, ela continuava aberta.\nVeja os requisitos e candidate-se pelo Robô de Vagas:\nhttps://lnkd.in/dgTU3DgB\n#Vagas #HomeOffice #TrabalhoRemoto #VagasRemotas #Emprego #Brasil #RoboDeVagas #RDV\nPara mais vagas acesse https://lnkd.in/eencFZYz\n… mais\n1 reação\n1\nGostar\nComentar\nCompartilhar\nEnviar",
-   "tipo": "analista",
+   "descricao": "Numfave\n3 h • \nSeguir\n😴 Sábado pós-Natal, panetone acabando... mas vaga boa não tira folga!\nSeparei 6 vagas novas de hoje, verificadas na página oficial de cada empresa. E a página agora acumula as oportunidades recentes, cada uma com o prazo visível de quanto tempo fica no site — sem correria, mas sem dormir no ponto também 👀\n📊 Engenheiro/a de Analytics Pleno — Banco BV (remoto)\n🤖 Engenheiro de IA Senior — BIP Brasil (remoto)\n🧠 Engenheiro de IA Sênior — Claranet\n📈 Analista de Dados e Relacionamento Financeiro Júnior — Localiza&Co (Belo Horizonte/MG)\n🎓 Estagiário de Dados — Águia Branca (remoto)\n🗂️ Analista Administrativo APS Junior — Smurfit Westrock (Valinhos/SP)\n👉 Candidate-se pelo link oficial: https://lnkd.in/dBPkq_FH\n💾 Salve pra não perder, marque quem tá procurando e siga a página pra receber as vagas de todo dia!\n#vagas #homeoffice #dados #inteligenciaartificial #emprego #carreira\n… mais\n2 reações\n2\n2 compartilhamentos\n2 compartilhamentos\nGostar\nComentar\nCompartilhar\nEnviar",
+   "tipo": "engenheiro",
    "internacional": false,
    "salario": {
-    "valor": "R$ 6.000 – R$ 9.000/mês",
+    "valor": "R$ 9.000 – R$ 13.000/mês",
     "origem": "pesquisado",
     "fonte_nome": "Estimativa de mercado por cargo e nível (JobRise 2026 / Jooble); a empresa não divulga faixa",
     "fonte_url": "https://jobrise.io/pt/blog/tabela-de-salarios-tech-brasil-2026/"
    },
-   "curriculo": "curriculos/linkedin-post-cc613f27a0bd.pdf"
+   "curriculo": "curriculos/linkedin-post-e00bb5744fb8.pdf"
   },
   {
    "id": "linkedin-post-c486bf784732",
@@ -79,58 +53,6 @@ window.VAGAS_DADOS = {
     "fonte_url": "https://jobrise.io/pt/blog/tabela-de-salarios-tech-brasil-2026/"
    },
    "curriculo": "curriculos/linkedin-post-c486bf784732.pdf"
-  },
-  {
-   "id": "linkedin-post-fa35167630b7",
-   "dia": "2026-12-26",
-   "titulo": "Engenheiro de Dados e IA",
-   "empresa": "CredAluga",
-   "contrato": "Não informado",
-   "local": "Brasil",
-   "modalidade": "Remoto",
-   "plataformas": [
-    "LinkedIn (post)"
-   ],
-   "link": "https://www.linkedin.com/feed/",
-   "links": {
-    "LinkedIn (post)": "https://www.linkedin.com/feed/"
-   },
-   "descricao": "RDV - Robo de Vagas\n2 h • \nSeguir\n✅ CONTINUA ABERTA — ENGENHEIRO DE DADOS E IA\n🏢 Empresa: CredAluga\n🌎 100% Remoto · Brasil\nAinda dá tempo: publicamos esta vaga em 16/12 e, na última conferência, ela continuava aberta.\nVeja os requisitos e candidate-se pelo Robô de Vagas:\nhttps://lnkd.in/dkRYTKx7\n#Vagas #HomeOffice #TrabalhoRemoto #VagasRemotas #Emprego #Brasil #RoboDeVagas #RDV\nPara mais vagas acesse https://lnkd.in/eencFZYz\n… mais\nGostar\nComentar\nCompartilhar\nEnviar",
-   "tipo": "engenheiro",
-   "internacional": false,
-   "salario": {
-    "valor": "R$ 9.000 – R$ 13.000/mês",
-    "origem": "pesquisado",
-    "fonte_nome": "Estimativa de mercado por cargo e nível (JobRise 2026 / Jooble); a empresa não divulga faixa",
-    "fonte_url": "https://jobrise.io/pt/blog/tabela-de-salarios-tech-brasil-2026/"
-   },
-   "curriculo": "curriculos/linkedin-post-fa35167630b7.pdf"
-  },
-  {
-   "id": "linkedin-post-e00bb5744fb8",
-   "dia": "2026-12-26",
-   "titulo": "Engenheiro/a de Analytics Pleno",
-   "empresa": "Banco BV",
-   "contrato": "Não informado",
-   "local": "Brasil",
-   "modalidade": "Remoto",
-   "plataformas": [
-    "LinkedIn (post)"
-   ],
-   "link": "https://www.linkedin.com/feed/",
-   "links": {
-    "LinkedIn (post)": "https://www.linkedin.com/feed/"
-   },
-   "descricao": "Numfave\n3 h • \nSeguir\n😴 Sábado pós-Natal, panetone acabando... mas vaga boa não tira folga!\nSeparei 6 vagas novas de hoje, verificadas na página oficial de cada empresa. E a página agora acumula as oportunidades recentes, cada uma com o prazo visível de quanto tempo fica no site — sem correria, mas sem dormir no ponto também 👀\n📊 Engenheiro/a de Analytics Pleno — Banco BV (remoto)\n🤖 Engenheiro de IA Senior — BIP Brasil (remoto)\n🧠 Engenheiro de IA Sênior — Claranet\n📈 Analista de Dados e Relacionamento Financeiro Júnior — Localiza&Co (Belo Horizonte/MG)\n🎓 Estagiário de Dados — Águia Branca (remoto)\n🗂️ Analista Administrativo APS Junior — Smurfit Westrock (Valinhos/SP)\n👉 Candidate-se pelo link oficial: https://lnkd.in/dBPkq_FH\n💾 Salve pra não perder, marque quem tá procurando e siga a página pra receber as vagas de todo dia!\n#vagas #homeoffice #dados #inteligenciaartificial #emprego #carreira\n… mais\n2 reações\n2\n2 compartilhamentos\n2 compartilhamentos\nGostar\nComentar\nCompartilhar\nEnviar",
-   "tipo": "engenheiro",
-   "internacional": false,
-   "salario": {
-    "valor": "R$ 9.000 – R$ 13.000/mês",
-    "origem": "pesquisado",
-    "fonte_nome": "Estimativa de mercado por cargo e nível (JobRise 2026 / Jooble); a empresa não divulga faixa",
-    "fonte_url": "https://jobrise.io/pt/blog/tabela-de-salarios-tech-brasil-2026/"
-   },
-   "curriculo": "curriculos/linkedin-post-e00bb5744fb8.pdf"
   },
   {
    "id": "linkedin-post-afe7f4fa1df1",
