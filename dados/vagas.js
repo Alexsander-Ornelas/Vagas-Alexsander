@@ -1,7 +1,59 @@
 // Arquivo reescrito pela automação a cada rodada. Não editar à mão.
 window.VAGAS_DADOS = {
- "atualizado_em": "2026-12-27T07:04:49-03:00",
+ "atualizado_em": "2026-12-27T08:52:46-03:00",
  "vagas": [
+  {
+   "id": "linkedin-post-c198f2ff135d",
+   "dia": "2026-12-27",
+   "titulo": "Engenheiro de Dados, Analytics e Automação (100% HOME OFFICE)",
+   "empresa": "Glauco Coreixas",
+   "contrato": "Não informado",
+   "local": "Brasil",
+   "modalidade": "Remoto",
+   "plataformas": [
+    "LinkedIn (post)"
+   ],
+   "link": "mailto:curriculocoreixas@gmail.com",
+   "links": {
+    "LinkedIn (post)": "mailto:curriculocoreixas@gmail.com"
+   },
+   "descricao": "Glauco Coreixas\n • 2º\nTécnico de Planejamento Offshore | Técnico de Segurança do Trabalho | Maintenance Planner | Planner | Safety Officer HSE | TECOP | Técnico de Operações | Especialista em Gestão de Projetos.\n1 h • \nSeguir\n💻 VAGA 100% HOME OFFICE (ENGENHARIA): Engenheiro de Dados, Analytics e Automação — Núcleo Engenharia\nA Núcleo Engenharia está com oportunidade em modelo 100% Home Office para Engenheiro de Dados, Analytics e Automação (também elegível para PcD).\nDestaques da oportunidade:\n• Atuação 100% remota em projetos de engenharia, EPCM, suprimentos e comissionamento;\n• Inscrições abertas até 01/02/2027.\n🔗 Candidatura oficial:\nhttps://lnkd.in/djbtpfid\n🔍 Vai se candidatar? Seu currículo precisa passar pelos filtros ATS antes de chegar ao recrutador.\nEnvie seu currículo para análise gratuita com foco em ATS:\n📧 (contato no post)\n📌 Assunto: ANÁLISE GRATUITA\nGlauco Coreixas | Consultoria de Carreira\nAnálise independente, sem vínculo com a empresa contratante.\n#VagaRemota #HomeOffice #EngenhariaDeDados #Analytics #Automacao #EPCM #NucleoEngenharia\n… mais\nEngenheiro de Dados, Analytics e Automação (100% HOME OFFICE)\nEngenheiro de Dados, Analytics e Automação (100% HOME OFFICE)\nnucleoengenharia.gupy.io\nGostar\nComentar\nCompartilhar\nEnviar",
+   "tipo": "engenheiro",
+   "internacional": false,
+   "salario": {
+    "valor": "R$ 9.000 – R$ 13.000/mês",
+    "origem": "pesquisado",
+    "fonte_nome": "Estimativa de mercado por cargo e nível (JobRise 2026 / Jooble); a empresa não divulga faixa",
+    "fonte_url": "https://jobrise.io/pt/blog/tabela-de-salarios-tech-brasil-2026/"
+   },
+   "curriculo": "curriculos/linkedin-post-c198f2ff135d.pdf"
+  },
+  {
+   "id": "linkedin-post-d3504435e1c4",
+   "dia": "2026-12-27",
+   "titulo": "Experiência como Data Engineer ou em função similar",
+   "empresa": "Ana Clara dos Anjos",
+   "contrato": "Não informado",
+   "local": "Brasil",
+   "modalidade": "Remoto",
+   "plataformas": [
+    "LinkedIn (post)"
+   ],
+   "link": "https://www.linkedin.com/feed/",
+   "links": {
+    "LinkedIn (post)": "https://www.linkedin.com/feed/"
+   },
+   "descricao": "Ana Clara dos Anjos\n • 2º\nRecrutadora que faz Candidatos saírem do zero para entrevistas e propostas em poucas semanas | Especialista de Carreira | Psicologia | +5000 oportunidades geradas para nossos clientes | Mentorados em 10 países diferentes\nAcesse meu site\n31 min • \nSeguir\n📍 VAGA REMOTA: ENGENHEIRO DE DADOS SÊNIOR\n⠀\n💰 FAIXA SALARIAL DE MERCADO PARA O CARGO: R$ 9.693 a R$ 26.886, com média de R$ 14.719 (segundo pesquisas salariais de mercado)\n⠀\nUma empresa brasileira está com vaga aberta para Engenheiro de Dados Sênior, 100% remota. As inscrições vão até 31/03/2027.\n⠀\nBenefícios 🎁\n-> Vale-refeição e alimentação\n-> Benefício de bem-estar e academias\n-> Auxílio home office\n-> Plano de saúde e odontológico\n-> Auxílio creche\n-> Licenças estendidas\n-> Seguro de vida\n-> Day off e pausa mental\n⠀\n👤 Perfil que querem:\n-> Experiência como Data Engineer ou em função similar\n-> SQL avançado e modelagem de dados\n-> Experiência prática com Databricks\n-> Python e PySpark\n-> Uso prático de IA (LLMs e agentes) no trabalho com dados\n-> Serviços AWS (S3, Lambda e EKS), Git e testes automatizados\n⠀\nInteressado(a)? Comenta aqui embaixo \"ENGENHARIA\" e eu te mando o link direto da vaga por mensagem (DM).\n… mais\nGostar\nComentar\nCompartilhar\nEnviar",
+   "tipo": "engenheiro",
+   "internacional": false,
+   "salario": {
+    "valor": "R$ 9.000 – R$ 13.000/mês",
+    "origem": "pesquisado",
+    "fonte_nome": "Estimativa de mercado por cargo e nível (JobRise 2026 / Jooble); a empresa não divulga faixa",
+    "fonte_url": "https://jobrise.io/pt/blog/tabela-de-salarios-tech-brasil-2026/"
+   },
+   "curriculo": "curriculos/linkedin-post-d3504435e1c4.pdf"
+  },
   {
    "id": "linkedin-post-e00bb5744fb8",
    "dia": "2026-12-26",
