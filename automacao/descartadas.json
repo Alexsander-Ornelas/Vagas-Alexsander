@@ -1570,5 +1570,23 @@
   "chave": "nao informada via viumavaga|analista de dados junior",
   "motivo": "Duplicada: mesma vaga de 200dev (linkedin-post-ffbe49e6063a)",
   "em": "2026-12-26"
+ },
+ {
+  "id": "linkedin-post-2e91c23328dd",
+  "chave": "soremoto vagas|dados remoto analista de dados pleno process mining bip brasil",
+  "motivo": "Duplicada: mesma vaga Process Mining da BIP Brasil (fica a do post da BIP)",
+  "em": "2026-12-26"
+ },
+ {
+  "id": "linkedin-4498863375",
+  "chave": "exadel|associate database administrator sql server oracle",
+  "motivo": "Cargo de DBA (SQL Server/Oracle), fora de dados/BI",
+  "em": "2026-12-26"
+ },
+ {
+  "id": "linkedin-post-881a374caa30",
+  "chave": "devagas|100 home office analista de crm jr credits brasil gestao e inteligencia de dados ltda",
+  "motivo": "Analista de CRM, fora de dados/BI",
+  "em": "2026-12-26"
  }
 ]

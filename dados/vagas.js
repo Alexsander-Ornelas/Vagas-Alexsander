@@ -3,36 +3,10 @@ window.VAGAS_DADOS = {
  "atualizado_em": "2026-12-26T20:56:48-03:00",
  "vagas": [
   {
-   "id": "linkedin-post-2e91c23328dd",
-   "dia": "2026-12-26",
-   "titulo": "DADOS REMOTO] Analista de Dados Pleno (Process Mining) (BIP Brasil)",
-   "empresa": "SóRemoto Vagas",
-   "contrato": "CLT",
-   "local": "Brasil",
-   "modalidade": "Remoto",
-   "plataformas": [
-    "LinkedIn (post)"
-   ],
-   "link": "https://www.linkedin.com/feed/",
-   "links": {
-    "LinkedIn (post)": "https://www.linkedin.com/feed/"
-   },
-   "descricao": "SóRemoto Vagas\n29 min • \nSeguir\n📊 [DADOS REMOTO] Analista de Dados Pleno (Process Mining) (BIP Brasil)\n👉 https://lnkd.in/d2sRXufA\n📍 100% Home Office (Brasil) | 💰 Regime CLT + Benefícios\n🎁 100% Home Office Nacional\n🎁 Candidatura Direta Sem Intermediários\n🛠️ Stack: Process Mining, Análise de dados\n🚀 Candidate-se com link direto:\n👉 https://lnkd.in/d2sRXufA\n#vagasremotas #homeoffice #trabalhoremoto #soremoto #vagas\n🔗 Mais vagas 100% remotas em: https://lnkd.in/d-bgCjTS\n… mais\nGostar\nComentar\nCompartilhar\nEnviar\nOs comentários foram desabilitados nesta publicação. Você ainda pode reagir ou compartilhá-la.",
-   "tipo": "analista",
-   "internacional": false,
-   "salario": {
-    "valor": "R$ 6.000 – R$ 9.000/mês",
-    "origem": "pesquisado",
-    "fonte_nome": "Estimativa de mercado por cargo e nível (JobRise 2026 / Jooble); a empresa não divulga faixa",
-    "fonte_url": "https://jobrise.io/pt/blog/tabela-de-salarios-tech-brasil-2026/"
-   },
-   "curriculo": "curriculos/linkedin-post-2e91c23328dd.pdf"
-  },
-  {
    "id": "linkedin-post-6d09988a3071",
    "dia": "2026-12-26",
-   "titulo": "DADOS REMOTO] ANALISTA DE DADOS PLENO (Quod)",
-   "empresa": "SóRemoto Vagas",
+   "titulo": "Analista de Dados Pleno",
+   "empresa": "Quod",
    "contrato": "CLT",
    "local": "Brasil",
    "modalidade": "Remoto",
@@ -57,8 +31,8 @@ window.VAGAS_DADOS = {
   {
    "id": "linkedin-post-cc613f27a0bd",
    "dia": "2026-12-26",
-   "titulo": "CONTINUA ABERTA — ANALISTA DE DADOS – PRODUTOS E ESTRATÉGIA COMERCIAL",
-   "empresa": "RDV - Robo de Vagas",
+   "titulo": "Analista de Dados – Produtos e Estratégia Comercial",
+   "empresa": "Viacerta Financeira",
    "contrato": "Não informado",
    "local": "Brasil",
    "modalidade": "Remoto",
@@ -83,8 +57,8 @@ window.VAGAS_DADOS = {
   {
    "id": "linkedin-post-c486bf784732",
    "dia": "2026-12-26",
-   "titulo": "CONTINUA ABERTA — ENGENHEIRO DE DADOS DATABRICKS/KAFKA PL REMOTE",
-   "empresa": "RDV - Robo de Vagas",
+   "titulo": "Engenheiro de Dados Databricks/Kafka Pl",
+   "empresa": "Air Company",
    "contrato": "Não informado",
    "local": "Brasil",
    "modalidade": "Remoto",
@@ -109,8 +83,8 @@ window.VAGAS_DADOS = {
   {
    "id": "linkedin-post-fa35167630b7",
    "dia": "2026-12-26",
-   "titulo": "CONTINUA ABERTA — ENGENHEIRO DE DADOS E IA",
-   "empresa": "RDV - Robo de Vagas",
+   "titulo": "Engenheiro de Dados e IA",
+   "empresa": "CredAluga",
    "contrato": "Não informado",
    "local": "Brasil",
    "modalidade": "Remoto",
@@ -135,8 +109,8 @@ window.VAGAS_DADOS = {
   {
    "id": "linkedin-post-e00bb5744fb8",
    "dia": "2026-12-26",
-   "titulo": "Engenheiro/a de Analytics Pleno — Banco BV (remoto)",
-   "empresa": "Numfave",
+   "titulo": "Engenheiro/a de Analytics Pleno",
+   "empresa": "Banco BV",
    "contrato": "Não informado",
    "local": "Brasil",
    "modalidade": "Remoto",
@@ -157,59 +131,6 @@ window.VAGAS_DADOS = {
     "fonte_url": "https://jobrise.io/pt/blog/tabela-de-salarios-tech-brasil-2026/"
    },
    "curriculo": "curriculos/linkedin-post-e00bb5744fb8.pdf"
-  },
-  {
-   "id": "linkedin-4498863375",
-   "dia": "2026-12-26",
-   "titulo": "Associate Database Administrator (SQL Server, Oracle)",
-   "empresa": "Exadel",
-   "contrato": "Não informado",
-   "local": "Brasil",
-   "modalidade": "Remoto",
-   "plataformas": [
-    "LinkedIn"
-   ],
-   "link": "https://www.linkedin.com/jobs/view/4498863375/",
-   "links": {
-    "LinkedIn": "https://www.linkedin.com/jobs/view/4498863375/"
-   },
-   "descricao": "Why Join Exadel\n We’re an AI-first global tech company with 25+ years of engineering leadership, 2,000+ team members, and 500+ active projects powering Fortune 500 clients, including HBO, Microsoft, Google, and Starbucks.\nFrom AI platforms to digital transformation, we partner with enterprise leaders to build what’s next.\nWhat powers it all? Our people are ambitious, collaborative, and constantly evolving.\n About The Client\n A major Brazilian financial institution specializing in investment banking, wealth management, and corporate lending. The customer develops secure digital banking platforms and financial solutions to serve a diverse global client base.\n What You’ll Do\n - Plan, develop, and execute technical support activities for users and database infrastructure\n- Provide database support remotely and on-site as required\n- Register, analyze, diagnose, prioritize, and resolve database-related requests and incidents\n- Provide users with technical guidance, clarification, and status updates\n- Troubleshoot database issues and escalate critical incidents when necessary\n- Support database implementations, migrations, upgrades, and technology-transfer activities\n- Perform preventive and corrective maintenance to ensure database stability and availability\n- Monitor the performance, capacity, health, and availability of database management systems\n- Identify potential performance, storage, security, and availability issues before they affect operations\n- Administer and configure SQL Server and Oracle environments following established standards\n- Support backup, restoration, storage, recovery, and contingency procedures\n- Apply database security requirements and access-control best practices\n- Meet established SLAs for response times, escalations, incident resolution, and downtime notifications\n- Support production, testing, and development environments\n- Update and maintain technical documentation, procedures, and operational records\n- Collaborate with infrastructure, development, security, and support teams\n- Participate in knowledge-sharing and continuous-improvement activities\n What You Bring\n - Previous experience or practical knowledge of database administration\n- Experience supporting production, testing, and development environments\n- Working knowledge of both SQL Server and Oracle\n- Understanding of database administration, configuration, maintenance, and monitoring\n- Knowledge of backup and storage solutions\n- Understanding of backup, restoration, re",
-   "tipo": "dba",
-   "li_ap": "externa",
-   "internacional": true,
-   "salario": {
-    "valor": "US$ 2.500 – US$ 4.500/mês (vaga internacional, faixa não divulgada)",
-    "origem": "pesquisado",
-    "fonte_nome": "Referência: vaga remota de Data Engineer da Sezzle no Brasil divulga US$ 2.800–4.500/mês",
-    "fonte_url": "https://www.linkedin.com/jobs/view/4487945636/"
-   },
-   "curriculo": "curriculos/linkedin-4498863375.pdf"
-  },
-  {
-   "id": "linkedin-post-881a374caa30",
-   "dia": "2026-12-26",
-   "titulo": "100% HOME OFFICE] Analista de CRM Jr (CREDITS BRASIL GESTAO E INTELIGENCIA DE DADOS LTDA)",
-   "empresa": "DEVagas",
-   "contrato": "Não informado",
-   "local": "Brasil",
-   "modalidade": "Remoto",
-   "plataformas": [
-    "LinkedIn (post)"
-   ],
-   "link": "https://www.linkedin.com/feed/",
-   "links": {
-    "LinkedIn (post)": "https://www.linkedin.com/feed/"
-   },
-   "descricao": "DEVagas\n3 h • \nSeguir\n🏠 [100% HOME OFFICE] Analista de CRM Jr (CREDITS BRASIL GESTAO E INTELIGENCIA DE DADOS LTDA)\n👉 Inscreva-se direto: https://lnkd.in/dewg5Zeb\n💼 Atuação 100% Remota (Qualquer lugar do Brasil)\n💰 Salário atrativo + Benefícios\n🛠️ Stack: CRM, Dados, Marketing\n🚀 Vaga aberta hoje, aplique antes de encerrar: https://lnkd.in/dewg5Zeb\n#vagasdev #programacao #tecnologia #remoto #dev\nPara mais vagas acesse: https://lnkd.in/dnVqKi5w\n… mais\nGostar\nComentar\nCompartilhar\nEnviar\nOs comentários foram desabilitados nesta publicação. Você ainda pode reagir ou compartilhá-la.",
-   "tipo": "analista",
-   "internacional": false,
-   "salario": {
-    "valor": "R$ 4.000 – R$ 6.000/mês",
-    "origem": "pesquisado",
-    "fonte_nome": "Estimativa de mercado por cargo e nível (JobRise 2026 / Jooble); a empresa não divulga faixa",
-    "fonte_url": "https://jobrise.io/pt/blog/tabela-de-salarios-tech-brasil-2026/"
-   },
-   "curriculo": "curriculos/linkedin-post-881a374caa30.pdf"
   },
   {
    "id": "linkedin-post-afe7f4fa1df1",
