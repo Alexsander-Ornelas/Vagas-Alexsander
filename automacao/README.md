@@ -26,3 +26,10 @@ Quando um site mudar o layout, o coletor dele falha sozinho (aparece no log) e o
 - **Dois lugares**: GitHub (4 em 4 h) e o computador do Alexsander (IP de casa); os dois compartilham o mesmo estado pelo repositório.
 - **Alertas por e-mail**: o Apps Script lê os e-mails "Alertas de vaga do LinkedIn" e grava `busca_linkedin_email.json`; essas vagas entram no mesmo funil (a página pública só é aberta para confirmar remoto/híbrido). É o que cobre a vaga mesmo quando a busca é bloqueada.
 - O log (`log_publicas.json`) mostra `completo`, `buscas_interrompidas`, `buscas_para_proxima` e `detalhes_para_proxima`.
+
+## Filtro anti-repetida e anti-fora-do-perfil (desde 27/12/2026)
+`rodar.py` barra a vaga **antes** de ela entrar no site (a lista do que foi barrado aparece na saída da rodada):
+- **Repetida**: mesma empresa + cargo parecido (tokens do título, ignorando nível/remoto/“dados”) de qualquer candidatura em `dados/status.js` ou de `descartadas.json`. Pega repostagem por agregador/post com título diferente.
+- **Sênior/especialista** no título ou, em post do feed, no texto do post quando ele não cita júnior/pleno.
+- **Exige formação em Engenharia** (sem citar Computação/TI).
+Descartar com `revisao.py descartar` continua valendo: a vaga também não volta.
