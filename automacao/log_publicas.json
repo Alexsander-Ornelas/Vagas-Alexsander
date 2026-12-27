@@ -19,7 +19,7 @@
  },
  "brutas": {
   "Gupy": {
-   "n": 313,
+   "n": 311,
    "mais_recente": "2026-12-23"
   }
  },
@@ -27,13 +27,13 @@
  "ultima_ok": "2026-12-26",
  "descartes": {
   "cargo/nível": {
-   "n": 5,
+   "n": 6,
    "ex": [
     "[Banco de Talentos] Analista de Treinamento & Desenvolviment",
     "Analista de CRM com Foco em Salesforce",
     "Analista de Mídia",
-    "Executivo de Novos Negócios - Body Shop - Inglês Fluente",
-    "Estagiário(a) em Marketing"
+    "SDR Autônomo – Prospecção B2B",
+    "Executivo de Novos Negócios - Body Shop - Inglês Fluente"
    ]
   }
  }
