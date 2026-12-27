@@ -1,173 +1,5 @@
 [
  {
-  "id": "indeed-383d96608220a39d",
-  "src": [
-   "Indeed"
-  ],
-  "tit": "Cientista de Dados Especialista",
-  "emp": "Riachuelo",
-  "dia": "2026-12-19",
-  "loc_txt": "Remoto",
-  "remoto": true,
-  "sal": "",
-  "link": "https://br.indeed.com/viewjob?jk=383d96608220a39d",
-  "desc": "Experiência prática com algoritmos de Machine Learning. Nosso time está em busca de CIENTISTA DE DADOS ESPECIALISTA para contribuir com o Futuro da Riachuelo e…"
- },
- {
-  "id": "indeed-78318f25a338b58c",
-  "src": [
-   "Indeed"
-  ],
-  "tit": "Engenheiro(a) de software sênior",
-  "emp": "Flash",
-  "dia": "2026-12-19",
-  "loc_txt": "Remoto",
-  "remoto": true,
-  "sal": "",
-  "link": "https://br.indeed.com/viewjob?jk=78318f25a338b58c",
-  "desc": "Day off no seu aniversário \\uD83C\\uDF82. Convênio Pet com a Guapeco \\uD83D\\uDC36\\uD83D\\uDC31. Valorizamos a diversidade em todas as suas formas e acreditamos…"
- },
- {
-  "id": "indeed-4e3efcf2b1e958b3",
-  "src": [
-   "Indeed"
-  ],
-  "tit": "ANALISTA DE CIÊNCIA DE DADOS E INTELIGÊNCIA ARTIFICIAL",
-  "emp": "Grupo Seven",
-  "dia": "2026-12-19",
-  "loc_txt": "Brasília, DF",
-  "remoto": false,
-  "sal": "R$ 7.000 – R$ 8.000/mês",
-  "link": "https://br.indeed.com/viewjob?jk=4e3efcf2b1e958b3",
-  "desc": "Desenvolver e implementar soluções utilizando LLMs (Large Language Models). Conhecimentos ou experiência em Ciência de Dados e desenvolvimento de soluções…"
- },
- {
-  "id": "indeed-d5bfd4b8e53d1eaf",
-  "src": [
-   "Indeed"
-  ],
-  "tit": "Analista de Projetos e Processos - Pesquisa e Inovação",
-  "emp": "Sistema Indústria - CNI SESI SENAI IEL - Departamento Nacional",
-  "dia": "2026-12-19",
-  "loc_txt": "Brasília, DF",
-  "remoto": false,
-  "sal": "",
-  "link": "https://br.indeed.com/viewjob?jk=d5bfd4b8e53d1eaf",
-  "desc": "Trabalho presencial no escritório da CNI, em Brasília/DF. Excel avançado e conhecimento em Power BI ou ferramentas equivalentes para análise de dados e…"
- },
- {
-  "id": "indeed-ef6ae4cab894abbf",
-  "src": [
-   "Indeed"
-  ],
-  "tit": "Estágio - Ciência de Dados",
-  "emp": "Sistema Indústria - CNI SESI SENAI IEL - Departamento Nacional",
-  "dia": "2026-12-19",
-  "loc_txt": "Brasília, DF",
-  "remoto": false,
-  "sal": "R$ 1.500/mês",
-  "link": "https://br.indeed.com/viewjob?jk=ef6ae4cab894abbf",
-  "desc": "Estruturação de bases de dados; Visualização de dados, incluindo a capacidade de criar gráficos e dashboards em Power BI. Apoio na Modelagem de Dados;"
- },
- {
-  "id": "indeed-a5b1adb3687ad983",
-  "src": [
-   "Indeed"
-  ],
-  "tit": "ESTAGIARIO DE TI",
-  "emp": "NOVA CASA DISTRIBUIDORA DE MATERIAIS PARA CONSTRUCAO S/A",
-  "dia": "2026-12-19",
-  "loc_txt": "Brasília, DF",
-  "remoto": false,
-  "sal": "R$ 1.500/mês",
-  "link": "https://br.indeed.com/viewjob?jk=a5b1adb3687ad983",
-  "desc": "Coletar, extrair, limpar e consolidar bases de dados de diferentes fontes (planilhas, sistemas ou bancos). Engenharia, Administração ou áreas afins."
- },
- {
-  "id": "indeed-68bbd821fad27be7",
-  "src": [
-   "Indeed"
-  ],
-  "tit": "Auxiliar Administrativo",
-  "emp": "Grupo Jorlan",
-  "dia": "2026-12-19",
-  "loc_txt": "Brasília, DF",
-  "remoto": false,
-  "sal": "",
-  "link": "https://br.indeed.com/viewjob?jk=68bbd821fad27be7",
-  "desc": "Profissional será responsável pelo suporte administrativo do pátio, trabalhando em conjunto com o Supervisor de Pátio. Salário: Compativel com o Mercado."
- },
- {
-  "id": "indeed-61b2ddfb6d804eeb",
-  "src": [
-   "Indeed"
-  ],
-  "tit": "Analista III de Projetos e Governança - Canal Lojas - Vaga Temporária",
-  "emp": "Grupo Boticário",
-  "dia": "2026-12-19",
-  "loc_txt": "Remoto",
-  "remoto": true,
-  "sal": "",
-  "link": "https://br.indeed.com/viewjob?jk=61b2ddfb6d804eeb",
-  "desc": "Day off de aniversário para celebrar do seu jeito. Ter disponibilidade para atuar pelo período de 5 meses; Candidato, toda nossa comunicação com você é via e-…"
- },
- {
-  "id": "indeed-30ad9466c9c2d28e",
-  "src": [
-   "Indeed"
-  ],
-  "tit": "Analista de QA - Especialista",
-  "emp": "VENHA SER #SANGUELARANJA",
-  "dia": "2026-12-19",
-  "loc_txt": "Remoto",
-  "remoto": true,
-  "sal": "",
-  "link": "https://br.indeed.com/viewjob?jk=30ad9466c9c2d28e",
-  "desc": "Habilidade para análise de logs, troubleshooting e investigação de problemas; Desenvolver, manter e evoluir cenários de automação de testes utilizando…"
- },
- {
-  "id": "indeed-c125bdb9c9965c3a",
-  "src": [
-   "Indeed"
-  ],
-  "tit": "Gerente de Projetos Sr",
-  "emp": "ECCOX SOFTWARE S.A.",
-  "dia": "2026-12-19",
-  "loc_txt": "Brasília, DF",
-  "remoto": false,
-  "sal": "",
-  "link": "https://br.indeed.com/viewjob?jk=c125bdb9c9965c3a",
-  "desc": "Garantir o cumprimento das políticas de segurança da informação, compliance e proteção de dados. Gerenciar projetos de modernização, integração e migração de…"
- },
- {
-  "id": "indeed-572590d71a0a283a",
-  "src": [
-   "Indeed"
-  ],
-  "tit": "Consultor de Negócios (Crédito PF) Sênior",
-  "emp": "CENTRO COOPERATIVO SICOOB",
-  "dia": "2026-12-19",
-  "loc_txt": "Brasília, DF",
-  "remoto": false,
-  "sal": "",
-  "link": "https://br.indeed.com/viewjob?jk=572590d71a0a283a",
-  "desc": "Conhecimento em Business Intelligence (BI) para análise de dados e apoio à tomada de decisão. Regime de contratação: Efetivo – CLT."
- },
- {
-  "id": "indeed-6083e90747ec0c35",
-  "src": [
-   "Indeed"
-  ],
-  "tit": "Docente de Arquitetura e Urbanismo",
-  "emp": "CEUB",
-  "dia": "2026-12-19",
-  "loc_txt": "Brasília, DF",
-  "remoto": false,
-  "sal": "",
-  "link": "https://br.indeed.com/viewjob?jk=6083e90747ec0c35",
-  "desc": "O CEUB não se responsabiliza por inscrições ou convites para participação das etapas não recebidas por falha de comunicação ou técnica, pelo congestionamento…"
- },
- {
   "id": "indeed-d43e81b232d06bf5",
   "src": [
    "Indeed"
@@ -180,20 +12,6 @@
   "sal": "R$ 43,70 por hora",
   "link": "https://br.indeed.com/viewjob?jk=d43e81b232d06bf5",
   "desc": "§ Manter atualizados os relatórios, ferramentas e/ou controles com informações sobre estudantes, projetos, planos de ação e rotinas, visando sempre o tratamento…"
- },
- {
-  "id": "indeed-9ecbd84d1e06aa16",
-  "src": [
-   "Indeed"
-  ],
-  "tit": "Coordenador de Obras | Brasília - DF",
-  "emp": "Mais Pet Planos Veterinários",
-  "dia": "2026-12-19",
-  "loc_txt": "Brasília, DF",
-  "remoto": false,
-  "sal": "",
-  "link": "https://br.indeed.com/viewjob?jk=9ecbd84d1e06aa16",
-  "desc": "Nascemos para transformar a forma de cuidar da saúde dos pets! Somos uma empresa referência em planos de saúde veterinário no Brasil, oferecemos um modelo de…"
  },
  {
   "id": "indeed-1e76d28e35301846",
@@ -280,20 +98,6 @@
   "desc": "Buscamos um(a) Product Designer Sênior para atuar no desafio de simplificar a contabilidade para cada pessoa que precise abrir e gerir uma empresa."
  },
  {
-  "id": "indeed-2f9b92883d8fa646",
-  "src": [
-   "Indeed"
-  ],
-  "tit": "Agile Coach SR",
-  "emp": "Grupo SysMap",
-  "dia": "2026-12-19",
-  "loc_txt": "Remoto",
-  "remoto": true,
-  "sal": "",
-  "link": "https://br.indeed.com/viewjob?jk=2f9b92883d8fa646",
-  "desc": "No Grupo SysMap – que reúne SysMap Solutions, TriggoLabs e triggo.ai – acreditamos que grandes resultados nascem de pessoas incríveis."
- },
- {
   "id": "indeed-2a42d41ff8d4c995",
   "src": [
    "Indeed"
@@ -306,20 +110,6 @@
   "sal": "",
   "link": "https://br.indeed.com/viewjob?jk=2a42d41ff8d4c995",
   "desc": "Empresa com alta taxa de resposta Base sólida de Engenharia de Software e Python mínimo 5 anos de experiência (leitura fluida de código, depuração, controle de versão com Git, testes e boas…"
- },
- {
-  "id": "indeed-cc4e260423f1405e",
-  "src": [
-   "Indeed"
-  ],
-  "tit": "PM Sênior - Ecomm Magalu",
-  "emp": "Magazine Luiza",
-  "dia": "2026-12-19",
-  "loc_txt": "Remoto",
-  "remoto": true,
-  "sal": "",
-  "link": "https://br.indeed.com/viewjob?jk=cc4e260423f1405e",
-  "desc": "Empresa com alta taxa de resposta Buscamos um(a) PM Sênior para conduzir a evolução da experiência do App, Msite e Desktop do Magalu. Definir e comunicar a visão, a estratégia e o roadmap dos…"
  },
  {
   "id": "indeed-37d39fa7b3936586",
@@ -350,34 +140,6 @@
   "desc": "*Graduação em Ciência da Computação, Engenharia ou experiência prática equivalente.*."
  },
  {
-  "id": "indeed-39281213aa261ad5",
-  "src": [
-   "Indeed"
-  ],
-  "tit": "Pessoa Product Manager | Produtos com IA para professoras | Vaga Afirmativa para Pessoas Negras (Pretas e Pardas)",
-  "emp": "Associação Nova Escola",
-  "dia": "2026-12-19",
-  "loc_txt": "Remoto",
-  "remoto": true,
-  "sal": "",
-  "link": "https://br.indeed.com/viewjob?jk=39281213aa261ad5",
-  "desc": "Há 40 anos, somos uma organização sem fins lucrativos que apoia professoras e professores com ferramentas e conteúdos para que se desenvolvam, planejem e…"
- },
- {
-  "id": "indeed-9f1b9ce401cb5e3a",
-  "src": [
-   "Indeed"
-  ],
-  "tit": "Pessoa Product Designer | Experiências com IA | Vaga Afirmativa para Pessoas Negras (Pretas e Pardas)",
-  "emp": "Associação Nova Escola",
-  "dia": "2026-12-19",
-  "loc_txt": "Remoto",
-  "remoto": true,
-  "sal": "",
-  "link": "https://br.indeed.com/viewjob?jk=9f1b9ce401cb5e3a",
-  "desc": "Como se desenha uma boa conversa entre uma professora e uma IA, sobre a aula de amanhã ou sobre a criança que ainda não está aprendendo? O QUE VOCÊ VAI FAZER."
- },
- {
   "id": "indeed-ec1ad4cb2bfcdf8f",
   "src": [
    "Indeed"
@@ -390,34 +152,6 @@
   "sal": "",
   "link": "https://br.indeed.com/viewjob?jk=ec1ad4cb2bfcdf8f",
   "desc": "Implementar gestão de custos por time e solução, limites de consumo, logs, trilhas de auditoria, controle de acesso e monitoramento;"
- },
- {
-  "id": "indeed-a7299373bff13731",
-  "src": [
-   "Indeed"
-  ],
-  "tit": "CONSULTOR SAP CLM/TRM (Entrustit IT Consultoria)",
-  "emp": "Jobbol",
-  "dia": "2026-12-19",
-  "loc_txt": "Remoto",
-  "remoto": true,
-  "sal": "",
-  "link": "https://br.indeed.com/viewjob?jk=a7299373bff13731",
-  "desc": "Empresa de Consultoria busca profissional Consultor SAP CLM/TRM em Goiânia. A Entrust IT Consultoria é uma empresa brasileira fundada em 2011, especializada…"
- },
- {
-  "id": "indeed-b7deff7ced520279",
-  "src": [
-   "Indeed"
-  ],
-  "tit": "CONSULTOR SAP MM SÊNIOR (Entrustit IT Consultoria)",
-  "emp": "Jobbol",
-  "dia": "2026-12-19",
-  "loc_txt": "Remoto",
-  "remoto": true,
-  "sal": "",
-  "link": "https://br.indeed.com/viewjob?jk=b7deff7ced520279",
-  "desc": "Atuar na análise e no suporte aos processos de compras, estoque e movimentação de materiais, alinhando as necessidades do negócio às práticas do módulo SAP MM."
  },
  {
   "id": "indeed-37b682b23ef06e30",
@@ -460,20 +194,6 @@
   "sal": "",
   "link": "https://br.indeed.com/viewjob?jk=c67ea5dd580b6380",
   "desc": "Analista de Prevenção de Litígios Descrição da vaga Responsável por identificar e analisar fatores que possam gerar disputas judiciais ou administrativas,…"
- },
- {
-  "id": "indeed-f2d0c56919b55b71",
-  "src": [
-   "Indeed"
-  ],
-  "tit": "Cerimonialista - Eventos Setor Público",
-  "emp": "T & S ENGENHARIA",
-  "dia": "2026-12-19",
-  "loc_txt": "Brasília, DF",
-  "remoto": false,
-  "sal": "R$ 5.000/mês",
-  "link": "https://br.indeed.com/viewjob?jk=f2d0c56919b55b71",
-  "desc": "Planejar, organizar e acompanhar a execução de cerimoniais, sessões solenes, recepções e eventos institucionais. Aplicar normas de protocolo, precedência e…"
  },
  {
   "id": "indeed-c8f329436fc795dc",
