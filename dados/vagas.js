@@ -1,7 +1,59 @@
 // Arquivo reescrito pela automação a cada rodada. Não editar à mão.
 window.VAGAS_DADOS = {
- "atualizado_em": "2026-12-27T00:15:28-03:00",
+ "atualizado_em": "2026-12-27T00:44:27-03:00",
  "vagas": [
+  {
+   "id": "linkedin-post-420a9e8d2c4d",
+   "dia": "2026-12-27",
+   "titulo": "Vaga remota: Engenheiro de Dados na Jump.",
+   "empresa": "Tiago Vasconcelos",
+   "contrato": "Não informado",
+   "local": "Brasil",
+   "modalidade": "Remoto",
+   "plataformas": [
+    "LinkedIn (post)"
+   ],
+   "link": "https://www.linkedin.com/feed/",
+   "links": {
+    "LinkedIn (post)": "https://www.linkedin.com/feed/"
+   },
+   "descricao": "Tiago Vasconcelos\n • 2º\nDesenvolvedor para iOS da empresa Celos Apps\n16 min • \nSeguir\nVaga remota: Engenheiro de Dados na Jump.\nConfira os detalhes da vaga e candidate-se pelo GuiaManeiro:\nhttps://lnkd.in/d9mh-asb\n#vagasremotas #homeoffice #empregos\n… mais\nEngenheiro de Dados - GuiaManeiro Vagas\nEngenheiro de Dados - GuiaManeiro Vagas\nguiamaneiro.com.br\nGostar\nComentar\nCompartilhar\nEnviar",
+   "tipo": "engenheiro",
+   "internacional": false,
+   "salario": {
+    "valor": "R$ 9.000 – R$ 13.000/mês",
+    "origem": "pesquisado",
+    "fonte_nome": "Estimativa de mercado por cargo e nível (JobRise 2026 / Jooble); a empresa não divulga faixa",
+    "fonte_url": "https://jobrise.io/pt/blog/tabela-de-salarios-tech-brasil-2026/"
+   },
+   "curriculo": "curriculos/linkedin-post-420a9e8d2c4d.pdf"
+  },
+  {
+   "id": "linkedin-post-4224153b79dc",
+   "dia": "2026-12-27",
+   "titulo": "Engenheiro/a de Analytics Pleno — Banco BV (remoto)",
+   "empresa": "Numfave",
+   "contrato": "Não informado",
+   "local": "Brasil",
+   "modalidade": "Remoto",
+   "plataformas": [
+    "LinkedIn (post)"
+   ],
+   "link": "https://www.linkedin.com/feed/",
+   "links": {
+    "LinkedIn (post)": "https://www.linkedin.com/feed/"
+   },
+   "descricao": "Numfave\n15 h • \nSeguir\n😴 Sábado pós-Natal, panetone acabando... mas vaga boa não tira folga!\nSeparei 6 vagas novas de hoje, verificadas na página oficial de cada empresa. E a página agora acumula as oportunidades recentes, cada uma com o prazo visível de quanto tempo fica no site — sem correria, mas sem dormir no ponto também 👀\n📊 Engenheiro/a de Analytics Pleno — Banco BV (remoto)\n🤖 Engenheiro de IA Senior — BIP Brasil (remoto)\n🧠 Engenheiro de IA Sênior — Claranet\n📈 Analista de Dados e Relacionamento Financeiro Júnior — Localiza&Co (Belo Horizonte/MG)\n🎓 Estagiário de Dados — Águia Branca (remoto)\n🗂️ Analista Administrativo APS Junior — Smurfit Westrock (Valinhos/SP)\n👉 Candidate-se pelo link oficial: https://lnkd.in/dBPkq_FH\n💾 Salve pra não perder, marque quem tá procurando e siga a página pra receber as vagas de todo dia!\n#vagas #homeoffice #dados #inteligenciaartificial #emprego #carreira\n… mais\n2 reações\n2\n2 compartilhamentos\n2 compartilhamentos\nGostar\nComentar\nCompartilhar\nEnviar",
+   "tipo": "engenheiro",
+   "internacional": false,
+   "salario": {
+    "valor": "R$ 9.000 – R$ 13.000/mês",
+    "origem": "pesquisado",
+    "fonte_nome": "Estimativa de mercado por cargo e nível (JobRise 2026 / Jooble); a empresa não divulga faixa",
+    "fonte_url": "https://jobrise.io/pt/blog/tabela-de-salarios-tech-brasil-2026/"
+   },
+   "curriculo": "curriculos/linkedin-post-4224153b79dc.pdf"
+  },
   {
    "id": "linkedin-post-e00bb5744fb8",
    "dia": "2026-12-26",
