@@ -1,20 +1,8 @@
 {
- "quando": "2026-12-27T00:44:27-03:00",
- "novas": [
-  {
-   "id": "linkedin-post-420a9e8d2c4d",
-   "titulo": "Vaga remota: Engenheiro de Dados na Jump.",
-   "empresa": "Tiago Vasconcelos",
-   "plataforma": "LinkedIn (post)"
-  },
-  {
-   "id": "linkedin-post-4224153b79dc",
-   "titulo": "Engenheiro/a de Analytics Pleno — Banco BV (remoto)",
-   "empresa": "Numfave",
-   "plataforma": "LinkedIn (post)"
-  }
- ],
+ "quando": "2026-12-27T04:15:34-03:00",
+ "novas": [],
  "buscas": [
-  "busca_local.json"
+  "busca_publicas.json",
+  "busca_email_ok.json"
  ]
 }
