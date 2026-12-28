@@ -1540,17 +1540,45 @@
   "desc": "Você já pensou em fazer parte de uma equipe que conta com uma plataforma de tecnologia pioneira desenvolvida pela própria banca, que auxilia na administração de…"
  },
  {
-  "id": "indeed-d36677baf8c3fba8",
+  "id": "indeed-fa146a5288e61063",
   "src": [
    "Indeed"
   ],
-  "tit": "ATENDENTE DE DROGARIA - SEM EXPERIÊNCIA - DP FILIAL GUARÁ II",
-  "emp": "Grupo DPSP – Drogarias Pacheco São Paulo",
-  "dia": "2026-12-18",
-  "loc_txt": "Brasília, DF",
-  "remoto": false,
+  "tit": "ENGENHEIRO DE DADOS (Hyti)",
+  "emp": "Jobbol",
+  "dia": "2026-12-28",
+  "loc_txt": "Remoto",
+  "remoto": true,
   "sal": "",
-  "link": "https://br.indeed.com/viewjob?jk=d36677baf8c3fba8",
-  "desc": "Destacamos que todas as nossas vagas são abertas para pessoas com deficiência (PCD). Espírito colaborativo, boa comunicação e disposição para trabalhar em…"
+  "link": "https://br.indeed.com/viewjob?jk=fa146a5288e61063",
+  "desc": "Desenvolver soluções de integração de dados para sistemas de assinatura digital. Desenvolve atividades relacionadas à administração, suporte e segurança de…"
+ },
+ {
+  "id": "indeed-ea6dc9f91e158705",
+  "src": [
+   "Indeed"
+  ],
+  "tit": "ANALISTA SR OPERAÇÕES NEGÓCIOS - (P&L, CUSTOS, DESPESAS)",
+  "emp": "iFood",
+  "dia": "2026-12-28",
+  "loc_txt": "Remoto",
+  "remoto": true,
+  "sal": "",
+  "link": "https://br.indeed.com/viewjob?jk=ea6dc9f91e158705",
+  "desc": "Mapear as linhas de receita e custos dentro da área de Hubs e Shoppings, os fluxos de PO, nota fiscal e pagamento, e as fontes de dados relacionadas."
+ },
+ {
+  "id": "indeed-10fc74185a3e572e",
+  "src": [
+   "Indeed"
+  ],
+  "tit": "Analista de Qualidade Pl/Sr",
+  "emp": "Way2 Technology",
+  "dia": "2026-12-28",
+  "loc_txt": "Remoto",
+  "remoto": true,
+  "sal": "",
+  "link": "https://br.indeed.com/viewjob?jk=10fc74185a3e572e",
+  "desc": "Criar mecanismos de validação para os parsers de faturas e para os robôs de coleta das distribuidoras, como massas de teste, comparação de resultados e detecção…"
  }
 ]
