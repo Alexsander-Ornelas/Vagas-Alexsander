@@ -1,14 +1,8 @@
 {
- "quando": "2026-12-27T22:11:18-03:00",
- "novas": [
-  {
-   "id": "catho-39104904",
-   "titulo": "Cientista de Dados Pleno",
-   "empresa": "THS Tecnologia Informação e Comunicação",
-   "plataforma": "Catho"
-  }
- ],
+ "quando": "2026-12-27T22:15:34-03:00",
+ "novas": [],
  "buscas": [
-  "busca_revisao.json"
+  "busca_publicas.json",
+  "busca_email_ok.json"
  ]
 }
