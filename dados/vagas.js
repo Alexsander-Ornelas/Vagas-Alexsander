@@ -1,7 +1,59 @@
 // Arquivo reescrito pela automação a cada rodada. Não editar à mão.
 window.VAGAS_DADOS = {
- "atualizado_em": "2026-12-28T08:13:41-03:00",
+ "atualizado_em": "2026-12-28T08:46:41-03:00",
  "vagas": [
+  {
+   "id": "linkedin-post-e385e608f977",
+   "dia": "2026-12-28",
+   "titulo": "Vaga remota - BI Engineer",
+   "empresa": "Vagas Remotas - Brasil, Europa e EUA",
+   "contrato": "Não informado",
+   "local": "Brasil",
+   "modalidade": "Remoto",
+   "plataformas": [
+    "LinkedIn (post)"
+   ],
+   "link": "https://www.linkedin.com/feed/",
+   "links": {
+    "LinkedIn (post)": "https://www.linkedin.com/feed/"
+   },
+   "descricao": "Vagas Remotas - Brasil, Europa e EUA\n2 h • \nSeguir\nVaga remota - BI Engineer\nResponsabilidades e atribuições\nDiseñar, desarrollar y mantener canales de datos y procesos ETL para garantizar el flujo eficiente y confiable de datos desde diversas fuentes a nuestro almacén de datos.\nColaborar con científicos de datos, analistas y otras partes interesadas para comprender los requisitos de datos y traducirlos en soluciones técnicas.\nRealizar modelado de datos y diseño de bases de datos para optimizar el almacenamiento y la recuperación de datos.\nImplementar procesos de validación y calidad de los datos para garantizar la precisión e integridad de los datos.\nSupervisar y solucionar problemas de sistemas y canalizaciones de datos para identificar y resolver cualquier problema o cuello de botella.\nDesarrollar y mantener documentación para procesos, sistemas y mejores prácticas de ingeniería de datos.\nManténgase actualizado con las últimas tendencias y tecnologías en ingeniería de datos y recomiende mejoras para mejorar la infraestructura y los sistemas de datos.\nRequisitos e qualificações\nExperiencia comprobada como ingeniero de datos o puesto similar.\nFuerte dominio de SQL y experiencia con bases de datos relacionales (por ejemplo, MySQL, PostgreSQL)\nDominio de al menos un lenguaje de programación (p. ej., Python, Java, Scala)\nExperiencia con modelado de datos y principios de diseño de bases de datos.\nFamiliaridad con herramientas y procesos ETL.\nConocimiento de plataformas de datos basadas en la nube (por ejemplo, AWS, Azure, Google Cloud)\nComprensión de los conceptos y tecnologías de almacenamiento de datos.\nExcelentes habilidades analíticas y de resolución de problemas.\nFuertes habilidades de comunicación y colaboración.\nCapacidad para trabajar de forma independiente y en un entorno orientado al equipo.\nAtención al detalle y compromiso de realizar un trabajo de alta calidad.\nLink: https://lnkd.in/dXgcVnMp\n… mais\nExibir tradução\nGostar\nComentar\nCompartilhar\nEnviar",
+   "tipo": "engenheiro",
+   "internacional": false,
+   "salario": {
+    "valor": "R$ 9.000 – R$ 13.000/mês",
+    "origem": "pesquisado",
+    "fonte_nome": "Estimativa de mercado por cargo e nível (JobRise 2026 / Jooble); a empresa não divulga faixa",
+    "fonte_url": "https://jobrise.io/pt/blog/tabela-de-salarios-tech-brasil-2026/"
+   },
+   "curriculo": "curriculos/linkedin-post-e385e608f977.pdf"
+  },
+  {
+   "id": "linkedin-post-32674d0ae247",
+   "dia": "2026-12-28",
+   "titulo": "Analista de CRO Júnior, Engenheiro de Dados e Desenvolvedor https://lnkd.in/ekzEjc6u",
+   "empresa": "Vagas Remotas",
+   "contrato": "Não informado",
+   "local": "Brasil",
+   "modalidade": "Remoto",
+   "plataformas": [
+    "LinkedIn (post)"
+   ],
+   "link": "https://www.linkedin.com/feed/",
+   "links": {
+    "LinkedIn (post)": "https://www.linkedin.com/feed/"
+   },
+   "descricao": "Vagas Remotas\n1 h • \nSeguir\n🩷 Lista de Vagas Home Office 28/12\n➡️ Assistente de Contas a Receber, Analista de Marketing e Product Manager https://lnkd.in/em-wJeQK\n➡️ Agente de Recrutamento, Assistente de Benefícios e Analista de QA Júnior https://lnkd.in/e_8ASUHm\n➡️ Assistente de Compras, Assistente de Contas a Pagar e Estágio https://lnkd.in/e7Kh3Hwc\n➡️ Estágio de E-commerce, Estágio de SEO e Executivo(a) Comercial https://lnkd.in/eMjGfe93\n➡️ Analista de CRO Júnior, Engenheiro de Dados e Desenvolvedor https://lnkd.in/ekzEjc6u\n➡️ Analista de Pré-Vendas Júnior, Analista de Contas a Pagar e Analista de Employer Branding https://lnkd.in/eAJ5VYDn\n➡️ Agile Master Júnior, Analista de Dados e Analista de Qualidade https://lnkd.in/eAwzMHRc\n➡️ Analista Contábil, Analista de Processos e Analista de Banco de Dados https://lnkd.in/eN6DbYG6\nAcompanhe mais vagas remotas no Telegram ou Whatsapp: https://lnkd.in/dxWiR88S\nEm todas as notícias há o espaço dedicado sobre o recrutamento de contratante e demais detalhes, tal qual informado ao longo dos textos, para seguir na leitura.\nDesde já, que logo estejas no emprego desejado 🙏\n… mais\n5 reações\n5\nGostar\nComentar\nCompartilhar\nEnviar",
+   "tipo": "engenheiro",
+   "internacional": false,
+   "salario": {
+    "valor": "R$ 5.000 – R$ 7.000/mês",
+    "origem": "pesquisado",
+    "fonte_nome": "Estimativa de mercado por cargo e nível (JobRise 2026 / Jooble); a empresa não divulga faixa",
+    "fonte_url": "https://jobrise.io/pt/blog/tabela-de-salarios-tech-brasil-2026/"
+   },
+   "curriculo": "curriculos/linkedin-post-32674d0ae247.pdf"
+  },
   {
    "id": "linkedin-post-102dbd25f23f",
    "dia": "2026-12-28",
@@ -79,6 +131,32 @@ window.VAGAS_DADOS = {
     "fonte_url": "https://jobrise.io/pt/blog/tabela-de-salarios-tech-brasil-2026/"
    },
    "curriculo": "curriculos/linkedin-post-574513270588.pdf"
+  },
+  {
+   "id": "linkedin-post-3291ab17d6ad",
+   "dia": "2026-12-28",
+   "titulo": "Analista BI | Sicoob | Timbó/SC",
+   "empresa": "Murilo Bom",
+   "contrato": "Não informado",
+   "local": "Brasília, DF",
+   "modalidade": "Não informado",
+   "plataformas": [
+    "LinkedIn (post)"
+   ],
+   "link": "https://www.linkedin.com/feed/",
+   "links": {
+    "LinkedIn (post)": "https://www.linkedin.com/feed/"
+   },
+   "descricao": "Murilo Bom\n • 2º\nCTO na EMPREGARE | IA, Liderança e Tech Jobs\n2 h • \nSeguir\n🚀 16 VAGAS TECH ABERTAS!\n---\n🛡️ SEGURANÇA DA INFORMAÇÃO\nAnalista de Segurança Cibernética | Grupo NTSEC | SP | Remoto Flexível\n🔹 Resposta a Incidentes/CSIRT (4 vagas)\n🔗 Candidate-se aqui: https://lnkd.in/dRqch_bf\n🔹 Gestão de Vulnerabilidades (2 vagas)\n🔗 Candidate-se aqui: https://lnkd.in/dtKCtpwu\n🔹 Monitoramento de Ameaças (2 vagas)\n🔗 Candidate-se aqui: https://lnkd.in/d4C2MrU7\n---\n📊 DADOS\n🔹 Estágio | Águia Branca | Remoto | R$ 1.000\n🔗 Candidate-se aqui: https://lnkd.in/dpAQN3XG\n🔹 Analista BI | Sicoob | Timbó/SC\n🔗 Candidate-se aqui: https://lnkd.in/djTrv5j7\n🔹 Administrador de Dados | Goiânia/GO\n🔗 Candidate-se aqui: https://lnkd.in/dxuhqBc7\n🔹 Analista de Dados | Brasília/DF | R$ 7.453\n🔗 Candidate-se aqui: https://lnkd.in/djKNFV5k\n---\n💻 DESENVOLVIMENTO\n🔹 Sistemas Jr | IESB | Remoto | R$ 3.691\n🔗 Candidate-se aqui: https://lnkd.in/dnWzHqpj\n🔹 Sistemas Jr | Engefoto | Curitiba/PR\n🔗 Candidate-se aqui: https://lnkd.in/d_UE-a-G\n🔹 Sistemas Sr | IESB | Remoto | R$ 10.135\n🔗 Candidate-se aqui: https://lnkd.in/dg4GDKJQ\n---\n🛠️ SUPORTE TÉCNICO\n🔹 Analista de TI Jr | Rondonópolis/MT\n🔗 Candidate-se aqui: https://lnkd.in/dpi8jmqE\n🔹 Suporte e Vendas | BH/MG | R$ 2.000\n🔗 Candidate-se aqui: https://lnkd.in/dJa8UTWy\n---\nMarque quem precisa ver! 👇\n… mais\nGostar\nComentar\nCompartilhar\nEnviar",
+   "tipo": "analista",
+   "internacional": true,
+   "salario": {
+    "valor": "US$ 2.500 – US$ 4.500/mês (vaga internacional, faixa não divulgada)",
+    "origem": "pesquisado",
+    "fonte_nome": "Referência: vaga remota de Data Engineer da Sezzle no Brasil divulga US$ 2.800–4.500/mês",
+    "fonte_url": "https://www.linkedin.com/jobs/view/4487945636/"
+   },
+   "curriculo": "curriculos/linkedin-post-3291ab17d6ad.pdf"
   },
   {
    "id": "catho-39104904",

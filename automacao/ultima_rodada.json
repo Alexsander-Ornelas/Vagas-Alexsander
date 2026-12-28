@@ -1,8 +1,26 @@
 {
- "quando": "2026-12-28T08:13:41-03:00",
- "novas": [],
+ "quando": "2026-12-28T08:46:41-03:00",
+ "novas": [
+  {
+   "id": "linkedin-post-32674d0ae247",
+   "titulo": "Analista de CRO Júnior, Engenheiro de Dados e Desenvolvedor https://lnkd.in/ekzEjc6u",
+   "empresa": "Vagas Remotas",
+   "plataforma": "LinkedIn (post)"
+  },
+  {
+   "id": "linkedin-post-e385e608f977",
+   "titulo": "Vaga remota - BI Engineer",
+   "empresa": "Vagas Remotas - Brasil, Europa e EUA",
+   "plataforma": "LinkedIn (post)"
+  },
+  {
+   "id": "linkedin-post-3291ab17d6ad",
+   "titulo": "Analista BI | Sicoob | Timbó/SC",
+   "empresa": "Murilo Bom",
+   "plataforma": "LinkedIn (post)"
+  }
+ ],
  "buscas": [
-  "busca_publicas.json",
-  "busca_email_ok.json"
+  "busca_local.json"
  ]
 }
