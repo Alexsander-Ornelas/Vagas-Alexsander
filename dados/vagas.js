@@ -1,7 +1,33 @@
 // Arquivo reescrito pela automação a cada rodada. Não editar à mão.
 window.VAGAS_DADOS = {
- "atualizado_em": "2026-12-27T08:52:46-03:00",
+ "atualizado_em": "2026-12-27T22:11:17-03:00",
  "vagas": [
+  {
+   "id": "catho-39104904",
+   "dia": "2026-12-27",
+   "titulo": "Cientista de Dados Pleno",
+   "empresa": "THS Tecnologia Informação e Comunicação",
+   "contrato": "Não informado",
+   "local": "Brasília, DF",
+   "modalidade": "Remoto",
+   "plataformas": [
+    "Catho"
+   ],
+   "link": "https://www.catho.com.br/vagas/cientista-de-dados-pleno/39104904/",
+   "links": {
+    "Catho": "https://www.catho.com.br/vagas/cientista-de-dados-pleno/39104904/"
+   },
+   "descricao": "Vaga sugerida pela Catho (alerta por e-mail de 27/12/2026): Cientista de Dados Pleno, Home Office, Brasília - DF, empresa verificada, faixa salarial de R$ 15.001,00 a R$ 20.000,00. Descrição completa no link.",
+   "tipo": "analista",
+   "internacional": false,
+   "salario": {
+    "valor": "R$ 15.001 – R$ 20.000/mês (faixa divulgada na vaga, Catho)",
+    "origem": "divulgado",
+    "fonte_nome": "Descrição da vaga",
+    "fonte_url": ""
+   },
+   "curriculo": "curriculos/catho-39104904.pdf"
+  },
   {
    "id": "linkedin-post-6bd03885cf03",
    "dia": "2026-12-24",
