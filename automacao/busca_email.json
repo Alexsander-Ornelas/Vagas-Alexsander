@@ -1,33 +1,5 @@
 [
  {
-  "id": "indeed-d43e81b232d06bf5",
-  "src": [
-   "Indeed"
-  ],
-  "tit": "Professor(a) Especialista",
-  "emp": "Sesc-DF",
-  "dia": "2026-12-20",
-  "loc_txt": "Brasília, DF",
-  "remoto": false,
-  "sal": "R$ 43,70 por hora",
-  "link": "https://br.indeed.com/viewjob?jk=d43e81b232d06bf5",
-  "desc": "§ Manter atualizados os relatórios, ferramentas e/ou controles com informações sobre estudantes, projetos, planos de ação e rotinas, visando sempre o tratamento…"
- },
- {
-  "id": "indeed-1e76d28e35301846",
-  "src": [
-   "Indeed"
-  ],
-  "tit": "Auxiliar de Laboratório",
-  "emp": "CEUB",
-  "dia": "2026-12-20",
-  "loc_txt": "Brasília, DF",
-  "remoto": false,
-  "sal": "R$ 1.900,00 – R$ 2.024,82/mês",
-  "link": "https://br.indeed.com/viewjob?jk=1e76d28e35301846",
-  "desc": "Conferir o preparo das atividades experimentais referenciadas nos Procedimentos Operacionais Padrão (POP) e Protocolos Experimentais;"
- },
- {
   "id": "indeed-a434d2909b0ffde1",
   "src": [
    "Indeed"
@@ -196,34 +168,6 @@
   "desc": "Analista de Prevenção de Litígios Descrição da vaga Responsável por identificar e analisar fatores que possam gerar disputas judiciais ou administrativas,…"
  },
  {
-  "id": "indeed-c8f329436fc795dc",
-  "src": [
-   "Indeed"
-  ],
-  "tit": "Coordenador",
-  "emp": "CEUB",
-  "dia": "2026-12-20",
-  "loc_txt": "Brasília, DF",
-  "remoto": false,
-  "sal": "",
-  "link": "https://br.indeed.com/viewjob?jk=c8f329436fc795dc",
-  "desc": "A comunicação será realizada, prioritariamente, pela plataforma Empregare, e você receberá um e-mail sempre que for encaminhada mensagem ou atividade a ser…"
- },
- {
-  "id": "indeed-874410df038b1404",
-  "src": [
-   "Indeed"
-  ],
-  "tit": "Analista de Planejamento de Obras | Brasília- DF",
-  "emp": "Mais Pet Planos Veterinários",
-  "dia": "2026-12-20",
-  "loc_txt": "Brasília, DF",
-  "remoto": false,
-  "sal": "",
-  "link": "https://br.indeed.com/viewjob?jk=874410df038b1404",
-  "desc": "Montar e manter o cronograma físico de cada obra e alimentar o controle de Acompanhamento de Obras no sistema. Mas o projeto é ir muito além."
- },
- {
   "id": "indeed-9b98b3b880b4211a",
   "src": [
    "Indeed"
@@ -236,20 +180,6 @@
   "sal": "R$ 4.500 – R$ 5.300/mês",
   "link": "https://br.indeed.com/viewjob?jk=9b98b3b880b4211a",
   "desc": "Graduação completa em Administração, Ciências Contábeis, Economia, Gestão Financeira ou áreas afins. Emitir, conferir e acompanhar notas fiscais de serviço no…"
- },
- {
-  "id": "indeed-90c9dd1e72f57f8b",
-  "src": [
-   "Indeed"
-  ],
-  "tit": "Professor(a) Especialista",
-  "emp": "Sesc-DF",
-  "dia": "2026-12-20",
-  "loc_txt": "Brasília, DF",
-  "remoto": false,
-  "sal": "R$ 43,70 por hora",
-  "link": "https://br.indeed.com/viewjob?jk=90c9dd1e72f57f8b",
-  "desc": "§ Identificar e agir sobre problemas socioculturais e educacionais com postura investigativa, integrativa e propositiva em face às realidades complexas, visando…"
  },
  {
   "id": "indeed-f77e96e42152bbd6",
@@ -1608,5 +1538,19 @@
   "sal": "",
   "link": "https://br.indeed.com/viewjob?jk=04ff38dbae9c0141",
   "desc": "Você já pensou em fazer parte de uma equipe que conta com uma plataforma de tecnologia pioneira desenvolvida pela própria banca, que auxilia na administração de…"
+ },
+ {
+  "id": "indeed-d36677baf8c3fba8",
+  "src": [
+   "Indeed"
+  ],
+  "tit": "ATENDENTE DE DROGARIA - SEM EXPERIÊNCIA - DP FILIAL GUARÁ II",
+  "emp": "Grupo DPSP – Drogarias Pacheco São Paulo",
+  "dia": "2026-12-18",
+  "loc_txt": "Brasília, DF",
+  "remoto": false,
+  "sal": "",
+  "link": "https://br.indeed.com/viewjob?jk=d36677baf8c3fba8",
+  "desc": "Destacamos que todas as nossas vagas são abertas para pessoas com deficiência (PCD). Espírito colaborativo, boa comunicação e disposição para trabalhar em…"
  }
 ]
