@@ -119,7 +119,7 @@
     const neg = auto.filter(c => ["Não avançou", "Encerrada sem retorno"].includes(c.status) ||
       (c.status === "Aguardando retorno" && dias(c) > DIAS));
     if (neg.length < LIMITE) return;
-    try { if (sessionStorage.getItem("alertaNegativos") === String(neg.length)) return; } catch (e) {}
+    try { if (localStorage.getItem("alertaNegativosVisto")) return; localStorage.setItem("alertaNegativosVisto", new Date().toISOString()); } catch (e) {}  // só uma vez (marca ao abrir)
     const m = document.createElement("div");
     m.className = "modal"; m.setAttribute("role", "dialog"); m.setAttribute("aria-modal", "true");
     m.innerHTML = `<div class="caixa">
@@ -129,7 +129,7 @@
       <p>${neg.length} das ${auto.length} candidaturas enviadas pela automação foram recusadas, encerradas sem retorno ou estão há mais de ${DIAS} dias sem resposta.
       Precisamos mudar a forma de mandar as candidaturas antes de continuar.</p>
       <a class="btn primary" href="status.html">Ver candidaturas</a></div>`;
-    const fechar = () => { m.remove(); try { sessionStorage.setItem("alertaNegativos", String(neg.length)); } catch (e) {} };
+    const fechar = () => { m.remove(); };
     m.addEventListener("click", e => { if (e.target === m || e.target.closest(".fechar")) fechar(); });
     document.addEventListener("keydown", e => { if (e.key === "Escape") fechar(); }, { once: true });
     document.body.appendChild(m);
