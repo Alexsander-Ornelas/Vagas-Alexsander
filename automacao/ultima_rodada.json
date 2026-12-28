@@ -1,44 +1,8 @@
 {
- "quando": "2026-12-28T00:47:00-03:00",
- "novas": [
-  {
-   "id": "linkedin-post-827889f30759",
-   "titulo": "Analista de Inteligência de Mercado e BI",
-   "empresa": "Rejane Bierhals",
-   "plataforma": "LinkedIn (post)"
-  },
-  {
-   "id": "linkedin-post-81f6fabbc51a",
-   "titulo": "CONTINUA ABERTA — ENGENHEIRO DE DADOS",
-   "empresa": "RDV - Robo de Vagas",
-   "plataforma": "LinkedIn (post)"
-  },
-  {
-   "id": "linkedin-post-102dbd25f23f",
-   "titulo": "VAGA: Analista de BI",
-   "empresa": "Temos Vagas BR",
-   "plataforma": "LinkedIn (post)"
-  },
-  {
-   "id": "linkedin-post-3531bdf52b74",
-   "titulo": "VAGA: Analista de BI",
-   "empresa": "GESTÃO DE RECURSOS HUMANOS LATAM",
-   "plataforma": "LinkedIn (post)"
-  },
-  {
-   "id": "linkedin-post-ba506965db2e",
-   "titulo": "Consultoria – Dados Censitários\" (https://lnkd.in/dGncrcJv)",
-   "empresa": "Alessandra B. Ignácio",
-   "plataforma": "LinkedIn (post)"
-  },
-  {
-   "id": "linkedin-post-e5be7c6ba4d3",
-   "titulo": "FAIXA SALARIAL NO LINK] Analista de Banco de Dados",
-   "empresa": "SóRemoto Vagas",
-   "plataforma": "LinkedIn (post)"
-  }
- ],
+ "quando": "2026-12-28T02:15:31-03:00",
+ "novas": [],
  "buscas": [
-  "busca_local.json"
+  "busca_publicas.json",
+  "busca_email_ok.json"
  ]
 }
