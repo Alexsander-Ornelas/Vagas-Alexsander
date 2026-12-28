@@ -1636,5 +1636,29 @@
   "chave": "bip brasil|analista de dados pl process mining",
   "motivo": "BIP Process Mining: exige experiencia comprovada em Process Mining (Celonis/UiPath); link so libera seguindo Instagram",
   "em": "2026-12-27"
+ },
+ {
+  "id": "linkedin-post-3531bdf52b74",
+  "chave": "gestao de recursos humanos latam|vaga analista de bi",
+  "motivo": "Duplicada: mesma vaga de ACT Digital - Analista de Dados/BI Pleno, mesmo post Nerdin 101489 (linkedin-post-102dbd25f23f)",
+  "em": "2026-12-28"
+ },
+ {
+  "id": "linkedin-post-81f6fabbc51a",
+  "chave": "rdv robo de vagas|continua aberta engenheiro de dados",
+  "motivo": "Duplicada: mesma vaga de +A Educação - Engenheiro de Dados (gupy-13003325)",
+  "em": "2026-12-28"
+ },
+ {
+  "id": "linkedin-post-827889f30759",
+  "chave": "rejane bierhals|analista de inteligencia de mercado e bi",
+  "motivo": "Fora do padrão: post de mentoria de RH, não é vaga de dados/BI",
+  "em": "2026-12-28"
+ },
+ {
+  "id": "linkedin-post-ba506965db2e",
+  "chave": "alessandra b ignacio|consultoria dados censitarios https lnkd in dgncrcjv",
+  "motivo": "Fora do padrão: post de oportunidades ESG/consultoria social, não é vaga CLT de dados/BI",
+  "em": "2026-12-28"
  }
 ]
