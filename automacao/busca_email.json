@@ -1510,5 +1510,103 @@
   "sal": "",
   "link": "https://br.indeed.com/viewjob?jk=a48167cb3eac8ab1",
   "desc": "Nosso time de Vendas Internas tem o desafio estratégico de converter e potencializar cada oportunidade que chega ao nosso funil."
+ },
+ {
+  "id": "indeed-4d3e31b0f7f5fb0a",
+  "src": [
+   "Indeed"
+  ],
+  "tit": "Analista Sênior de Governança de Identidades",
+  "emp": "VEM SER #GENTEALGAR",
+  "dia": "2026-12-25",
+  "loc_txt": "Remoto",
+  "remoto": true,
+  "sal": "",
+  "link": "https://br.indeed.com/viewjob?jk=4d3e31b0f7f5fb0a",
+  "desc": "Experiência ampla em atividades relacionadas à administração de Active Directory/Windows, sistemas corporativos (ERP) ou gestão de identidades e acessos."
+ },
+ {
+  "id": "indeed-fdc59300d66e03a0",
+  "src": [
+   "Indeed"
+  ],
+  "tit": "Analista Sênior de Defesa e Gestão do SOC - BlueTeam",
+  "emp": "VEM SER #GENTEALGAR",
+  "dia": "2026-12-24",
+  "loc_txt": "Remoto",
+  "remoto": true,
+  "sal": "",
+  "link": "https://br.indeed.com/viewjob?jk=fdc59300d66e03a0",
+  "desc": "Experiência em operações de SOC no segmento de telecomunicações. Mapear ameaças utilizando o framework MITRE ATT&CK, identificando oportunidades de melhoria na…"
+ },
+ {
+  "id": "indeed-f14b4bdf6d420893",
+  "src": [
+   "Indeed"
+  ],
+  "tit": "Analista Sênior de AppSec e Cloud",
+  "emp": "VEM SER #GENTEALGAR",
+  "dia": "2026-12-25",
+  "loc_txt": "Remoto",
+  "remoto": true,
+  "sal": "",
+  "link": "https://br.indeed.com/viewjob?jk=f14b4bdf6d420893",
+  "desc": "Familiaridade com pipelines CI/CD e ferramentas como GitLab, GitHub Actions ou Azure DevOps. Conhecimento em Terraform e ambientes AWS, Azure ou GCP."
+ },
+ {
+  "id": "indeed-4d3e31b0f7f5fb0a",
+  "src": [
+   "Indeed"
+  ],
+  "tit": "Analista Sênior de Governança de Identidades",
+  "emp": "VEM SER #GENTEALGAR",
+  "dia": "2026-12-25",
+  "loc_txt": "Remoto",
+  "remoto": true,
+  "sal": "",
+  "link": "https://br.indeed.com/viewjob?jk=4d3e31b0f7f5fb0a",
+  "desc": "Em mais de 70 anos de história, construímos um portfólio completo com soluções de tecnologia e telecomunicação e tecnologia, que atendem clientes corporativos (…"
+ },
+ {
+  "id": "indeed-fdc59300d66e03a0",
+  "src": [
+   "Indeed"
+  ],
+  "tit": "Analista Sênior de Defesa e Gestão do SOC - BlueTeam",
+  "emp": "VEM SER #GENTEALGAR",
+  "dia": "2026-12-24",
+  "loc_txt": "Remoto",
+  "remoto": true,
+  "sal": "",
+  "link": "https://br.indeed.com/viewjob?jk=fdc59300d66e03a0",
+  "desc": "Experiência em operações de SOC no segmento de telecomunicações. Mapear ameaças utilizando o framework MITRE ATT&CK, identificando oportunidades de melhoria na…"
+ },
+ {
+  "id": "indeed-f14b4bdf6d420893",
+  "src": [
+   "Indeed"
+  ],
+  "tit": "Analista Sênior de AppSec e Cloud",
+  "emp": "VEM SER #GENTEALGAR",
+  "dia": "2026-12-25",
+  "loc_txt": "Remoto",
+  "remoto": true,
+  "sal": "",
+  "link": "https://br.indeed.com/viewjob?jk=f14b4bdf6d420893",
+  "desc": "Familiaridade com pipelines CI/CD e ferramentas como GitLab, GitHub Actions ou Azure DevOps. Conhecimento em Terraform e ambientes AWS, Azure ou GCP."
+ },
+ {
+  "id": "indeed-04ff38dbae9c0141",
+  "src": [
+   "Indeed"
+  ],
+  "tit": "Analista – Bacharel em Direito | Direito do Consumidor",
+  "emp": "LBCA - Lee, Brock, Camargo Advogados",
+  "dia": "2026-12-24",
+  "loc_txt": "Remoto",
+  "remoto": true,
+  "sal": "",
+  "link": "https://br.indeed.com/viewjob?jk=04ff38dbae9c0141",
+  "desc": "Você já pensou em fazer parte de uma equipe que conta com uma plataforma de tecnologia pioneira desenvolvida pela própria banca, que auxilia na administração de…"
  }
 ]
