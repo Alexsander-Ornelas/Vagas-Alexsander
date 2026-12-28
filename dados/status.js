@@ -1916,11 +1916,11 @@ window.STATUS_DADOS = {
    "plataforma": "LinkedIn",
    "candidatura": "09/12/2026",
    "data_aprox": "2026-12-09",
-   "status": "Aguardando retorno",
-   "etapa": "Candidatura confirmada",
+   "status": "Não avançou",
+   "etapa": "Candidatura recusada",
    "etapa_atual": null,
    "etapas_total": null,
-   "observacao": "E-mail de 09/12/2026 é só confirmação; nenhum teste pedido",
+   "observacao": "E-mail de Jessica Moura em 28/12/2026",
    "link": "https://www.linkedin.com/jobs/view/4497851765/",
    "fonte_email": true
   },
@@ -3124,5 +3124,5 @@ window.STATUS_DADOS = {
    "conectada": true
   }
  ],
- "email_lido_em": "Gmail, lido em 28/12/2026 às 12:15"
+ "email_lido_em": "Gmail, lido em 28/12/2026 às 18:15"
 };
