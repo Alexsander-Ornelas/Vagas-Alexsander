@@ -1,20 +1,14 @@
 {
- "quando": "2026-12-27T08:52:46-03:00",
+ "quando": "2026-12-27T22:11:18-03:00",
  "novas": [
   {
-   "id": "linkedin-post-d3504435e1c4",
-   "titulo": "Experiência como Data Engineer ou em função similar",
-   "empresa": "Ana Clara dos Anjos",
-   "plataforma": "LinkedIn (post)"
-  },
-  {
-   "id": "linkedin-post-c198f2ff135d",
-   "titulo": "Engenheiro de Dados, Analytics e Automação (100% HOME OFFICE)",
-   "empresa": "Glauco Coreixas",
-   "plataforma": "LinkedIn (post)"
+   "id": "catho-39104904",
+   "titulo": "Cientista de Dados Pleno",
+   "empresa": "THS Tecnologia Informação e Comunicação",
+   "plataforma": "Catho"
   }
  ],
  "buscas": [
-  "busca_local.json"
+  "busca_revisao.json"
  ]
 }
