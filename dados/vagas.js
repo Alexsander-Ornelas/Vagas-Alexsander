@@ -1,6 +1,6 @@
 // Arquivo reescrito pela automação a cada rodada. Não editar à mão.
 window.VAGAS_DADOS = {
- "atualizado_em": "2026-12-28T02:15:31-03:00",
+ "atualizado_em": "2026-12-28T04:56:34-03:00",
  "vagas": [
   {
    "id": "linkedin-post-102dbd25f23f",
@@ -53,6 +53,32 @@ window.VAGAS_DADOS = {
     "fonte_url": "https://jobrise.io/pt/blog/tabela-de-salarios-tech-brasil-2026/"
    },
    "curriculo": "curriculos/linkedin-post-e5be7c6ba4d3.pdf"
+  },
+  {
+   "id": "linkedin-post-574513270588",
+   "dia": "2026-12-28",
+   "titulo": "100% HOME OFFICE] Analista de CRM Jr (CREDITS BRASIL GESTAO E INTELIGENCIA DE DADOS LTDA)",
+   "empresa": "SóRemoto Vagas",
+   "contrato": "Não informado",
+   "local": "Brasil",
+   "modalidade": "Remoto",
+   "plataformas": [
+    "LinkedIn (post)"
+   ],
+   "link": "https://www.linkedin.com/feed/",
+   "links": {
+    "LinkedIn (post)": "https://www.linkedin.com/feed/"
+   },
+   "descricao": "SóRemoto Vagas\n4 h • \nSeguir\n🏠 [100% HOME OFFICE] Analista de CRM Jr (CREDITS BRASIL GESTAO E INTELIGENCIA DE DADOS LTDA)\n👉 Candidatura imediata: https://lnkd.in/dEUdqemF\n🏠 [100% HOME OFFICE] Analista de CRM Jr (CREDITS BRASIL GESTAO E INTELIGENCIA DE DADOS LTDA)\n👉 Inscreva-se direto: https://lnkd.in/dEUdqemF\n💼 Atuação 100% Remota (Qualquer lugar do Brasil)\n💰 Salário atrativo + Benefícios\n🛠️ Stack: CRM\n🚀 Vaga aberta hoje, aplique antes de encerrar: https://lnkd.in/dEUdqemF\n#vagasremotas #homeoffice #trabalhoremoto #soremoto #vagas\n🔗 Mais vagas 100% remotas em: https://lnkd.in/d-bgCjTS\n… mais\nGostar\nComentar\nCompartilhar\nEnviar\nOs comentários foram desabilitados nesta publicação. Você ainda pode reagir ou compartilhá-la.",
+   "tipo": "analista",
+   "internacional": false,
+   "salario": {
+    "valor": "R$ 4.000 – R$ 6.000/mês",
+    "origem": "pesquisado",
+    "fonte_nome": "Estimativa de mercado por cargo e nível (JobRise 2026 / Jooble); a empresa não divulga faixa",
+    "fonte_url": "https://jobrise.io/pt/blog/tabela-de-salarios-tech-brasil-2026/"
+   },
+   "curriculo": "curriculos/linkedin-post-574513270588.pdf"
   },
   {
    "id": "catho-39104904",
