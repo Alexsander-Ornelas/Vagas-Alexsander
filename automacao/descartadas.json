@@ -1660,5 +1660,41 @@
   "chave": "alessandra b ignacio|consultoria dados censitarios https lnkd in dgncrcjv",
   "motivo": "Fora do padrão: post de oportunidades ESG/consultoria social, não é vaga CLT de dados/BI",
   "em": "2026-12-28"
+ },
+ {
+  "id": "catho-39104904",
+  "chave": "ths tecnologia informacao e comunicacao|cientista de dados pleno",
+  "motivo": "Cientista de Dados: cargo fora do perfil",
+  "em": "2026-12-28"
+ },
+ {
+  "id": "linkedin-post-3291ab17d6ad",
+  "chave": "murilo bom|analista bi sicoob timbo sc",
+  "motivo": "Sicoob em Timbo/SC: presencial fora do DF",
+  "em": "2026-12-28"
+ },
+ {
+  "id": "linkedin-post-e385e608f977",
+  "chave": "vagas remotas brasil europa e eua|vaga remota bi engineer",
+  "motivo": "BI Engineer: empresa nao informada, post em espanhol, sem nivel",
+  "em": "2026-12-28"
+ },
+ {
+  "id": "linkedin-post-32674d0ae247",
+  "chave": "vagas remotas|analista de cro junior engenheiro de dados e desenvolvedor https lnkd in ekzejc6u",
+  "motivo": "Lista de vagas de agregador (CRO/Dev), sem vaga de dados identificavel",
+  "em": "2026-12-28"
+ },
+ {
+  "id": "linkedin-post-574513270588",
+  "chave": "soremoto vagas|100 home office analista de crm jr credits brasil gestao e inteligencia de dados ltda",
+  "motivo": "Analista de CRM Jr: cargo de CRM, nao dados/BI",
+  "em": "2026-12-28"
+ },
+ {
+  "id": "linkedin-post-e5be7c6ba4d3",
+  "chave": "soremoto vagas|faixa salarial no link analista de banco de dados",
+  "motivo": "Analista de Banco de Dados: empresa desconhecida em agregador, sem detalhes",
+  "em": "2026-12-28"
  }
 ]
