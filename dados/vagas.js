@@ -1,7 +1,59 @@
 // Arquivo reescrito pela automação a cada rodada. Não editar à mão.
 window.VAGAS_DADOS = {
- "atualizado_em": "2026-12-28T20:15:31-03:00",
+ "atualizado_em": "2026-12-28T20:48:36-03:00",
  "vagas": [
+  {
+   "id": "linkedin-post-f3c002f2b244",
+   "dia": "2026-12-28",
+   "titulo": "NOVA VAGA | Engenheiro de Dados – Google Cloud – Home Office",
+   "empresa": "ViUmaVaga Tech Hub",
+   "contrato": "Não informado",
+   "local": "Brasil",
+   "modalidade": "Remoto",
+   "plataformas": [
+    "LinkedIn (post)"
+   ],
+   "link": "https://www.linkedin.com/feed/",
+   "links": {
+    "LinkedIn (post)": "https://www.linkedin.com/feed/"
+   },
+   "descricao": "ViUmaVaga Tech Hub\n47 min • \nSeguir\nNOVA VAGA | Engenheiro de Dados – Google Cloud – Home Office\n🧰 Pede GCP, Airflow. Mais informações abaixo 👇\nRemoto / Engenheiro de Dados GCP: pipelines batch e streaming com Dataflow, BigQuery, Pub/Sub e Airflow.\nVeja a vaga completa e confira outras oportunidades recentes, além das ferramentas gratuitas disponíveis para você no Conecta:\nhttps://lnkd.in/ehgf9Fwz\n… mais\nGostar\nComentar\nCompartilhar\nEnviar",
+   "tipo": "engenheiro",
+   "internacional": false,
+   "salario": {
+    "valor": "R$ 9.000 – R$ 13.000/mês",
+    "origem": "pesquisado",
+    "fonte_nome": "Estimativa de mercado por cargo e nível (JobRise 2026 / Jooble); a empresa não divulga faixa",
+    "fonte_url": "https://jobrise.io/pt/blog/tabela-de-salarios-tech-brasil-2026/"
+   },
+   "curriculo": "curriculos/linkedin-post-f3c002f2b244.pdf"
+  },
+  {
+   "id": "linkedin-post-335bf01bef04",
+   "dia": "2026-12-28",
+   "titulo": "Engenheiro de Dados I - Estratégia de Dados \\| Grupo Autoglass",
+   "empresa": "Todas as Vagas",
+   "contrato": "Não informado",
+   "local": "Brasil",
+   "modalidade": "Remoto",
+   "plataformas": [
+    "LinkedIn (post)"
+   ],
+   "link": "https://www.linkedin.com/feed/",
+   "links": {
+    "LinkedIn (post)": "https://www.linkedin.com/feed/"
+   },
+   "descricao": "Todas as Vagas\n1 h • \nSeguir\n💼 AS MELHORES VAGAS DO DIA — Edição de Hoje \\(28/12/2026\\)\nCuradoria exclusiva com as principais posições abertas no mercado corporativo e de tecnologia \\(100% Remotas e Híbridas\\):\n1. 🔹 Pessoa Analista de Sistemas Sênior\n🏢 BRQ · 100% Remoto\n🔗 https://lnkd.in/eUi8Pn3w\n2. 🔹 Analista de Suporte de Banco de Dados Mainframe - Sênior\n🏢 Montreal \\| Tecnologia e Inovação · 100% Remoto\n🔗 https://lnkd.in/e_ks6Wnx\n3. 🔹 Engenheiro\\(a\\) de Dados Sênior \\| Streaming e Tempo Real \\(Spark/Databricks\\)\n🏢 Zappts · 100% Remoto\n🔗 https://lnkd.in/eVMRrpuS\n4. 🔹 Desenvolvedor .NET C# Pleno com Inglês \\(Home Office/Brasil\\)\n🏢 Programmers - AI, Data & Software · 100% Remoto\n🔗 https://lnkd.in/eeM9YdGx\n5. 🔹 Analista de E-commerce Jr. - Gestão de Creators e Lives - TikTok Shop\n🏢 Principia · 100% Remoto\n🔗 https://lnkd.in/eJhBnbqT\n6. 🔹 Analista de Suporte \\| Fiscal\n🏢 Outsera · 100% Remoto\n🔗 https://lnkd.in/e7eP5nPe\n7. 🔹 Engenheiro\\(a\\) AI Tools Pleno\n🏢 Asaas · 100% Remoto\n🔗 https://lnkd.in/eHYanf78\n8. 🔹 Desenvolvedor Back-End Java Sênior\n🏢 Starta · 100% Remoto\n🔗 https://lnkd.in/eDZykCg4\n9. 🔹 Devops Sênior \\(Operações\\)\n🏢 Matera · 100% Remoto\n🔗 https://lnkd.in/eE4j5MQM\n10. 🔹 Pessoa desenvolvedora Fullstack Sênior\n🏢 FCamara · 100% Remoto\n🔗 https://lnkd.in/edGgbFYH\n11. 🔹 Engenheiro de Dados I - Estratégia de Dados \\| Grupo Autoglass\n🏢 Grupo Autoglass Tech · 100% Remoto\n🔗 https://lnkd.in/eRWTzS8Q\n🔎 Explore e filtre mais de 78 mil vagas gratuitas em nosso portal:\nhttps://lnkd.in/eEHDd-rm\n📲 Entre no Canal Oficial no WhatsApp para não perder novas vagas diárias:\nhttps://lnkd.in/eFGAS3KM\n#TodasAsVagas #MelhoresVagasDoDia #VagasRemotas #TrabalhoRemoto #HomeOffice #Emprego #Carreira #VagasTech\n… mais\nGostar\nComentar\nCompartilhar\nEnviar",
+   "tipo": "engenheiro",
+   "internacional": false,
+   "salario": {
+    "valor": "R$ 5.000 – R$ 7.000/mês",
+    "origem": "pesquisado",
+    "fonte_nome": "Estimativa de mercado por cargo e nível (JobRise 2026 / Jooble); a empresa não divulga faixa",
+    "fonte_url": "https://jobrise.io/pt/blog/tabela-de-salarios-tech-brasil-2026/"
+   },
+   "curriculo": "curriculos/linkedin-post-335bf01bef04.pdf"
+  },
   {
    "id": "linkedin-post-102dbd25f23f",
    "dia": "2026-12-28",
@@ -32,6 +84,33 @@ window.VAGAS_DADOS = {
     "data": "2026-12-28",
     "aplicada_em": "2026-12-28T12:13:25-03:00"
    }
+  },
+  {
+   "id": "linkedin-4505048205",
+   "dia": "2026-12-28",
+   "titulo": "Engenheiro de Dados I - Estratégia de Dados | Grupo Autoglass",
+   "empresa": "Grupo Autoglass",
+   "contrato": "Não informado",
+   "local": "Brasil",
+   "modalidade": "Remoto",
+   "plataformas": [
+    "LinkedIn"
+   ],
+   "link": "https://www.linkedin.com/jobs/view/4505048205/",
+   "links": {
+    "LinkedIn": "https://www.linkedin.com/jobs/view/4505048205/"
+   },
+   "descricao": "Olá!\nJá imaginou construir sua carreira em uma empresa com mais de 6.000 colaboradores, que acredita no potencial das pessoas e investe continuamente em desenvolvimento, inovação e excelência?\nEstamos em busca de um(a) Engenheiro de Dados I para fortalecer nossa equipe e contribuir com a transformação e integração de dados, garantindo consistência e suporte às análises da empresa.\nSe você se identifica com esse propósito e busca um ambiente desafiador, inovador e cheio de oportunidades para evoluir, queremos conhecer você.\nVenha fazer parte dessa história e crescer com a gente!\n Responsabilidades e atribuições\n - Desenvolver e manter pipelines de dados de baixa complexidade\n- Apoiar na sustentação dos ambientes de dados analíticos;\n- Apoiar na limpeza, transformação e integração de dados;\n- Executar rotinas simples de carga e atualização de dados;\n- Acompanhar a operação de serviços de integração;\n- Validar a integridade dos dados disponibilizados para análises;\n- Documentar processos e fluxos sob sua responsabilidade;\n- Apoiar na resolução de incidentes básicos relacionados a dados;\n- Colaborar com a equipe em atividades de melhoria contínua;\n- Executar outras atividades correlatas.\n Requisitos e qualificações\n - Ensino Superior completo ou em andamento em áreas de Tecnologia, Engenharia, Ciência da Computação ou correlatas;\n- Conhecimento básico em SQL;\n- Noções de integração de dados (ETL/ELT);\n- Conhecimento básico em ferramentas de cloud (AWS, GCP ou Azure);\n- Noções de programação em Python ou linguagem correlata.\n Valorizamos se você tiver:\n - Experiência em engenharia ou análise de dados;\n- Conhecimento em ambientes de Big Data (Spark, EMR ou similares);\n- Oracle: PL/SQL e ODI;\n- Airflow ou outro orquestrador;\n- Docker, Git e CI/CD;\n- Dbt e testes de qualidade de dados;\n- CDC e replicação: AWS DMS, Debezium.\n Informações adicionais\n O que a Autoglass proporciona? \n - Pra cuidar da sua saúde física e mental:\n 🩺 Plano de saúde Unimed, extensivos a seus dependentes;\n🦷Plano odontológico opcional extensivo à dependentes;\n💙 Atendimento psicológico e nutricional;\n💙 Seguro de vida;\n💙 Programa da Gestante com licença maternidade estendida;\n💙 Espaço Cuidar - Salão de beleza;\n🏋️‍♀️ Wellhub (desconto em academias);\n💆 Para tornar o seu dia mais leve, na Autoglass você recebe massagem relaxante em seu posto de trabalho.\n - Pra apoiar seu dia a dia:\n 🚌 Vale-transporte;\n🛒 Vale Refeição e Alimentação (Cartão Ifood Benefícios);\n📚 Descontos em creches e escolas para ",
+   "tipo": "engenheiro",
+   "li_ap": "externa",
+   "internacional": false,
+   "salario": {
+    "valor": "R$ 5.000 – R$ 7.000/mês",
+    "origem": "pesquisado",
+    "fonte_nome": "Estimativa de mercado por cargo e nível (JobRise 2026 / Jooble); a empresa não divulga faixa",
+    "fonte_url": "https://jobrise.io/pt/blog/tabela-de-salarios-tech-brasil-2026/"
+   },
+   "curriculo": "curriculos/linkedin-4505048205.pdf"
   },
   {
    "id": "linkedin-post-6bd03885cf03",
