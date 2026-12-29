@@ -1,14 +1,8 @@
 {
- "quando": "2026-12-29T00:56:03-03:00",
- "novas": [
-  {
-   "id": "linkedin-post-63d330fdc639",
-   "titulo": "Grupo Autoglass Tech contrata Engenheiro de Dados I em home office",
-   "empresa": "Empregando RJ",
-   "plataforma": "LinkedIn (post)"
-  }
- ],
+ "quando": "2026-12-29T04:15:31-03:00",
+ "novas": [],
  "buscas": [
-  "busca_local.json"
+  "busca_publicas.json",
+  "busca_email_ok.json"
  ]
 }
