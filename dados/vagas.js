@@ -29,32 +29,6 @@ window.VAGAS_DADOS = {
    "curriculo": "curriculos/linkedin-post-f3c002f2b244.pdf"
   },
   {
-   "id": "linkedin-post-335bf01bef04",
-   "dia": "2026-12-28",
-   "titulo": "Engenheiro de Dados I - Estratégia de Dados \\| Grupo Autoglass",
-   "empresa": "Todas as Vagas",
-   "contrato": "Não informado",
-   "local": "Brasil",
-   "modalidade": "Remoto",
-   "plataformas": [
-    "LinkedIn (post)"
-   ],
-   "link": "https://www.linkedin.com/feed/",
-   "links": {
-    "LinkedIn (post)": "https://www.linkedin.com/feed/"
-   },
-   "descricao": "Todas as Vagas\n1 h • \nSeguir\n💼 AS MELHORES VAGAS DO DIA — Edição de Hoje \\(28/12/2026\\)\nCuradoria exclusiva com as principais posições abertas no mercado corporativo e de tecnologia \\(100% Remotas e Híbridas\\):\n1. 🔹 Pessoa Analista de Sistemas Sênior\n🏢 BRQ · 100% Remoto\n🔗 https://lnkd.in/eUi8Pn3w\n2. 🔹 Analista de Suporte de Banco de Dados Mainframe - Sênior\n🏢 Montreal \\| Tecnologia e Inovação · 100% Remoto\n🔗 https://lnkd.in/e_ks6Wnx\n3. 🔹 Engenheiro\\(a\\) de Dados Sênior \\| Streaming e Tempo Real \\(Spark/Databricks\\)\n🏢 Zappts · 100% Remoto\n🔗 https://lnkd.in/eVMRrpuS\n4. 🔹 Desenvolvedor .NET C# Pleno com Inglês \\(Home Office/Brasil\\)\n🏢 Programmers - AI, Data & Software · 100% Remoto\n🔗 https://lnkd.in/eeM9YdGx\n5. 🔹 Analista de E-commerce Jr. - Gestão de Creators e Lives - TikTok Shop\n🏢 Principia · 100% Remoto\n🔗 https://lnkd.in/eJhBnbqT\n6. 🔹 Analista de Suporte \\| Fiscal\n🏢 Outsera · 100% Remoto\n🔗 https://lnkd.in/e7eP5nPe\n7. 🔹 Engenheiro\\(a\\) AI Tools Pleno\n🏢 Asaas · 100% Remoto\n🔗 https://lnkd.in/eHYanf78\n8. 🔹 Desenvolvedor Back-End Java Sênior\n🏢 Starta · 100% Remoto\n🔗 https://lnkd.in/eDZykCg4\n9. 🔹 Devops Sênior \\(Operações\\)\n🏢 Matera · 100% Remoto\n🔗 https://lnkd.in/eE4j5MQM\n10. 🔹 Pessoa desenvolvedora Fullstack Sênior\n🏢 FCamara · 100% Remoto\n🔗 https://lnkd.in/edGgbFYH\n11. 🔹 Engenheiro de Dados I - Estratégia de Dados \\| Grupo Autoglass\n🏢 Grupo Autoglass Tech · 100% Remoto\n🔗 https://lnkd.in/eRWTzS8Q\n🔎 Explore e filtre mais de 78 mil vagas gratuitas em nosso portal:\nhttps://lnkd.in/eEHDd-rm\n📲 Entre no Canal Oficial no WhatsApp para não perder novas vagas diárias:\nhttps://lnkd.in/eFGAS3KM\n#TodasAsVagas #MelhoresVagasDoDia #VagasRemotas #TrabalhoRemoto #HomeOffice #Emprego #Carreira #VagasTech\n… mais\nGostar\nComentar\nCompartilhar\nEnviar",
-   "tipo": "engenheiro",
-   "internacional": false,
-   "salario": {
-    "valor": "R$ 5.000 – R$ 7.000/mês",
-    "origem": "pesquisado",
-    "fonte_nome": "Estimativa de mercado por cargo e nível (JobRise 2026 / Jooble); a empresa não divulga faixa",
-    "fonte_url": "https://jobrise.io/pt/blog/tabela-de-salarios-tech-brasil-2026/"
-   },
-   "curriculo": "curriculos/linkedin-post-335bf01bef04.pdf"
-  },
-  {
    "id": "linkedin-post-102dbd25f23f",
    "dia": "2026-12-28",
    "titulo": "VAGA: Analista de BI",
@@ -113,32 +87,6 @@ window.VAGAS_DADOS = {
     "fonte_url": "https://jobrise.io/pt/blog/tabela-de-salarios-tech-brasil-2026/"
    },
    "curriculo": "curriculos/linkedin-4505048205.pdf"
-  },
-  {
-   "id": "solides-971433",
-   "dia": "2026-12-27",
-   "titulo": "DBA SQL Server Pleno",
-   "empresa": "Empresa confidencial",
-   "contrato": "CLT",
-   "local": "Brasil",
-   "modalidade": "Remoto",
-   "plataformas": [
-    "Sólides"
-   ],
-   "link": "https://vagas.solides.com.br/vaga/971433?origem=portal",
-   "links": {
-    "Sólides": "https://vagas.solides.com.br/vaga/971433?origem=portal"
-   },
-   "descricao": "Buscamos uma pessoa DBA SQL Server Pleno para atuar na sustentação de ambientes de produção de diferentes clientes. Você vai acompanhar alertas, conduzir o primeiro atendimento de incidentes na madrugada e executar atividades programadas, com apoio do time de especialistas quando precisar escalar.\n Responsabilidades\n- Monitorar ambientes SQL Server, avaliar a criticidade dos alertas e priorizar os atendimentos.\n- Diagnosticar incidentes de disponibilidade e performance, incluindo lentidão, bloqueios, deadlocks e consumo de recursos.\n- Administrar rotinas de backup, restore e recuperação de bancos de dados.\n- Acompanhar jobs no SQL Server Agent, investigar falhas e validar a execução das rotinas.\n- Executar manutenções programadas, administrar acessos e permissões e acompanhar ambientes com Always On e Log Shipping.\n- Registrar as ações realizadas, comunicar o status dos incidentes e repassar as pendências ao próximo turno.\n Requisitos\n- Experiência prática como DBA SQL Server em ambientes de produção.\n- Vivência com backup e restore, SQL Server Agent e diagnóstico de problemas de performance.\n- Conhecimento em instalação, configuração e manutenção de instâncias SQL Server.\n- Conhecimento em Always On Availability Groups e Log Shipping.\n- Autonomia para conduzir o primeiro atendimento e acionar especialistas com as informações do diagnóstico.\n- Disponibilidade para a integração em horário comercial e para atuar no turno noturno.\n Diferenciais\n- Experiência com Failover Cluster Instance (FCI).\n- Vivência em consultoria, atendimento multicliente ou ambientes de missão crítica.\n- Automação de rotinas administrativas com T-SQL ou PowerShell.",
-   "tipo": "dba",
-   "internacional": false,
-   "salario": {
-    "valor": "R$ 7.000 – R$ 10.000/mês",
-    "origem": "pesquisado",
-    "fonte_nome": "Estimativa de mercado por cargo e nível (JobRise 2026 / Jooble); a empresa não divulga faixa",
-    "fonte_url": "https://jobrise.io/pt/blog/tabela-de-salarios-tech-brasil-2026/"
-   },
-   "curriculo": "curriculos/solides-971433.pdf"
   },
   {
    "id": "linkedin-post-6bd03885cf03",

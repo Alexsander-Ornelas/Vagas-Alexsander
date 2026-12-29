@@ -1696,5 +1696,17 @@
   "chave": "soremoto vagas|faixa salarial no link analista de banco de dados",
   "motivo": "Analista de Banco de Dados: empresa desconhecida em agregador, sem detalhes",
   "em": "2026-12-28"
+ },
+ {
+  "id": "linkedin-post-335bf01bef04",
+  "chave": "todas as vagas|engenheiro de dados i estrategia de dados grupo autoglass",
+  "motivo": "Duplicada: mesma vaga Engenheiro de Dados I Grupo Autoglass já está como linkedin-4505048205",
+  "em": "2026-12-28"
+ },
+ {
+  "id": "solides-971433",
+  "chave": "empresa confidencial|dba sql server pleno",
+  "motivo": "DBA SQL Server (sustentação/plantão na madrugada) não é cargo de dados/BI das regras",
+  "em": "2026-12-28"
  }
 ]
