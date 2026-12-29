@@ -1580,5 +1580,47 @@
   "sal": "",
   "link": "https://br.indeed.com/viewjob?jk=10fc74185a3e572e",
   "desc": "Criar mecanismos de validação para os parsers de faturas e para os robôs de coleta das distribuidoras, como massas de teste, comparação de resultados e detecção…"
+ },
+ {
+  "id": "indeed-9ec686462b5aafbe",
+  "src": [
+   "Indeed"
+  ],
+  "tit": "[Performance] Especialista de Inteligência de Negócios",
+  "emp": "CONTABILIZEI",
+  "dia": "2026-12-28",
+  "loc_txt": "Remoto",
+  "remoto": true,
+  "sal": "",
+  "link": "https://br.indeed.com/viewjob?jk=9ec686462b5aafbe",
+  "desc": "Pós-graduação completa (especialização, MBA ou mestrado) em Data Analytics, Business Intelligence, Ciência de Dados ou Gestão."
+ },
+ {
+  "id": "indeed-45a38be664a69d9e",
+  "src": [
+   "Indeed"
+  ],
+  "tit": "Tech Lead, Applied AI",
+  "emp": "bycoders_",
+  "dia": "2026-12-28",
+  "loc_txt": "Remoto",
+  "remoto": true,
+  "sal": "",
+  "link": "https://br.indeed.com/viewjob?jk=45a38be664a69d9e",
+  "desc": "Experiência em gestão de equipes que trabalham em projetos com apoio de agentes de IA, preferencialmente Claude Code."
+ },
+ {
+  "id": "indeed-d21eeae6d8bd999d",
+  "src": [
+   "Indeed"
+  ],
+  "tit": "Product Manager",
+  "emp": "Helppi",
+  "dia": "2026-12-28",
+  "loc_txt": "Remoto",
+  "remoto": true,
+  "sal": "",
+  "link": "https://br.indeed.com/viewjob?jk=d21eeae6d8bd999d",
+  "desc": "O Helpper usa o aplicativo para ver ofertas de atendimentos, aceitar, fazer check-in e receber pelo serviço prestado; o estabelecimento usa o portal para…"
  }
 ]
