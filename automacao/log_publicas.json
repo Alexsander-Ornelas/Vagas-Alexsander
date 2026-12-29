@@ -6,9 +6,10 @@
    "requisicoes": 64,
    "aprovadas": 1
   },
-  "solides": {
-   "ok": false,
-   "erro": "ReadTimeout(ReadTimeoutError(\"HTTPSConnectionPool(host='vagas.solides.com.br', port=443): Read timed out. (read timeout=30)\"))"
+  "Sólides": {
+   "ok": true,
+   "requisicoes": 38,
+   "aprovadas": 0
   },
   "Trampos": {
    "ok": true,
@@ -26,7 +27,7 @@
  "ultima_ok": "2026-12-29",
  "descartes": {
   "local": {
-   "n": 7,
+   "n": 8,
    "ex": [
     "Analista de Dados Pl -Power BI - Barueri",
     "Analista de Governança de Dados Jr",
@@ -36,7 +37,7 @@
    ]
   },
   "cargo/nível": {
-   "n": 23,
+   "n": 53,
    "ex": [
     "Pessoa Analista de Dados e Modelagem Sênior | NIP - MidCorp",
     "Analista de Informações Gerenciais Sr  ",
