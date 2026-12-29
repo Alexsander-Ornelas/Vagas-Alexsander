@@ -1,131 +1,5 @@
 [
  {
-  "id": "indeed-a434d2909b0ffde1",
-  "src": [
-   "Indeed"
-  ],
-  "tit": "Analista de Inteligência de Dados Sênior (Controladoria) - Racon Consórcios | Rands",
-  "emp": "Randoncorp",
-  "dia": "2026-12-21",
-  "loc_txt": "Remoto",
-  "remoto": true,
-  "sal": "",
-  "link": "https://br.indeed.com/viewjob?jk=a434d2909b0ffde1",
-  "desc": "Excel avançado e domínio de Power BI, incluindo modelagem de dados e construção de dashboards. Vivência em FP&A, Controladoria, Finanças ou áreas correlatas."
- },
- {
-  "id": "indeed-b6becdfee52771ad",
-  "src": [
-   "Indeed"
-  ],
-  "tit": "Product Engineer IA",
-  "emp": "Insi",
-  "dia": "2026-12-21",
-  "loc_txt": "Remoto",
-  "remoto": true,
-  "sal": "",
-  "link": "https://br.indeed.com/viewjob?jk=b6becdfee52771ad",
-  "desc": "Participar ativamente das reuniões com o time comercial; Diferenciais Experiência com Kiro, Cursor, Claude ou Amazon Bedrock."
- },
- {
-  "id": "indeed-b4080b3febbc648e",
-  "src": [
-   "Indeed"
-  ],
-  "tit": "Analista de CRM",
-  "emp": "MedSênior",
-  "dia": "2026-12-21",
-  "loc_txt": "Remoto",
-  "remoto": true,
-  "sal": "",
-  "link": "https://br.indeed.com/viewjob?jk=b4080b3febbc648e",
-  "desc": "Realizar configurações avançadas no CRM, incluindo criação e manutenção de entidades, campos customizados, layouts de formulários, regras de negócio, workflows…"
- },
- {
-  "id": "indeed-4b05bfbcdacb4ecb",
-  "src": [
-   "Indeed"
-  ],
-  "tit": "Analista de Sistemas Sr",
-  "emp": "MIRANTE TECNOLOGIA",
-  "dia": "2026-12-21",
-  "loc_txt": "Remoto",
-  "remoto": true,
-  "sal": "",
-  "link": "https://br.indeed.com/viewjob?jk=4b05bfbcdacb4ecb",
-  "desc": "Conhecimento em metodologias de gerenciamento e acompanhamento de projetos (PMBOK e Scrum). Sólidos conhecimentos em bancos de dados relacionais."
- },
- {
-  "id": "indeed-a921b9728c833a96",
-  "src": [
-   "Indeed"
-  ],
-  "tit": "[Tecnologia] Designer de Produto Senior",
-  "emp": "CONTABILIZEI",
-  "dia": "2026-12-21",
-  "loc_txt": "Remoto",
-  "remoto": true,
-  "sal": "",
-  "link": "https://br.indeed.com/viewjob?jk=a921b9728c833a96",
-  "desc": "Buscamos um(a) Product Designer Sênior para atuar no desafio de simplificar a contabilidade para cada pessoa que precise abrir e gerir uma empresa."
- },
- {
-  "id": "indeed-2a42d41ff8d4c995",
-  "src": [
-   "Indeed"
-  ],
-  "tit": "Desenvolvedor(a) Sênior - SRE N3",
-  "emp": "Magazine Luiza",
-  "dia": "2026-12-21",
-  "loc_txt": "Remoto",
-  "remoto": true,
-  "sal": "",
-  "link": "https://br.indeed.com/viewjob?jk=2a42d41ff8d4c995",
-  "desc": "Empresa com alta taxa de resposta Base sólida de Engenharia de Software e Python mínimo 5 anos de experiência (leitura fluida de código, depuração, controle de versão com Git, testes e boas…"
- },
- {
-  "id": "indeed-37d39fa7b3936586",
-  "src": [
-   "Indeed"
-  ],
-  "tit": "Arquiteto(a) de Software – Security by Design e DevSecOps (IA)",
-  "emp": "VENHA SER #SANGUELARANJA",
-  "dia": "2026-12-21",
-  "loc_txt": "Remoto",
-  "remoto": true,
-  "sal": "",
-  "link": "https://br.indeed.com/viewjob?jk=37d39fa7b3936586",
-  "desc": "Participar de comitês de arquitetura e revisões de design. Influência sem autoridade, convencendo times com argumentos de risco e de negócio."
- },
- {
-  "id": "indeed-f7d281d77186c8e0",
-  "src": [
-   "Indeed"
-  ],
-  "tit": "ENTERPRISE ARCHITECT GCP (Google Cloud Platform)",
-  "emp": "QUAIATO CONSULTORIA",
-  "dia": "2026-12-21",
-  "loc_txt": "Remoto",
-  "remoto": true,
-  "sal": "R$ 25.000 – R$ 30.000/mês",
-  "link": "https://br.indeed.com/viewjob?jk=f7d281d77186c8e0",
-  "desc": "*Graduação em Ciência da Computação, Engenharia ou experiência prática equivalente.*."
- },
- {
-  "id": "indeed-ec1ad4cb2bfcdf8f",
-  "src": [
-   "Indeed"
-  ],
-  "tit": "Engenheiro de IA Sênior | Remoto",
-  "emp": "Premiersoft",
-  "dia": "2026-12-21",
-  "loc_txt": "Remoto",
-  "remoto": true,
-  "sal": "",
-  "link": "https://br.indeed.com/viewjob?jk=ec1ad4cb2bfcdf8f",
-  "desc": "Implementar gestão de custos por time e solução, limites de consumo, logs, trilhas de auditoria, controle de acesso e monitoramento;"
- },
- {
   "id": "indeed-37b682b23ef06e30",
   "src": [
    "Indeed"
@@ -432,34 +306,6 @@
   "sal": "R$ 8.755,20/mês",
   "link": "https://br.indeed.com/viewjob?jk=69917dbed1b8f7f0",
   "desc": "B) Denvolver e manter pipelines CI/CD com Jenkins, GitLab CI/CD, GitHub Actions ou Argo CD, garantindo versionamento, testes automatizados e entregas contínuas…"
- },
- {
-  "id": "indeed-33d9cf56d1a107a3",
-  "src": [
-   "Indeed"
-  ],
-  "tit": "Analista de Treinamento",
-  "emp": "5C Company LLC",
-  "dia": "2026-12-21",
-  "loc_txt": "Remoto",
-  "remoto": true,
-  "sal": "R$ 4.000/mês",
-  "link": "https://br.indeed.com/viewjob?jk=33d9cf56d1a107a3",
-  "desc": "Conduzir integração, nesting, treinamentos de vendas e sessões de reciclagem para Representantes de Vendas. Experiência anterior com docência, treinamento ou…"
- },
- {
-  "id": "indeed-dbe2063e8d380237",
-  "src": [
-   "Indeed"
-  ],
-  "tit": "[Fiscal] Analista Fiscal Pleno",
-  "emp": "CONTABILIZEI",
-  "dia": "2026-12-21",
-  "loc_txt": "Remoto",
-  "remoto": true,
-  "sal": "",
-  "link": "https://br.indeed.com/viewjob?jk=dbe2063e8d380237",
-  "desc": "Analisar processos, procedimentos e riscos tributarios envolvendo a operação fiscal resultando em mais eficiencia e assertividade nas atividades desenvolvidas…"
  },
  {
   "id": "indeed-1f32c7b300fecb93",
@@ -1622,5 +1468,187 @@
   "sal": "",
   "link": "https://br.indeed.com/viewjob?jk=d21eeae6d8bd999d",
   "desc": "O Helpper usa o aplicativo para ver ofertas de atendimentos, aceitar, fazer check-in e receber pelo serviço prestado; o estabelecimento usa o portal para…"
+ },
+ {
+  "id": "indeed-77e82905535539ba",
+  "src": [
+   "Indeed"
+  ],
+  "tit": "Analise de Desenvolvimento de Sistemas [Ênfase Plataforma EAD]",
+  "emp": "CTC Tech",
+  "dia": "2026-12-29",
+  "loc_txt": "Brasília, DF",
+  "remoto": false,
+  "sal": "",
+  "link": "https://br.indeed.com/viewjob?jk=77e82905535539ba",
+  "desc": "Experiência em desenvolvimento de sistemas web. Desenvolver e manter funcionalidades em plataformas EAD. Elaborar consultas e realizar ajustes em bancos de…"
+ },
+ {
+  "id": "indeed-2720ec01c150196a",
+  "src": [
+   "Indeed"
+  ],
+  "tit": "Analista de Clima e Cultura",
+  "emp": "UBEC",
+  "dia": "2026-12-29",
+  "loc_txt": "Brasília, DF",
+  "remoto": false,
+  "sal": "",
+  "link": "https://br.indeed.com/viewjob?jk=2720ec01c150196a",
+  "desc": "Desejável pós- graduação ou especialização em gestão de pessoas, clima organizacional, cultura organizacional, qualidade de vida ou áreas afins."
+ },
+ {
+  "id": "indeed-d520ac3a331871d3",
+  "src": [
+   "Indeed"
+  ],
+  "tit": "Analista de Contas Médicas | Brasília",
+  "emp": "Rede D'Or",
+  "dia": "2026-12-29",
+  "loc_txt": "Brasília, DF",
+  "remoto": false,
+  "sal": "",
+  "link": "https://br.indeed.com/viewjob?jk=d520ac3a331871d3",
+  "desc": "Aos setores envolvidos no processo. Oferecemos treinamento inicial em horário comercial — é importante ter disponibilidade para essa etapa."
+ },
+ {
+  "id": "indeed-9be1e18a47485bf2",
+  "src": [
+   "Indeed"
+  ],
+  "tit": "Estagiário(a)",
+  "emp": "AUTOTRAC COMERCIO E TELECOMUNICACOES S/A",
+  "dia": "2026-12-29",
+  "loc_txt": "Brasília, DF",
+  "remoto": false,
+  "sal": "R$ 700/mês",
+  "link": "https://br.indeed.com/viewjob?jk=9be1e18a47485bf2",
+  "desc": "Estamos em busca de um(a) estagiario(a) para atuar na area de Tecnologia, apoiando atividades relacionadas ao desenvolvimento de sistemas, codificacao, testes e…"
+ },
+ {
+  "id": "indeed-e7c1ac69ff66981f",
+  "src": [
+   "Indeed"
+  ],
+  "tit": "|LOJAS RENNER| Auxiliar de Expedição - Terraço Shopping - DF",
+  "emp": "Lojas Renner",
+  "dia": "2026-12-29",
+  "loc_txt": "Brasília, DF",
+  "remoto": false,
+  "sal": "",
+  "link": "https://br.indeed.com/viewjob?jk=e7c1ac69ff66981f",
+  "desc": "Vale-Transporte e/ou Fretado para vagas dos nossos CDs*; Auxílio Home Office (para contratos de trabalho híbrido ou remoto)*;"
+ },
+ {
+  "id": "indeed-691c817ddb402c25",
+  "src": [
+   "Indeed"
+  ],
+  "tit": "Técnico de Rede",
+  "emp": "Carreiras AGE Fibra",
+  "dia": "2026-12-29",
+  "loc_txt": "Brasília, DF",
+  "remoto": false,
+  "sal": "R$ 2.487,55/mês",
+  "link": "https://br.indeed.com/viewjob?jk=691c817ddb402c25",
+  "desc": "Estamos em busca de um(a) Técnico(a) de Rede para integrar nosso time de Operações, atuando diretamente na instalação, manutenção e suporte da nossa…"
+ },
+ {
+  "id": "indeed-d3fb1dce2833df87",
+  "src": [
+   "Indeed"
+  ],
+  "tit": "Consultor de Vendas - Honda Brasília/DF",
+  "emp": "Empresas Revemar",
+  "dia": "2026-12-29",
+  "loc_txt": "Brasília, DF",
+  "remoto": false,
+  "sal": "",
+  "link": "https://br.indeed.com/viewjob?jk=d3fb1dce2833df87",
+  "desc": "Atualizar informações na agenda eletrônica do CRM, visando atualizações de dados."
+ },
+ {
+  "id": "indeed-13b843a374ddbd09",
+  "src": [
+   "Indeed"
+  ],
+  "tit": "OPERADOR DE ESTACIONAMENTO - CARREFOUR ÁGUAS CLARAS",
+  "emp": "Leve Mobilidade",
+  "dia": "2026-12-29",
+  "loc_txt": "Taguatinga, DF",
+  "remoto": false,
+  "sal": "R$ 1.710,18/mês",
+  "link": "https://br.indeed.com/viewjob?jk=13b843a374ddbd09",
+  "desc": "Estamos em busca de um(a) Operador(a) de Serviços para atuar no estacionamento da unidade. Atender clientes com cordialidade e oferecer suporte nas cancelas."
+ },
+ {
+  "id": "indeed-2a7cf8e07f8964bf",
+  "src": [
+   "Indeed"
+  ],
+  "tit": "Jovem Aprendiz",
+  "emp": "Grupo Ignição Digital",
+  "dia": "2026-12-29",
+  "loc_txt": "Brasília, DF",
+  "remoto": false,
+  "sal": "R$ 761,55/mês",
+  "link": "https://br.indeed.com/viewjob?jk=2a7cf8e07f8964bf",
+  "desc": "Aprender no dia a dia com profissionais experientes; Desenvolver habilidades práticas para o mercado de trabalho; Day off no mês do seu aniversário;"
+ },
+ {
+  "id": "indeed-40880111a5b2441e",
+  "src": [
+   "Indeed"
+  ],
+  "tit": "Gerente de Vendas",
+  "emp": "CiaToy Brinquedos",
+  "dia": "2026-12-29",
+  "loc_txt": "Brasília, DF",
+  "remoto": false,
+  "sal": "R$ 3.000 – R$ 4.000/mês",
+  "link": "https://br.indeed.com/viewjob?jk=40880111a5b2441e",
+  "desc": "Experiência comprovada em supervisão de vendas, preferencialmente no setor de varejo."
+ },
+ {
+  "id": "indeed-2e3834060fc4fa81",
+  "src": [
+   "Indeed"
+  ],
+  "tit": "Supervisor de Vendas",
+  "emp": "CiaToy Brinquedos",
+  "dia": "2026-12-29",
+  "loc_txt": "Brasília, DF",
+  "remoto": false,
+  "sal": "R$ 4.000 – R$ 5.000/mês",
+  "link": "https://br.indeed.com/viewjob?jk=2e3834060fc4fa81",
+  "desc": "Experiência comprovada em supervisão de vendas, preferencialmente no setor de varejo."
+ },
+ {
+  "id": "indeed-b43b7eb1dc53ce85",
+  "src": [
+   "Indeed"
+  ],
+  "tit": "Assistente Contábil Fiscal | Brasília - DF",
+  "emp": "Mais Pet Planos Veterinários",
+  "dia": "2026-12-29",
+  "loc_txt": "Brasília, DF",
+  "remoto": false,
+  "sal": "",
+  "link": "https://br.indeed.com/viewjob?jk=b43b7eb1dc53ce85",
+  "desc": "A +Pet é uma plataforma completa de saúde para o seu pet. Mas o projeto é ir muito além."
+ },
+ {
+  "id": "indeed-67b3cb20decb9da4",
+  "src": [
+   "Indeed"
+  ],
+  "tit": "FARMACÊUTICO (A) - GUARA / BRASILIA ( DF )",
+  "emp": "Grupo DPSP – Drogarias Pacheco São Paulo",
+  "dia": "2026-12-29",
+  "loc_txt": "Brasília, DF",
+  "remoto": false,
+  "sal": "",
+  "link": "https://br.indeed.com/viewjob?jk=67b3cb20decb9da4",
+  "desc": "Verificar o cumprimento dos procedimentos técnico-legais, garantindo conformidade com legislações e boas práticas;"
  }
 ]
