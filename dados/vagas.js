@@ -1,7 +1,59 @@
 // Arquivo reescrito pela automação a cada rodada. Não editar à mão.
 window.VAGAS_DADOS = {
- "atualizado_em": "2026-12-29T12:10:26-03:00",
+ "atualizado_em": "2026-12-29T12:57:52-03:00",
  "vagas": [
+  {
+   "id": "linkedin-post-97f15bc3424c",
+   "dia": "2026-12-29",
+   "titulo": "Analista de Dados Júnior | Analista de Negócios | BI | SQL · Power BI | Excel",
+   "empresa": "Renata Soares Ferreira",
+   "contrato": "Não informado",
+   "local": "Brasil",
+   "modalidade": "Remoto",
+   "plataformas": [
+    "LinkedIn (post)"
+   ],
+   "link": "https://www.linkedin.com/feed/",
+   "links": {
+    "LinkedIn (post)": "https://www.linkedin.com/feed/"
+   },
+   "descricao": "Renata Soares Ferreira\n • 2º\nAnalista de Dados Júnior | Analista de Negócios | BI | SQL · Power BI | Excel\n1 h • \nSeguir\nOi! Tudo bem? Coloquei no ar meu portfólio de análise de dados, com projetos em Power BI, SQL e Excel: https://lnkd.in/drztCvxE\nEstou buscando uma vaga de Analista de Dados Júnior, remota ou híbrida. Se souber de alguma oportunidade ou puder me dar uma opinião sobre os projetos, vou ficar muito feliz. Obrigada!\n… mais\nFelipe Matos e mais 3 pessoas reagiram\nFelipe Matos e mais 3 pessoas\nGostar\nComentar\nCompartilhar\nEnviar",
+   "tipo": "analista",
+   "internacional": false,
+   "salario": {
+    "valor": "R$ 4.000 – R$ 6.000/mês",
+    "origem": "pesquisado",
+    "fonte_nome": "Estimativa de mercado por cargo e nível (JobRise 2026 / Jooble); a empresa não divulga faixa",
+    "fonte_url": "https://jobrise.io/pt/blog/tabela-de-salarios-tech-brasil-2026/"
+   },
+   "curriculo": "curriculos/linkedin-post-97f15bc3424c.pdf"
+  },
+  {
+   "id": "linkedin-post-3e36a0a29a92",
+   "dia": "2026-12-29",
+   "titulo": "ESTAMOS CONTRATANDO! | DATA ANALYST JUNIOR",
+   "empresa": "Anamaria Agudelo",
+   "contrato": "Não informado",
+   "local": "Brasil",
+   "modalidade": "Remoto",
+   "plataformas": [
+    "LinkedIn (post)"
+   ],
+   "link": "mailto:seleccion@softgic.co",
+   "links": {
+    "LinkedIn (post)": "mailto:seleccion@softgic.co"
+   },
+   "descricao": "Anamaria Agudelo\n• 3º e +\n--\n1 h • \nSeguir\n🚀 ¡ESTAMOS CONTRATANDO! | DATA ANALYST JUNIOR\n¿Tienes experiencia en análisis de datos, Power BI y SQL? ¡Esta oportunidad es para ti!\nEn Softgic buscamos un Analista de Datos Junior que contribuya a garantizar la calidad de la información y transformar las necesidades del negocio en indicadores.\n💻 ¿Qué buscamos?\n2 años de experiencia en el sector bancario o retail.\nManejo de Power BI y SQL.\nConocimientos en calidad y documentación de datos.\nConstrucción de indicadores de negocio.\nValidación de información e identificación de inconsistencias.\n💰 Salario: $1.800-2.000 USD\n🏠 Modalidad: 100% remota.\n📄 Contrato: término indefinido.\n📅 Duración estimada del proyecto: 2 años.\n🗓️ Inicio: semana del 11 de enero.\n🗣️ No se requiere inglés.\n📩 Envía tu hoja de vida a (contato no post) con el asunto \"Data Analyst Junior\".\n¿Conoces a alguien que cumpla con este perfil? Etiquétalo en los comentarios o comparte esta oportunidad con tu red.\n#Hiring #DataAnalyst #PowerBI #SQL #AnalistaDeDatos #RemoteJobs #EmpleoColombia #Softgic\n… mais\nExibir tradução\n22 reações\n22\n3 comentários\n3 comentários\n•\n4 compartilhamentos\n4 compartilhamentos\nGostar\nComentar\nCompartilhar\nEnviar",
+   "tipo": "analista",
+   "internacional": false,
+   "salario": {
+    "valor": "R$ 4.000 – R$ 6.000/mês",
+    "origem": "pesquisado",
+    "fonte_nome": "Estimativa de mercado por cargo e nível (JobRise 2026 / Jooble); a empresa não divulga faixa",
+    "fonte_url": "https://jobrise.io/pt/blog/tabela-de-salarios-tech-brasil-2026/"
+   },
+   "curriculo": "curriculos/linkedin-post-3e36a0a29a92.pdf"
+  },
   {
    "id": "linkedin-post-102dbd25f23f",
    "dia": "2026-12-28",

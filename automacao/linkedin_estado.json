@@ -2915,6 +2915,22 @@
 "4506876701": {
 "d": "2026-12-29",
 "v": 3
+},
+"4505303122": {
+"d": "2026-12-29",
+"v": 3
+},
+"4496337399": {
+"d": "2026-12-29",
+"v": 3
+},
+"4499455847": {
+"d": "2026-12-29",
+"v": 3
+},
+"4499452877": {
+"d": "2026-12-29",
+"v": 3
 }
 },
 "pares": {
@@ -2943,21 +2959,21 @@
 "analista de indicadores|Brasília, Distrito Federal, Brasil": "2026-12-29",
 "especialista em dados|Brasil": "2026-12-29",
 "dba|Brasília, Distrito Federal, Brasil": "2026-12-29",
-"administrador de banco de dados|Brasil": "2026-12-28",
-"administrador de banco de dados|Brasília, Distrito Federal, Brasil": "2026-12-28",
-"dba sql server|Brasília, Distrito Federal, Brasil": "2026-12-28",
-"dba pleno|Brasília, Distrito Federal, Brasil": "2026-12-28",
+"administrador de banco de dados|Brasil": "2026-12-29",
+"administrador de banco de dados|Brasília, Distrito Federal, Brasil": "2026-12-29",
+"dba sql server|Brasília, Distrito Federal, Brasil": "2026-12-29",
+"dba pleno|Brasília, Distrito Federal, Brasil": "2026-12-29",
 "dba junior|Brasil": "2026-12-28",
-"dba junior|Brasília, Distrito Federal, Brasil": "2026-12-28",
-"dba pleno|Brasil": "2026-12-28",
+"dba junior|Brasília, Distrito Federal, Brasil": "2026-12-29",
+"dba pleno|Brasil": "2026-12-29",
 "dba|Brasil": "2026-12-29",
-"analista de banco de dados|Brasília, Distrito Federal, Brasil": "2026-12-28",
-"engenheiro de banco de dados|Brasil": "2026-12-28",
-"engenheiro de banco de dados|Brasília, Distrito Federal, Brasil": "2026-12-28",
+"analista de banco de dados|Brasília, Distrito Federal, Brasil": "2026-12-29",
+"engenheiro de banco de dados|Brasil": "2026-12-29",
+"engenheiro de banco de dados|Brasília, Distrito Federal, Brasil": "2026-12-29",
 "especialista em banco de dados|Brasil": "2026-12-28",
 "especialista em banco de dados|Brasília, Distrito Federal, Brasil": "2026-12-28",
 "administrador de dados|Brasília, Distrito Federal, Brasil": "2026-12-28",
-"analista de banco de dados|Brasil": "2026-12-28",
+"analista de banco de dados|Brasil": "2026-12-29",
 "administrador de dados|Brasil": "2026-12-28",
 "database administrator|Brasil": "2026-12-28",
 "database administrator|Brasília, Distrito Federal, Brasil": "2026-12-28",
@@ -2965,7 +2981,7 @@
 "database engineer|Brasília, Distrito Federal, Brasil": "2026-12-28",
 "sql server|Brasil": "2026-12-28",
 "sql server|Brasília, Distrito Federal, Brasil": "2026-12-28",
-"dba sql server|Brasil": "2026-12-28",
+"dba sql server|Brasil": "2026-12-29",
 "desenvolvedor sql|Brasil": "2026-12-28",
 "desenvolvedor sql|Brasília, Distrito Federal, Brasil": "2026-12-28",
 "sql developer|Brasil": "2026-12-28",
