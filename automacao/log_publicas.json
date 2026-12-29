@@ -8,7 +8,7 @@
   },
   "Sólides": {
    "ok": true,
-   "requisicoes": 50,
+   "requisicoes": 49,
    "aprovadas": 1
   },
   "Trampos": {
@@ -19,12 +19,12 @@
  },
  "brutas": {
   "Gupy": {
-   "n": 303,
-   "mais_recente": "2026-12-28"
+   "n": 304,
+   "mais_recente": "2026-12-29"
   }
  },
  "total_aprovadas": 2,
- "ultima_ok": "2026-12-28",
+ "ultima_ok": "2026-12-29",
  "descartes": {
   "local": {
    "n": 6,
@@ -37,13 +37,13 @@
    ]
   },
   "cargo/nível": {
-   "n": 77,
+   "n": 78,
    "ex": [
     "Pessoa Analista de Dados e Modelagem Sênior | NIP - MidCorp",
+    "Arquiteto de Dados Especialista",
     "Especialista de Produtos de Dados",
     "Especialista Cientista de Dados",
-    "Analista de Suporte de Banco de Dados Mainframe - Sênior",
-    "GESTOR DE ESTOQUE"
+    "Analista de Suporte de Banco de Dados Mainframe - Sênior"
    ]
   },
   "pcd": {
