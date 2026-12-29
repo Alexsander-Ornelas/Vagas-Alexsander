@@ -1,26 +1,15 @@
 {
- "quando": "2026-12-28T20:48:36-03:00",
+ "quando": "2026-12-28T21:09:50-03:00",
  "novas": [
   {
-   "id": "linkedin-4505048205",
-   "titulo": "Engenheiro de Dados I - Estratégia de Dados | Grupo Autoglass",
-   "empresa": "Grupo Autoglass",
-   "plataforma": "LinkedIn"
-  },
-  {
-   "id": "linkedin-post-f3c002f2b244",
-   "titulo": "NOVA VAGA | Engenheiro de Dados – Google Cloud – Home Office",
-   "empresa": "ViUmaVaga Tech Hub",
-   "plataforma": "LinkedIn (post)"
-  },
-  {
-   "id": "linkedin-post-335bf01bef04",
-   "titulo": "Engenheiro de Dados I - Estratégia de Dados \\| Grupo Autoglass",
-   "empresa": "Todas as Vagas",
-   "plataforma": "LinkedIn (post)"
+   "id": "solides-971433",
+   "titulo": "DBA SQL Server Pleno",
+   "empresa": "Empresa confidencial",
+   "plataforma": "Sólides"
   }
  ],
  "buscas": [
-  "busca_local.json"
+  "busca_publicas.json",
+  "busca_email_ok.json"
  ]
 }

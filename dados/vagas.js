@@ -1,6 +1,6 @@
 // Arquivo reescrito pela automação a cada rodada. Não editar à mão.
 window.VAGAS_DADOS = {
- "atualizado_em": "2026-12-28T20:48:36-03:00",
+ "atualizado_em": "2026-12-28T21:09:50-03:00",
  "vagas": [
   {
    "id": "linkedin-post-f3c002f2b244",
@@ -94,11 +94,13 @@ window.VAGAS_DADOS = {
    "local": "Brasil",
    "modalidade": "Remoto",
    "plataformas": [
-    "LinkedIn"
+    "LinkedIn",
+    "Gupy"
    ],
    "link": "https://www.linkedin.com/jobs/view/4505048205/",
    "links": {
-    "LinkedIn": "https://www.linkedin.com/jobs/view/4505048205/"
+    "LinkedIn": "https://www.linkedin.com/jobs/view/4505048205/",
+    "Gupy": "https://autoglasstech.gupy.io/job/eyJqb2JJZCI6MTMwNjMyODYsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0="
    },
    "descricao": "Olá!\nJá imaginou construir sua carreira em uma empresa com mais de 6.000 colaboradores, que acredita no potencial das pessoas e investe continuamente em desenvolvimento, inovação e excelência?\nEstamos em busca de um(a) Engenheiro de Dados I para fortalecer nossa equipe e contribuir com a transformação e integração de dados, garantindo consistência e suporte às análises da empresa.\nSe você se identifica com esse propósito e busca um ambiente desafiador, inovador e cheio de oportunidades para evoluir, queremos conhecer você.\nVenha fazer parte dessa história e crescer com a gente!\n Responsabilidades e atribuições\n - Desenvolver e manter pipelines de dados de baixa complexidade\n- Apoiar na sustentação dos ambientes de dados analíticos;\n- Apoiar na limpeza, transformação e integração de dados;\n- Executar rotinas simples de carga e atualização de dados;\n- Acompanhar a operação de serviços de integração;\n- Validar a integridade dos dados disponibilizados para análises;\n- Documentar processos e fluxos sob sua responsabilidade;\n- Apoiar na resolução de incidentes básicos relacionados a dados;\n- Colaborar com a equipe em atividades de melhoria contínua;\n- Executar outras atividades correlatas.\n Requisitos e qualificações\n - Ensino Superior completo ou em andamento em áreas de Tecnologia, Engenharia, Ciência da Computação ou correlatas;\n- Conhecimento básico em SQL;\n- Noções de integração de dados (ETL/ELT);\n- Conhecimento básico em ferramentas de cloud (AWS, GCP ou Azure);\n- Noções de programação em Python ou linguagem correlata.\n Valorizamos se você tiver:\n - Experiência em engenharia ou análise de dados;\n- Conhecimento em ambientes de Big Data (Spark, EMR ou similares);\n- Oracle: PL/SQL e ODI;\n- Airflow ou outro orquestrador;\n- Docker, Git e CI/CD;\n- Dbt e testes de qualidade de dados;\n- CDC e replicação: AWS DMS, Debezium.\n Informações adicionais\n O que a Autoglass proporciona? \n - Pra cuidar da sua saúde física e mental:\n 🩺 Plano de saúde Unimed, extensivos a seus dependentes;\n🦷Plano odontológico opcional extensivo à dependentes;\n💙 Atendimento psicológico e nutricional;\n💙 Seguro de vida;\n💙 Programa da Gestante com licença maternidade estendida;\n💙 Espaço Cuidar - Salão de beleza;\n🏋️‍♀️ Wellhub (desconto em academias);\n💆 Para tornar o seu dia mais leve, na Autoglass você recebe massagem relaxante em seu posto de trabalho.\n - Pra apoiar seu dia a dia:\n 🚌 Vale-transporte;\n🛒 Vale Refeição e Alimentação (Cartão Ifood Benefícios);\n📚 Descontos em creches e escolas para ",
    "tipo": "engenheiro",
@@ -111,6 +113,32 @@ window.VAGAS_DADOS = {
     "fonte_url": "https://jobrise.io/pt/blog/tabela-de-salarios-tech-brasil-2026/"
    },
    "curriculo": "curriculos/linkedin-4505048205.pdf"
+  },
+  {
+   "id": "solides-971433",
+   "dia": "2026-12-27",
+   "titulo": "DBA SQL Server Pleno",
+   "empresa": "Empresa confidencial",
+   "contrato": "CLT",
+   "local": "Brasil",
+   "modalidade": "Remoto",
+   "plataformas": [
+    "Sólides"
+   ],
+   "link": "https://vagas.solides.com.br/vaga/971433?origem=portal",
+   "links": {
+    "Sólides": "https://vagas.solides.com.br/vaga/971433?origem=portal"
+   },
+   "descricao": "Buscamos uma pessoa DBA SQL Server Pleno para atuar na sustentação de ambientes de produção de diferentes clientes. Você vai acompanhar alertas, conduzir o primeiro atendimento de incidentes na madrugada e executar atividades programadas, com apoio do time de especialistas quando precisar escalar.\n Responsabilidades\n- Monitorar ambientes SQL Server, avaliar a criticidade dos alertas e priorizar os atendimentos.\n- Diagnosticar incidentes de disponibilidade e performance, incluindo lentidão, bloqueios, deadlocks e consumo de recursos.\n- Administrar rotinas de backup, restore e recuperação de bancos de dados.\n- Acompanhar jobs no SQL Server Agent, investigar falhas e validar a execução das rotinas.\n- Executar manutenções programadas, administrar acessos e permissões e acompanhar ambientes com Always On e Log Shipping.\n- Registrar as ações realizadas, comunicar o status dos incidentes e repassar as pendências ao próximo turno.\n Requisitos\n- Experiência prática como DBA SQL Server em ambientes de produção.\n- Vivência com backup e restore, SQL Server Agent e diagnóstico de problemas de performance.\n- Conhecimento em instalação, configuração e manutenção de instâncias SQL Server.\n- Conhecimento em Always On Availability Groups e Log Shipping.\n- Autonomia para conduzir o primeiro atendimento e acionar especialistas com as informações do diagnóstico.\n- Disponibilidade para a integração em horário comercial e para atuar no turno noturno.\n Diferenciais\n- Experiência com Failover Cluster Instance (FCI).\n- Vivência em consultoria, atendimento multicliente ou ambientes de missão crítica.\n- Automação de rotinas administrativas com T-SQL ou PowerShell.",
+   "tipo": "dba",
+   "internacional": false,
+   "salario": {
+    "valor": "R$ 7.000 – R$ 10.000/mês",
+    "origem": "pesquisado",
+    "fonte_nome": "Estimativa de mercado por cargo e nível (JobRise 2026 / Jooble); a empresa não divulga faixa",
+    "fonte_url": "https://jobrise.io/pt/blog/tabela-de-salarios-tech-brasil-2026/"
+   },
+   "curriculo": "curriculos/solides-971433.pdf"
   },
   {
    "id": "linkedin-post-6bd03885cf03",

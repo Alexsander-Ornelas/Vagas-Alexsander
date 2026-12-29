@@ -1,15 +1,15 @@
 {
- "desde": "2026-12-26",
+ "desde": "2026-12-27",
  "plataformas": {
   "Gupy": {
    "ok": true,
    "requisicoes": 64,
-   "aprovadas": 0
+   "aprovadas": 1
   },
   "Sólides": {
    "ok": true,
-   "requisicoes": 32,
-   "aprovadas": 0
+   "requisicoes": 50,
+   "aprovadas": 1
   },
   "Trampos": {
    "ok": true,
@@ -19,21 +19,37 @@
  },
  "brutas": {
   "Gupy": {
-   "n": 308,
-   "mais_recente": "2026-12-23"
+   "n": 303,
+   "mais_recente": "2026-12-28"
   }
  },
- "total_aprovadas": 0,
+ "total_aprovadas": 2,
  "ultima_ok": "2026-12-28",
  "descartes": {
-  "cargo/nível": {
-   "n": 7,
+  "local": {
+   "n": 6,
    "ex": [
-    "Biomédico - Analista Clínico",
-    "ANALISTA CONTÁBIL ",
-    "Analista de Transportes e Distribuição Pleno (PJ) - Híbrido",
-    "Analista de Gestão de Pessoas",
-    "Analista de CRM com Foco em Salesforce"
+    "Analista de Governança de Dados Jr",
+    "Analista de Monitoramento, Avaliação e Dados Pleno (Observat",
+    "ANALISTA DE DADOS TRIBUTARIO PL",
+    "ANALISTA DE DADOS PL - SÃO PAULO",
+    "Analista de Dados"
+   ]
+  },
+  "cargo/nível": {
+   "n": 77,
+   "ex": [
+    "Pessoa Analista de Dados e Modelagem Sênior | NIP - MidCorp",
+    "Especialista de Produtos de Dados",
+    "Especialista Cientista de Dados",
+    "Analista de Suporte de Banco de Dados Mainframe - Sênior",
+    "GESTOR DE ESTOQUE"
+   ]
+  },
+  "pcd": {
+   "n": 1,
+   "ex": [
+    "Engenheiro de Dados Junior (Ribeirão Preto) - Grupo EBEG"
    ]
   }
  }
