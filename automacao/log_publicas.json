@@ -1,15 +1,14 @@
 {
- "desde": "2026-12-27",
+ "desde": "2026-12-28",
  "plataformas": {
   "Gupy": {
    "ok": true,
    "requisicoes": 64,
    "aprovadas": 1
   },
-  "Sólides": {
-   "ok": true,
-   "requisicoes": 49,
-   "aprovadas": 1
+  "solides": {
+   "ok": false,
+   "erro": "ReadTimeout(ReadTimeoutError(\"HTTPSConnectionPool(host='vagas.solides.com.br', port=443): Read timed out. (read timeout=30)\"))"
   },
   "Trampos": {
    "ok": true,
@@ -19,31 +18,31 @@
  },
  "brutas": {
   "Gupy": {
-   "n": 304,
+   "n": 305,
    "mais_recente": "2026-12-29"
   }
  },
- "total_aprovadas": 2,
+ "total_aprovadas": 1,
  "ultima_ok": "2026-12-29",
  "descartes": {
   "local": {
-   "n": 6,
+   "n": 7,
    "ex": [
+    "Analista de Dados Pl -Power BI - Barueri",
     "Analista de Governança de Dados Jr",
     "Analista de Monitoramento, Avaliação e Dados Pleno (Observat",
     "ANALISTA DE DADOS TRIBUTARIO PL",
-    "ANALISTA DE DADOS PL - SÃO PAULO",
-    "Analista de Dados"
+    "ANALISTA DE DADOS PL - SÃO PAULO"
    ]
   },
   "cargo/nível": {
-   "n": 78,
+   "n": 23,
    "ex": [
     "Pessoa Analista de Dados e Modelagem Sênior | NIP - MidCorp",
+    "Analista de Informações Gerenciais Sr  ",
     "Arquiteto de Dados Especialista",
     "Especialista de Produtos de Dados",
-    "Especialista Cientista de Dados",
-    "Analista de Suporte de Banco de Dados Mainframe - Sênior"
+    "Especialista Cientista de Dados"
    ]
   },
   "pcd": {
