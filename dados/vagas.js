@@ -1,7 +1,33 @@
 // Arquivo reescrito pela automação a cada rodada. Não editar à mão.
 window.VAGAS_DADOS = {
- "atualizado_em": "2026-12-29T04:15:31-03:00",
+ "atualizado_em": "2026-12-29T05:01:58-03:00",
  "vagas": [
+  {
+   "id": "linkedin-post-8261ace13913",
+   "dia": "2026-12-29",
+   "titulo": "Grupo Autoglass Tech contrata Engenheiro de Dados I em home office",
+   "empresa": "EmpregosTec",
+   "contrato": "CLT",
+   "local": "Brasil",
+   "modalidade": "Remoto",
+   "plataformas": [
+    "LinkedIn (post)"
+   ],
+   "link": "https://www.linkedin.com/feed/",
+   "links": {
+    "LinkedIn (post)": "https://www.linkedin.com/feed/"
+   },
+   "descricao": "EmpregosTec\n4 h • \nSeguir\n🏠✅ Nova Vaga Remota Encontrada!\nVaga 100% remota de Engenheiro de Dados I na Grupo Autoglass Tech com contratação CLT \\(efetivo\\). Veja atividades, requisitos e como se candidatar.\n👉🏻 https://lnkd.in/dx8iyPDm\n#homeoffice #vagaremota\n… mais\nGrupo Autoglass Tech contrata Engenheiro de Dados I em home office\nGrupo Autoglass Tech contrata Engenheiro de Dados I em home office\nquerohome.com.br\nGostar\nComentar\nCompartilhar\nEnviar",
+   "tipo": "engenheiro",
+   "internacional": false,
+   "salario": {
+    "valor": "R$ 5.000 – R$ 7.000/mês",
+    "origem": "pesquisado",
+    "fonte_nome": "Estimativa de mercado por cargo e nível (JobRise 2026 / Jooble); a empresa não divulga faixa",
+    "fonte_url": "https://jobrise.io/pt/blog/tabela-de-salarios-tech-brasil-2026/"
+   },
+   "curriculo": "curriculos/linkedin-post-8261ace13913.pdf"
+  },
   {
    "id": "linkedin-post-f3c002f2b244",
    "dia": "2026-12-28",
