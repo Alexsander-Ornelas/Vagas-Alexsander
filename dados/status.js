@@ -1,6 +1,6 @@
 // Arquivo reescrito pela automação. Não editar à mão.
 window.STATUS_DADOS = {
- "atualizado_em": "2026-12-28T12:13:25-03:00",
+ "atualizado_em": "2026-12-29T12:02:59-03:00",
  "candidaturas": [
   {
    "titulo": "Engenheiro de Dados SR (Integração SAP)",
@@ -3088,6 +3088,22 @@ window.STATUS_DADOS = {
    "link": "https://www.linkedin.com/feed/",
    "automatica": true,
    "aplicada_em": "2026-12-28T12:13:25-03:00"
+  },
+  {
+   "titulo": "Engenheiro de Dados I - Estratégia de Dados | Grupo Autoglass",
+   "empresa": "Grupo Autoglass",
+   "local": "Brasil · Remoto",
+   "plataforma": "LinkedIn",
+   "candidatura": "29/12/2026",
+   "data_aprox": "2026-12-29",
+   "status": "Aguardando retorno",
+   "etapa": "Candidatura enviada pela automação (pedido pelo site)",
+   "etapa_atual": null,
+   "etapas_total": null,
+   "observacao": "",
+   "link": "https://www.linkedin.com/jobs/view/4505048205/",
+   "automatica": true,
+   "aplicada_em": "2026-12-29T12:02:59-03:00"
   }
  ],
  "plataformas": [

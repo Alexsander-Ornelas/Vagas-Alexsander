@@ -1714,5 +1714,17 @@
   "chave": "empregando rj|grupo autoglass tech contrata engenheiro de dados i em home office",
   "motivo": "Duplicada: mesma vaga de Grupo Autoglass (linkedin-4505048205)",
   "em": "2026-12-29"
+ },
+ {
+  "id": "linkedin-post-8261ace13913",
+  "chave": "empregostec|grupo autoglass tech contrata engenheiro de dados i em home office",
+  "motivo": "Duplicada: mesma vaga Engenheiro de Dados I Grupo Autoglass (linkedin-4505048205), vinda de agregador",
+  "em": "2026-12-29"
+ },
+ {
+  "id": "linkedin-post-f3c002f2b244",
+  "chave": "viumavaga tech hub|nova vaga engenheiro de dados google cloud home office",
+  "motivo": "Exige certificação Google Cloud Professional Data Engineer e stack GCP (Dataflow, Pub/Sub, BigQuery avançado, Dataplex) que o Alexsander não tem; candidatura só por e-mail",
+  "em": "2026-12-29"
  }
 ]

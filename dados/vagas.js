@@ -3,58 +3,6 @@ window.VAGAS_DADOS = {
  "atualizado_em": "2026-12-29T08:45:07-03:00",
  "vagas": [
   {
-   "id": "linkedin-post-8261ace13913",
-   "dia": "2026-12-29",
-   "titulo": "Grupo Autoglass Tech contrata Engenheiro de Dados I em home office",
-   "empresa": "EmpregosTec",
-   "contrato": "CLT",
-   "local": "Brasil",
-   "modalidade": "Remoto",
-   "plataformas": [
-    "LinkedIn (post)"
-   ],
-   "link": "https://www.linkedin.com/feed/",
-   "links": {
-    "LinkedIn (post)": "https://www.linkedin.com/feed/"
-   },
-   "descricao": "EmpregosTec\n4 h • \nSeguir\n🏠✅ Nova Vaga Remota Encontrada!\nVaga 100% remota de Engenheiro de Dados I na Grupo Autoglass Tech com contratação CLT \\(efetivo\\). Veja atividades, requisitos e como se candidatar.\n👉🏻 https://lnkd.in/dx8iyPDm\n#homeoffice #vagaremota\n… mais\nGrupo Autoglass Tech contrata Engenheiro de Dados I em home office\nGrupo Autoglass Tech contrata Engenheiro de Dados I em home office\nquerohome.com.br\nGostar\nComentar\nCompartilhar\nEnviar",
-   "tipo": "engenheiro",
-   "internacional": false,
-   "salario": {
-    "valor": "R$ 5.000 – R$ 7.000/mês",
-    "origem": "pesquisado",
-    "fonte_nome": "Estimativa de mercado por cargo e nível (JobRise 2026 / Jooble); a empresa não divulga faixa",
-    "fonte_url": "https://jobrise.io/pt/blog/tabela-de-salarios-tech-brasil-2026/"
-   },
-   "curriculo": "curriculos/linkedin-post-8261ace13913.pdf"
-  },
-  {
-   "id": "linkedin-post-f3c002f2b244",
-   "dia": "2026-12-28",
-   "titulo": "NOVA VAGA | Engenheiro de Dados – Google Cloud – Home Office",
-   "empresa": "ViUmaVaga Tech Hub",
-   "contrato": "Não informado",
-   "local": "Brasil",
-   "modalidade": "Remoto",
-   "plataformas": [
-    "LinkedIn (post)"
-   ],
-   "link": "https://www.linkedin.com/feed/",
-   "links": {
-    "LinkedIn (post)": "https://www.linkedin.com/feed/"
-   },
-   "descricao": "ViUmaVaga Tech Hub\n47 min • \nSeguir\nNOVA VAGA | Engenheiro de Dados – Google Cloud – Home Office\n🧰 Pede GCP, Airflow. Mais informações abaixo 👇\nRemoto / Engenheiro de Dados GCP: pipelines batch e streaming com Dataflow, BigQuery, Pub/Sub e Airflow.\nVeja a vaga completa e confira outras oportunidades recentes, além das ferramentas gratuitas disponíveis para você no Conecta:\nhttps://lnkd.in/ehgf9Fwz\n… mais\nGostar\nComentar\nCompartilhar\nEnviar",
-   "tipo": "engenheiro",
-   "internacional": false,
-   "salario": {
-    "valor": "R$ 9.000 – R$ 13.000/mês",
-    "origem": "pesquisado",
-    "fonte_nome": "Estimativa de mercado por cargo e nível (JobRise 2026 / Jooble); a empresa não divulga faixa",
-    "fonte_url": "https://jobrise.io/pt/blog/tabela-de-salarios-tech-brasil-2026/"
-   },
-   "curriculo": "curriculos/linkedin-post-f3c002f2b244.pdf"
-  },
-  {
    "id": "linkedin-post-102dbd25f23f",
    "dia": "2026-12-28",
    "titulo": "VAGA: Analista de BI",
@@ -112,7 +60,12 @@ window.VAGAS_DADOS = {
     "fonte_nome": "Estimativa de mercado por cargo e nível (JobRise 2026 / Jooble); a empresa não divulga faixa",
     "fonte_url": "https://jobrise.io/pt/blog/tabela-de-salarios-tech-brasil-2026/"
    },
-   "curriculo": "curriculos/linkedin-4505048205.pdf"
+   "curriculo": "curriculos/linkedin-4505048205.pdf",
+   "candidatura": {
+    "status": "enviada",
+    "data": "2026-12-29",
+    "aplicada_em": "2026-12-29T12:02:59-03:00"
+   }
   },
   {
    "id": "linkedin-post-6bd03885cf03",
