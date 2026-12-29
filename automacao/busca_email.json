@@ -1650,5 +1650,145 @@
   "sal": "",
   "link": "https://br.indeed.com/viewjob?jk=67b3cb20decb9da4",
   "desc": "Verificar o cumprimento dos procedimentos técnico-legais, garantindo conformidade com legislações e boas práticas;"
+ },
+ {
+  "id": "indeed-3d839d24778f6a3b",
+  "src": [
+   "Indeed"
+  ],
+  "tit": "Engenheiro de Dados I - Estratégia de Dados | Grupo Autoglass",
+  "emp": "Grupo Autoglass Tech",
+  "dia": "2026-12-29",
+  "loc_txt": "Remoto",
+  "remoto": true,
+  "sal": "",
+  "link": "https://br.indeed.com/viewjob?jk=3d839d24778f6a3b",
+  "desc": "Acompanhar a operação de serviços de integração; Dbt e testes de qualidade de dados; Desenvolver e manter pipelines de dados de baixa complexidade."
+ },
+ {
+  "id": "indeed-7bd1dcbdce059abb",
+  "src": [
+   "Indeed"
+  ],
+  "tit": "Analista Sênior de Motor de Crédito",
+  "emp": "iFood",
+  "dia": "2026-12-29",
+  "loc_txt": "Remoto",
+  "remoto": true,
+  "sal": "",
+  "link": "https://br.indeed.com/viewjob?jk=7bd1dcbdce059abb",
+  "desc": "Conhecimento de SQL para manipulação e análise de dados; Domínio de Python para parametrização do motor de crédito;"
+ },
+ {
+  "id": "indeed-817c184aa4cd1bcc",
+  "src": [
+   "Indeed"
+  ],
+  "tit": "Especialista de Mídia de Performance",
+  "emp": "Clicksign",
+  "dia": "2026-12-29",
+  "loc_txt": "Remoto",
+  "remoto": true,
+  "sal": "",
+  "link": "https://br.indeed.com/viewjob?jk=817c184aa4cd1bcc",
+  "desc": "Experiência no uso de ferramentas de visualização de dados (Looker Studio, Power BI, etc). 3 anos de experiência comprovada na gestão de campanhas pagas;"
+ },
+ {
+  "id": "indeed-16dd720c92a9b29f",
+  "src": [
+   "Indeed"
+  ],
+  "tit": "Gerente de Projetos de TI | D&T Support Functions",
+  "emp": "3CON | IT & Digital",
+  "dia": "2026-12-29",
+  "loc_txt": "Remoto",
+  "remoto": true,
+  "sal": "",
+  "link": "https://br.indeed.com/viewjob?jk=16dd720c92a9b29f",
+  "desc": "Conhecimento de ferramentas de planejamento e gestão de projetos, especialmente MS Project. Monitorar indicadores de performance e eficiência dos projetos,…"
+ },
+ {
+  "id": "indeed-99a8bd24254dbd43",
+  "src": [
+   "Indeed"
+  ],
+  "tit": "Bling | Desenvolvedor Pleno|Golang |Plataforma |Remoto",
+  "emp": "LWSA",
+  "dia": "2026-12-29",
+  "loc_txt": "Remoto",
+  "remoto": true,
+  "sal": "",
+  "link": "https://br.indeed.com/viewjob?jk=99a8bd24254dbd43",
+  "desc": "Domínio de versionamento com GitHub e vivência com pipelines de CI/CD; Sobre o Bling O Bling é o coração operacional de milhares de PMEs."
+ },
+ {
+  "id": "indeed-a07491695264fb99",
+  "src": [
+   "Indeed"
+  ],
+  "tit": "Pessoa Gerente de Operações | Suporte e Projetos",
+  "emp": "Way2 Technology",
+  "dia": "2026-12-29",
+  "loc_txt": "Remoto",
+  "remoto": true,
+  "sal": "",
+  "link": "https://br.indeed.com/viewjob?jk=a07491695264fb99",
+  "desc": "Ensino superior completo em Ciência da Computação, Sistemas de Informação, Tecnologia da Informação, Engenharia de Energia, Engenharia Elétrica, Sistemas de…"
+ },
+ {
+  "id": "indeed-f638dfd83089de6f",
+  "src": [
+   "Indeed"
+  ],
+  "tit": "Analista de Atendimento (Retenção)",
+  "emp": "Mercos",
+  "dia": "2026-12-29",
+  "loc_txt": "Remoto",
+  "remoto": true,
+  "sal": "",
+  "link": "https://br.indeed.com/viewjob?jk=f638dfd83089de6f",
+  "desc": "Convidamos você a conhecer mais sobre o que estamos construindo ao longo destes mais de 16 anos de história. Vacina contra gripe todos os anos (opcional)."
+ },
+ {
+  "id": "indeed-32d2d7fe60fcadc7",
+  "src": [
+   "Indeed"
+  ],
+  "tit": "CAS | Engenheiro de software Sr",
+  "emp": "Sicredi",
+  "dia": "2026-12-29",
+  "loc_txt": "Remoto",
+  "remoto": true,
+  "sal": "",
+  "link": "https://br.indeed.com/viewjob?jk=32d2d7fe60fcadc7",
+  "desc": "Nessa oportunidade, convidamos você a compor um time de produto e construir a nossa experiência. Programação Java orientada a objetos, Design Patterns;"
+ },
+ {
+  "id": "indeed-065579e8fa40e187",
+  "src": [
+   "Indeed"
+  ],
+  "tit": "Pessoa Desenvolvedora Fullstack (.NET) Pleno",
+  "emp": "Way2 Technology",
+  "dia": "2026-12-29",
+  "loc_txt": "Remoto",
+  "remoto": true,
+  "sal": "",
+  "link": "https://br.indeed.com/viewjob?jk=065579e8fa40e187",
+  "desc": "Formação superior completa ou em andamento em Ciência da Computação, Engenharia de Software, Sistemas de Informação ou áreas correlatas;"
+ },
+ {
+  "id": "indeed-df8b35a47b94343d",
+  "src": [
+   "Indeed"
+  ],
+  "tit": "Pessoa desenvolvedora Fullstack Sênior",
+  "emp": "VENHA SER #SANGUELARANJA",
+  "dia": "2026-12-29",
+  "loc_txt": "Remoto",
+  "remoto": true,
+  "sal": "",
+  "link": "https://br.indeed.com/viewjob?jk=df8b35a47b94343d",
+  "desc": "Ter noções de DevOps (PODs, Docker, Kubernetes). Além disso, somos certificados pela GPTW pelo segundo ano consecutivo, sendo uma das melhores empresas para se…"
  }
 ]
