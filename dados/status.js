@@ -2402,14 +2402,15 @@ window.STATUS_DADOS = {
    "plataforma": "Indeed",
    "candidatura": "13/12/2026",
    "data_aprox": "2026-12-13",
-   "status": "Aguardando retorno",
-   "etapa": "Candidatura enviada pela automação (pedido pelo site)",
+   "status": "Banco de talentos",
+   "etapa": "Seu currículo está no banco de talentos da empresa",
    "etapa_atual": null,
    "etapas_total": null,
-   "observacao": "",
+   "observacao": "E-mail de myworkday.com em 29/12/2026",
    "link": "https://br.indeed.com/viewjob?jk=2cdae8fe394a3128",
    "automatica": true,
-   "aplicada_em": "2026-12-13T15:39:34-03:00"
+   "aplicada_em": "2026-12-13T15:39:34-03:00",
+   "fonte_email": true
   },
   {
    "titulo": "Data Engineer",
@@ -3155,5 +3156,5 @@ window.STATUS_DADOS = {
    "conectada": true
   }
  ],
- "email_lido_em": "Gmail, lido em 29/12/2026 às 12:15"
+ "email_lido_em": "Gmail, lido em 29/12/2026 às 16:15"
 };
