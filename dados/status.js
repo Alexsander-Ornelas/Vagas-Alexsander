@@ -3104,6 +3104,21 @@ window.STATUS_DADOS = {
    "link": "https://www.linkedin.com/jobs/view/4505048205/",
    "automatica": true,
    "aplicada_em": "2026-12-29T12:02:59-03:00"
+  },
+  {
+   "titulo": "Engenheiro de Dados Pleno e agradecemos seu interesse em fazer parte",
+   "empresa": "processo",
+   "local": "",
+   "plataforma": "grupocriatto.mailquickin.com",
+   "candidatura": "",
+   "data_aprox": "2026-12-29",
+   "status": "Banco de talentos",
+   "etapa": "Seu currículo está no banco de talentos da empresa",
+   "etapa_atual": null,
+   "etapas_total": null,
+   "observacao": "E-mail de Grupo Criatto em 29/12/2026",
+   "link": "https://mail.google.com/mail/u/0/#search/processo",
+   "fonte_email": true
   }
  ],
  "plataformas": [
@@ -3140,5 +3155,5 @@ window.STATUS_DADOS = {
    "conectada": true
   }
  ],
- "email_lido_em": "Gmail, lido em 28/12/2026 às 18:15"
+ "email_lido_em": "Gmail, lido em 29/12/2026 às 12:15"
 };
