@@ -1708,5 +1708,11 @@
   "chave": "empresa confidencial|dba sql server pleno",
   "motivo": "DBA SQL Server (sustentação/plantão na madrugada) não é cargo de dados/BI das regras",
   "em": "2026-12-28"
+ },
+ {
+  "id": "linkedin-post-63d330fdc639",
+  "chave": "empregando rj|grupo autoglass tech contrata engenheiro de dados i em home office",
+  "motivo": "Duplicada: mesma vaga de Grupo Autoglass (linkedin-4505048205)",
+  "em": "2026-12-29"
  }
 ]
