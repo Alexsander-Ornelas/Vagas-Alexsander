@@ -1,13 +1,6 @@
 {
- "quando": "2026-12-28T21:09:50-03:00",
- "novas": [
-  {
-   "id": "solides-971433",
-   "titulo": "DBA SQL Server Pleno",
-   "empresa": "Empresa confidencial",
-   "plataforma": "Sólides"
-  }
- ],
+ "quando": "2026-12-28T22:15:51-03:00",
+ "novas": [],
  "buscas": [
   "busca_publicas.json",
   "busca_email_ok.json"
