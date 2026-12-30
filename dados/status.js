@@ -1965,13 +1965,14 @@ window.STATUS_DADOS = {
    "candidatura": "09/12/2026",
    "data_aprox": "2026-12-09",
    "status": "Aguardando retorno",
-   "etapa": "Candidatura enviada pela automação (pedido pelo site)",
+   "etapa": "Vaga congelada pela empresa (Gupy, conferido em 30/12/2026)",
    "etapa_atual": 1,
    "etapas_total": 4,
-   "observacao": "",
+   "observacao": "Sem ação sua; aguardar a empresa retomar",
    "link": "https://nucleoengenharia.gupy.io/job/eyJqb2JJZCI6MTI5ODM2NTcsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=",
    "automatica": true,
-   "aplicada_em": "2026-12-09T18:19:40-03:00"
+   "aplicada_em": "2026-12-09T18:19:40-03:00",
+   "fonte_email": true
   },
   {
    "titulo": "Mid-Level Data Engineer Analyst (GCP)",
