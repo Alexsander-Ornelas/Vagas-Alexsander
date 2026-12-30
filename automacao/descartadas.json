@@ -1726,5 +1726,23 @@
   "chave": "viumavaga tech hub|nova vaga engenheiro de dados google cloud home office",
   "motivo": "Exige certificação Google Cloud Professional Data Engineer e stack GCP (Dataflow, Pub/Sub, BigQuery avançado, Dataplex) que o Alexsander não tem; candidatura só por e-mail",
   "em": "2026-12-29"
+ },
+ {
+  "id": "linkedin-post-97f15bc3424c",
+  "chave": "renata soares ferreira|analista de dados junior analista de negocios bi sql power bi excel",
+  "motivo": "Post de candidato procurando emprego, não é vaga",
+  "em": "2026-12-29"
+ },
+ {
+  "id": "linkedin-post-e53a5898bde1",
+  "chave": "employed vagas de emprego|dados engenheiro de dados jump e engenheiro de dados i grupo autoglass tech",
+  "motivo": "Post-lista com 28 vagas, sem vaga específica/link; agregador",
+  "em": "2026-12-29"
+ },
+ {
+  "id": "linkedin-post-3e36a0a29a92",
+  "chave": "anamaria agudelo|estamos contratando data analyst junior",
+  "motivo": "Vaga da Softgic voltada à Colômbia (espanhol, #EmpleoColombia, candidatura por e-mail); não confirma vaga para o Brasil",
+  "em": "2026-12-29"
  }
 ]
