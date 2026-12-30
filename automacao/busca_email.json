@@ -1748,5 +1748,75 @@
   "sal": "",
   "link": "https://br.indeed.com/viewjob?jk=642ba86e8680aa75",
   "desc": "Olá, somos o Sírio-Libanês! Responsável pela avaliação cinético-funcional e cuidado fisioterapêutico, apoiando e elaborando planos de cuidados personalizados,…"
+ },
+ {
+  "id": "indeed-f0b8c37d15fc00bc",
+  "src": [
+   "Indeed"
+  ],
+  "tit": "[Job-33189] Security Data & Analytics Developer Pleno, Brasil",
+  "emp": "CI&T",
+  "dia": "2026-12-30",
+  "loc_txt": "Remoto",
+  "remoto": true,
+  "sal": "",
+  "link": "https://br.indeed.com/viewjob?jk=f0b8c37d15fc00bc",
+  "desc": "Experiência sólida em Engenharia de Dados. Consulte quais dados são necessários conter no laudo clicando aqui. Experiência com AWS Data Services."
+ },
+ {
+  "id": "indeed-ae693897d31ca287",
+  "src": [
+   "Indeed"
+  ],
+  "tit": "SECURITY DATA & ANALYTICS ENGINEER (Bluesix Consultoria)",
+  "emp": "Jobbol",
+  "dia": "2026-12-29",
+  "loc_txt": "Remoto",
+  "remoto": true,
+  "sal": "",
+  "link": "https://br.indeed.com/viewjob?jk=ae693897d31ca287",
+  "desc": "Empresa de Consultoria em RH busca profissional Security Data & Analytics Engineer em Salvador. A Bluesix Consultoria é uma empresa brasileira fundada em 1995…"
+ },
+ {
+  "id": "indeed-0f29e929bc179c4c",
+  "src": [
+   "Indeed"
+  ],
+  "tit": "ENGENHEIRO DE IA ESPEC - RHA4952",
+  "emp": "Spread Tecnologia",
+  "dia": "2026-12-30",
+  "loc_txt": "Remoto",
+  "remoto": true,
+  "sal": "",
+  "link": "https://br.indeed.com/viewjob?jk=0f29e929bc179c4c",
+  "desc": "Agentes e RAG:Arquiteturas multiagentes (ex.: LangGraph, Semantic Kernel, CrewAI), MCP, integração com ferramentas/sistemas corporativos e RAG (embeddings,…"
+ },
+ {
+  "id": "indeed-09804af2ad3fba5f",
+  "src": [
+   "Indeed"
+  ],
+  "tit": "Cientista de Dados e IA Senior",
+  "emp": "MJV Innovation",
+  "dia": "2026-12-30",
+  "loc_txt": "Remoto",
+  "remoto": true,
+  "sal": "",
+  "link": "https://br.indeed.com/viewjob?jk=09804af2ad3fba5f",
+  "desc": "Experiência no desenvolvimento de agentes de Inteligência Artificial. Estamos em busca de um(a) Cientista de Dados Sênior com forte experiência em Machine…"
+ },
+ {
+  "id": "indeed-acbb2452f835881f",
+  "src": [
+   "Indeed"
+  ],
+  "tit": "CAS | Especialista de Engenharia de IA",
+  "emp": "Sicredi",
+  "dia": "2026-12-30",
+  "loc_txt": "Remoto",
+  "remoto": true,
+  "sal": "",
+  "link": "https://br.indeed.com/viewjob?jk=acbb2452f835881f",
+  "desc": "Participar da priorização de demandas e da gestão de escopo, contribuindo para entregas dentro dos prazos e com qualidade."
  }
 ]
