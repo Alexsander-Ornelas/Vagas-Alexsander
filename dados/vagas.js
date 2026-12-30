@@ -1,7 +1,33 @@
 // Arquivo reescrito pela automação a cada rodada. Não editar à mão.
 window.VAGAS_DADOS = {
- "atualizado_em": "2026-12-29T21:27:09-03:00",
+ "atualizado_em": "2026-12-29T21:42:36-03:00",
  "vagas": [
+  {
+   "id": "linkedin-post-e2da1e67195a",
+   "dia": "2026-12-29",
+   "titulo": "Vaga 100% home office: BI Engineer — Stefanini",
+   "empresa": "Vagas Home Office - Brasil",
+   "contrato": "Não informado",
+   "local": "Brasil",
+   "modalidade": "Remoto",
+   "plataformas": [
+    "LinkedIn (post)"
+   ],
+   "link": "https://www.linkedin.com/feed/",
+   "links": {
+    "LinkedIn (post)": "https://www.linkedin.com/feed/"
+   },
+   "descricao": "Vagas Home Office - Brasil\n3 h • \nSeguir\n🏠 Vaga 100% home office: BI Engineer — Stefanini\nA Stefanini busca BI Engineer para projetar, desenvolver e manter canais de dados e processos ETL, com modelagem de dados, validação de qualidade e monitoramento de pipelines.\nRequisitos principais:\n• Experiência comprovada como engenheiro de dados ou cargo similar\n• Domínio de SQL e bancos relacionais (MySQL, PostgreSQL)\n• Pelo menos uma linguagem de programação (Python, Java ou Scala)\n• Ferramentas ETL e plataformas de dados em nuvem (AWS, Azure ou Google Cloud)\n• MicroStrategy, SSRS e SQL no Amazon Redshift\n👉 Candidate-se pelo link oficial: https://lnkd.in/e8iFqxWy\nCódigo da vaga: HOME294\nComente HOME294 e receba o link oficial.\nSó divulgação. Não temos contato com a empresa e não recebemos currículos. Candidate-se apenas pelo link oficial.\n#homeoffice #vagasremotas #bi #engenhariadedados #sql\n… mais\nGostar\nComentar\nCompartilhar\nEnviar",
+   "tipo": "engenheiro",
+   "internacional": false,
+   "salario": {
+    "valor": "R$ 9.000 – R$ 13.000/mês",
+    "origem": "pesquisado",
+    "fonte_nome": "Estimativa de mercado por cargo e nível (JobRise 2026 / Jooble); a empresa não divulga faixa",
+    "fonte_url": "https://jobrise.io/pt/blog/tabela-de-salarios-tech-brasil-2026/"
+   },
+   "curriculo": "curriculos/linkedin-post-e2da1e67195a.pdf"
+  },
   {
    "id": "linkedin-post-97f15bc3424c",
    "dia": "2026-12-29",
@@ -27,6 +53,32 @@ window.VAGAS_DADOS = {
     "fonte_url": "https://jobrise.io/pt/blog/tabela-de-salarios-tech-brasil-2026/"
    },
    "curriculo": "curriculos/linkedin-post-97f15bc3424c.pdf"
+  },
+  {
+   "id": "linkedin-post-e53a5898bde1",
+   "dia": "2026-12-29",
+   "titulo": "Dados: Engenheiro de Dados (Jump) e Engenheiro de Dados I (Grupo Autoglass Tech)",
+   "empresa": "Employed - Vagas de Emprego",
+   "contrato": "Não informado",
+   "local": "Brasil",
+   "modalidade": "Remoto",
+   "plataformas": [
+    "LinkedIn (post)"
+   ],
+   "link": "https://www.linkedin.com/feed/",
+   "links": {
+    "LinkedIn (post)": "https://www.linkedin.com/feed/"
+   },
+   "descricao": "Employed - Vagas de Emprego\n3 h • \nSeguir\nQue tal começar 2027 em um time de tecnologia sem sair de casa? São 28 vagas remotas abertas, do júnior ao especialista 🖥️\nO que você encontra nesta edição:\n📊 Dados: Engenheiro de Dados (Jump) e Engenheiro de Dados I (Grupo Autoglass Tech)\n🤖 IA: Engenheiro de Inteligência Artificial (BIP Brasil), Engenheiro de IA (Lyncas) e Arquiteto de Software Especialista com foco em IA (NTConsult)\n👨‍💻 Desenvolvimento: Fullstack React/Python (Mesha), Full Stack Pleno (7COMm), Fullstack .NET e Angular (Nava), Back-end (Incentivar) e Mobile Pleno (Grupo RBS e 7COMm)\n☁️ Infraestrutura e DevOps: Analista de Infraestrutura Júnior (V8 Tech), Analista DevOps Júnior (Lighthouse), DevOps e TI (Helppi) e Engenheiro DevOps (mazzatech)\n🔐 Segurança: Engenheiro de Cibersegurança Júnior (Efí), Analista de Segurança da Informação (It4us Cyber Security) e Analista de Exposição e Testes (Algar)\n🧩 SAP: Consultor SAP FI (Delaware Brasil), Analista SAP Fiscal (mazzatech) e Gestor de Projetos SAP (Entrust IT)\n🎯 Produto e suporte: Product Owner (Entrust IT e Iconit) e Analista de Suporte Júnior (V360)\nArraste as páginas do documento: cada uma traz o trabalho do dia a dia e o que a empresa pede.\n📱 Para se candidatar, baixe grátis o app Employed na Google Play e busque pelo cargo. O link está no primeiro comentário 👇\nSabe de alguém de TI que está de olho em uma vaga remota? Marque aqui nos comentários. 💙\n#VagasTI #VagasRemotas #HomeOffice #Tecnologia #DevOps #InteligenciaArtificial\n… mais\n28 vagas remotas de Tecnologia\n·\n31 páginas\n0 \n1 comentário\n1 comentário\nGostar\nComentar\nCompartilhar\nEnviar",
+   "tipo": "engenheiro",
+   "internacional": false,
+   "salario": {
+    "valor": "R$ 5.000 – R$ 7.000/mês",
+    "origem": "pesquisado",
+    "fonte_nome": "Estimativa de mercado por cargo e nível (JobRise 2026 / Jooble); a empresa não divulga faixa",
+    "fonte_url": "https://jobrise.io/pt/blog/tabela-de-salarios-tech-brasil-2026/"
+   },
+   "curriculo": "curriculos/linkedin-post-e53a5898bde1.pdf"
   },
   {
    "id": "linkedin-post-3e36a0a29a92",

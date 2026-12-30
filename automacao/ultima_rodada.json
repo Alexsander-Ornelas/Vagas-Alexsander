@@ -1,8 +1,20 @@
 {
- "quando": "2026-12-29T21:27:09-03:00",
- "novas": [],
+ "quando": "2026-12-29T21:42:37-03:00",
+ "novas": [
+  {
+   "id": "linkedin-post-e2da1e67195a",
+   "titulo": "Vaga 100% home office: BI Engineer — Stefanini",
+   "empresa": "Vagas Home Office - Brasil",
+   "plataforma": "LinkedIn (post)"
+  },
+  {
+   "id": "linkedin-post-e53a5898bde1",
+   "titulo": "Dados: Engenheiro de Dados (Jump) e Engenheiro de Dados I (Grupo Autoglass Tech)",
+   "empresa": "Employed - Vagas de Emprego",
+   "plataforma": "LinkedIn (post)"
+  }
+ ],
  "buscas": [
-  "busca_publicas.json",
-  "busca_email_ok.json"
+  "busca_local.json"
  ]
 }
