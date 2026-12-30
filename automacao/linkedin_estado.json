@@ -2963,6 +2963,30 @@
 "4507323325": {
 "d": "2026-12-29",
 "v": 3
+},
+"4507092919": {
+"d": "2026-12-30",
+"v": 3
+},
+"4507094602": {
+"d": "2026-12-30",
+"v": 3
+},
+"4506239152": {
+"d": "2026-12-30",
+"v": 3
+},
+"4507329500": {
+"d": "2026-12-30",
+"v": 3
+},
+"4506221822": {
+"d": "2026-12-30",
+"v": 3
+},
+"4507051870": {
+"d": "2026-12-30",
+"v": 3
 }
 },
 "pares": {
@@ -3012,15 +3036,15 @@
 "database engineer|Brasil": "2026-12-29",
 "database engineer|Brasília, Distrito Federal, Brasil": "2026-12-29",
 "sql server|Brasil": "2026-12-29",
-"sql server|Brasília, Distrito Federal, Brasil": "2026-12-28",
+"sql server|Brasília, Distrito Federal, Brasil": "2026-12-30",
 "dba sql server|Brasil": "2026-12-29",
 "desenvolvedor sql|Brasil": "2026-12-28",
-"desenvolvedor sql|Brasília, Distrito Federal, Brasil": "2026-12-28",
-"sql developer|Brasil": "2026-12-28",
-"sql developer|Brasília, Distrito Federal, Brasil": "2026-12-28",
-"analista sql|Brasil": "2026-12-28",
-"analista sql|Brasília, Distrito Federal, Brasil": "2026-12-28",
-"administrador de banco de dados sql server|Brasil": "2026-12-28",
-"administrador de banco de dados sql server|Brasília, Distrito Federal, Brasil": "2026-12-28"
+"desenvolvedor sql|Brasília, Distrito Federal, Brasil": "2026-12-30",
+"sql developer|Brasil": "2026-12-30",
+"sql developer|Brasília, Distrito Federal, Brasil": "2026-12-30",
+"analista sql|Brasil": "2026-12-30",
+"analista sql|Brasília, Distrito Federal, Brasil": "2026-12-30",
+"administrador de banco de dados sql server|Brasil": "2026-12-30",
+"administrador de banco de dados sql server|Brasília, Distrito Federal, Brasil": "2026-12-30"
 }
 }

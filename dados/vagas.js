@@ -1,7 +1,112 @@
 // Arquivo reescrito pela automação a cada rodada. Não editar à mão.
 window.VAGAS_DADOS = {
- "atualizado_em": "2026-12-30T00:15:32-03:00",
+ "atualizado_em": "2026-12-30T01:52:09-03:00",
  "vagas": [
+  {
+   "id": "linkedin-4507329500",
+   "dia": "2026-12-30",
+   "titulo": "Analista de Transportes (Análise de Dados)",
+   "empresa": "Supporte Logística",
+   "contrato": "Não informado",
+   "local": "Brasil",
+   "modalidade": "Remoto",
+   "plataformas": [
+    "LinkedIn"
+   ],
+   "link": "https://www.linkedin.com/jobs/view/4507329500/",
+   "links": {
+    "LinkedIn": "https://www.linkedin.com/jobs/view/4507329500/"
+   },
+   "descricao": "Responsabilidades:\n - Acompanhar, analisar e consolidar indicadores de performance dos parceiros de transportes.\n- Avaliar nível de serviço, margem de contribuição, cumprimento de prazos, agendas e ocorrências operacionais.\n- Elaborar relatórios e análises gerenciais para apoiar a tomada de decisão.\n- Identificar desvios, propor melhorias e acompanhar planos de ação.\n- Monitorar o direcionamento de cargas e a performance dos parceiros por região e tipo de operação.\n- Atuar em conjunto com departamentos internos e prestadores de serviços, buscando o alcance das metas da área.\n- Apoiar a padronização, automatização e melhoria de controles e processos.\n- Garantir a confiabilidade das informações e contribuir para a eficiência operacional.\n Requisitos:\n - Ensino Superior cursando ou completo em Ciência de Dados, Sistemas de Informação, Análise e Desenvolvimento de Sistemas, Estatística, Administração, Logística, Engenharias ou áreas correlatas.\n- Experiência na área de Transportes (Desejável).\n- Conhecimento em análise de dados, tratamento e interpretação de informações.\n- Conhecimento intermediário em Excel e Power BI.\n- Experiência na elaboração, acompanhamento e análise de indicadores de desempenho (KPIs).\n- Capacidade de desenvolver relatórios, dashboards e análises gerenciais.\n Perfil buscado\n Profissional com perfil analítico, facilidade para trabalhar com dados e transformar informações em indicadores e análises que apoiem a tomada de decisão. Deve ter raciocínio lógico, atenção aos detalhes, proatividade na identificação de desvios e oportunidades de melhoria, além de boa comunicação e habilidade de relacionamento com diferentes áreas.\n Horário: Segunda à Sexta das 08h às 17h24 (1 dia home office)\n Salário : A combinar\n Benefícios : Vale Alimentação/Refeição, Vale Transporte, Convênios Médico e Odontológico, Seguro de vida, Day-off, Gympass, Convênio Farmácia, MediQuo, Sólides Academy, Convênio Clube Tangará, entre outros.\n Local : Rua Giuseppe Urani 111, Industrial",
+   "tipo": "analista",
+   "li_ap": "externa",
+   "internacional": false,
+   "salario": {
+    "valor": "R$ 6.000 – R$ 9.000/mês",
+    "origem": "pesquisado",
+    "fonte_nome": "Estimativa de mercado por cargo e nível (JobRise 2026 / Jooble); a empresa não divulga faixa",
+    "fonte_url": "https://jobrise.io/pt/blog/tabela-de-salarios-tech-brasil-2026/"
+   },
+   "curriculo": "curriculos/linkedin-4507329500.pdf"
+  },
+  {
+   "id": "linkedin-post-827bdd868eb4",
+   "dia": "2026-12-30",
+   "titulo": "Desenvolvedor Python, Front-End e Administrador de Banco de Dados, 200 horas",
+   "empresa": "Mercado de Ti",
+   "contrato": "Não informado",
+   "local": "Brasília, DF",
+   "modalidade": "Não informado",
+   "plataformas": [
+    "LinkedIn (post)"
+   ],
+   "link": "https://www.linkedin.com/feed/",
+   "links": {
+    "LinkedIn (post)": "https://www.linkedin.com/feed/"
+   },
+   "descricao": "Mercado de Ti\n3 h • \nSeguir\nSenai-DF abre 6.465 vagas gratuitas com Python, Front-End, dados e IA: https://lnkd.in/d5XgXJ7z\n✅ Desenvolvedor Python, Front-End e Administrador de Banco de Dados, 200 horas\n✅ Operador de Computador com IA, 230 horas\n✅ Para moradores do DF com renda de até 1,5 salário mínimo por pessoa\n✅ Cadastro até 15 de março de 2027, turmas de tecnologia já em janeiro\nCadastro não garante vaga: a confirmação vem após convocação e matrícula presencial. Como o preenchimento segue a ordem do cadastro, quem quer turma de janeiro precisa se cadastrar agora.\nConfira também alguns conteúdos em destaque:\n- Cursos gratuitos do Google com CIEE: https://lnkd.in/da-UjS3K\n- Analista de Cibersegurança Júnior da Cisco: https://lnkd.in/d3R_9KBt\n- Plano de carreira de Analista de Dados Microsoft: https://lnkd.in/dXyPi4SQ\n- Cursos gratuitos da Databricks em português: https://lnkd.in/dcywnqBv\nAté mais!\n#Senai #CursosGratuitos #Python #Tecnologia #PrimeiraVaga\n… mais\nGostar\nComentar\nCompartilhar\nEnviar",
+   "tipo": "dba",
+   "internacional": false,
+   "salario": {
+    "valor": "R$ 7.000 – R$ 10.000/mês",
+    "origem": "pesquisado",
+    "fonte_nome": "Estimativa de mercado por cargo e nível (JobRise 2026 / Jooble); a empresa não divulga faixa",
+    "fonte_url": "https://jobrise.io/pt/blog/tabela-de-salarios-tech-brasil-2026/"
+   },
+   "curriculo": "curriculos/linkedin-post-827bdd868eb4.pdf"
+  },
+  {
+   "id": "linkedin-post-8df645b7d01c",
+   "dia": "2026-12-30",
+   "titulo": "Desenvolvedor Python, Front-End e Administrador de Banco de Dados, 200 horas",
+   "empresa": "Dagmar Cirino - Casa do Dev",
+   "contrato": "Não informado",
+   "local": "Brasília, DF",
+   "modalidade": "Não informado",
+   "plataformas": [
+    "LinkedIn (post)"
+   ],
+   "link": "https://www.linkedin.com/feed/",
+   "links": {
+    "LinkedIn (post)": "https://www.linkedin.com/feed/"
+   },
+   "descricao": "Dagmar Cirino - Casa do Dev\n • 2º\nEspecialista em Automação (RPA) e Fundador @CasaDoDev | Gerando +120 mil acessos mensais no site casado.dev e alcançando +5 milhões em mídias sociais\n3 h • \nSeguir\nSenai-DF abre 6.465 vagas gratuitas com Python, Front-End, dados e IA: https://lnkd.in/dDtEDGCc\n✅ Desenvolvedor Python, Front-End e Administrador de Banco de Dados, 200 horas\n✅ Operador de Computador com IA, 230 horas\n✅ Para moradores do DF com renda de até 1,5 salário mínimo por pessoa\n✅ Cadastro até 15 de março de 2027, turmas de tecnologia já em janeiro\nCadastro não garante vaga: a confirmação vem após convocação e matrícula presencial. Como o preenchimento segue a ordem do cadastro, quem quer turma de janeiro precisa se cadastrar agora.\nConfira também alguns conteúdos em destaque:\n- Cursos gratuitos do Google com CIEE: https://lnkd.in/dixXQjQ4\n- Analista de Cibersegurança Júnior da Cisco: https://lnkd.in/d5zuNGzp\n- Plano de carreira de Analista de Dados Microsoft: https://lnkd.in/dMcFNEqW\n- Cursos gratuitos da Databricks em português: https://lnkd.in/dWfPJCRF\nAté mais!\n#Senai #CursosGratuitos #Python #Tecnologia #PrimeiraVaga\n… mais\n3 reações\n3\nGostar\nComentar\nCompartilhar\nEnviar",
+   "tipo": "dba",
+   "internacional": false,
+   "salario": {
+    "valor": "R$ 7.000 – R$ 10.000/mês",
+    "origem": "pesquisado",
+    "fonte_nome": "Estimativa de mercado por cargo e nível (JobRise 2026 / Jooble); a empresa não divulga faixa",
+    "fonte_url": "https://jobrise.io/pt/blog/tabela-de-salarios-tech-brasil-2026/"
+   },
+   "curriculo": "curriculos/linkedin-post-8df645b7d01c.pdf"
+  },
+  {
+   "id": "linkedin-post-a311f9d2aa3f",
+   "dia": "2026-12-30",
+   "titulo": "Desenvolvedor Python, Front-End e Administrador de Banco de Dados, 200 horas",
+   "empresa": "Casa do Dev",
+   "contrato": "Não informado",
+   "local": "Brasília, DF",
+   "modalidade": "Não informado",
+   "plataformas": [
+    "LinkedIn (post)"
+   ],
+   "link": "https://www.linkedin.com/feed/",
+   "links": {
+    "LinkedIn (post)": "https://www.linkedin.com/feed/"
+   },
+   "descricao": "Casa do Dev\n3 h • \nSeguir\nSenai-DF abre 6.465 vagas gratuitas com Python, Front-End, dados e IA: https://lnkd.in/d5XgXJ7z\n✅ Desenvolvedor Python, Front-End e Administrador de Banco de Dados, 200 horas\n✅ Operador de Computador com IA, 230 horas\n✅ Para moradores do DF com renda de até 1,5 salário mínimo por pessoa\n✅ Cadastro até 15 de março de 2027, turmas de tecnologia já em janeiro\nCadastro não garante vaga: a confirmação vem após convocação e matrícula presencial. Como o preenchimento segue a ordem do cadastro, quem quer turma de janeiro precisa se cadastrar agora.\nConfira também alguns conteúdos em destaque:\n- Cursos gratuitos do Google com CIEE: https://lnkd.in/da-UjS3K\n- Analista de Cibersegurança Júnior da Cisco: https://lnkd.in/d3R_9KBt\n- Plano de carreira de Analista de Dados Microsoft: https://lnkd.in/dXyPi4SQ\n- Cursos gratuitos da Databricks em português: https://lnkd.in/dcywnqBv\nAté mais!\n#Senai #CursosGratuitos #Python #Tecnologia #PrimeiraVaga\n… mais\n3 reações\n3\n1 compartilhamento\n1 compartilhamento\nGostar\nComentar\nCompartilhar\nEnviar",
+   "tipo": "dba",
+   "internacional": false,
+   "salario": {
+    "valor": "R$ 7.000 – R$ 10.000/mês",
+    "origem": "pesquisado",
+    "fonte_nome": "Estimativa de mercado por cargo e nível (JobRise 2026 / Jooble); a empresa não divulga faixa",
+    "fonte_url": "https://jobrise.io/pt/blog/tabela-de-salarios-tech-brasil-2026/"
+   },
+   "curriculo": "curriculos/linkedin-post-a311f9d2aa3f.pdf"
+  },
   {
    "id": "linkedin-post-e2da1e67195a",
    "dia": "2026-12-29",
@@ -27,6 +132,33 @@ window.VAGAS_DADOS = {
     "fonte_url": "https://jobrise.io/pt/blog/tabela-de-salarios-tech-brasil-2026/"
    },
    "curriculo": "curriculos/linkedin-post-e2da1e67195a.pdf"
+  },
+  {
+   "id": "linkedin-4507092919",
+   "dia": "2026-12-29",
+   "titulo": "Security Data & Analytics Engineer",
+   "empresa": "Jobbol",
+   "contrato": "Não informado",
+   "local": "Brasília, DF",
+   "modalidade": "Não informado",
+   "plataformas": [
+    "LinkedIn"
+   ],
+   "link": "https://www.linkedin.com/jobs/view/4507092919/",
+   "links": {
+    "LinkedIn": "https://www.linkedin.com/jobs/view/4507092919/"
+   },
+   "descricao": "Empresa de Consultoria em RH busca profissional Security Data & Analytics Engineer em Brasília.\nA Bluesix é uma empresa especializada em soluções tecnológicas e inovação digital. Oferecemos serviços de desenvolvimento de software e consultoria em tecnologia da informação.\n Responsabilidades\n Apoiar a coleta, organização e análise de dados relacionados à segurança da informação. Desenvolver e manter consultas, relatórios e painéis para acompanhamento de informações e eventos de segurança. Colaborar com equipes técnicas na identificação de padrões, riscos e oportunidades de melhoria nos dados analisados. Documentar processos, resultados e recomendações de forma clara para suporte à tomada de decisão.\n Requisitos Desejáveis\n Escolaridade: Ensino superior completo\n Experiência: Necessário experiência\n Remuneração e Benefícios\n - Salário: Enviar pretensão salarial\n- Benefícios a combinar\n Informações Adicionais\n - Contrato: Home Office. Modalidade 100% remota. Candidatos de Águas Claras, Taguatinga, Samambaia ou Sobradinho também são considerados para esta vaga.\n- Período: Tempo Integral\n- Jornada: A combinar",
+   "tipo": "engenheiro",
+   "li_ap": "externa",
+   "internacional": false,
+   "salario": {
+    "valor": "R$ 9.000 – R$ 13.000/mês",
+    "origem": "pesquisado",
+    "fonte_nome": "Estimativa de mercado por cargo e nível (JobRise 2026 / Jooble); a empresa não divulga faixa",
+    "fonte_url": "https://jobrise.io/pt/blog/tabela-de-salarios-tech-brasil-2026/"
+   },
+   "curriculo": "curriculos/linkedin-4507092919.pdf"
   },
   {
    "id": "linkedin-post-102dbd25f23f",
