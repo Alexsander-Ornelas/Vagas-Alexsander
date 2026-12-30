@@ -24,7 +24,7 @@
   }
  },
  "total_aprovadas": 1,
- "ultima_ok": "2026-12-29",
+ "ultima_ok": "2026-12-30",
  "descartes": {
   "local": {
    "n": 10,
@@ -37,7 +37,7 @@
    ]
   },
   "cargo/nível": {
-   "n": 67,
+   "n": 66,
    "ex": [
     "Pessoa Analista de Dados e Modelagem Sênior | NIP - MidCorp",
     "Analista de Informações Gerenciais Sr  ",
