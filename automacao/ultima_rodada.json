@@ -1,37 +1,6 @@
 {
- "quando": "2026-12-30T01:52:10-03:00",
- "novas": [
-  {
-   "id": "linkedin-4507092919",
-   "titulo": "Security Data & Analytics Engineer",
-   "empresa": "Jobbol",
-   "plataforma": "LinkedIn"
-  },
-  {
-   "id": "linkedin-4507329500",
-   "titulo": "Analista de Transportes (Análise de Dados)",
-   "empresa": "Supporte Logística",
-   "plataforma": "LinkedIn"
-  },
-  {
-   "id": "linkedin-post-8df645b7d01c",
-   "titulo": "Desenvolvedor Python, Front-End e Administrador de Banco de Dados, 200 horas",
-   "empresa": "Dagmar Cirino - Casa do Dev",
-   "plataforma": "LinkedIn (post)"
-  },
-  {
-   "id": "linkedin-post-a311f9d2aa3f",
-   "titulo": "Desenvolvedor Python, Front-End e Administrador de Banco de Dados, 200 horas",
-   "empresa": "Casa do Dev",
-   "plataforma": "LinkedIn (post)"
-  },
-  {
-   "id": "linkedin-post-827bdd868eb4",
-   "titulo": "Desenvolvedor Python, Front-End e Administrador de Banco de Dados, 200 horas",
-   "empresa": "Mercado de Ti",
-   "plataforma": "LinkedIn (post)"
-  }
- ],
+ "quando": "2026-12-30T05:48:34-03:00",
+ "novas": [],
  "buscas": [
   "busca_local.json"
  ]
