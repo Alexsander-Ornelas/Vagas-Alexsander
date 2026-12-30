@@ -1,5 +1,5 @@
 {
- "desde": "2026-12-28",
+ "desde": "2026-12-29",
  "plataformas": {
   "Gupy": {
    "ok": true,
@@ -8,7 +8,7 @@
   },
   "Sólides": {
    "ok": true,
-   "requisicoes": 41,
+   "requisicoes": 38,
    "aprovadas": 0
   },
   "Trampos": {
@@ -19,37 +19,31 @@
  },
  "brutas": {
   "Gupy": {
-   "n": 299,
-   "mais_recente": "2026-12-29"
+   "n": 302,
+   "mais_recente": "2026-12-30"
   }
  },
  "total_aprovadas": 1,
  "ultima_ok": "2026-12-30",
  "descartes": {
   "local": {
-   "n": 10,
+   "n": 6,
    "ex": [
+    "Analista Administrativo - Gestão de Dados",
+    "Analista de Tecnologias, Digitais e Dados II - Rede",
     "ANALISTA DE DADOS II",
-    "Analista de Engenharia de Dados Pleno ",
     "Analista de Dados Pl -Power BI - Barueri",
-    "Analista de Governança de Dados Jr",
-    "Analista de Monitoramento, Avaliação e Dados Pleno (Observat"
+    "Analista Desenvolvedor ETL/BI    "
    ]
   },
   "cargo/nível": {
-   "n": 66,
+   "n": 34,
    "ex": [
-    "Pessoa Analista de Dados e Modelagem Sênior | NIP - MidCorp",
+    "Data Engineer Senior",
     "Analista de Informações Gerenciais Sr  ",
+    "ESPECIALISTA DE DADOS - Business Analytics",
     "Arquiteto de Dados Especialista",
-    "Especialista de Produtos de Dados",
-    "Especialista Cientista de Dados"
-   ]
-  },
-  "pcd": {
-   "n": 1,
-   "ex": [
-    "Engenheiro de Dados Junior (Ribeirão Preto) - Grupo EBEG"
+    "Analista de Suporte "
    ]
   }
  }

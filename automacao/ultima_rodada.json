@@ -1,6 +1,13 @@
 {
- "quando": "2026-12-30T07:35:09-03:00",
- "novas": [],
+ "quando": "2026-12-30T15:24:34-03:00",
+ "novas": [
+  {
+   "id": "gupy-13032750",
+   "titulo": "22861-Engenheiro de Dados Databricks",
+   "empresa": "Hitss Brasil",
+   "plataforma": "Gupy"
+  }
+ ],
  "buscas": [
   "busca_publicas.json",
   "busca_email_ok.json"
