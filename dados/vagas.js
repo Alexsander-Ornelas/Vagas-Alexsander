@@ -1,6 +1,6 @@
 // Arquivo reescrito pela automação a cada rodada. Não editar à mão.
 window.VAGAS_DADOS = {
- "atualizado_em": "2026-12-30T15:24:34-03:00",
+ "atualizado_em": "2026-12-30T20:15:33-03:00",
  "vagas": [
   {
    "id": "gupy-13032750",
@@ -27,6 +27,32 @@ window.VAGAS_DADOS = {
     "fonte_url": "https://jobrise.io/pt/blog/tabela-de-salarios-tech-brasil-2026/"
    },
    "curriculo": "curriculos/gupy-13032750.pdf"
+  },
+  {
+   "id": "indeed-f0b8c37d15fc00bc",
+   "dia": "2026-12-30",
+   "titulo": "[Job-33189] Security Data & Analytics Developer Pleno, Brasil",
+   "empresa": "CI&T",
+   "contrato": "Não informado",
+   "local": "Brasil",
+   "modalidade": "Remoto",
+   "plataformas": [
+    "Indeed"
+   ],
+   "link": "https://br.indeed.com/viewjob?jk=f0b8c37d15fc00bc",
+   "links": {
+    "Indeed": "https://br.indeed.com/viewjob?jk=f0b8c37d15fc00bc"
+   },
+   "descricao": "Experiência sólida em Engenharia de Dados. Consulte quais dados são necessários conter no laudo clicando aqui. Experiência com AWS Data Services.\n\nDescrição completa no link da vaga (Indeed).",
+   "tipo": "analista",
+   "internacional": false,
+   "salario": {
+    "valor": "R$ 6.000 – R$ 9.000/mês",
+    "origem": "pesquisado",
+    "fonte_nome": "Estimativa de mercado por cargo e nível (JobRise 2026 / Jooble); a empresa não divulga faixa",
+    "fonte_url": "https://jobrise.io/pt/blog/tabela-de-salarios-tech-brasil-2026/"
+   },
+   "curriculo": "curriculos/indeed-f0b8c37d15fc00bc.pdf"
   },
   {
    "id": "linkedin-post-e2da1e67195a",
@@ -80,6 +106,32 @@ window.VAGAS_DADOS = {
     "fonte_url": "https://jobrise.io/pt/blog/tabela-de-salarios-tech-brasil-2026/"
    },
    "curriculo": "curriculos/linkedin-4507092919.pdf"
+  },
+  {
+   "id": "indeed-ae693897d31ca287",
+   "dia": "2026-12-29",
+   "titulo": "SECURITY DATA & ANALYTICS ENGINEER (Bluesix Consultoria)",
+   "empresa": "Jobbol",
+   "contrato": "Não informado",
+   "local": "Brasil",
+   "modalidade": "Remoto",
+   "plataformas": [
+    "Indeed"
+   ],
+   "link": "https://br.indeed.com/viewjob?jk=ae693897d31ca287",
+   "links": {
+    "Indeed": "https://br.indeed.com/viewjob?jk=ae693897d31ca287"
+   },
+   "descricao": "Empresa de Consultoria em RH busca profissional Security Data & Analytics Engineer em Salvador. A Bluesix Consultoria é uma empresa brasileira fundada em 1995…\n\nDescrição completa no link da vaga (Indeed).",
+   "tipo": "engenheiro",
+   "internacional": false,
+   "salario": {
+    "valor": "R$ 9.000 – R$ 13.000/mês",
+    "origem": "pesquisado",
+    "fonte_nome": "Estimativa de mercado por cargo e nível (JobRise 2026 / Jooble); a empresa não divulga faixa",
+    "fonte_url": "https://jobrise.io/pt/blog/tabela-de-salarios-tech-brasil-2026/"
+   },
+   "curriculo": "curriculos/indeed-ae693897d31ca287.pdf"
   },
   {
    "id": "linkedin-post-102dbd25f23f",
