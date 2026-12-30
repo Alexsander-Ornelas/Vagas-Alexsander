@@ -1744,5 +1744,29 @@
   "chave": "anamaria agudelo|estamos contratando data analyst junior",
   "motivo": "Vaga da Softgic voltada à Colômbia (espanhol, #EmpleoColombia, candidatura por e-mail); não confirma vaga para o Brasil",
   "em": "2026-12-29"
+ },
+ {
+  "id": "linkedin-4507329500",
+  "chave": "supporte logistica|analista de transportes analise de dados",
+  "motivo": "Fora do padrão: vaga presencial (Supporte Logística, 1 dia home office), fora de Brasília/DF",
+  "em": "2026-12-30"
+ },
+ {
+  "id": "linkedin-post-827bdd868eb4",
+  "chave": "mercado de ti|desenvolvedor python front end e administrador de banco de dados 200 horas",
+  "motivo": "Fora do padrão: não é vaga de emprego, é divulgação de curso gratuito do Senai-DF",
+  "em": "2026-12-30"
+ },
+ {
+  "id": "linkedin-post-8df645b7d01c",
+  "chave": "dagmar cirino casa do dev|desenvolvedor python front end e administrador de banco de dados 200 horas",
+  "motivo": "Fora do padrão: não é vaga de emprego, é divulgação de curso gratuito do Senai-DF",
+  "em": "2026-12-30"
+ },
+ {
+  "id": "linkedin-post-a311f9d2aa3f",
+  "chave": "casa do dev|desenvolvedor python front end e administrador de banco de dados 200 horas",
+  "motivo": "Fora do padrão: não é vaga de emprego, é divulgação de curso gratuito do Senai-DF",
+  "em": "2026-12-30"
  }
 ]
