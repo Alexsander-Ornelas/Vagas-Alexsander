@@ -1,6 +1,6 @@
 // Arquivo reescrito pela automação a cada rodada. Não editar à mão.
 window.VAGAS_DADOS = {
- "atualizado_em": "2026-12-31T00:15:51-03:00",
+ "atualizado_em": "2026-12-31T04:15:31-03:00",
  "vagas": [
   {
    "id": "gupy-13089319",
@@ -39,11 +39,13 @@ window.VAGAS_DADOS = {
    "local": "Brasília, DF",
    "modalidade": "Presencial",
    "plataformas": [
-    "Gupy"
+    "Gupy",
+    "Indeed"
    ],
    "link": "https://globalhitss.gupy.io/job/eyJqb2JJZCI6MTMwMzI3NTAsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=",
    "links": {
-    "Gupy": "https://globalhitss.gupy.io/job/eyJqb2JJZCI6MTMwMzI3NTAsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0="
+    "Gupy": "https://globalhitss.gupy.io/job/eyJqb2JJZCI6MTMwMzI3NTAsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=",
+    "Indeed": "https://br.indeed.com/viewjob?jk=78500cee3b448f1a"
    },
    "descricao": "Na Hitss, a inovação é o nosso combustível, a curiosidade é o nosso motor e o respeito pelo cliente é o nosso guia. Se você é movido pela paixão em criar soluções tecnológicas disruptivas, se busca constantemente desafios que ampliem os limites do possível e se acredita que colocar o cliente em primeiro lugar é a chave para o sucesso, então você está no lugar certo.Queremos pessoas que se destaquem, que pensem fora da caixa e estejam dispostas a desbravar novos horizontes. Aqui, cada ideia é valorizada, cada pergunta é incentivada e cada desafio é encarado como uma oportunidade de aprendizado e crescimento.Junte-se a nós e faça parte de uma cultura vibrante, onde a inovação é alimentada pela curiosidade incessante e onde o respeito pelo cliente permeia todas as nossas ações. Aqui, você terá a liberdade de explorar suas habilidades, colaborar com mentes brilhantes e transformar o futuro da tecnologia.Se você está pronto para fazer parte de uma empresa que acredita que o talento é a chave para o sucesso, envie seu currículo e junte-se à nossa equipe.Estamos ansiosos para conhecer você e impulsionar juntos a próxima geração de soluções tecnológicas.Venha ser um Hit!Responsabilidades e atribuiçõesAtuar na administração, sustentação e evolução de ambientes de dados em Azure Databricks, garantindo disponibilidade, estabilidade e desempenho da plataforma;Desenvolver, manter e otimizar pipelines de dados utilizando Apache Spark e PySpark, considerando boas práticas de processamento distribuído.Realizar análise e otimização de performance de cargas e processos de dados, utilizando Spark UI para identificação e resolução de gargalos, como Spill e Skew;Administrar e otimizar estruturas de armazenamento e processamento utilizando Delta Lake e Azure Blob Storage;Atuar na identificação, análise e resolução de incidentes técnicos (troubleshooting) em ambientes de produção;Implementar melhorias na arquitetura, segurança, governança e confiabilidade dos ambientes de dados;Desenvolver e manter processos de automação e implantação de recursos utilizando Terraform e práticas de infraestrutura como código (IaC);Atuar na manutenção e evolução de pipelines de CI/CD, utilizando GitLab ou Azure DevOps;Apoiar a padronização e organização dos ambientes Databricks por meio de Databricks Asset Bundles (DABs);Trabalhar em conjunto com equipes de Engenharia de Dados, DevOps e Segurança, contribuindo para a modernização e evolução da infraestrutura de dados.\nRequisitos e qualificaçõesReq",
    "tipo": "engenheiro",

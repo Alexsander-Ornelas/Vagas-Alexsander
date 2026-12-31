@@ -1,13 +1,6 @@
 {
- "quando": "2026-12-31T00:15:51-03:00",
- "novas": [
-  {
-   "id": "indeed-0c3cb041b601b415",
-   "titulo": "Analista de Dados Pleno",
-   "empresa": "Dot Digital Group",
-   "plataforma": "Indeed"
-  }
- ],
+ "quando": "2026-12-31T04:15:31-03:00",
+ "novas": [],
  "buscas": [
   "busca_publicas.json",
   "busca_email_ok.json"
