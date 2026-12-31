@@ -1,5 +1,5 @@
 {
- "desde": "2026-12-29",
+ "desde": "2026-12-30",
  "plataformas": {
   "Gupy": {
    "ok": true,
@@ -8,7 +8,7 @@
   },
   "Sólides": {
    "ok": true,
-   "requisicoes": 43,
+   "requisicoes": 34,
    "aprovadas": 0
   },
   "Trampos": {
@@ -33,23 +33,21 @@
    ]
   },
   "local": {
-   "n": 6,
+   "n": 3,
    "ex": [
     "Analista Administrativo - Gestão de Dados",
     "Analista de Tecnologias, Digitais e Dados II - Rede",
-    "ANALISTA DE DADOS II",
-    "Analista de Dados Pl -Power BI - Barueri",
-    "Analista Desenvolvedor ETL/BI    "
+    "ANALISTA DE INFORMACOES GERENCIAIS PL | BELO HORIZONTE/MG"
    ]
   },
   "cargo/nível": {
-   "n": 53,
+   "n": 12,
    "ex": [
     "Engenheiro(a) de Dados Sênior",
     "Analista de Business Intelligence Sênior | São Paulo/SP",
     "Data Engineer Senior",
-    "Analista de Informações Gerenciais Sr  ",
-    "ESPECIALISTA DE DADOS - Business Analytics"
+    "ESPECIALISTA DE DADOS - Business Analytics",
+    "ANALISTA DE E-COMMERCE"
    ]
   }
  }
