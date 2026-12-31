@@ -4,11 +4,11 @@
   "Gupy": {
    "ok": true,
    "requisicoes": 64,
-   "aprovadas": 1
+   "aprovadas": 2
   },
   "Sólides": {
    "ok": true,
-   "requisicoes": 38,
+   "requisicoes": 43,
    "aprovadas": 0
   },
   "Trampos": {
@@ -19,13 +19,19 @@
  },
  "brutas": {
   "Gupy": {
-   "n": 302,
+   "n": 300,
    "mais_recente": "2026-12-30"
   }
  },
  "total_aprovadas": 1,
  "ultima_ok": "2026-12-30",
  "descartes": {
+  "pcd": {
+   "n": 1,
+   "ex": [
+    "Analista de Engenharia de Dados Sênior - Área Gerir Finanças"
+   ]
+  },
   "local": {
    "n": 6,
    "ex": [
@@ -37,13 +43,13 @@
    ]
   },
   "cargo/nível": {
-   "n": 34,
+   "n": 53,
    "ex": [
+    "Engenheiro(a) de Dados Sênior",
+    "Analista de Business Intelligence Sênior | São Paulo/SP",
     "Data Engineer Senior",
     "Analista de Informações Gerenciais Sr  ",
-    "ESPECIALISTA DE DADOS - Business Analytics",
-    "Arquiteto de Dados Especialista",
-    "Analista de Suporte "
+    "ESPECIALISTA DE DADOS - Business Analytics"
    ]
   }
  }
