@@ -1768,5 +1768,11 @@
   "chave": "casa do dev|desenvolvedor python front end e administrador de banco de dados 200 horas",
   "motivo": "Fora do padrão: não é vaga de emprego, é divulgação de curso gratuito do Senai-DF",
   "em": "2026-12-30"
+ },
+ {
+  "id": "indeed-ae693897d31ca287",
+  "chave": "jobbol|security data analytics engineer bluesix consultoria",
+  "motivo": "Duplicada da vaga Security Data & Analytics Engineer (Jobbol/Bluesix) do LinkedIn em Brasília; descrição cita Salvador, remoto não confirmado",
+  "em": "2026-12-30"
  }
 ]
