@@ -1370,5 +1370,61 @@
   "sal": "",
   "link": "https://br.indeed.com/viewjob?jk=4aa34348910e4fbb",
   "desc": "Não tem problema, possibilitamos o trabalho remoto/home office. Cobrar e conferir os comprovantes com os titulares, regularizando os adiantamentos;"
+ },
+ {
+  "id": "indeed-78500cee3b448f1a",
+  "src": [
+   "Indeed"
+  ],
+  "tit": "22861-Engenheiro de Dados Databricks",
+  "emp": "Hitss Brasil",
+  "dia": "2026-12-31",
+  "loc_txt": "Brasília, DF",
+  "remoto": false,
+  "sal": "",
+  "link": "https://br.indeed.com/viewjob?jk=78500cee3b448f1a",
+  "desc": "Conhecimentos sólidos em Apache Spark, com foco em processamento distribuído de dados.; Realizar análise e otimização de performance de cargas e processos de…"
+ },
+ {
+  "id": "indeed-60487c98a08e17d3",
+  "src": [
+   "Indeed"
+  ],
+  "tit": "Auxiliar Administrativo",
+  "emp": "Manserv",
+  "dia": "2026-12-31",
+  "loc_txt": "Brasília, DF",
+  "remoto": false,
+  "sal": "",
+  "link": "https://br.indeed.com/viewjob?jk=60487c98a08e17d3",
+  "desc": "Descrição das Responsabilidades: Realizar atividades administrativas de apoio mediante a organização de documentos e informações; Controlar documentos…"
+ },
+ {
+  "id": "indeed-5bd8d000799bcd3e",
+  "src": [
+   "Indeed"
+  ],
+  "tit": "Assistente de Recrutamento - CONSTRUTORA",
+  "emp": "S.A. ATACADISTA DE ALIMENTOS LTDA.",
+  "dia": "2026-12-30",
+  "loc_txt": "Brasília, DF",
+  "remoto": false,
+  "sal": "R$ 2.000/mês",
+  "link": "https://br.indeed.com/viewjob?jk=5bd8d000799bcd3e",
+  "desc": "O que você vai fazer (Responsabilidades). Ensino médio completo ou formação em Recursos Humanos, ou áreas correlatas."
+ },
+ {
+  "id": "indeed-5c2cb0fef25cf01f",
+  "src": [
+   "Indeed"
+  ],
+  "tit": "Jovem Aprendiz | Brasília",
+  "emp": "Rede D'Or",
+  "dia": "2026-12-31",
+  "loc_txt": "Brasília, DF",
+  "remoto": false,
+  "sal": "",
+  "link": "https://br.indeed.com/viewjob?jk=5c2cb0fef25cf01f",
+  "desc": "Arquivar, classificar, atualizar e digitalizar documentos; Alimentar planilhas, elaborar correspondências, redigir atas, atualizar cadastros e encaminhar…"
  }
 ]
