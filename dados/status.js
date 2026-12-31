@@ -2404,10 +2404,10 @@ window.STATUS_DADOS = {
    "candidatura": "13/12/2026",
    "data_aprox": "2026-12-13",
    "status": "Não avançou",
-   "etapa": "Devolutiva negativa (e-mail do Workday em 29/12/2026)",
+   "etapa": "Candidatura recusada",
    "etapa_atual": null,
    "etapas_total": null,
-   "observacao": "Agradeceram a participação; não seguiram com a candidatura",
+   "observacao": "E-mail de myworkday.com em 31/12/2026",
    "link": "https://br.indeed.com/viewjob?jk=2cdae8fe394a3128",
    "automatica": true,
    "aplicada_em": "2026-12-13T15:39:34-03:00",
@@ -3157,5 +3157,5 @@ window.STATUS_DADOS = {
    "conectada": true
   }
  ],
- "email_lido_em": "Gmail, lido em 29/12/2026 às 16:15"
+ "email_lido_em": "Gmail, lido em 31/12/2026 às 02:15"
 };
