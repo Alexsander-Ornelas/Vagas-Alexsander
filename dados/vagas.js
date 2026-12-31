@@ -1,6 +1,6 @@
 // Arquivo reescrito pela automação a cada rodada. Não editar à mão.
 window.VAGAS_DADOS = {
- "atualizado_em": "2026-12-30T21:27:09-03:00",
+ "atualizado_em": "2026-12-31T00:15:51-03:00",
  "vagas": [
   {
    "id": "gupy-13089319",
@@ -11,11 +11,13 @@ window.VAGAS_DADOS = {
    "local": "Brasil",
    "modalidade": "Remoto",
    "plataformas": [
-    "Gupy"
+    "Gupy",
+    "Indeed"
    ],
    "link": "https://minhabiblioteca.gupy.io/job/eyJqb2JJZCI6MTMwODkzMTksInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=",
    "links": {
-    "Gupy": "https://minhabiblioteca.gupy.io/job/eyJqb2JJZCI6MTMwODkzMTksInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0="
+    "Gupy": "https://minhabiblioteca.gupy.io/job/eyJqb2JJZCI6MTMwODkzMTksInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=",
+    "Indeed": "https://br.indeed.com/viewjob?jk=7d8eaaec65a0b6fa"
    },
    "descricao": "Estamos em busca de uma Pessoa Analista de Dados para IA que seja talentosa, apaixonada pela área Tecnologia e Inovação e o universo da Inteligência Artificial para se juntar à nossa equipe. Se você é protagonista da sua carreira e se sente preparada(o) para nossos desafios, venha fazer parte do nosso time!Responsabilidades e atribuiçõesConstruir, treinar e implementar modelos de aprendizado de máquina e inteligência artificial generativa capazes de analisar grandes conjuntos de dados, extrair insights e disponibilizar interface para os usuários interagirem com o modelo treinado em plataformas de leitura e consumo de conteúdo.Criar modelos preditivos e de recomendação para personalização de conteúdo.Projetar e executar experimentos para testar hipóteses e validar modelos.Comunicar descobertas e insights às partes interessadas por meio de visualizações, apresentações e dashboards.Manter-se atualizado com as últimas tendências e tecnologias em ciência de dados e aprendizado de máquina e inteligência artificial generativa.Colaborar com equipes multifuncionais para identificar problemas de negócios e fornecer soluções baseadas em dados.Requisitos e qualificaçõesExperiência comprovada em desenvolvimento e implementação de modelos de IA.Programação: Proficiência em linguagens de programação como Python é essencial para análise e gerenciamento de dados.Frameworks: Familiaridade com TensorFlow, PyTorch, etc.Estatística e Probabilidade: O conhecimento de conceitos de análise estatística, como regressão linear, é necessário para escrever modelos e algoritmos de aprendizado de máquina de alta qualidade.Limpeza e Gerenciamento de Dados: Capacidade de limpar e organizar conjuntos de dados complexos para torná-los mais fáceis de acessar e analisar, e extrair dados de diferentes fontes e transformá-los em um formato adequado para consulta e análise, e depois carregá-los em um sistema de armazenamento de dados.Visualização de Dados: Capacidade de comunicar descobertas e insights às partes interessadas por meio de visualizações e apresentações.Graduação em Ciência da Computação, Engenharia de Software, ou área relacionada. Mestrado ou certificações adicionais serão considerados um diferencial.Informações adicionaisPerfil ComportamentalDisciplinado(a) e organizado(a);Curioso(a), investigativo(a), persistente;Facilidade de comunicação e criação de relacionamento;Foco em resultado;Responsabilidade (cumpre prazos e atividades).",
    "tipo": "analista",
@@ -53,6 +55,32 @@ window.VAGAS_DADOS = {
     "fonte_url": "https://jobrise.io/pt/blog/tabela-de-salarios-tech-brasil-2026/"
    },
    "curriculo": "curriculos/gupy-13032750.pdf"
+  },
+  {
+   "id": "indeed-0c3cb041b601b415",
+   "dia": "2026-12-30",
+   "titulo": "Analista de Dados Pleno",
+   "empresa": "Dot Digital Group",
+   "contrato": "Não informado",
+   "local": "Brasil",
+   "modalidade": "Remoto",
+   "plataformas": [
+    "Indeed"
+   ],
+   "link": "https://br.indeed.com/viewjob?jk=0c3cb041b601b415",
+   "links": {
+    "Indeed": "https://br.indeed.com/viewjob?jk=0c3cb041b601b415"
+   },
+   "descricao": "Atuar no desenvolvimento, manutenção e evolução de produtos de dados, como dashboards, relatórios gerenciais e soluções de Business Intelligence (BI);\n\nDescrição completa no link da vaga (Indeed).",
+   "tipo": "analista",
+   "internacional": false,
+   "salario": {
+    "valor": "R$ 6.000 – R$ 9.000/mês",
+    "origem": "pesquisado",
+    "fonte_nome": "Estimativa de mercado por cargo e nível (JobRise 2026 / Jooble); a empresa não divulga faixa",
+    "fonte_url": "https://jobrise.io/pt/blog/tabela-de-salarios-tech-brasil-2026/"
+   },
+   "curriculo": "curriculos/indeed-0c3cb041b601b415.pdf"
   },
   {
    "id": "indeed-f0b8c37d15fc00bc",
