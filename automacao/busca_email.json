@@ -1,47 +1,5 @@
 [
  {
-  "id": "indeed-3af761fa527e7f26",
-  "src": [
-   "Indeed"
-  ],
-  "tit": "ANALISTA DE PROCESSOS E QUALIDADE",
-  "emp": "VOX DO BRASIL",
-  "dia": "2026-12-24",
-  "loc_txt": "Brasília, DF",
-  "remoto": false,
-  "sal": "R$ 2.500 – R$ 4.000/mês",
-  "link": "https://br.indeed.com/viewjob?jk=3af761fa527e7f26",
-  "desc": "Monitorar o cumprimento dos procedimentos internos. Conhecimento avançado em Excel ou Google Planilhas."
- },
- {
-  "id": "indeed-e704ee5707f85d16",
-  "src": [
-   "Indeed"
-  ],
-  "tit": "Analista de Fatura - Energia",
-  "emp": "CASCOL COMBUSTÍVEIS",
-  "dia": "2026-12-24",
-  "loc_txt": "Brasília, DF",
-  "remoto": false,
-  "sal": "",
-  "link": "https://br.indeed.com/viewjob?jk=e704ee5707f85d16",
-  "desc": "Experiência com faturamento, contas a receber ou atendimento no setor elétrico; Atenção aos detalhes, organização e facilidade para lidar com números;"
- },
- {
-  "id": "indeed-af9bd73f90521c82",
-  "src": [
-   "Indeed"
-  ],
-  "tit": "Analista de Manutenção Jr. | Agendamento",
-  "emp": "Infleet",
-  "dia": "2026-12-24",
-  "loc_txt": "Remoto",
-  "remoto": true,
-  "sal": "",
-  "link": "https://br.indeed.com/viewjob?jk=af9bd73f90521c82",
-  "desc": "Uso prático de ferramentas de IA generativa (Claude, ChatGPT ou similares) no trabalho, com exemplos concretos de aplicação; Day Off no mês do seu aniversário;"
- },
- {
   "id": "indeed-7969f0350d407bb2",
   "src": [
    "Indeed"
@@ -126,48 +84,6 @@
   "desc": "Descrição e Responsabilidades: Horário: seg a sexta | 07:30-17:54 | Int. 12:00-14:00 Nível: Profissional Regime de contratação: Efetivo – CLT Atendimento e…"
  },
  {
-  "id": "indeed-242517af3d5e1ee1",
-  "src": [
-   "Indeed"
-  ],
-  "tit": "Analista de Identidades e Recertificação | Pleno",
-  "emp": "VEM SER #GENTEALGAR",
-  "dia": "2026-12-24",
-  "loc_txt": "Remoto",
-  "remoto": true,
-  "sal": "",
-  "link": "https://br.indeed.com/viewjob?jk=242517af3d5e1ee1",
-  "desc": "Conhecimentos adquiridos por cursos de gestão de identidades, Excel avançado e SQL. Experiência prática com ferramentas de IGA."
- },
- {
-  "id": "indeed-a2dac93bb9921660",
-  "src": [
-   "Indeed"
-  ],
-  "tit": "Pessoa Engenheira de Cibersegurança Júnior",
-  "emp": "Efí",
-  "dia": "2026-12-24",
-  "loc_txt": "Remoto",
-  "remoto": true,
-  "sal": "",
-  "link": "https://br.indeed.com/viewjob?jk=a2dac93bb9921660",
-  "desc": "Ensino superior completo em cursos relacionados à Tecnologia da Informação ou Cibersegurança; Conhecimentos básicos em segurança da informação, redes de…"
- },
- {
-  "id": "indeed-7710c711673affb8",
-  "src": [
-   "Indeed"
-  ],
-  "tit": "Engenheiro de Inteligência Artificial (IA) - Senior",
-  "emp": "BIP Brasil",
-  "dia": "2026-12-24",
-  "loc_txt": "Remoto",
-  "remoto": true,
-  "sal": "",
-  "link": "https://br.indeed.com/viewjob?jk=7710c711673affb8",
-  "desc": "Conhecimento de LLMs, engenharia de prompts, embeddings, busca vetorial e RAG. Cada BIPer assume o protagonismo na construção de um futuro melhor, reconhecendo…"
- },
- {
   "id": "indeed-842568e1e49e4fd6",
   "src": [
    "Indeed"
@@ -180,76 +96,6 @@
   "sal": "",
   "link": "https://br.indeed.com/viewjob?jk=842568e1e49e4fd6",
   "desc": "Conhecimentos relacionados às certificações Security+ ou eJPT. Estar Sempre Junto é o que nos move!!!"
- },
- {
-  "id": "indeed-0dca8412c4cbac64",
-  "src": [
-   "Indeed"
-  ],
-  "tit": "Desenvolvedor(a) Back-end - Customização",
-  "emp": "Incentivar",
-  "dia": "2026-12-24",
-  "loc_txt": "Remoto",
-  "remoto": true,
-  "sal": "R$ 895/mês",
-  "link": "https://br.indeed.com/viewjob?jk=0dca8412c4cbac64",
-  "desc": "Conhecimento de autenticação, autorização e boas práticas de segurança (OWASP, LGPD). E para o alto nível de engajamento na plataforma, atuamos com uma agência…"
- },
- {
-  "id": "indeed-ed05b3b2284558e8",
-  "src": [
-   "Indeed"
-  ],
-  "tit": "Desenvolvedor(a) Front-end - Customização",
-  "emp": "Incentivar",
-  "dia": "2026-12-24",
-  "loc_txt": "Remoto",
-  "remoto": true,
-  "sal": "R$ 895/mês",
-  "link": "https://br.indeed.com/viewjob?jk=ed05b3b2284558e8",
-  "desc": "É uma vaga nova, criada para formar um time interno dedicado a essas entregas. Desenvolver e manter interfaces web em React.js, Next.js e TypeScript para as…"
- },
- {
-  "id": "indeed-31e703765285dab7",
-  "src": [
-   "Indeed"
-  ],
-  "tit": "ARQUITETO DE DADOS SÊNIOR (Decision)",
-  "emp": "Jobbol",
-  "dia": "2026-12-24",
-  "loc_txt": "Remoto",
-  "remoto": true,
-  "sal": "",
-  "link": "https://br.indeed.com/viewjob?jk=31e703765285dab7",
-  "desc": "Consultoria de recursos humanos especializada em TI busca profissional Arquiteto de Dados Sênior em Manaus. A Decision é uma empresa fundada em 1999,…"
- },
- {
-  "id": "indeed-c395780a04e5e0a7",
-  "src": [
-   "Indeed"
-  ],
-  "tit": "Analista de Crédito I- Foco em Políticas de Crédito",
-  "emp": "Central Ailos",
-  "dia": "2026-12-24",
-  "loc_txt": "Remoto",
-  "remoto": true,
-  "sal": "",
-  "link": "https://br.indeed.com/viewjob?jk=c395780a04e5e0a7",
-  "desc": "Conhecimentos Intermediário em SQL para realização de consultas e manipulação de informações. Apoiar o desenvolvimento, a implementação e a sustentação das…"
- },
- {
-  "id": "indeed-dbfae1e3c628845e",
-  "src": [
-   "Indeed"
-  ],
-  "tit": "Analista de Controladoria Sênior",
-  "emp": "VTC LOG",
-  "dia": "2026-12-24",
-  "loc_txt": "Brasília, DF",
-  "remoto": false,
-  "sal": "R$ 5.500,00 – R$ 5.586,98/mês",
-  "link": "https://br.indeed.com/viewjob?jk=dbfae1e3c628845e",
-  "desc": "Conhecimento em SQL para extração e tratamento de dados. Conhecimento em orçamento empresarial (Budget e Forecast)."
  },
  {
   "id": "indeed-b5c9b2f693463ed5",
@@ -266,188 +112,6 @@
   "desc": "Experiência na utilização de dados e ferramentas digitais para melhoria de processos. Analisar e acompanhar as informações registradas no CRM, garantindo a…"
  },
  {
-  "id": "indeed-5a6ff5c9efe8b88a",
-  "src": [
-   "Indeed"
-  ],
-  "tit": "Assessor Clinico - Diálise (Região Centro Oeste e Norte)",
-  "emp": "B. Braun Group",
-  "dia": "2026-12-24",
-  "loc_txt": "Brasília, DF",
-  "remoto": false,
-  "sal": "",
-  "link": "https://br.indeed.com/viewjob?jk=5a6ff5c9efe8b88a",
-  "desc": "Uma barreira de defesa contra a entrada da concorrência. Experiência em Diálise Clínica ( HD / HDF ) / Hospitalar / UTI. Pacote Office com Excel intermediário."
- },
- {
-  "id": "indeed-94b1bab7ba14d8ed",
-  "src": [
-   "Indeed"
-  ],
-  "tit": "Analista Pré Vendas III - TEMPORÁRIO",
-  "emp": "VEM SER #GENTEALGAR",
-  "dia": "2026-12-24",
-  "loc_txt": "Brasília, DF",
-  "remoto": false,
-  "sal": "",
-  "link": "https://br.indeed.com/viewjob?jk=94b1bab7ba14d8ed",
-  "desc": "Ensino superior completo em Engenharia Elétrica, Engenharia de Telecomunicações, Ciência da Computação, Análise de Sistemas ou áreas correlatas."
- },
- {
-  "id": "indeed-b03f146fdbf73b5e",
-  "src": [
-   "Indeed"
-  ],
-  "tit": "Consultor(a) de Negócios Júnior",
-  "emp": "Handle",
-  "dia": "2026-12-24",
-  "loc_txt": "Brasília, DF",
-  "remoto": false,
-  "sal": "",
-  "link": "https://br.indeed.com/viewjob?jk=b03f146fdbf73b5e",
-  "desc": "Formação na área de Negócios, Marketing/Propaganda ou Saúde. Vale-Transporte para apoiar você no deslocamento de casa para o trabalho."
- },
- {
-  "id": "indeed-29122e21b1f45331",
-  "src": [
-   "Indeed"
-  ],
-  "tit": "AMBEV I Vendedor(a) Externo Sênior - Representante de Vendas (CDD BRASÍLIA)",
-  "emp": "Ambev",
-  "dia": "2026-12-24",
-  "loc_txt": "Brasília, DF",
-  "remoto": false,
-  "sal": "",
-  "link": "https://br.indeed.com/viewjob?jk=29122e21b1f45331",
-  "desc": "Possuir CNH B ou AB definitiva, com menos de 16 pontos e nenhuma multa gravíssima nos últimos 12 meses. Consumir nossos produtos com um super desconto (é isso…"
- },
- {
-  "id": "indeed-c4e4ffe7f2cfe2a4",
-  "src": [
-   "Indeed"
-  ],
-  "tit": "Recepcionista",
-  "emp": "CLINICAS INTELIGENTES",
-  "dia": "2026-12-24",
-  "loc_txt": "Núcleo Bandeirante, DF",
-  "remoto": false,
-  "sal": "",
-  "link": "https://br.indeed.com/viewjob?jk=c4e4ffe7f2cfe2a4",
-  "desc": "A partir de R$ 1.621 por mês Folga fixa na quarta e domingo*. Alimentação no restaurante próximo a clínica. Estamos em busca de um profissional responsável pelo agendamento de visitas e…"
- },
- {
-  "id": "indeed-1d3b35b07ee00987",
-  "src": [
-   "Indeed"
-  ],
-  "tit": "Analista de PAM e Identidades Não Humanas | Pleno",
-  "emp": "VEM SER #GENTEALGAR",
-  "dia": "2026-12-24",
-  "loc_txt": "Remoto",
-  "remoto": true,
-  "sal": "",
-  "link": "https://br.indeed.com/viewjob?jk=1d3b35b07ee00987",
-  "desc": "Também atuará na automação de processos, gestão de cofres de senhas e evolução das práticas de segurança de acessos. Estar Sempre Junto é o que nos move!!!"
- },
- {
-  "id": "indeed-2ce0cb99ffb132af",
-  "src": [
-   "Indeed"
-  ],
-  "tit": "ARQUITETO DE DADOS SÊNIOR (Decision)",
-  "emp": "Jobbol",
-  "dia": "2026-12-24",
-  "loc_txt": "Remoto",
-  "remoto": true,
-  "sal": "",
-  "link": "https://br.indeed.com/viewjob?jk=2ce0cb99ffb132af",
-  "desc": "Consultoria de recursos humanos especializada em TI busca profissional Arquiteto de Dados Sênior em Recife. A Decision é uma empresa fundada em 1999,…"
- },
- {
-  "id": "indeed-1d3b35b07ee00987",
-  "src": [
-   "Indeed"
-  ],
-  "tit": "Analista de PAM e Identidades Não Humanas | Pleno",
-  "emp": "VEM SER #GENTEALGAR",
-  "dia": "2026-12-24",
-  "loc_txt": "Remoto",
-  "remoto": true,
-  "sal": "",
-  "link": "https://br.indeed.com/viewjob?jk=1d3b35b07ee00987",
-  "desc": "Familiaridade com Active Directory e Microsoft Entra ID. Certificação SC-300 (Microsoft Identity and Access Administrator) como referência de conhecimento."
- },
- {
-  "id": "indeed-2ce0cb99ffb132af",
-  "src": [
-   "Indeed"
-  ],
-  "tit": "ARQUITETO DE DADOS SÊNIOR (Decision)",
-  "emp": "Jobbol",
-  "dia": "2026-12-24",
-  "loc_txt": "Remoto",
-  "remoto": true,
-  "sal": "",
-  "link": "https://br.indeed.com/viewjob?jk=2ce0cb99ffb132af",
-  "desc": "Implementar pipelines de processamento de dados utilizando Vertex AI e LLMs. Definir e implementar arquiteturas de dados em GCP."
- },
- {
-  "id": "indeed-a811bac834b1c3de",
-  "src": [
-   "Indeed"
-  ],
-  "tit": "Cientista de Dados I (Tech Consumer) - Vaga afirmativa para pessoas com deficiência",
-  "emp": "Grupo Boticário",
-  "dia": "2026-12-24",
-  "loc_txt": "Remoto",
-  "remoto": true,
-  "sal": "",
-  "link": "https://br.indeed.com/viewjob?jk=a811bac834b1c3de",
-  "desc": "A pessoa analista de ciência de dados I que ocupará essa vaga atuará com o tema de lançamentos do Grupo Boticário."
- },
- {
-  "id": "indeed-0f598a1bcf1ff6ba",
-  "src": [
-   "Indeed"
-  ],
-  "tit": "Analista Jurídico Mediação / Administrativo - SEM OAB",
-  "emp": "LBCA - Lee, Brock, Camargo Advogados",
-  "dia": "2026-12-24",
-  "loc_txt": "Remoto",
-  "remoto": true,
-  "sal": "",
-  "link": "https://br.indeed.com/viewjob?jk=0f598a1bcf1ff6ba",
-  "desc": "Somos um escritório full service, formado por profissionais com atuação multidisciplinar, presente nas mais diversas áreas de atividade jurídica empresarial no…"
- },
- {
-  "id": "indeed-0576e454d90dec9f",
-  "src": [
-   "Indeed"
-  ],
-  "tit": "Analista de Segurança de Aplicações (AppSec)",
-  "emp": "Incentivar",
-  "dia": "2026-12-24",
-  "loc_txt": "Remoto",
-  "remoto": true,
-  "sal": "",
-  "link": "https://br.indeed.com/viewjob?jk=0576e454d90dec9f",
-  "desc": "Conhecimento de proteção de dados pessoais (LGPD) e gestão de segredos. Experiência com ferramentas de análise no CI/CD (SAST, análise de dependências e…"
- },
- {
-  "id": "indeed-5f33ba83a1b16b55",
-  "src": [
-   "Indeed"
-  ],
-  "tit": "ANALISTA DE QUALIDADE DE SOFTWARE (QA) SÊNIOR",
-  "emp": "Quality Digital",
-  "dia": "2026-12-24",
-  "loc_txt": "Remoto",
-  "remoto": true,
-  "sal": "",
-  "link": "https://br.indeed.com/viewjob?jk=5f33ba83a1b16b55",
-  "desc": "Planejar, executar e documentar testes de aplicações web corporativas. Registrar defeitos com evidências claras e acompanhar a sua triagem."
- },
- {
   "id": "indeed-4d3e31b0f7f5fb0a",
   "src": [
    "Indeed"
@@ -460,20 +124,6 @@
   "sal": "",
   "link": "https://br.indeed.com/viewjob?jk=4d3e31b0f7f5fb0a",
   "desc": "Experiência ampla em atividades relacionadas à administração de Active Directory/Windows, sistemas corporativos (ERP) ou gestão de identidades e acessos."
- },
- {
-  "id": "indeed-fdc59300d66e03a0",
-  "src": [
-   "Indeed"
-  ],
-  "tit": "Analista Sênior de Defesa e Gestão do SOC - BlueTeam",
-  "emp": "VEM SER #GENTEALGAR",
-  "dia": "2026-12-24",
-  "loc_txt": "Remoto",
-  "remoto": true,
-  "sal": "",
-  "link": "https://br.indeed.com/viewjob?jk=fdc59300d66e03a0",
-  "desc": "Experiência em operações de SOC no segmento de telecomunicações. Mapear ameaças utilizando o framework MITRE ATT&CK, identificando oportunidades de melhoria na…"
  },
  {
   "id": "indeed-f14b4bdf6d420893",
@@ -504,20 +154,6 @@
   "desc": "Em mais de 70 anos de história, construímos um portfólio completo com soluções de tecnologia e telecomunicação e tecnologia, que atendem clientes corporativos (…"
  },
  {
-  "id": "indeed-fdc59300d66e03a0",
-  "src": [
-   "Indeed"
-  ],
-  "tit": "Analista Sênior de Defesa e Gestão do SOC - BlueTeam",
-  "emp": "VEM SER #GENTEALGAR",
-  "dia": "2026-12-24",
-  "loc_txt": "Remoto",
-  "remoto": true,
-  "sal": "",
-  "link": "https://br.indeed.com/viewjob?jk=fdc59300d66e03a0",
-  "desc": "Experiência em operações de SOC no segmento de telecomunicações. Mapear ameaças utilizando o framework MITRE ATT&CK, identificando oportunidades de melhoria na…"
- },
- {
   "id": "indeed-f14b4bdf6d420893",
   "src": [
    "Indeed"
@@ -530,20 +166,6 @@
   "sal": "",
   "link": "https://br.indeed.com/viewjob?jk=f14b4bdf6d420893",
   "desc": "Familiaridade com pipelines CI/CD e ferramentas como GitLab, GitHub Actions ou Azure DevOps. Conhecimento em Terraform e ambientes AWS, Azure ou GCP."
- },
- {
-  "id": "indeed-04ff38dbae9c0141",
-  "src": [
-   "Indeed"
-  ],
-  "tit": "Analista – Bacharel em Direito | Direito do Consumidor",
-  "emp": "LBCA - Lee, Brock, Camargo Advogados",
-  "dia": "2026-12-24",
-  "loc_txt": "Remoto",
-  "remoto": true,
-  "sal": "",
-  "link": "https://br.indeed.com/viewjob?jk=04ff38dbae9c0141",
-  "desc": "Você já pensou em fazer parte de uma equipe que conta com uma plataforma de tecnologia pioneira desenvolvida pela própria banca, que auxilia na administração de…"
  },
  {
   "id": "indeed-fa146a5288e61063",
@@ -1440,5 +1062,19 @@
   "sal": "",
   "link": "https://br.indeed.com/viewjob?jk=46fb2626360b8c76",
   "desc": "Empresa de Consultoria em RH busca profissional Security Data & Analytics Engineer em Recife. A Bluesix Consultoria é uma empresa brasileira fundada em 1995,…"
+ },
+ {
+  "id": "indeed-1419ee4449d47ea2",
+  "src": [
+   "Indeed"
+  ],
+  "tit": "Analista de Controles Internos Pleno",
+  "emp": "Unicred",
+  "dia": "2026-12-30",
+  "loc_txt": "Remoto",
+  "remoto": true,
+  "sal": "",
+  "link": "https://br.indeed.com/viewjob?jk=1419ee4449d47ea2",
+  "desc": "Cuidar das pessoas está no centro de tudo o que fazemos. Day off no seu aniversário: no mês do seu aniversário, um dia de folga para celebrar esse momento."
  }
 ]
