@@ -1,14 +1,14 @@
 {
- "desde": "2026-12-30",
+ "desde": "2026-12-31",
  "plataformas": {
   "Gupy": {
    "ok": true,
    "requisicoes": 64,
-   "aprovadas": 2
+   "aprovadas": 0
   },
   "Sólides": {
    "ok": true,
-   "requisicoes": 34,
+   "requisicoes": 29,
    "aprovadas": 0
   },
   "Trampos": {
@@ -26,28 +26,10 @@
  "total_aprovadas": 0,
  "ultima_ok": "2027-01-01",
  "descartes": {
-  "pcd": {
+  "cargo/nível": {
    "n": 1,
    "ex": [
-    "Analista de Engenharia de Dados Sênior - Área Gerir Finanças"
-   ]
-  },
-  "local": {
-   "n": 3,
-   "ex": [
-    "Analista Administrativo - Gestão de Dados",
-    "Analista de Tecnologias, Digitais e Dados II - Rede",
-    "ANALISTA DE INFORMACOES GERENCIAIS PL | BELO HORIZONTE/MG"
-   ]
-  },
-  "cargo/nível": {
-   "n": 12,
-   "ex": [
-    "Engenheiro(a) de Dados Sênior",
-    "Analista de Business Intelligence Sênior | São Paulo/SP",
-    "Data Engineer Senior",
-    "ESPECIALISTA DE DADOS - Business Analytics",
-    "ANALISTA DE E-COMMERCE"
+    "Analista de Mídia"
    ]
   }
  }
