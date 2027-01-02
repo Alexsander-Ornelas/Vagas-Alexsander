@@ -1,173 +1,5 @@
 [
  {
-  "id": "indeed-7969f0350d407bb2",
-  "src": [
-   "Indeed"
-  ],
-  "tit": "Analista de Estratégias Educacionais (Dados)",
-  "emp": "CENTRO COOPERATIVO SICOOB",
-  "dia": "2026-12-25",
-  "loc_txt": "Brasília, DF",
-  "remoto": false,
-  "sal": "",
-  "link": "https://br.indeed.com/viewjob?jk=7969f0350d407bb2",
-  "desc": "Estruturar e gerenciar bases de dados, dashboards, relatórios e indicadores da Universidade. Vivência no segmento financeiro ou no cooperativismo de crédito."
- },
- {
-  "id": "indeed-594dc08fffd8cfed",
-  "src": [
-   "Indeed"
-  ],
-  "tit": "Analista de Sistemas SR",
-  "emp": "IESB",
-  "dia": "2026-12-25",
-  "loc_txt": "Brasília, DF",
-  "remoto": false,
-  "sal": "R$ 10.135,71/mês",
-  "link": "https://br.indeed.com/viewjob?jk=594dc08fffd8cfed",
-  "desc": "Desenvolvimento e manutenção de procedures, triggers e views em banco de dados SQL SERVER; Apoiar os usuários na utilização do ERP acadêmico Lyceum e sistemas…"
- },
- {
-  "id": "indeed-15ac728a6a81cb26",
-  "src": [
-   "Indeed"
-  ],
-  "tit": "Analista de Sistemas JR",
-  "emp": "IESB",
-  "dia": "2026-12-25",
-  "loc_txt": "Brasília, DF",
-  "remoto": false,
-  "sal": "R$ 3.691,94/mês",
-  "link": "https://br.indeed.com/viewjob?jk=15ac728a6a81cb26",
-  "desc": "Descrição e Responsabilidades: Horário: 08h30 às 17h30 segunda à sexta Nível: Profissional Regime de contratação: Efetivo – CLT Você acredita na força da…"
- },
- {
-  "id": "indeed-c0c1ef1298fad283",
-  "src": [
-   "Indeed"
-  ],
-  "tit": "Analista de Administração Comercial II - 11957",
-  "emp": "Senior Sistemas",
-  "dia": "2026-12-25",
-  "loc_txt": "Brasília, DF",
-  "remoto": false,
-  "sal": "",
-  "link": "https://br.indeed.com/viewjob?jk=c0c1ef1298fad283",
-  "desc": "Experiência na utilização de dados e ferramentas digitais para melhoria de processos. Analisar e acompanhar as informações registradas no CRM, garantindo a…"
- },
- {
-  "id": "indeed-f8498a0fc4358c37",
-  "src": [
-   "Indeed"
-  ],
-  "tit": "Especialista Operações Logísticas, AMZL",
-  "emp": "Amazon Logistica do Brasil",
-  "dia": "2026-12-25",
-  "loc_txt": "Brasília, DF",
-  "remoto": false,
-  "sal": "",
-  "link": "https://br.indeed.com/viewjob?jk=f8498a0fc4358c37",
-  "desc": "A equipe da Amazon Logistics Brasil (AMZL) está em busca de um(a) Especialista de Operações Logísticas para integrar o time de EDSP (External Delivery Service…"
- },
- {
-  "id": "indeed-4550929d7d4ea80a",
-  "src": [
-   "Indeed"
-  ],
-  "tit": "RECEPCIONISTA POS VENDA - BYD SIA",
-  "emp": "DIVISÃO COMÉRCIO DO GRUPO ÁGUIA BRANCA",
-  "dia": "2026-12-25",
-  "loc_txt": "Brasília, DF",
-  "remoto": false,
-  "sal": "",
-  "link": "https://br.indeed.com/viewjob?jk=4550929d7d4ea80a",
-  "desc": "Descrição e Responsabilidades: Horário: seg a sexta | 07:30-17:54 | Int. 12:00-14:00 Nível: Profissional Regime de contratação: Efetivo – CLT Atendimento e…"
- },
- {
-  "id": "indeed-842568e1e49e4fd6",
-  "src": [
-   "Indeed"
-  ],
-  "tit": "Analista de Exposição e Testes | Pleno",
-  "emp": "VEM SER #GENTEALGAR",
-  "dia": "2026-12-25",
-  "loc_txt": "Remoto",
-  "remoto": true,
-  "sal": "",
-  "link": "https://br.indeed.com/viewjob?jk=842568e1e49e4fd6",
-  "desc": "Conhecimentos relacionados às certificações Security+ ou eJPT. Estar Sempre Junto é o que nos move!!!"
- },
- {
-  "id": "indeed-b5c9b2f693463ed5",
-  "src": [
-   "Indeed"
-  ],
-  "tit": "Analista de Administração Comercial II - 11957",
-  "emp": "Senior Sistemas",
-  "dia": "2026-12-25",
-  "loc_txt": "Brasília, DF",
-  "remoto": false,
-  "sal": "",
-  "link": "https://br.indeed.com/viewjob?jk=b5c9b2f693463ed5",
-  "desc": "Experiência na utilização de dados e ferramentas digitais para melhoria de processos. Analisar e acompanhar as informações registradas no CRM, garantindo a…"
- },
- {
-  "id": "indeed-4d3e31b0f7f5fb0a",
-  "src": [
-   "Indeed"
-  ],
-  "tit": "Analista Sênior de Governança de Identidades",
-  "emp": "VEM SER #GENTEALGAR",
-  "dia": "2026-12-25",
-  "loc_txt": "Remoto",
-  "remoto": true,
-  "sal": "",
-  "link": "https://br.indeed.com/viewjob?jk=4d3e31b0f7f5fb0a",
-  "desc": "Experiência ampla em atividades relacionadas à administração de Active Directory/Windows, sistemas corporativos (ERP) ou gestão de identidades e acessos."
- },
- {
-  "id": "indeed-f14b4bdf6d420893",
-  "src": [
-   "Indeed"
-  ],
-  "tit": "Analista Sênior de AppSec e Cloud",
-  "emp": "VEM SER #GENTEALGAR",
-  "dia": "2026-12-25",
-  "loc_txt": "Remoto",
-  "remoto": true,
-  "sal": "",
-  "link": "https://br.indeed.com/viewjob?jk=f14b4bdf6d420893",
-  "desc": "Familiaridade com pipelines CI/CD e ferramentas como GitLab, GitHub Actions ou Azure DevOps. Conhecimento em Terraform e ambientes AWS, Azure ou GCP."
- },
- {
-  "id": "indeed-4d3e31b0f7f5fb0a",
-  "src": [
-   "Indeed"
-  ],
-  "tit": "Analista Sênior de Governança de Identidades",
-  "emp": "VEM SER #GENTEALGAR",
-  "dia": "2026-12-25",
-  "loc_txt": "Remoto",
-  "remoto": true,
-  "sal": "",
-  "link": "https://br.indeed.com/viewjob?jk=4d3e31b0f7f5fb0a",
-  "desc": "Em mais de 70 anos de história, construímos um portfólio completo com soluções de tecnologia e telecomunicação e tecnologia, que atendem clientes corporativos (…"
- },
- {
-  "id": "indeed-f14b4bdf6d420893",
-  "src": [
-   "Indeed"
-  ],
-  "tit": "Analista Sênior de AppSec e Cloud",
-  "emp": "VEM SER #GENTEALGAR",
-  "dia": "2026-12-25",
-  "loc_txt": "Remoto",
-  "remoto": true,
-  "sal": "",
-  "link": "https://br.indeed.com/viewjob?jk=f14b4bdf6d420893",
-  "desc": "Familiaridade com pipelines CI/CD e ferramentas como GitLab, GitHub Actions ou Azure DevOps. Conhecimento em Terraform e ambientes AWS, Azure ou GCP."
- },
- {
   "id": "indeed-fa146a5288e61063",
   "src": [
    "Indeed"
@@ -1244,5 +1076,19 @@
   "sal": "",
   "link": "https://br.indeed.com/viewjob?jk=9ad12441ff47ad00",
   "desc": "Vivência com algum banco de dados relacional; Automatizar a segurança no desenvolvimento de software mediante a integração de ferramentas de segurança na…"
+ },
+ {
+  "id": "indeed-0b025b8c0649ca14",
+  "src": [
+   "Indeed"
+  ],
+  "tit": "Analista de Mídia e Performance",
+  "emp": "OW Interactive",
+  "dia": "2026-12-30",
+  "loc_txt": "Remoto",
+  "remoto": true,
+  "sal": "",
+  "link": "https://br.indeed.com/viewjob?jk=0b025b8c0649ca14",
+  "desc": "Criar e gerenciar campanhas de geração de tráfego; Para se candidatar, preencha seus dados no. Elaboração de plano estratégico para investimento em mídia;"
  }
 ]
