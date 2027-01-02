@@ -1188,5 +1188,61 @@
   "sal": "",
   "link": "https://br.indeed.com/viewjob?jk=16b18f93d7c22e2b",
   "desc": "Nascemos para transformar a forma de cuidar da saúde dos pets! Somos uma empresa referência em planos de saúde veterinário no Brasil, oferecemos um modelo de…"
+ },
+ {
+  "id": "indeed-05e2f55a47c30a22",
+  "src": [
+   "Indeed"
+  ],
+  "tit": "SECURITY DATA & ANALYTICS ENGINEER (Bluesix Consultoria)",
+  "emp": "Jobbol",
+  "dia": "2026-12-29",
+  "loc_txt": "Remoto",
+  "remoto": true,
+  "sal": "",
+  "link": "https://br.indeed.com/viewjob?jk=05e2f55a47c30a22",
+  "desc": "Empresa de Consultoria em RH busca profissional Security Data & Analytics Engineer em Rio de Janeiro. A Bluesix Consultoria é uma empresa brasileira fundada…"
+ },
+ {
+  "id": "indeed-11fd50128e331625",
+  "src": [
+   "Indeed"
+  ],
+  "tit": "Pessoa Automatizadora de Testes Sênior (Foco em Automações com IA)",
+  "emp": "Zallpy Digital",
+  "dia": "2026-12-30",
+  "loc_txt": "Remoto",
+  "remoto": true,
+  "sal": "",
+  "link": "https://br.indeed.com/viewjob?jk=11fd50128e331625",
+  "desc": "Familiaridade com ferramentas de gestão de bugs e testes (Jira, TestRail, Zephyr). Formação superior em Ciência da Computação, Engenharia de Software, Sistemas…"
+ },
+ {
+  "id": "indeed-6e69f5b893ebfccd",
+  "src": [
+   "Indeed"
+  ],
+  "tit": "[Job-33188] Software Developer — Integrations Pleno, Brasil",
+  "emp": "CI&T",
+  "dia": "2026-12-30",
+  "loc_txt": "Remoto",
+  "remoto": true,
+  "sal": "",
+  "link": "https://br.indeed.com/viewjob?jk=6e69f5b893ebfccd",
+  "desc": "Consulte quais dados são necessários conter no laudo clicando aqui. Projetar e implementar integrações via REST APIs, eventos e mensageria entre sistemas de…"
+ },
+ {
+  "id": "indeed-9ad12441ff47ad00",
+  "src": [
+   "Indeed"
+  ],
+  "tit": "Engenheiro(a) de Software Full Stack Pleno (Segurança de Aplicação)",
+  "emp": "Asaas",
+  "dia": "2026-12-31",
+  "loc_txt": "Remoto",
+  "remoto": true,
+  "sal": "",
+  "link": "https://br.indeed.com/viewjob?jk=9ad12441ff47ad00",
+  "desc": "Vivência com algum banco de dados relacional; Automatizar a segurança no desenvolvimento de software mediante a integração de ferramentas de segurança na…"
  }
 ]
