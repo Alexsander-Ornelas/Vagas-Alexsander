@@ -1,5 +1,5 @@
 {
- "desde": "2026-12-31",
+ "desde": "2027-01-01",
  "plataformas": {
   "Gupy": {
    "ok": true,
@@ -19,8 +19,8 @@
  },
  "brutas": {
   "Gupy": {
-   "n": 288,
-   "mais_recente": "2026-12-30"
+   "n": 289,
+   "mais_recente": "2027-01-02"
   }
  },
  "total_aprovadas": 0,
@@ -29,7 +29,7 @@
   "cargo/nível": {
    "n": 1,
    "ex": [
-    "Analista de Mídia"
+    "Líder Técnico Cientista de Dados Especialista"
    ]
   }
  }
